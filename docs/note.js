@@ -69,7 +69,7 @@
     const eu = of(c, "eu").find((x) => x.amountEur && x.date >= since(365));
     if (eu) out.push({ kind: "step", text: `Gets €${short(eu.amountEur)} from the EU, ${month(eu.date)}: ${cutTo(eu.title, 60)}`, url: http(eu.url) });
     const roles = Number(c.openRoles) || 0;
-    if (c.isHiring || roles) out.push({ kind: "hiring", text: roles ? `Hiring for ${roles} ${roles === 1 ? "role" : "roles"}` : "Hiring now", url: roles && c.source === "yc" ? http(`${c.sourceUrl}/jobs`) : "" });
+    if (c.isHiring || roles) out.push({ kind: "hiring", text: roles ? `Hiring for ${roles} ${roles === 1 ? "role" : "roles"}` : "Hiring now", url: c.jobsUrl ? http(c.jobsUrl) : roles && c.source === "yc" ? http(`${c.sourceUrl}/jobs`) : "" });
     const press = c.latestNews;
     if (press && press.date >= since(120)) out.push({ kind: "news", text: `In the news, ${month(press.date)}: “${press.title}”`, url: http(press.url) });
     if (c.newSince && c.newSince >= since(30)) out.push({ kind: "new", text: `Just joined ${accelerator(c.source)}, listed since ${Number(c.newSince.slice(8))} ${month(c.newSince)}` });
@@ -114,8 +114,8 @@
     const usd = Number(c.totalRaised);
     const program = c.program && c.program !== accelerator(c.source) ? c.program : "";
     return [
-      ["Accelerator", [[accelerator(c.source), program && !program.includes(accelerator(c.source)) ? `(${program})` : ""].filter(Boolean).join(" "), ...(c.alsoIn || []).map(accelerator)].join(", ")],
-      Number(c.year) > now.getFullYear() ? ["Batch", String(c.year)] : [M.yearLabel(c.source), c.year ? String(c.year) : ""],
+      c.source === "turkeyraised" ? ["Also in", (c.alsoIn || []).map(accelerator).join(", ")] : ["Accelerator", [[accelerator(c.source), program && !program.includes(accelerator(c.source)) ? `(${program})` : ""].filter(Boolean).join(" "), ...(c.alsoIn || []).map(accelerator)].join(", ")],
+      Number(c.year) > now.getFullYear() ? ["Batch", String(c.year)] : [c.source === "turkeyraised" ? "First known round" : M.yearLabel(c.source), c.year ? String(c.year) : ""],
       ["Founded", c.founded && c.founded !== Number(c.year) ? `${c.founded}${Number(c.year) && c.founded > Number(c.year) ? ", after joining" : ""}` : ""],
       /^remote$/i.test(place(c)) ? ["Works", "Remotely"] : ["Based in", place(c)],
       ["Stage", M.investable(c) && stage.ids ? stage.text : ""],

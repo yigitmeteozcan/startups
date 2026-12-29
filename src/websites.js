@@ -21,6 +21,7 @@
 // it gives as its own (c, cf: see src/place.js; an empty c: looked, not there).
 // Where nobody knows the country and the home page doesn't say, one more page is
 // opened, the one with the address: contact, imprint or about (q: 1, looked there).
+// j, ju, jt, ja, jb: the jobs open on its careers page (src/open-jobs.js).
 // For technopark companies: the year it was founded, where it says so (f, 0: it doesn't).
 //
 // One request for robots.txt and one for the page, per site. Sites that don't
@@ -36,6 +37,7 @@ const { SHARED_HOSTS } = require('./shared-hosts');
 const { profile } = require('./sources/yc-pages');
 const { placeOf, textOf } = require('./place');
 const { parksIn } = require('./park-address');
+const { jobsPage, openJobs } = require('./open-jobs');
 
 const FILE = path.join('data', '_state', 'websites.json');
 const UA = 'open-dataset-sync/1.0';
@@ -43,6 +45,8 @@ const HEADERS = { 'User-Agent': UA, Accept: 'text/html,application/xhtml+xml;q=0
 const MAX_BYTES = 600 * 1024;
 const REFRESH_DAYS = 14;
 const KEEP_DAYS = 28; // the same answer again: the published day of the check moves on after this
+const JOBS_DAYS = 7;
+const HIRING_DAYS = 30; // what a careers page said longer ago is not shown
 const RETRY_DAYS = 2; // a failing site is looked at again after this
 const day = (d) => new Date(d).toISOString().slice(0, 10);
 
@@ -501,6 +505,23 @@ async function checkSite(start, { want = {}, visit: open = visit, ...opts } = {}
       if (names) out.pr = names;
       if (!out.a) out.av = DEEP_LOOK;
     }
+    if (want.jobs && out.s === 'ok') {
+      const { page: careers, board } = jobsPage(html, url, (h) => baseDomain(h) === baseDomain(host));
+      out.ja = day(Date.now());
+      if (board) out.jb = board;
+      if (careers && careers !== url && robotsAllow(rules, new URL(careers).pathname)) {
+        try {
+          const there = await open(careers, opts);
+          if (there.res.ok && baseDomain(new URL(there.url).hostname) === baseDomain(host) && /html|^$/i.test(there.res.headers.get('content-type') || '')) {
+            const text = await readText(there.res), jobs = openJobs(text, there.url);
+            Object.assign(out, { j: jobs.length, ju: there.url });
+            if (jobs.length) out.jt = jobs.slice(0, 6);
+            const uses = !board && jobsPage(text, there.url, () => false).board;
+            if (uses) out.jb = uses;
+          } else if (there.res.body) there.res.body.cancel().catch(() => {});
+        } catch (_) { /* then we don't know */ }
+      }
+    }
     // Kept for a site that moved too: it may be the same startup under a new name.
     const li = onlyProfile(html, 'linkedin');
     const x = onlyProfile(html, 'twitter');
@@ -579,7 +600,7 @@ function sitesOf(companies) {
     if (new Set(list.map((c) => c.name.toLowerCase())).size > 3) continue;
     const url = list.map((c) => c.website).sort((a, b) => a.length - b.length)[0];
     const names = [...new Set([...list.flatMap((c) => c.name.split(/\s+/).slice(0, 1).concat(c.name).map(letters)), letters(brand(domain))])].filter((n) => n.length > 2);
-    out.push({ domain, url, want: { description: list.some(wantsText), place: list.some((c) => !c.country || c.countryVia), names, ...(list.some((c) => c.atPark) ? { founded: true } : {}), ...(list.some((c) => c.country === 'Turkey') ? { park: list.some((c) => c.atPark && !c.newToParks) ? 'known' : 'new' } : {}), ...(list.some((c) => c.addressAt) ? { at: list.find((c) => c.addressAt).addressAt } : {}), ...(list.some((c) => c.atPark && c.noLine) ? { deep: true } : {}), ...(list.some((c) => c.atPark || c.nameOriginal || likeAddress(c, domain)) ? {} : { called: list.map((c) => bare(c.name)) }) }, list });
+    out.push({ domain, url, want: { description: list.some(wantsText), place: list.some((c) => !c.country || c.countryVia), names, jobs: true, ...(list.some((c) => c.country === 'Turkey' && !c.atPark) ? { often: true } : {}), ...(list.some((c) => c.atPark) ? { founded: true } : {}), ...(list.some((c) => c.country === 'Turkey') ? { park: list.some((c) => c.atPark && !c.newToParks) ? 'known' : 'new' } : {}), ...(list.some((c) => c.addressAt) ? { at: list.find((c) => c.addressAt).addressAt } : {}), ...(list.some((c) => c.atPark && c.noLine) ? { deep: true } : {}), ...(list.some((c) => c.atPark || c.nameOriginal || likeAddress(c, domain)) ? {} : { called: list.map((c) => bare(c.name)) }) }, list });
   }
   return out;
 }
@@ -590,6 +611,10 @@ const spread = (s) => [...s].reduce((n, ch) => (n * 31 + ch.charCodeAt(0)) % 100
 function pickSites(companies, state, { batch = 1700, now = Date.now(), refreshDays = REFRESH_DAYS } = {}) {
   const age = (d) => (now - Date.parse(state[d].n || state[d].at)) / 86400000;
   const sites = sitesOf(companies);
+  // Who hires changes by the week: the Turkish startups are asked every seven days, and
+  // a technopark company once, the rest when their turn comes.
+  const jobless = (s) => { const r = state[s.domain]; return r && r.s === 'ok' && (r.ja === undefined ? s.want.often || s.want.founded : s.want.often && now - Date.parse(r.ja) >= JOBS_DAYS * 86400000); };
+  const hires = sites.filter(jobless).sort((a, b) => Number(Boolean(b.want.often)) - Number(Boolean(a.want.often)));
   // Startups we know next to nothing about first: their page describes them.
   const never = sites.filter((s) => !state[s.domain]).sort((a, b) => Number(b.want.description) - Number(a.want.description));
   const failing = sites.filter((s) => state[s.domain] && state[s.domain].bad && state[s.domain].s !== 'down' && age(s.domain) >= RETRY_DAYS);
@@ -606,7 +631,8 @@ function pickSites(companies, state, { batch = 1700, now = Date.now(), refreshDa
   const proof = unread.filter((s) => !s.want.place).sort((a, b) => spread(a.domain) - spread(b.domain)).slice(0, placeless.length + half.length ? Math.min(400, Math.ceil(batch / 10)) : 0)
     .map((s) => ({ ...s, want: { ...s.want, place: true } }));
   const proving = new Set(proof.map((s) => s.domain)); // the fuller look at a site is the one to keep
-  return [...new Set([...failing, ...never, ...again.filter((s) => !proving.has(s.domain)), ...proof, ...placeless, ...half, ...old])].slice(0, batch);
+  const fuller = new Map(proof.map((s) => [s.domain, s]));
+  return [...new Set([...hires.filter((s) => s.want.often), ...failing, ...never, ...again.filter((s) => !proving.has(s.domain)), ...proof, ...placeless, ...half, ...hires, ...old].map((s) => fuller.get(s.domain) || s))].slice(0, batch);
 }
 
 // One failed visit can be bad luck. A site is down after failing twice, at
@@ -685,13 +711,14 @@ function opensAt(state) {
 
 // Changes `companies` in place. Only blanks are filled; what a portfolio says
 // about a startup is never replaced by what we found.
-function applyWebsites(companies, state) {
+function applyWebsites(companies, state, now = Date.now()) {
   const own = new Map(sitesOf(companies).flatMap((s) => s.list.map((c) => [c, s.domain])));
   const count = { status: 0, linkedin: 0, twitter: 0, description: 0, contact: 0, country: 0 };
   for (const c of companies) {
     // The name again, or the words of the tool that made the website.
     if (c.description && (letters(c.description) === letters(c.name) || EMPTY_TEXT.test(c.description.trim()))) c.description = awardText((c.extra || {}).award);
     for (const k of ['websiteStatus', 'websiteCheckedAt', 'websiteMovedTo', 'contactEmail']) delete c[k];
+    if (c.hiringVia) for (const k of ['isHiring', 'openRoles', 'jobsUrl', 'hiringVia', 'openJobs']) delete c[k];
     const r = own.has(c) && state[own.get(c)];
     if (!r || !['ok', 'moved', 'parked', 'down'].includes(r.s)) continue;
     let status = TAKEN_SITES.has(own.get(c)) || TAKEN_SITES.has(r.to) || TAKEN_ACCOUNT.test(r.x || '') || TAKEN_PAGE.test(`${r.t || ''} ${r.d || ''} ${r.p || ''}`) || PARKED.test(r.t || '') || PARKED.test(r.d || '') || ((r.a || '').length < 200 && PARKED.test(r.a || '')) ? 'parked' : BLANK.test(r.t || '') ? 'down' : r.s;
@@ -719,6 +746,8 @@ function applyWebsites(companies, state) {
     }
     if (r.x && !c.social.twitter && belongs(r.x, c)) { c.social.twitter = r.x; count.twitter++; }
     if (r.mail) { c.contactEmail = r.mail; count.contact++; }
+    // Y Combinator lists the open jobs of its startups itself.
+    if (r.j > 0 && c.source !== 'yc' && c.status !== 'inactive' && c.listed !== false && now - Date.parse(r.ja) < HIRING_DAYS * 86400000) { Object.assign(c, { isHiring: true, openRoles: r.j, openJobs: r.jt, jobsUrl: r.ju, hiringVia: 'website' }); count.hiring = (count.hiring || 0) + 1; }
     if (r.d && letters(r.d) !== letters(c.name) && wantsText(c) && !UNSURE_SITES.has(own.get(c)) && !EMPTY_TEXT.test(r.d.trim()) && !NEWS_PAGE.test(c.website)) {
       const start = letters(String(c.description).replace(/(\.\.\.|…)$/, '')).slice(0, 25);
       // A cut-off text is only completed by the same text in full.

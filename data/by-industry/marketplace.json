@@ -8166,8 +8166,13 @@
     "extra": {},
     "id": "yc-kunduz",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "turkeyraised-kunduz"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -17307,12 +17312,14 @@
     "id": "yc-kamion",
     "country": "Turkey",
     "alsoIn": [
-      "qnbeyond"
+      "qnbeyond",
+      "turkeyraised"
     ],
     "founded": 2020,
     "partner": "Aaron Epstein",
     "sameAs": [
-      "qnbeyond-kamion"
+      "qnbeyond-kamion",
+      "turkeyraised-kamion"
     ],
     "latestNews": {
       "title": "Turkey's Kamion raises $2M SEED | MAGNiTT",
@@ -27440,10 +27447,12 @@
     "id": "startupwiseguys-teklifimgelsin",
     "country": "Turkey",
     "alsoIn": [
-      "itucekirdek"
+      "itucekirdek",
+      "turkeyraised"
     ],
     "sameAs": [
-      "itucekirdek-teklifimgelsin"
+      "itucekirdek-teklifimgelsin",
+      "turkeyraised-teklifimgelsin"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -35253,5 +35262,64 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q65053507"
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Mutlubiev",
+    "description": "Home cleaners booked online; Cleanzy abroad.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/en/2019/07/11/cleanzy-raises-2-1-million-to-expand-globally/",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplace"
+    ],
+    "year": 2018,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-mutlubiev",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2019-07-11",
+        "stage": "",
+        "amountEur": 1875300,
+        "investors": [
+          "Maxis",
+          "Collective Spark"
+        ],
+        "url": "https://webrazzi.com/en/2019/07/11/cleanzy-raises-2-1-million-to-expand-globally/",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2018-10-08",
+        "stage": "Series A",
+        "amountEur": 1177330,
+        "investors": [
+          "Collective Spark"
+        ],
+        "url": "https://webrazzi.com/2018/10/08/collective-sparktan-mutlubiev-ve-tarfine-toplam-3-milyon-dolar-yatirim-geldi",
+        "by": "webrazzi.com"
+      }
+    ]
   }
 ]

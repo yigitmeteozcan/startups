@@ -44990,7 +44990,12 @@
     "id": "500-kondukto",
     "country": "Turkey",
     "acquirer": "Invicti",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-kondukto"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "invicti.com"
@@ -45192,7 +45197,12 @@
     },
     "id": "500-lifemote",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-lifemote"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -68228,7 +68238,7 @@
       "cdl-moon-technologies"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-28",
+    "websiteCheckedAt": "2026-12-29",
     "rounds": [
       {
         "date": "2026-03-05",
@@ -93853,7 +93863,7 @@
     "alsoIn": [],
     "id": "sbir-llvr-systems",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-28"
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "sbir",
@@ -118713,10 +118723,14 @@
     "id": "workup-agrovisio",
     "country": "Turkey",
     "alsoIn": [
-      "pilot"
+      "pilot",
+      "startupwiseguys",
+      "turkeyraised"
     ],
     "sameAs": [
-      "pilot-agrovisio"
+      "startupwiseguys-agrovisio",
+      "pilot-agrovisio",
+      "turkeyraised-agrovisio"
     ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-27"
@@ -118754,10 +118768,12 @@
     "id": "workup-cameralyze",
     "country": "Turkey",
     "alsoIn": [
-      "pilot"
+      "pilot",
+      "turkeyraised"
     ],
     "sameAs": [
-      "pilot-cameralyze"
+      "pilot-cameralyze",
+      "turkeyraised-cameralyze"
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-25",
@@ -118910,7 +118926,12 @@
     },
     "id": "workup-gamer-arena",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-gamer-arena"
+    ],
     "rounds": [
       {
         "date": "2024-03-05",
@@ -119076,7 +119097,12 @@
     },
     "id": "workup-teamfluencer",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-teamfluencer"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -119640,7 +119666,23 @@
       "vc212-b2metric"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-25"
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2024-01-04",
+        "stage": "",
+        "amountEur": 1080000,
+        "investors": [
+          "Simya VC",
+          "Maxis",
+          "Inveo Ventures",
+          "TT Ventures",
+          "Mindvest"
+        ],
+        "url": "https://212.vc/simya-vc-led-b2metrics-1-25m-fundraising-round/",
+        "by": "212.vc"
+      }
+    ]
   },
   {
     "source": "pilot",
@@ -119675,10 +119717,12 @@
     "id": "pilot-blok-z",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-blok-z"
+      "turkeyprograms-blok-z",
+      "turkeyraised-blok-z"
     ],
     "rounds": [
       {
@@ -119927,9 +119971,31 @@
     },
     "id": "pilot-robomotion",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-robomotion"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2021-06-09",
+        "stage": "",
+        "amountEur": 985523,
+        "investors": [
+          "hiVC",
+          "Ahmet Bilgen",
+          "Lima Ventures",
+          "Koray Bahar",
+          "Agah Uğur",
+          "İzzet Halyo",
+          "Arman Eker"
+        ],
+        "url": "https://funding.tech.eu/deals/C597830E-FE90-4E34-87A4-A094E9D70BAA"
+      }
+    ]
   },
   {
     "source": "pilot",
@@ -120155,10 +120221,29 @@
     },
     "id": "turkeyprograms-ekmob",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-ekmob"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "iletisim@ekmob.com"
+    "contactEmail": "iletisim@ekmob.com",
+    "rounds": [
+      {
+        "date": "2023-07-26",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Koray Gültekin Bahar",
+          "Finberg",
+          "TechOne VC",
+          "Yıldız Tekno GSYO"
+        ],
+        "url": "https://funding.tech.eu/deals/2F229313-42C6-4C1F-8FC1-1E6685231872"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -120228,7 +120313,35 @@
     },
     "id": "turkeyprograms-entekno",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-entekno"
+    ],
+    "rounds": [
+      {
+        "date": "2020-08-28",
+        "stage": "",
+        "amountEur": 1687500,
+        "investors": [
+          "Croda"
+        ],
+        "url": "https://www.capital.com.tr/haberler/tum-haberler/enteknoya-ingiliz-ortak",
+        "by": "capital.com.tr"
+      },
+      {
+        "date": "2017-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Diffusion Capital Partners"
+        ],
+        "url": "https://webrazzi.com/2020/09/08/160-milyon-tl-degerlemesi-ile-dikkatleri-uzerine-ceken-teknoloji-sirketi-entekno/",
+        "by": "webrazzi.com"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -120256,12 +120369,7 @@
     "founders": [
       {
         "name": "Olcay Silahlı",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Arda Eren",
-        "role": "",
+        "role": "Founder",
         "linkedin": ""
       }
     ],
@@ -120279,14 +120387,14 @@
     "alsoIn": [
       "500",
       "plugandplay",
+      "turkeyraised",
       "vc212"
     ],
     "sameAs": [
-      "500-fazla-gida",
-      "plugandplay-fazla-g-da",
-      "vc212-fazla"
+      "vc212-fazla",
+      "turkeyraised-fazla"
     ],
-    "foundersFrom": "500-fazla-gida",
+    "foundersFrom": "turkeyraised-fazla",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "fazla.com",
@@ -120569,7 +120677,7 @@
     "name": "Sertifier",
     "description": "Digital certificates and badges.",
     "logo": "",
-    "website": "",
+    "website": "https://www.sertifier.com",
     "sourceUrl": "https://egirisim.com/2019/08/08/garanti-bbva-partnersin-2019-yili-yeni-donem-girisimcileri-belli-oldu/",
     "location": "",
     "region": "",
@@ -120609,7 +120717,33 @@
     },
     "id": "turkeyprograms-sertifier",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay",
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "plugandplay-sertifier",
+      "turkeyraised-sertifier"
+    ],
+    "websiteFrom": "plugandplay-sertifier",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-09-15",
+        "stage": "",
+        "amountEur": 253721,
+        "investors": [
+          "Alima Ventures",
+          "Çetin Dalva",
+          "Kemal Tamer",
+          "Portera Ventures",
+          "TechOne VC",
+          "Techventure"
+        ],
+        "url": "https://funding.tech.eu/deals/000E9276-49E9-458E-AD37-0CE0003D2CCC"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -120721,9 +120855,36 @@
     },
     "id": "turkeyprograms-tatildekirala",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-tatildekirala-com"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-25"
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2022-12-01",
+        "stage": "",
+        "amountEur": 12835125,
+        "investors": [
+          "Mehmet Fatih Trabzon",
+          "Re-Pie Portfolio",
+          "APY Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/B76AC99B-D13E-43CA-A15C-C8A3476512B1"
+      },
+      {
+        "date": "2018-03-01",
+        "stage": "",
+        "amountEur": 654986,
+        "investors": [
+          "Onur Atakay"
+        ],
+        "url": "https://funding.tech.eu/deals/C268CBDE-5653-455E-D123-08D91092C887"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -120979,13 +121140,29 @@
     "id": "turkeyprograms-userguiding",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-userguiding"
+      "workup-userguiding",
+      "turkeyraised-userguiding"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2020-08-24",
+        "stage": "Seed",
+        "amountEur": 963600,
+        "investors": [
+          "Collective Spark",
+          "Galata Business Angels",
+          "Angel Effect"
+        ],
+        "url": "https://userguiding.com/blog/seed-funding-2020",
+        "by": "userguiding.com"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -121099,5 +121276,195 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25"
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Dream Games",
+    "description": "Dream Games is a mobile gaming company based in Istanbul.",
+    "logo": "",
+    "website": "https://dreamgames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/DAE0660E-2BF2-4A5D-8AED-A0A6120EC847",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2019,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2019,
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Soner Aydemir",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "İkbal Namlı",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Hakan Sağlam",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Eren Şengül",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Serdar Yılmaz",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/dreamgames",
+      "twitter": "https://x.com/dreamgames",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/dream-games"
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-dream-games",
+    "country": "Turkey",
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-dream-games"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-05-02",
+        "stage": "Growth/Late",
+        "amountEur": null,
+        "investors": [
+          "CVC"
+        ],
+        "url": "https://funding.tech.eu/deals/DAE0660E-2BF2-4A5D-8AED-A0A6120EC847"
+      },
+      {
+        "date": "2022-01-18",
+        "stage": "Series C",
+        "amountEur": 197941409,
+        "investors": [
+          "Balderton Capital",
+          "BlackRock",
+          "Index Ventures",
+          "IVP",
+          "Kora",
+          "Makers Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/C68946C5-4863-4817-B833-D21DEA1CD88D"
+      },
+      {
+        "date": "2021-06-30",
+        "stage": "Series B",
+        "amountEur": 130427465,
+        "investors": [
+          "Index Ventures",
+          "Makers Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/3C96E43B-F06A-4777-8AB1-9598F164A299"
+      },
+      {
+        "date": "2021-03-01",
+        "stage": "Series A",
+        "amountEur": 41250722,
+        "investors": [
+          "Index Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/21B520A8-A8CF-4991-F7ED-08D91092C887"
+      },
+      {
+        "date": "2019-11-20",
+        "stage": "Seed",
+        "amountEur": 6697500,
+        "investors": [
+          "Makers Fund",
+          "Balderton Capital"
+        ],
+        "url": "https://www.balderton.com/news/dream-games-raises-7-5m-seed-round-to-create-high-quality-puzzle-games/",
+        "by": "balderton.com"
+      }
+    ],
+    "wikidata": "Q112131968"
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Meditopia",
+    "description": "Meditation and mental health app.",
+    "logo": "",
+    "website": "https://meditopia.com",
+    "sourceUrl": "https://techcrunch.com/2020/07/16/meditation-app-meditopia-secures-15m-series-a-co-led-by-creandum-and-highland",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech"
+    ],
+    "year": 2019,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2017,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/meditopia",
+      "twitter": "https://x.com/meditopiapp",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-meditopia",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2020-07-16",
+        "stage": "Series A",
+        "amountEur": 13140000,
+        "investors": [
+          "Creandum",
+          "Highland Europe"
+        ],
+        "url": "https://techcrunch.com/2020/07/16/meditation-app-meditopia-secures-15m-series-a-co-led-by-creandum-and-highland",
+        "by": "techcrunch.com"
+      },
+      {
+        "date": "2019-08-01",
+        "month": true,
+        "stage": "Seed",
+        "amountEur": 2232500,
+        "investors": [
+          "Vela Partners",
+          "Atlantic Labs"
+        ],
+        "url": "https://www.menabytes.com/meditopia-series-a/",
+        "by": "menabytes.com"
+      }
+    ]
   }
 ]

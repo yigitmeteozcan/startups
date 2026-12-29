@@ -3236,7 +3236,12 @@
     },
     "id": "techstars-pardon",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-pardon"
+    ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -6195,10 +6200,29 @@
     },
     "id": "plugandplay-malty-snacks",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
     "tagsVia": "description",
+    "sameAs": [
+      "turkeyraised-malty"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2022-08-10",
+        "stage": "Seed",
+        "amountEur": 130365,
+        "investors": [
+          "Lima Ventures",
+          "Tuğrul Ağırbaş",
+          "Agah Uğur",
+          "Anadolu Efes"
+        ],
+        "url": "https://funding.tech.eu/deals/D03E64A9-960E-43B9-9639-C9909AA2283A"
+      }
+    ]
   },
   {
     "source": "plugandplay",
@@ -10370,10 +10394,26 @@
     },
     "id": "startupwiseguys-freshsens",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-freshsens"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "freshsens.ai"
+    "websiteMovedTo": "freshsens.ai",
+    "rounds": [
+      {
+        "date": "2023-03-27",
+        "stage": "",
+        "amountEur": 82644,
+        "investors": [
+          "Startup Wise Guys"
+        ],
+        "url": "https://funding.tech.eu/deals/921B4E0F-A0E3-4535-9A1E-698FD8E9B5D2"
+      }
+    ]
   },
   {
     "source": "iterative",
@@ -28214,12 +28254,7 @@
     "founders": [
       {
         "name": "Olcay Silahlı",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Arda Eren",
-        "role": "",
+        "role": "Founder",
         "linkedin": ""
       }
     ],
@@ -28237,14 +28272,14 @@
     "alsoIn": [
       "500",
       "plugandplay",
+      "turkeyraised",
       "vc212"
     ],
     "sameAs": [
-      "500-fazla-gida",
-      "plugandplay-fazla-g-da",
-      "vc212-fazla"
+      "vc212-fazla",
+      "turkeyraised-fazla"
     ],
-    "foundersFrom": "500-fazla-gida",
+    "foundersFrom": "turkeyraised-fazla",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "fazla.com",
@@ -28671,7 +28706,12 @@
     },
     "id": "turkeyprograms-the-good-wild",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-the-good-wild"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -28799,12 +28839,7 @@
     "founders": [
       {
         "name": "Olcay Silahlı",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Arda Eren",
-        "role": "",
+        "role": "Founder",
         "linkedin": ""
       }
     ],
@@ -28822,14 +28857,14 @@
     "alsoIn": [
       "500",
       "plugandplay",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "500-fazla-gida",
-      "plugandplay-fazla-g-da",
-      "turkeyprograms-fazla"
+      "turkeyprograms-fazla",
+      "turkeyraised-fazla"
     ],
-    "foundersFrom": "500-fazla-gida",
+    "foundersFrom": "turkeyraised-fazla",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -28884,5 +28919,1525 @@
         "url": "https://funding.tech.eu/deals/3481A864-674C-44A1-D143-08D91092C887"
       }
     ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Paket Mutfak",
+    "description": "Paket Mutfak is a well funded food-tech startup.",
+    "logo": "",
+    "website": "https://www.paketmutfak.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/3A9CE04F-9136-47E2-AF7F-124A7BC0B3C5",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/paketmutfak",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-paket-mutfak",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@paketmutfak.com.tr",
+    "rounds": [
+      {
+        "date": "2026-02-17",
+        "stage": "",
+        "amountEur": 3213259,
+        "investors": [
+          "Ali Sabancı",
+          "Corsini Global",
+          "Fırat İşbecer",
+          "Nokta Yatırım Holding",
+          "Robert Baler",
+          "Sip & Bite GSYF",
+          "ÜNLÜ & Co"
+        ],
+        "url": "https://funding.tech.eu/deals/3A9CE04F-9136-47E2-AF7F-124A7BC0B3C5"
+      },
+      {
+        "date": "2024-10-08",
+        "stage": "",
+        "amountEur": 2458569,
+        "investors": [
+          "Eren Bahadır",
+          "Ersan Öztürk",
+          "Fırat İşbecer",
+          "İbrahim Romano",
+          "İzzet Nommaz",
+          "Nokta Investment Holding",
+          "Ömer Üstünel",
+          "Ünlü & Co GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/F1A9F3F2-66CC-43D5-85B8-81F6546E8F96"
+      },
+      {
+        "date": "2023-06-14",
+        "stage": "",
+        "amountEur": 1387732,
+        "investors": [
+          "Fırat İşbecer",
+          "İbrahim Romano",
+          "Nokta Investment Holding",
+          "Sezai Taşkent",
+          "Ünlü Portfolio Management R&D GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/57F4AB45-D228-4B02-8BAB-4320C68E906A"
+      },
+      {
+        "date": "2022-11-02",
+        "stage": "",
+        "amountEur": 3027856,
+        "investors": [
+          "Ersan Öztürk",
+          "Kadri Samsunlu",
+          "Nokta Investment Holding"
+        ],
+        "url": "https://funding.tech.eu/deals/8056975C-C155-4135-ADA9-25041F89671C"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Itz Nutz",
+    "description": "Itz Nutz produces high-quality, delicious, healthy, and natural plant-based dairy alternatives crafted from cashew nuts.",
+    "logo": "",
+    "website": "https://www.itznutz.com",
+    "sourceUrl": "https://funding.tech.eu/deals/F7FBEFBA-E411-48A2-81BF-E957CC7E1327",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/itz-nutz-plant-based",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-itz-nutz",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-09-09",
+        "stage": "",
+        "amountEur": 455552,
+        "investors": [
+          "ŞirketOrtağım Angel Investor Network"
+        ],
+        "url": "https://funding.tech.eu/deals/F7FBEFBA-E411-48A2-81BF-E957CC7E1327"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Kybele's Garden",
+    "description": "The startup focuses on future agri-food and cosmetic products through algae biotechnology.",
+    "logo": "",
+    "website": "https://kybelesgarden.com",
+    "sourceUrl": "https://funding.tech.eu/deals/CD3E758F-D4CF-42B1-8725-ACB1C4734D64",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-kybele-s-garden",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-09-05",
+        "stage": "Seed",
+        "amountEur": 359066,
+        "investors": [],
+        "unnamedInvestors": [
+          "Angel Investors",
+          "Existing investors"
+        ],
+        "url": "https://funding.tech.eu/deals/CD3E758F-D4CF-42B1-8725-ACB1C4734D64"
+      },
+      {
+        "date": "2024-04-01",
+        "stage": "Pre-Seed",
+        "amountEur": 231246,
+        "investors": [
+          "Hatcher+",
+          "Sente Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/277B1F7F-2713-4AFD-95E8-3182AA232CD9"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Rafinera Cloud Kitchen",
+    "description": "Cloud kitchen company.",
+    "logo": "",
+    "website": "https://rafineracloudkitchen.com",
+    "sourceUrl": "https://funding.tech.eu/deals/8120D2EB-0C04-4F85-9CA0-ABFB59FEBF4F",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/rafineracloud",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-rafinera-cloud-kitchen",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-12-27",
+        "stage": "",
+        "amountEur": 2587446,
+        "investors": [
+          "EFK",
+          "Kazancı Holding"
+        ],
+        "url": "https://funding.tech.eu/deals/8120D2EB-0C04-4F85-9CA0-ABFB59FEBF4F"
+      },
+      {
+        "date": "2023-07-12",
+        "stage": "",
+        "amountEur": 499002,
+        "investors": [
+          "Damla Şener Akkaynak",
+          "Emre Karaca",
+          "Nevzat Aydın"
+        ],
+        "url": "https://funding.tech.eu/deals/DB2945BB-CA3F-4B83-AAC3-BAE15BEE31DC"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "MilkApp",
+    "description": "MilkApp , which has developed a mobile milk analysis device to enable end-to-end tracking of milk and dairy product quality.",
+    "logo": "",
+    "website": "https://milkapptr.com",
+    "sourceUrl": "https://funding.tech.eu/deals/65ED70A7-4351-4D3C-905F-FFF80E9B175E",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-milkapp",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-10-16",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Founder One"
+        ],
+        "url": "https://funding.tech.eu/deals/65ED70A7-4351-4D3C-905F-FFF80E9B175E"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Mizanplus Kitchens",
+    "description": "Food retail solutions and virtual restaurant brands.",
+    "logo": "",
+    "website": "https://mizanpluskitchens.com",
+    "sourceUrl": "https://funding.tech.eu/deals/7A0C97FC-954B-48CB-ABDE-598A2CFA2E03",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2022,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/mizanpluskitchens",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-mizanplus-kitchens",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@mizanpluskitchens.com",
+    "rounds": [
+      {
+        "date": "2024-08-14",
+        "stage": "",
+        "amountEur": 907523,
+        "investors": [
+          "Aura B4YO",
+          "Ersin Nazalı",
+          "Inveo Ventures",
+          "Sharks and Partners",
+          "Utku Öz"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/7A0C97FC-954B-48CB-ABDE-598A2CFA2E03"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Sorb",
+    "description": "Sports drink specially formulated for individuals who adopt an active lifestyle.",
+    "logo": "",
+    "website": "https://sorb.co",
+    "sourceUrl": "https://funding.tech.eu/deals/4A97C6C0-FADD-4601-BA5E-24ED509EE9AF",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-sorb",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-08-02",
+        "stage": "Seed",
+        "amountEur": 101278,
+        "investors": [
+          "Bora Koçyiğit",
+          "Alper Özdemir",
+          "Cenk Üstündağ",
+          "Robert Baler"
+        ],
+        "url": "https://funding.tech.eu/deals/4A97C6C0-FADD-4601-BA5E-24ED509EE9AF"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Zest Cloud Kitchens",
+    "description": "Cloud kitchen startup.",
+    "logo": "",
+    "website": "https://www.zestck.com",
+    "sourceUrl": "https://funding.tech.eu/deals/50E1B285-AF4C-4D2E-9220-4CFB037ABA6C",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-zest-cloud-kitchens",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2023-07-27",
+        "stage": "Pre-Seed",
+        "amountEur": 404494,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/50E1B285-AF4C-4D2E-9220-4CFB037ABA6C"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Bundle Kitchen",
+    "description": "Virtual kitchen startup.",
+    "logo": "",
+    "website": "https://bundlekitchen.co",
+    "sourceUrl": "https://funding.tech.eu/deals/85CDCF70-A8DD-416B-9C50-6291D3DA0143",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-bundle-kitchen",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2023-05-22",
+        "stage": "Seed",
+        "amountEur": 1155055,
+        "investors": [
+          "Nuwa Capital",
+          "Kybele Investment"
+        ],
+        "url": "https://funding.tech.eu/deals/85CDCF70-A8DD-416B-9C50-6291D3DA0143"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Fit Broccoli",
+    "description": "Online dietitian service.",
+    "logo": "",
+    "website": "https://www.fitbrokoli.com",
+    "sourceUrl": "https://funding.tech.eu/deals/E19E63D2-97BA-40EE-8193-AACD2DD6F1AB",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/fitbrokoli",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-fit-broccoli",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-05-03",
+        "stage": "",
+        "amountEur": 362220,
+        "investors": [
+          "Cem Şibay"
+        ],
+        "url": "https://funding.tech.eu/deals/E19E63D2-97BA-40EE-8193-AACD2DD6F1AB"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Yemece",
+    "description": "Offering the opportunity to its customers to design their own menus.",
+    "logo": "",
+    "website": "https://www.yemece.com",
+    "sourceUrl": "https://funding.tech.eu/deals/4BD1C67F-0C0D-4C5E-B40B-8F0D0BAAA7F9",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-yemece",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-02-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Heaventures"
+        ],
+        "url": "https://funding.tech.eu/deals/4BD1C67F-0C0D-4C5E-B40B-8F0D0BAAA7F9"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "SAF Nutrition",
+    "description": "Plant-based organic food producer.",
+    "logo": "",
+    "website": "https://www.safnutrition.co",
+    "sourceUrl": "https://funding.tech.eu/deals/6FD63F11-DD91-406D-9254-9716BE4E31EA",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/safnutrition",
+      "twitter": "https://x.com/safnutritionco",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-saf-nutrition",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "hello@safnutrition.co",
+    "rounds": [
+      {
+        "date": "2022-12-07",
+        "stage": "Seed",
+        "amountEur": 712318,
+        "investors": [
+          "Belis Üstünel Tacir",
+          "Ömer Üstünel",
+          "Şule Zorlu",
+          "Özge Yurr"
+        ],
+        "url": "https://funding.tech.eu/deals/6FD63F11-DD91-406D-9254-9716BE4E31EA"
+      },
+      {
+        "date": "2021-11-04",
+        "stage": "",
+        "amountEur": 302533,
+        "investors": [
+          "Belis Üstünel Tacir",
+          "Şule Zorlu",
+          "Yavuz Yur"
+        ],
+        "url": "https://funding.tech.eu/deals/76D5B387-5152-4BB4-BAAA-554EDC373A68"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Avane Cloud Kitchens",
+    "description": "Avane Cloud Kitchens operates restaurants that are only available online.",
+    "logo": "",
+    "website": "https://www.avanecloudkitchens.com",
+    "sourceUrl": "https://funding.tech.eu/deals/3B66EC2C-180D-4E2B-8731-6C7848F2FD7B",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-avane-cloud-kitchens",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "websiteMovedTo": "avaneck.com",
+    "rounds": [
+      {
+        "date": "2022-11-30",
+        "stage": "Seed",
+        "amountEur": 2987664,
+        "investors": [
+          "Q Angels",
+          "Logo Ventures",
+          "twozero Ventures",
+          "Finberg"
+        ],
+        "url": "https://funding.tech.eu/deals/3B66EC2C-180D-4E2B-8731-6C7848F2FD7B"
+      },
+      {
+        "date": "2021-12-08",
+        "stage": "",
+        "amountEur": 885034,
+        "investors": [
+          "Global Founders Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/7EEA8E31-3918-4F4A-A152-5E4C987F5B81"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Rawsome",
+    "description": "Healthy, vegan, gluten-free, sugar-free snack producer.",
+    "logo": "",
+    "website": "https://www.rawsome.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/332769C8-88E1-4317-9424-3B468E1001DE",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-rawsome",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-11-07",
+        "stage": "Crowdfunding",
+        "amountEur": 441157,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/332769C8-88E1-4317-9424-3B468E1001DE"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Rafinera",
+    "description": "Packaged, Hygienic and Safe Food Delivery to Offices & Homes.",
+    "logo": "",
+    "website": "https://www.rafinera.com",
+    "sourceUrl": "https://funding.tech.eu/deals/114C3669-4694-4763-AF2A-56695B853C97",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/rafinera",
+      "twitter": "https://x.com/rafinera",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-rafinera",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@rafinera.com",
+    "rounds": [
+      {
+        "date": "2022-09-23",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Credia Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/114C3669-4694-4763-AF2A-56695B853C97"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Fuudy",
+    "description": "Fuudy delivers the meals on the menus of well-known restaurants.",
+    "logo": "",
+    "website": "https://fuudy.co",
+    "sourceUrl": "https://funding.tech.eu/deals/62C93589-F7F0-46C8-8D98-03AFC9A72881",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "İlker Baydar",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/fuudy-co",
+      "twitter": "https://x.com/fuudyapp",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-fuudy",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@fuudy.co",
+    "rounds": [
+      {
+        "date": "2022-08-15",
+        "stage": "",
+        "amountEur": 294262,
+        "investors": [
+          "Techmine"
+        ],
+        "url": "https://funding.tech.eu/deals/62C93589-F7F0-46C8-8D98-03AFC9A72881"
+      },
+      {
+        "date": "2022-01-17",
+        "stage": "",
+        "amountEur": 2630887,
+        "investors": [
+          "Vakko Holding"
+        ],
+        "url": "https://funding.tech.eu/deals/C3F39917-85DC-400C-B6BF-55786622E932"
+      },
+      {
+        "date": "2021-09-01",
+        "stage": "",
+        "amountEur": 930862,
+        "investors": [
+          "Barbaros Özbuğutu",
+          "Can Hakko",
+          "Mehmet Kösem",
+          "Yağız Çekin"
+        ],
+        "url": "https://funding.tech.eu/deals/D7E05919-5F46-4A48-9BCA-DFA598869703"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Malty",
+    "description": "Malty, which emerges as a sustainable food technologies initiative.",
+    "logo": "",
+    "website": "https://maltysnacks.com",
+    "sourceUrl": "https://funding.tech.eu/deals/D03E64A9-960E-43B9-9639-C9909AA2283A",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-malty",
+    "country": "Turkey",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-malty-snacks"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2022-08-10",
+        "stage": "Seed",
+        "amountEur": 130365,
+        "investors": [
+          "Lima Ventures",
+          "Tuğrul Ağırbaş",
+          "Agah Uğur",
+          "Anadolu Efes"
+        ],
+        "url": "https://funding.tech.eu/deals/D03E64A9-960E-43B9-9639-C9909AA2283A"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Tarifist",
+    "description": "The food social media.",
+    "logo": "",
+    "website": "https://tarifist.com",
+    "sourceUrl": "https://funding.tech.eu/deals/C2B1D29E-2D11-418C-BC86-F6DBB63D5238",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-tarifist",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-08-09",
+        "stage": "",
+        "amountEur": 218172,
+        "investors": [
+          "B4YO Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/C2B1D29E-2D11-418C-BC86-F6DBB63D5238"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Vego",
+    "description": "Vegan and vegetarian food ordering application.",
+    "logo": "",
+    "website": "https://getvego.com",
+    "sourceUrl": "https://funding.tech.eu/deals/BD361691-1168-4F16-BE84-46309B475086",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-vego",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-08-03",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "Şerif Aras Doğruel"
+        ],
+        "url": "https://funding.tech.eu/deals/BD361691-1168-4F16-BE84-46309B475086"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "PACHA",
+    "description": "Pacha makes healthy nutrition snacks made with natural collagen and protein chips.",
+    "logo": "",
+    "website": "https://pachacips.com",
+    "sourceUrl": "https://funding.tech.eu/deals/BC139F95-CC7C-48D0-813E-C4F2F9397141",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-pacha",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-06-24",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Çamsan Ordu"
+        ],
+        "url": "https://funding.tech.eu/deals/BC139F95-CC7C-48D0-813E-C4F2F9397141"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Botanalytics",
+    "description": "SaaS solutions company.",
+    "logo": "",
+    "website": "https://botanalytics.co",
+    "sourceUrl": "https://funding.tech.eu/deals/63AC6017-2355-4192-C187-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2017,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Enis Gayretli",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "İlker Köksal",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Deniz Acay",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/botanalytics",
+      "twitter": "https://x.com/botanalyticsco",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-botanalytics",
+    "country": "Turkey",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-botanalytics"
+    ],
+    "foundersFrom": "500-botanalytics",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2017-05-30",
+        "stage": "",
+        "amountEur": 270000,
+        "investors": [
+          "ACT Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/63AC6017-2355-4192-C187-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Nerde İçek",
+    "description": "Find the best place to have a drink.",
+    "logo": "",
+    "website": "http://nerdeicek.com",
+    "sourceUrl": "https://funding.tech.eu/deals/024E5CE6-7241-4C54-B7F2-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2016,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-nerde-icek",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2016-01-01",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/024E5CE6-7241-4C54-B7F2-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Meal Box",
+    "description": "Turkish meal delivery website.",
+    "logo": "",
+    "website": "https://www.mealbox.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/A20C0BDF-6D4D-488B-A8F8-08D91092C887",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2013,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2013,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/mealboxtr",
+      "twitter": "https://x.com/MealBoxTR",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-meal-box",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2015-08-01",
+        "stage": "Early VC",
+        "amountEur": 3282575,
+        "investors": [
+          "Aslanoba Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/A20C0BDF-6D4D-488B-A8F8-08D91092C887"
+      },
+      {
+        "date": "2015-06-01",
+        "stage": "Series A",
+        "amountEur": 729262,
+        "investors": [
+          "Aslanoba Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/1462818C-F177-4C9A-A8F7-08D91092C887"
+      },
+      {
+        "date": "2014-12-01",
+        "stage": "Early VC",
+        "amountEur": 640872,
+        "investors": [
+          "Aslanoba Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/CEA76171-55A2-47C5-A8F6-08D91092C887"
+      },
+      {
+        "date": "2014-06-01",
+        "stage": "Seed",
+        "amountEur": 734916,
+        "investors": [
+          "Aslanoba Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/5C776CD3-6C44-4AD9-A8F5-08D91092C887"
+      },
+      {
+        "date": "2013-09-01",
+        "stage": "Seed",
+        "amountEur": 755572,
+        "investors": [
+          "Aslanoba Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/E255F19E-C1FD-47AD-A8F4-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Kapgel",
+    "description": "Food products delivered at your doorstep.",
+    "logo": "",
+    "website": "http://www.kapgel.com",
+    "sourceUrl": "https://funding.tech.eu/deals/2532CC0F-71F8-4A96-A908-08D91092C887",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2014,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2014,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-kapgel",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2015-07-01",
+        "stage": "Seed",
+        "amountEur": 446867,
+        "investors": [
+          "Aslanoba Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/2532CC0F-71F8-4A96-A908-08D91092C887"
+      },
+      {
+        "date": "2014-04-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/B135B6C5-27E5-4F06-A907-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Gastroclub",
+    "description": "Loyalty club for people who like dining.",
+    "logo": "",
+    "website": "http://gastroclub.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/E1ABA997-7BB0-4B99-A165-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech",
+      "Marketing"
+    ],
+    "year": 2013,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/gastroclubtr",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-gastroclub",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2013-06-01",
+        "stage": "Seed",
+        "amountEur": 76888,
+        "investors": [
+          "BIC Angels"
+        ],
+        "url": "https://funding.tech.eu/deals/E1ABA997-7BB0-4B99-A165-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "turkeyraised-yemeksepeti",
+    "source": "turkeyraised",
+    "name": "Yemeksepeti",
+    "description": "Food ordered online from restaurants.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://tech.eu/2015/05/05/delivery-hero-yemeksepeti/",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Foodtech"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2001,
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Delivery Hero",
+    "acquiredYear": 2015,
+    "acquiredSource": "https://tech.eu/2015/05/05/delivery-hero-yemeksepeti/",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "id": "turkeyraised-mekanist",
+    "source": "turkeyraised",
+    "name": "Mekanist",
+    "description": "Restaurant search and reviews.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://techcrunch.com/?p=1112474",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2008,
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Zomato",
+    "acquiredYear": 2015,
+    "acquiredSource": "https://techcrunch.com/?p=1112474",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": []
   }
 ]

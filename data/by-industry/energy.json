@@ -25721,10 +25721,12 @@
     "id": "itucekirdek-rumitech",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-rumitech"
+      "turkeyprograms-rumitech",
+      "turkeyraised-rumitech"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -25900,7 +25902,12 @@
     },
     "id": "itucekirdek-werer-energy",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-werer-energy"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@wererenergy.com",
@@ -29475,7 +29482,7 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-28",
+    "websiteCheckedAt": "2026-12-29",
     "nameOriginal": "Pliant Power Devices Inc."
   },
   {
@@ -40155,10 +40162,12 @@
     "id": "qnbeyond-apollo-iot",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-apollo-iot"
+      "turkeyprograms-apollo-iot",
+      "turkeyraised-apollo"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -40237,10 +40246,12 @@
     "id": "turkeyprograms-apollo-iot",
     "country": "Turkey",
     "alsoIn": [
-      "qnbeyond"
+      "qnbeyond",
+      "turkeyraised"
     ],
     "sameAs": [
-      "qnbeyond-apollo-iot"
+      "qnbeyond-apollo-iot",
+      "turkeyraised-apollo"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -40364,7 +40375,7 @@
     "name": "CoolReg",
     "description": "More efficient heat pumps and cooling.",
     "logo": "",
-    "website": "",
+    "website": "https://www.cool-reg.com",
     "sourceUrl": "https://egirisim.com/2024/03/21/in4startupsin-almanya-pazari-odakli-surdurulebilirlik-hizlandirma-programina-secilen-7-girisim/",
     "location": "",
     "region": "",
@@ -40384,7 +40395,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/coolreg-energy",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -40394,7 +40405,27 @@
     },
     "id": "turkeyprograms-coolreg",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-coolreg"
+    ],
+    "websiteFrom": "turkeyraised-coolreg",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@cool-reg.com",
+    "rounds": [
+      {
+        "date": "2023-12-04",
+        "stage": "",
+        "amountEur": 229312,
+        "investors": [
+          "Asya Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/46E03D55-4CD7-46AD-A71E-1E8222501C88"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -41017,7 +41048,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Balca Yilmaz",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kazim Caglar Erat",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/werovercom",
       "twitter": "",
@@ -41030,15 +41072,20 @@
     "id": "vc212-werover",
     "country": "Turkey",
     "alsoIn": [
+      "alchemist",
       "itucekirdek",
       "pilot",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
+      "alchemist-werover",
       "itucekirdek-werover",
       "workup-werover",
-      "pilot-werover"
+      "pilot-werover",
+      "turkeyraised-werover"
     ],
+    "foundersFrom": "alchemist-werover",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@werover.com",
@@ -41067,6 +41114,936 @@
           "Alchemy VC"
         ],
         "url": "https://funding.tech.eu/deals/99B2D151-FF1A-4624-8C85-56BA24199AD1"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Nardan",
+    "description": "Develops electric motors, motor drives and power electronics systems for industrial applications.",
+    "logo": "",
+    "website": "https://nardanmotor.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/8C8C8547-261D-4989-8BF4-07D572286980",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hardware",
+      "Defense",
+      "Energy"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-nardan",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@nardanmotor.com.tr",
+    "rounds": [
+      {
+        "date": "2026-12-18",
+        "stage": "Seed",
+        "amountEur": 363391,
+        "investors": [
+          "Teknopark İstanbul High Technology VC Fund (Arz Portföy)"
+        ],
+        "url": "https://funding.tech.eu/deals/8C8C8547-261D-4989-8BF4-07D572286980"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Apollo",
+    "description": "Apollo, endorsed as the top energy technology by EPDK (Energy Market Regulatory Authority), provides businesses with energy consumption-related financial efficiency, energy efficiency, and sustainability solutions…",
+    "logo": "",
+    "website": "https://www.apollo.eco",
+    "sourceUrl": "https://funding.tech.eu/deals/CA6EE427-6239-43B1-8E39-445906169EB2",
+    "location": "Izmir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-apollo",
+    "country": "Turkey",
+    "alsoIn": [
+      "qnbeyond",
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "qnbeyond-apollo-iot",
+      "turkeyprograms-apollo-iot"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-07-03",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "ÜNLÜ Ar-Ge Fonu"
+        ],
+        "url": "https://funding.tech.eu/deals/CA6EE427-6239-43B1-8E39-445906169EB2"
+      },
+      {
+        "date": "2025-09-24",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Arya GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/0D758FDA-A0B6-41D4-9D7A-F622B809A0B6"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Blue Hybrid Solutions",
+    "description": "As Blue Hybrid Solutions Energy, our innovative solutions for a more sustainable environment will soon lead the way worldwide.",
+    "logo": "",
+    "website": "https://www.bluehybridsolutions.com",
+    "sourceUrl": "https://funding.tech.eu/deals/2BB87778-DF39-4D6B-A757-4CCE8206B624",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-blue-hybrid-solutions",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-06-11",
+        "stage": "Crowdfunding",
+        "amountEur": 142301,
+        "investors": [
+          "fonVenture"
+        ],
+        "url": "https://funding.tech.eu/deals/2BB87778-DF39-4D6B-A757-4CCE8206B624"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "YED Teknoloji",
+    "description": "YED Teknoloji develops battery energy-storage powered EV chargers, power distribution and smart energy management technologies for ESS and EV applications.",
+    "logo": "",
+    "website": "http://www.yedt.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/B21A2440-E4D5-4310-9B4F-14D9206FC617",
+    "location": "Kocaeli, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/yed-teknoloji",
+      "twitter": "https://x.com/YedTeknoloji",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-yed-teknoloji",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@yedt.com.tr",
+    "rounds": [
+      {
+        "date": "2026-03-09",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Driventure"
+        ],
+        "url": "https://funding.tech.eu/deals/B21A2440-E4D5-4310-9B4F-14D9206FC617"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "G&D",
+    "description": "G&D is an environmentally friendly cooling system that obtains cooling from the waste heat of factories or businesses.",
+    "logo": "",
+    "website": "https://www.gdsorption.com",
+    "sourceUrl": "https://funding.tech.eu/deals/A57A055F-B7C0-4C59-8534-80E3D429A461",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-g-d",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-02-16",
+        "stage": "Crowdfunding",
+        "amountEur": 422918,
+        "investors": [
+          "Ecofolio"
+        ],
+        "url": "https://funding.tech.eu/deals/A57A055F-B7C0-4C59-8534-80E3D429A461"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Zenith FPV",
+    "description": "Zenith is a technology-focused engineering company specializing in Floating Photovoltaic (FPV) systems.",
+    "logo": "",
+    "website": "https://zenfpv.com",
+    "sourceUrl": "https://funding.tech.eu/deals/81BFAAF9-7567-432E-991C-4ED3187E80BF",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-zenith-fpv",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-12-24",
+        "stage": "Seed",
+        "amountEur": 279969,
+        "investors": [
+          "Entertech GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/81BFAAF9-7567-432E-991C-4ED3187E80BF"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Werer Energy",
+    "description": "Utilizing our expertise in technology and engineering, we develop innovative and environmentally friendly energy storage solutions.",
+    "logo": "",
+    "website": "https://wererenergy.com",
+    "sourceUrl": "https://funding.tech.eu/deals/C5E9D282-1B0E-4299-A5AE-7392715F414D",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/wererenergy",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-werer-energy",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek"
+    ],
+    "sameAs": [
+      "itucekirdek-werer-energy"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@wererenergy.com",
+    "rounds": [
+      {
+        "date": "2025-11-26",
+        "stage": "Seed",
+        "amountEur": 518269,
+        "investors": [
+          "Westure Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/C5E9D282-1B0E-4299-A5AE-7392715F414D"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Myaircharger",
+    "description": "Network of high-speed charging stations that offer wired and wireless options and are compatible with all smart devices.",
+    "logo": "",
+    "website": "https://www.myaircharger.com",
+    "sourceUrl": "https://funding.tech.eu/deals/FE2F95D8-C34B-4398-BDB8-9DEF19AA0271",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-myaircharger",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek"
+    ],
+    "sameAs": [
+      "itucekirdek-myaircharger"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-11-25",
+        "stage": "Pre-Seed",
+        "amountEur": 69258,
+        "investors": [
+          "Ahmet Rasim Çağın",
+          "Berk Suyabatmaz",
+          "Özgür Güzey"
+        ],
+        "url": "https://funding.tech.eu/deals/FE2F95D8-C34B-4398-BDB8-9DEF19AA0271"
+      },
+      {
+        "date": "2025-08-11",
+        "stage": "Pre-Seed",
+        "amountEur": 8604,
+        "investors": [
+          "Ahmet Rasim Çağın"
+        ],
+        "url": "https://funding.tech.eu/deals/2745E55D-7125-4E8D-9C25-28227C224337"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "SarjNerde",
+    "description": "Electric vehicle charging infrastructure platform.",
+    "logo": "",
+    "website": "https://www.sarjnerde.com",
+    "sourceUrl": "https://funding.tech.eu/deals/DF4CED98-329E-4F1C-AC63-99CE766580E1",
+    "location": "Sakarya, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/sarjnerde",
+      "twitter": "https://x.com/sarjnerde",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-sarjnerde",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@sarjnerde.com",
+    "rounds": [
+      {
+        "date": "2025-10-28",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Aspar Elevator",
+          "Gaia Technology"
+        ],
+        "url": "https://funding.tech.eu/deals/DF4CED98-329E-4F1C-AC63-99CE766580E1"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "RePG Energy",
+    "description": "100 percent renewable energy that produces electricity-based power by taking advantage of the relative humidity and heat exchange in the air.",
+    "logo": "",
+    "website": "https://www.repg.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/F0C73408-4332-46EB-9E8E-0A1B1EE8F624",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/repgenergy",
+      "twitter": "https://x.com/repgenergy",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-repg-energy",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek"
+    ],
+    "sameAs": [
+      "itucekirdek-repg"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@repg.com.tr",
+    "rounds": [
+      {
+        "date": "2025-01-08",
+        "stage": "Seed",
+        "amountEur": 2333269,
+        "investors": [
+          "Derin Teknoloji GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/F0C73408-4332-46EB-9E8E-0A1B1EE8F624"
+      },
+      {
+        "date": "2023-05-26",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Keiretsu Forum Turkey"
+        ],
+        "url": "https://funding.tech.eu/deals/332C4AA6-0987-48B8-B967-84DC8967F6A7"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Novocycle Technologies",
+    "description": "Offers innovative solutions in lithium-ion battery recycling.",
+    "logo": "",
+    "website": "https://novocycle.com",
+    "sourceUrl": "https://funding.tech.eu/deals/46C7379F-69C8-4C4E-9D79-83A5AD08599F",
+    "location": "Kocaeli, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-novocycle-technologies",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-novocycle"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "contactEmail": "info@novocycle.com",
+    "rounds": [
+      {
+        "date": "2024-12-24",
+        "stage": "",
+        "amountEur": 240500,
+        "investors": [
+          "The Take Off Startup Summit"
+        ],
+        "url": "https://funding.tech.eu/deals/46C7379F-69C8-4C4E-9D79-83A5AD08599F"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "RumiTech",
+    "description": "RumiTech aims to turn the transformative power of the wind and sun into a sustainable resource of life.",
+    "logo": "",
+    "website": "https://rumitech.co",
+    "sourceUrl": "https://funding.tech.eu/deals/C8AC7733-2382-4F6A-A1B9-5854552B385C",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/rumitech-enerji-ve-teknoloji",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-rumitech",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek",
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "itucekirdek-rumitech",
+      "turkeyprograms-rumitech"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@rumitech.co",
+    "rounds": [
+      {
+        "date": "2024-12-20",
+        "stage": "",
+        "amountEur": 399423,
+        "investors": [
+          "Adem Torun",
+          "Ahmet Gönüllü",
+          "ITU ARI Teknokent"
+        ],
+        "unnamedInvestors": [
+          "foreign investor"
+        ],
+        "url": "https://funding.tech.eu/deals/C8AC7733-2382-4F6A-A1B9-5854552B385C"
+      },
+      {
+        "date": "2024-06-07",
+        "stage": "Pre-Seed",
+        "amountEur": 229400,
+        "investors": [
+          "Sabancı ARF"
+        ],
+        "url": "https://funding.tech.eu/deals/E432DEF6-D75A-48EE-B92F-3939CF352535"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "CoolREG",
+    "description": "A local initiative focusing on air conditioning technologies.",
+    "logo": "",
+    "website": "https://www.cool-reg.com",
+    "sourceUrl": "https://funding.tech.eu/deals/46E03D55-4CD7-46AD-A71E-1E8222501C88",
+    "location": "Bursa, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/coolreg-energy",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-coolreg",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-coolreg"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@cool-reg.com",
+    "rounds": [
+      {
+        "date": "2023-12-04",
+        "stage": "",
+        "amountEur": 229312,
+        "investors": [
+          "Asya Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/46E03D55-4CD7-46AD-A71E-1E8222501C88"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "solarVis",
+    "description": "Digitalization solutions for the solar energy industry.",
+    "logo": "",
+    "website": "https://www.solarvis.co",
+    "sourceUrl": "https://funding.tech.eu/deals/A4F5FCD3-EB9F-4654-A2A7-0793FCAE1979",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/solarvisco",
+      "twitter": "https://x.com/solarvisco",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-solarvis",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2023-09-27",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Enisolar",
+          "Ahmet Birim Cezayirlioğlu"
+        ],
+        "url": "https://funding.tech.eu/deals/A4F5FCD3-EB9F-4654-A2A7-0793FCAE1979"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "SmartPulse",
+    "description": "Cloud-based B2B service for short-term electricity trade and management.",
+    "logo": "",
+    "website": "https://www.smartpulse.io",
+    "sourceUrl": "https://funding.tech.eu/deals/8D372682-1F2C-463A-9A07-CDA8645064E0",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/smartpulsetech",
+      "twitter": "https://x.com/smartpulsetech",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Volue",
+    "id": "turkeyraised-smartpulse",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2023-07-13",
+        "stage": "",
+        "amountEur": 894294,
+        "investors": [
+          "Toshiba Energy Systems & Solutions"
+        ],
+        "url": "https://funding.tech.eu/deals/8D372682-1F2C-463A-9A07-CDA8645064E0"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "GT Karbon",
+    "description": "Produces blades that provide a minimum of 30 percent energy savings for axial fans used in the cooling towers of industrial facilities with high energy consumption.",
+    "logo": "",
+    "website": "http://karbonizleme.com",
+    "sourceUrl": "https://funding.tech.eu/deals/C10E0000-027B-43C9-91DE-69302390A4A7",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-gt-karbon",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-10-18",
+        "stage": "",
+        "amountEur": 4000000,
+        "investors": [
+          "Arz Portfolio"
+        ],
+        "url": "https://funding.tech.eu/deals/C10E0000-027B-43C9-91DE-69302390A4A7"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Blink Energy",
+    "description": "Blink Energy aims to prevent the possibility of damage, interruption and overturning caused by the ice load on energy transmission lines with the product called Plectron.",
+    "logo": "",
+    "website": "https://blinkenergy.co",
+    "sourceUrl": "https://funding.tech.eu/deals/B3CB7EE6-020E-4958-861C-1B1077ECE5BB",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-blink-energy",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2021-12-13",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Kalyon Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/B3CB7EE6-020E-4958-861C-1B1077ECE5BB"
       }
     ]
   }

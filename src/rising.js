@@ -34,7 +34,7 @@ const daysBetween = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / DAY);
 function keepTeams(companies, kept, now) {
   const today = day(now), from = day(now - KEEP * DAY), out = {};
   for (const c of companies) {
-    const team = Number(c.teamSize) || 0, jobs = Number(c.openRoles) || (c.isHiring ? null : 0);
+    const team = Number(c.teamSize) || 0, jobs = c.hiringVia === 'website' ? null : Number(c.openRoles) || (c.isHiring ? null : 0);
     const was = kept[c.id] || [];
     if (!team && !was.length) continue;
     const last = was.at(-1);

@@ -96,6 +96,14 @@
     <button type="button" class="btn btn-go" id="btn-export" disabled aria-haspopup="dialog" title="Excel, CSV, JSON or copy, with the columns you want">Export</button>
   </div>
 
+  <div class="now" id="now" role="group" aria-labelledby="now-ask">
+    <span id="now-ask">Right now</span>
+    <button type="button" class="toggle" data-flag="isFunded" aria-pressed="false" title="A funding round in the last 12 months, the newest first">Just raised</button>
+    <button type="button" class="toggle" data-flag="isRaising" aria-pressed="false" title="Our estimate, from the rounds before">May raise soon</button>
+    <button type="button" class="toggle" data-flag="isHiring" aria-pressed="false" title="Open jobs on their own website or accelerator page">Hiring</button>
+    <button type="button" class="toggle" data-flag="isNew" aria-pressed="false" title="Just joined an accelerator and first listed in the last 30 days. Older startups that were listed late are left out">New this month</button>
+  </div>
+
   <div class="filters fold-up" id="filters">
     <div class="picks" id="picks" role="group" aria-labelledby="picks-ask"><b id="picks-ask">What do you back?</b></div>
     <div class="field">
@@ -133,10 +141,6 @@
       <button type="button" class="toggle" data-flag="isExit" aria-pressed="false">Exits</button>
       <button type="button" class="toggle" data-flag="isBCorp" aria-pressed="false" hidden>B Corps</button>
       <button type="button" class="toggle" data-flag="hasFounders" aria-pressed="false">Has founders</button>
-      <button type="button" class="toggle" data-flag="isHiring" aria-pressed="false" hidden>Hiring now</button>
-      <button type="button" class="toggle" data-flag="isNew" aria-pressed="false" hidden title="Just joined an accelerator and first listed in the last 30 days. Older startups that were listed late are left out">New this month</button>
-      <button type="button" class="toggle" data-flag="isFunded" aria-pressed="false" hidden>Raised in the last year</button>
-      <button type="button" class="toggle" data-flag="isRaising" aria-pressed="false" hidden title="Our estimate, from the rounds before">May raise soon</button>
       <button type="button" class="btn btn-link" id="reset">Reset filters</button>
     </div>
     <div class="more-row" id="more-row">

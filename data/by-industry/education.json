@@ -4294,8 +4294,13 @@
     "extra": {},
     "id": "yc-kunduz",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "turkeyraised-kunduz"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -27661,9 +27666,25 @@
     },
     "id": "turkeyprograms-omnicourse",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-omnicourse"
+    ],
     "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-26"
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2021-11-08",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Angel Effect"
+        ],
+        "url": "https://funding.tech.eu/deals/4FE09C9D-F154-4F56-B1F7-77EC2D52121D"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -27828,7 +27849,7 @@
     "name": "Sertifier",
     "description": "Digital certificates and badges.",
     "logo": "",
-    "website": "",
+    "website": "https://www.sertifier.com",
     "sourceUrl": "https://egirisim.com/2019/08/08/garanti-bbva-partnersin-2019-yili-yeni-donem-girisimcileri-belli-oldu/",
     "location": "",
     "region": "",
@@ -27868,7 +27889,33 @@
     },
     "id": "turkeyprograms-sertifier",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay",
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "plugandplay-sertifier",
+      "turkeyraised-sertifier"
+    ],
+    "websiteFrom": "plugandplay-sertifier",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-09-15",
+        "stage": "",
+        "amountEur": 253721,
+        "investors": [
+          "Alima Ventures",
+          "Çetin Dalva",
+          "Kemal Tamer",
+          "Portera Ventures",
+          "TechOne VC",
+          "Techventure"
+        ],
+        "url": "https://funding.tech.eu/deals/000E9276-49E9-458E-AD37-0CE0003D2CCC"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",

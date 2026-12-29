@@ -85,7 +85,23 @@
       "turkeyprograms-b2metric"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-25"
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2024-01-04",
+        "stage": "",
+        "amountEur": 1080000,
+        "investors": [
+          "Simya VC",
+          "Maxis",
+          "Inveo Ventures",
+          "TT Ventures",
+          "Mindvest"
+        ],
+        "url": "https://212.vc/simya-vc-led-b2metrics-1-25m-fundraising-round/",
+        "by": "212.vc"
+      }
+    ]
   },
   {
     "source": "vc212",
@@ -122,10 +138,12 @@
     "id": "vc212-eluvium",
     "country": "Turkey",
     "alsoIn": [
-      "qnbeyond"
+      "qnbeyond",
+      "turkeyraised"
     ],
     "sameAs": [
-      "qnbeyond-eluvium"
+      "qnbeyond-eluvium",
+      "turkeyraised-eluvium"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -350,10 +368,12 @@
     "id": "vc212-phitech",
     "country": "Turkey",
     "alsoIn": [
-      "alchemist"
+      "alchemist",
+      "turkeyraised"
     ],
     "sameAs": [
-      "alchemist-phitech"
+      "alchemist-phitech",
+      "turkeyraised-phitech"
     ],
     "foundersFrom": "alchemist-phitech",
     "websiteStatus": "ok",
@@ -507,7 +527,12 @@
     },
     "id": "vc212-robolaunch",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-robolaunch"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "contactEmail": "info@robolaunch.io",
@@ -562,14 +587,29 @@
     "country": "Turkey",
     "alsoIn": [
       "turkeyprograms",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
       "workup-rudiq",
-      "turkeyprograms-rudiq"
+      "turkeyprograms-rudiq",
+      "turkeyraised-rudiq"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-12-24",
+        "stage": "",
+        "amountEur": 848392,
+        "investors": [
+          "Savco Yatırım",
+          "Simya VC",
+          "Repie GSYO"
+        ],
+        "url": "https://funding.tech.eu/deals/68D618DD-72A4-454C-97D2-06FC1E07A60D"
+      }
+    ]
   },
   {
     "source": "vc212",
@@ -648,14 +688,16 @@
       "cdl",
       "itucekirdek",
       "pilot",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
       "alchemist-syntonym",
       "itucekirdek-syntonym",
       "cdl-syntonym",
       "pilot-syntonym",
-      "turkeyprograms-syntonym"
+      "turkeyprograms-syntonym",
+      "turkeyraised-syntonym"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -758,7 +800,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Balca Yilmaz",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kazim Caglar Erat",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/werovercom",
       "twitter": "",
@@ -771,15 +824,20 @@
     "id": "vc212-werover",
     "country": "Turkey",
     "alsoIn": [
+      "alchemist",
       "itucekirdek",
       "pilot",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
+      "alchemist-werover",
       "itucekirdek-werover",
       "workup-werover",
-      "pilot-werover"
+      "pilot-werover",
+      "turkeyraised-werover"
     ],
+    "foundersFrom": "alchemist-werover",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@werover.com",

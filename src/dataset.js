@@ -22,6 +22,7 @@ const { applyWebsites, loadWebsites, opensAt } = require('./websites');
 const { applyWikidata, loadWikidata } = require('./wikidata');
 const { writeTrends } = require('./trends');
 const { writeBenchmarks } = require('./benchmarks');
+const { withTurkishRounds, tied } = require('./sources/turkey-raised');
 const { byHand, turkishPast, writeTurkey, loadRaisers, turkishExits } = require('./turkey');
 const { readPast, readExits } = require('./past-rounds');
 const { countStartups, once } = require('./unique');
@@ -187,6 +188,7 @@ function countBy(companies, keyFn) {
 function buildLeaderboard(companies) {
   const groups = new Map();
   for (const c of companies) {
+    if (c.source === 'turkeyraised') continue; // rounds, not an accelerator
     if (!groups.has(c.source)) groups.set(c.source, []);
     groups.get(c.source).push(c);
   }
@@ -429,6 +431,7 @@ function complete(companies, rootDir = '.') {
   }
   const file = (name) => readJson(path.join(rootDir, 'data', name), []);
   applyRaises(out, file('raises.json'));
+  withTurkishRounds(out, file('turkey-rounds.json'));
   const filings = file('filings.json');
   applyFilings(out, filings);
   // Or the address on what it filed with the SEC.
@@ -469,7 +472,7 @@ function writeDataset(
   companies = complete(companies, rootDir);
   const growth = growthOf(companies, readJson(path.join(base, 'all.json'), []), (readJsonIfExists(path.join(base, 'stats.json')) || {}).growth);
   // Who may raise next, guessed from the rounds; also noted on the startups.
-  const told = readJson(path.join(base, 'raises.json'), []), known = readJson(path.join(base, 'funding.json'), []);
+  const told = readJson(path.join(base, 'raises.json'), []), known = tied(readJson(path.join(base, 'funding.json'), []), companies);
   const raise = writeRaise(base, companies, { funding: [...known, ...forRadar(told, known)] });
 
   // Full dataset (JSON + CSV; XLSX is written separately).
@@ -591,7 +594,7 @@ function writeDataset(
     writeFirstScreen(path.resolve(rootDir), companies, stats.generatedAt, raise, lastly, rises);
     writeNear(path.resolve(rootDir), companies, funding);
     completeTechnoparks(path.resolve(rootDir), companies, loadWebsites(rootDir), [...funding, ...readJson(path.join(base, 'raises.json'), []).filter((r) => r.source === CHECKED)], loadParkSites(rootDir), turkish);
-    turkey = writeTurkey(base, { rounds: funding, raises: readJson(path.join(base, 'raises.json'), []), companies, parks: readJson(path.join(base, 'technoparks.json'), {}).companies });
+    turkey = writeTurkey(base, { rounds: tied(funding, companies), raises: readJson(path.join(base, 'raises.json'), []), companies, parks: readJson(path.join(base, 'technoparks.json'), {}).companies });
     writeCalendars(path.resolve(rootDir), events, stats.generatedAt);
     updateBriefs(path.resolve(rootDir), { companies, labels: SOURCE_LABELS });
   }
@@ -719,6 +722,7 @@ const SOURCE_SITES = {
   qnbeyond: 'https://qnbeyond.com/',
   turkeyprograms: 'https://github.com/yigitmeteozcan/startups/blob/main/src/data/turkey-programs.json',
   vc212: 'https://212.vc/portfolio/',
+  turkeyraised: 'https://yigitmeteozcan.github.io/startups/funding.html?in=turkey',
   eic: 'https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en',
 };
 
@@ -771,6 +775,7 @@ const SOURCE_LABELS = {
   qnbeyond: 'QNBEYOND',
   turkeyprograms: 'More Turkish programs',
   vc212: '212 and Simya VC',
+  turkeyraised: 'Turkish startups with a round or exit',
   eic: 'EIC Accelerator (EU)',
 };
 

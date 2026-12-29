@@ -757,11 +757,13 @@
     "country": "United States",
     "alsoIn": [
       "500",
+      "turkeyraised",
       "vc212"
     ],
     "sameAs": [
       "500-appsamurai",
-      "vc212-appsamurai"
+      "vc212-appsamurai",
+      "turkeyraised-app-samurai"
     ],
     "foundersFrom": "500-appsamurai",
     "websiteStatus": "ok",
@@ -27327,11 +27329,13 @@
     "country": "United States",
     "alsoIn": [
       "techstars",
+      "turkeyraised",
       "vc212"
     ],
     "sameAs": [
       "techstars-app-samurai",
-      "vc212-appsamurai"
+      "vc212-appsamurai",
+      "turkeyraised-app-samurai"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -29122,10 +29126,12 @@
     "id": "500-evreka",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-evreka"
+      "turkeyprograms-evreka",
+      "turkeyraised-evreka"
     ],
     "rounds": [
       {
@@ -29283,12 +29289,12 @@
     "alsoIn": [
       "plugandplay",
       "turkeyprograms",
+      "turkeyraised",
       "vc212"
     ],
     "sameAs": [
       "plugandplay-fazla-g-da",
-      "turkeyprograms-fazla",
-      "vc212-fazla"
+      "turkeyraised-fazla-gida"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -30692,7 +30698,7 @@
     ],
     "isExit": false,
     "stage": "Secondary Sale",
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [
@@ -30739,10 +30745,12 @@
     "id": "500-insider",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "vc212"
     ],
     "sameAs": [
-      "vc212-insider"
+      "vc212-insider",
+      "turkeyraised-insider"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -30770,6 +30778,31 @@
           "Wamda Capital"
         ],
         "url": "https://funding.tech.eu/deals/37DF0180-B74A-4EE4-ACE1-A2F009C9BB4C"
+      },
+      {
+        "date": "2020-07-20",
+        "stage": "Series C",
+        "amountEur": 28032000,
+        "investors": [
+          "Riverwood Capital",
+          "Sequoia Capital India",
+          "Wamda Capital",
+          "Endeavor Catalyst"
+        ],
+        "url": "https://webrazzi.com/2020/07/20/insider-a-32-milyon-dolarlik-yatirim-dogrulandi/",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2018-04-02",
+        "stage": "Series B",
+        "amountEur": 9317000,
+        "investors": [
+          "Sequoia Capital India",
+          "Wamda Capital",
+          "Doğan Group"
+        ],
+        "url": "https://techcrunch.com/2018/04/02/insider-raises-11m/",
+        "by": "techcrunch.com"
       },
       {
         "date": "2016-09-01",
@@ -37060,10 +37093,27 @@
     },
     "id": "500-inofab",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-spirohome"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "inofab.health"
+    "websiteMovedTo": "inofab.health",
+    "rounds": [
+      {
+        "date": "2017-05-04",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "ACT Venture Capital",
+          "500 Istanbul"
+        ],
+        "url": "https://funding.tech.eu/deals/44F5AC3F-3244-446F-C0CD-08D91092C887"
+      }
+    ]
   },
   {
     "source": "500",
@@ -56410,14 +56460,28 @@
     ],
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "id": "eic-kuartismed",
     "sameAs": [
-      "workup-kuartismed"
+      "workup-kuartismed",
+      "turkeyraised-kuartismed"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-11-28",
+        "stage": "",
+        "amountEur": 1720348,
+        "investors": [
+          "APY Ventures",
+          "Arya Women's Investment Platform"
+        ],
+        "url": "https://funding.tech.eu/deals/DE062EDF-879D-4C55-A25C-59F53A2FB7FB"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -70204,13 +70268,27 @@
     "id": "workup-octovan",
     "country": "Turkey",
     "alsoIn": [
-      "pilot"
+      "pilot",
+      "turkeyraised"
     ],
     "sameAs": [
-      "pilot-octovan"
+      "pilot-octovan",
+      "turkeyraised-octovan"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-09-19",
+        "stage": "",
+        "amountEur": 629316,
+        "investors": [
+          "Arz Portfolio",
+          "Vinci Investment"
+        ],
+        "url": "https://funding.tech.eu/deals/A1B736F1-EECD-4272-B56D-038B12BEB43E"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -70699,5 +70777,667 @@
     "id": "lonca-smart-factory",
     "country": "Turkey",
     "alsoIn": []
+  },
+  {
+    "source": "turkeyraised",
+    "name": "RS Research",
+    "description": "Pharmaceutical company developing next generation of nanomedicines based on an innovative drug delivery platform.",
+    "logo": "",
+    "website": "http://www.rsresearch.net",
+    "sourceUrl": "https://funding.tech.eu/deals/1CFF030F-D217-4F9D-99B0-70E2CC4356B0",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech"
+    ],
+    "year": 2017,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/rs-research",
+      "twitter": "https://x.com/RS_Research_TR",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-rs-research",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2021-12-15",
+        "stage": "Series A",
+        "amountEur": 10655301,
+        "investors": [
+          "OneLife Ventures",
+          "GEN İlaç",
+          "GEN Pharmaceuticals",
+          "Eczacıbaşı Momentum"
+        ],
+        "url": "https://funding.tech.eu/deals/1CFF030F-D217-4F9D-99B0-70E2CC4356B0"
+      },
+      {
+        "date": "2017-04-24",
+        "stage": "",
+        "amountEur": 1100000,
+        "investors": [
+          "ACT Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/0046D25E-3575-4038-C067-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Entekno",
+    "description": "Zinc oxide and other powders for cosmetics and ceramics.",
+    "logo": "",
+    "website": "https://www.enteknomaterials.com",
+    "sourceUrl": "https://www.capital.com.tr/haberler/tum-haberler/enteknoya-ingiliz-ortak",
+    "location": "Eskişehir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Materials"
+    ],
+    "year": 2017,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-entekno",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-entekno"
+    ],
+    "websiteFrom": "turkeyprograms-entekno",
+    "rounds": [
+      {
+        "date": "2020-08-28",
+        "stage": "",
+        "amountEur": 1687500,
+        "investors": [
+          "Croda"
+        ],
+        "url": "https://www.capital.com.tr/haberler/tum-haberler/enteknoya-ingiliz-ortak",
+        "by": "capital.com.tr"
+      },
+      {
+        "date": "2017-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Diffusion Capital Partners"
+        ],
+        "url": "https://webrazzi.com/2020/09/08/160-milyon-tl-degerlemesi-ile-dikkatleri-uzerine-ceken-teknoloji-sirketi-entekno/",
+        "by": "webrazzi.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "App Samurai",
+    "description": "App promoting system.",
+    "logo": "",
+    "website": "https://appsamurai.com",
+    "sourceUrl": "https://techcrunch.com/2020/02/25/app-samurai-closes-a-2-4m-series-a-funding-round-led-by-212-ventures",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing",
+      "Software"
+    ],
+    "year": 2017,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Soner Sensoy",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mehmet Bilgin",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Selin Ezer",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Seyhmus Ölker",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Emre Fadıllıoğlu",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://linkedin.com/company/app-samurai",
+      "twitter": "https://twitter.com/AppSamurai",
+      "facebook": "https://facebook.com/appsamuraiofficial/",
+      "crunchbase": "https://crunchbase.com/organization/app-samurai"
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-app-samurai",
+    "country": "Turkey",
+    "alsoIn": [
+      "500",
+      "techstars",
+      "vc212"
+    ],
+    "sameAs": [
+      "techstars-app-samurai",
+      "500-appsamurai",
+      "vc212-appsamurai"
+    ],
+    "foundersFrom": "500-appsamurai",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2020-02-25",
+        "stage": "Series A",
+        "amountEur": 2102400,
+        "investors": [
+          "212",
+          "Collective Spark",
+          "500 Startups"
+        ],
+        "url": "https://techcrunch.com/2020/02/25/app-samurai-closes-a-2-4m-series-a-funding-round-led-by-212-ventures",
+        "by": "techcrunch.com"
+      },
+      {
+        "date": "2018-02-21",
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "ACT Venture Partners"
+        ],
+        "url": "https://webrazzi.com/2018/02/21/act-venture-partnerstan-app-samuraia-1-milyon-euro-yatirim/",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2017-07-06",
+        "stage": "Seed",
+        "amountEur": 882690,
+        "investors": [
+          "500 Istanbul",
+          "ACT Venture partners",
+          "Erdem Yurdanur",
+          "Tarkan Onar"
+        ],
+        "url": "https://funding.tech.eu/deals/C675CD0B-7698-4FD3-C611-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "ATAR Labs",
+    "description": "Cybersecurity software.",
+    "logo": "",
+    "website": "http://www.atarlabs.io",
+    "sourceUrl": "https://funding.tech.eu/deals/BA02F58A-4668-4BFC-C541-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2017,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Micro Focus",
+    "id": "turkeyraised-atar-labs",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2017-08-02",
+        "stage": "Seed",
+        "amountEur": 2500000,
+        "investors": [
+          "Diffusion Capital Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/BA02F58A-4668-4BFC-C541-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Evtiko",
+    "description": "Homes bought and sold online.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/2017/07/05/sina-afra-evtiko-yatirim/",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Proptech"
+    ],
+    "year": 2017,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-evtiko",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2017-07-05",
+        "stage": "",
+        "amountEur": 3540000,
+        "investors": [],
+        "url": "https://webrazzi.com/2017/07/05/sina-afra-evtiko-yatirim/",
+        "by": "webrazzi.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Botanalytics",
+    "description": "SaaS solutions company.",
+    "logo": "",
+    "website": "https://botanalytics.co",
+    "sourceUrl": "https://funding.tech.eu/deals/63AC6017-2355-4192-C187-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech"
+    ],
+    "year": 2017,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Enis Gayretli",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "İlker Köksal",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Deniz Acay",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/botanalytics",
+      "twitter": "https://x.com/botanalyticsco",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-botanalytics",
+    "country": "Turkey",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-botanalytics"
+    ],
+    "foundersFrom": "500-botanalytics",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2017-05-30",
+        "stage": "",
+        "amountEur": 270000,
+        "investors": [
+          "ACT Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/63AC6017-2355-4192-C187-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Glakolens",
+    "description": "Medtech solutions company.",
+    "logo": "",
+    "website": "https://glakolens.wordpress.com",
+    "sourceUrl": "https://funding.tech.eu/deals/FB2DB126-0FC2-4A41-C16C-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Transportation"
+    ],
+    "year": 2017,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-glakolens",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2017-05-25",
+        "stage": "",
+        "amountEur": 465000,
+        "investors": [
+          "ACT Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/FB2DB126-0FC2-4A41-C16C-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Spirohome",
+    "description": "E-health platform.",
+    "logo": "",
+    "website": "http://www.spirohome.io",
+    "sourceUrl": "https://funding.tech.eu/deals/44F5AC3F-3244-446F-C0CD-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech"
+    ],
+    "year": 2017,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Kerem Yaşar",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Merthan Öztürk",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-spirohome",
+    "country": "Turkey",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-inofab"
+    ],
+    "foundersFrom": "500-inofab",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "inofab.health",
+    "rounds": [
+      {
+        "date": "2017-05-04",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "ACT Venture Capital",
+          "500 Istanbul"
+        ],
+        "url": "https://funding.tech.eu/deals/44F5AC3F-3244-446F-C0CD-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Biletall",
+    "description": "Bus tickets selling platform.",
+    "logo": "",
+    "website": "https://www.biletall.com",
+    "sourceUrl": "https://funding.tech.eu/deals/11949882-FC05-4801-C9F2-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Travel"
+    ],
+    "year": 2017,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/biletall",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Obilet",
+    "id": "turkeyraised-biletall",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2017-04-01",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Anatolia Growth Capital Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/11949882-FC05-4801-C9F2-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Gardrops",
+    "description": "Marketplace for second hand clothes.",
+    "logo": "",
+    "website": "http://gardrops.com",
+    "sourceUrl": "https://funding.tech.eu/deals/DF7322F2-4356-4151-BEE3-08D91092C887",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fashion"
+    ],
+    "year": 2017,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2015,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-gardrops",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2017-01-01",
+        "stage": "Early VC",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/DF7322F2-4356-4151-BEE3-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Sinemia",
+    "description": "Subscription serice for movie tickets.",
+    "logo": "",
+    "website": "https://www.sinemia.com",
+    "sourceUrl": "https://funding.tech.eu/deals/17A7D2BF-FE90-4291-BEB7-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Media"
+    ],
+    "year": 2017,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-sinemia",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2017-01-01",
+        "stage": "Early VC",
+        "amountEur": 1400000,
+        "investors": [
+          "Revo Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/17A7D2BF-FE90-4291-BEB7-08D91092C887"
+      }
+    ]
   }
 ]

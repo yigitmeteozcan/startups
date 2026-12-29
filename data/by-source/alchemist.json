@@ -6478,6 +6478,7 @@
       "itucekirdek",
       "pilot",
       "turkeyprograms",
+      "turkeyraised",
       "vc212"
     ],
     "tagsVia": "description",
@@ -6486,7 +6487,8 @@
       "cdl-syntonym",
       "pilot-syntonym",
       "turkeyprograms-syntonym",
-      "vc212-syntonym"
+      "vc212-syntonym",
+      "turkeyraised-syntonym"
     ],
     "websiteFrom": "itucekirdek-syntonym",
     "websiteStatus": "ok",
@@ -7839,12 +7841,14 @@
     },
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "vc212"
     ],
     "tagsVia": "description",
     "websiteVia": "Tech.eu",
     "sameAs": [
-      "vc212-phitech"
+      "vc212-phitech",
+      "turkeyraised-phitech"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -8036,7 +8040,7 @@
     "name": "Werover",
     "description": "Delivering innovative AI-based preventive maintenance and health monitoring technology for Wind Turbines, aiming at early damage detection",
     "logo": "",
-    "website": "",
+    "website": "https://werover.com/",
     "location": "London, UK",
     "region": "",
     "subregion": "",
@@ -8069,7 +8073,7 @@
       }
     ],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/werovercom",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -8078,8 +8082,52 @@
       "country": "UK"
     },
     "country": "United Kingdom",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": [
+      "itucekirdek",
+      "pilot",
+      "turkeyraised",
+      "vc212",
+      "workup"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "itucekirdek-werover",
+      "workup-werover",
+      "pilot-werover",
+      "vc212-werover",
+      "turkeyraised-werover"
+    ],
+    "websiteFrom": "itucekirdek-werover",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@werover.com",
+    "rounds": [
+      {
+        "date": "2025-05-28",
+        "stage": "",
+        "amountEur": 1502165,
+        "investors": [
+          "Alchemist Doha",
+          "Ata Akça",
+          "Burcu Gezegen",
+          "Cleantech Ventures",
+          "Erdem Holding",
+          "Founder One",
+          "Kerim Kotan",
+          "Yalın Karadoğan"
+        ],
+        "url": "https://funding.tech.eu/deals/627C7E78-E597-4264-91CF-1BAE8072C03E"
+      },
+      {
+        "date": "2023-05-18",
+        "stage": "",
+        "amountEur": 323684,
+        "investors": [
+          "Alchemy VC"
+        ],
+        "url": "https://funding.tech.eu/deals/99B2D151-FF1A-4624-8C85-56BA24199AD1"
+      }
+    ]
   },
   {
     "id": "alchemist-phaseshift-technologies-inc",
@@ -12737,7 +12785,7 @@
     "name": "Simularge",
     "description": "Physics-AI for More Profitable Factories",
     "logo": "",
-    "website": "",
+    "website": "https://www.simularge.com/",
     "location": "Newark, DE, USA",
     "region": "",
     "subregion": "",
@@ -12780,8 +12828,64 @@
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": [
+      "itucekirdek",
+      "turkeyraised"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "itucekirdek-simularge",
+      "turkeyraised-simularge"
+    ],
+    "websiteFrom": "itucekirdek-simularge",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-01-09",
+        "stage": "Debt",
+        "amountEur": 194081,
+        "investors": [
+          "Yenilikçi ve İleri Teknolojiler GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/4DE819BA-33F1-4660-9A99-CF81E14A2EEA"
+      },
+      {
+        "date": "2023-09-08",
+        "stage": "",
+        "amountEur": 326981,
+        "investors": [
+          "Innovative and Advanced Technologies Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/1A832D4C-5D34-4B11-BD7D-B83462242EF3"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2025-05-14",
+        "title": "Empowering Circular Operations in the Automotive Plastics Value Chain",
+        "step": "Horizon Europe",
+        "amountEur": 295619,
+        "url": "https://cordis.europa.eu/project/id/101182147"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-05-24",
+        "title": "Non-Destructive Inspection Services for Digitally Enhanced Zero Waste Manufacturing",
+        "step": "Horizon Europe",
+        "amountEur": 184328,
+        "url": "https://cordis.europa.eu/project/id/101057404"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-05-16",
+        "title": "Physics-Informed AI platform for modeling of industrial cyber-physical systems",
+        "step": "Horizon Europe",
+        "amountEur": 75000,
+        "url": "https://cordis.europa.eu/project/id/101071734"
+      }
+    ]
   },
   {
     "id": "alchemist-tely-ai",

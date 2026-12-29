@@ -479,7 +479,7 @@ Each company is an object with the following fields:
 | Field | Type | Description |
 |---|---|---|
 | \`id\` | string | Stable unique id, e.g. \`yc-airbnb\` |
-| \`source\` | string | Portfolio source (\`techstars\`, \`yc\`, \`antler\`, \`500\`, \`ef\`, \`alchemist\`, \`plugandplay\`, \`sosv\`, \`speedrun\`, \`itucekirdek\`, \`sparklabs\`, \`founderinstitute\`, \`cdl\`, \`startx\`, \`parallel18\`, \`era\`, \`seedcamp\`, \`startmate\`, \`startupwiseguys\`, \`jstartup\`, \`iterative\`, \`surge\`, \`astanahub\`, \`platanus\`, \`baobab\`, \`startupchile\`, \`villageglobal\`, \`foundersfactory\`, \`aef\`, \`zhenfund\`, \`miracleplus\`, \`imec\`, \`catalonia\`, \`sbir\`, \`kima\`, \`a16z\`, \`indexventures\`, \`northzone\`, \`svangel\`, \`pointnine\`, \`khosla\`, \`eic\`, \`workup\`, \`kworks\`, \`lonca\`, \`pilot\`, \`qnbeyond\`, \`turkeyprograms\`, \`vc212\`) |
+| \`source\` | string | Portfolio source (\`techstars\`, \`yc\`, \`antler\`, \`500\`, \`ef\`, \`alchemist\`, \`plugandplay\`, \`sosv\`, \`speedrun\`, \`itucekirdek\`, \`sparklabs\`, \`founderinstitute\`, \`cdl\`, \`startx\`, \`parallel18\`, \`era\`, \`seedcamp\`, \`startmate\`, \`startupwiseguys\`, \`jstartup\`, \`iterative\`, \`surge\`, \`astanahub\`, \`platanus\`, \`baobab\`, \`startupchile\`, \`villageglobal\`, \`foundersfactory\`, \`aef\`, \`zhenfund\`, \`miracleplus\`, \`imec\`, \`catalonia\`, \`sbir\`, \`kima\`, \`a16z\`, \`indexventures\`, \`northzone\`, \`svangel\`, \`pointnine\`, \`khosla\`, \`eic\`, \`workup\`, \`kworks\`, \`lonca\`, \`pilot\`, \`qnbeyond\`, \`turkeyprograms\`, \`vc212\`, \`turkeyraised\`) |
 | \`name\` | string | Company name |
 | \`description\` | string | Short description |
 | \`website\` | string | Company website URL |
@@ -506,14 +506,15 @@ Each company is an object with the following fields:
 | \`grants\` | object[] | EU grants it won in the EIC Accelerator or the SME Instrument before it, newest first: \`date\`, \`amountEur\`, \`program\`, \`project\`, \`url\` (from CORDIS) |
 | \`milestones\` | object[] | On record with the authorities, newest first, up to 12: \`kind\` (\`fda\`, \`trial\`, \`grant\` since 2024, \`eu\` since 2014), \`date\`, \`title\`, \`step\`, \`url\`, for money \`amountUsd\` or \`amountEur\` (openFDA, ClinicalTrials.gov, NSF, NIH, CORDIS) |
 | \`raiseSoon\` | object | European startups that may raise soon: \`months\` since the last round, \`chance\` of a new round within six months in percent, \`times\` the usual chance, \`phase\` of the last round (\`early\`, \`a\` or \`later\`). An estimate, see \`raise.json\` |
-| \`isHiring\` | boolean | Hiring right now; open roles are at \`sourceUrl\` + \`/jobs\` (YC) |
+| \`isHiring\` | boolean | Hiring right now; open roles are at \`jobsUrl\`, or for YC at \`sourceUrl\` + \`/jobs\` |
+| \`jobsUrl\`, \`openJobs\` | string, string[] | Its own careers page that names open jobs, read in the last 30 days, and up to six of the titles (only present when known) |
 | \`stage\` | string | Stage as the source labels it: \`Early\` / \`Growth\` (YC); \`Pre-Seed\`, \`Seed\`, \`Series A\` … (500, SOSV, Alchemist) |
 | \`topCompany\` | boolean | On YC's top companies list (only present when \`true\`) |
 | \`firstSeen\` | string | Date the company first appeared in its source portfolio (tracked from November 2026 on). Accelerators also list old companies late, so this alone does not mean new |
 | \`newSince\` | string | Same date, only present when the company also joined recently (its batch began within half a year, or its year is the current one). Use this for “new startups” |
 | \`founded\` | number | Year the company was founded (YC, Alibaba Entrepreneurs Fund; from Wikidata where \`foundedVia\` says so) |
 | \`wikidata\` | string | Its id in [Wikidata](https://www.wikidata.org/), e.g. \`Q7624104\`, to join this data with other open data |
-| \`openRoles\` | number | Open jobs on its YC page, checked in the last three weeks; the jobs themselves are in \`jobs.json\` |
+| \`openRoles\` | number | Open jobs on its own careers page or its YC page; the jobs themselves are in \`jobs.json\` |
 | \`latestNews\` | object | Newest press article: \`title\`, \`url\`, \`date\` (YC) |
 | \`partner\` | string | Its YC group partner |
 | \`acquirer\` | string | Who bought it, where the source says |

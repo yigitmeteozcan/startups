@@ -4219,11 +4219,13 @@
     "country": "United States",
     "alsoIn": [
       "500",
+      "turkeyraised",
       "vc212"
     ],
     "sameAs": [
       "500-appsamurai",
-      "vc212-appsamurai"
+      "vc212-appsamurai",
+      "turkeyraised-app-samurai"
     ],
     "foundersFrom": "500-appsamurai",
     "websiteStatus": "ok",
@@ -186705,8 +186707,13 @@
     "extra": {},
     "id": "yc-zeplin",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "turkeyraised-zeplin"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -316197,12 +316204,14 @@
     "id": "yc-bluedot",
     "country": "United States",
     "alsoIn": [
-      "pilot"
+      "pilot",
+      "turkeyraised"
     ],
     "founded": 2021,
     "partner": "Aaron Epstein",
     "sameAs": [
-      "pilot-bluedot"
+      "pilot-bluedot",
+      "turkeyraised-bluedot"
     ],
     "latestNews": {
       "title": "How credit cards are getting in on the electric vehicle spending trend - MarketWatch",
@@ -328728,8 +328737,13 @@
     "extra": {},
     "id": "yc-refine",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
     "founded": 2022,
+    "sameAs": [
+      "turkeyraised-refine"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@refine.dev",
@@ -414604,7 +414618,9 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jared Friedman",
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "yc",
@@ -431817,7 +431833,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Jared Friedman"
+    "partner": "Jared Friedman",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "yc",
@@ -439908,7 +439926,9 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Charlie Warren",
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "yc",
@@ -452402,7 +452422,9 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Raphael Schaad",
-    "newSince": "2026-12-28"
+    "newSince": "2026-12-28",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "yc",
@@ -463896,11 +463918,13 @@
     "country": "United States",
     "alsoIn": [
       "techstars",
+      "turkeyraised",
       "vc212"
     ],
     "sameAs": [
       "techstars-app-samurai",
-      "vc212-appsamurai"
+      "vc212-appsamurai",
+      "turkeyraised-app-samurai"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -466148,7 +466172,12 @@
     },
     "id": "500-botanalytics",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-botanalytics"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -526663,7 +526692,7 @@
     "name": "Simularge",
     "description": "Physics-AI for More Profitable Factories",
     "logo": "",
-    "website": "",
+    "website": "https://www.simularge.com/",
     "location": "Newark, DE, USA",
     "region": "",
     "subregion": "",
@@ -526706,8 +526735,64 @@
       "country": "USA"
     },
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "alsoIn": [
+      "itucekirdek",
+      "turkeyraised"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "itucekirdek-simularge",
+      "turkeyraised-simularge"
+    ],
+    "websiteFrom": "itucekirdek-simularge",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-01-09",
+        "stage": "Debt",
+        "amountEur": 194081,
+        "investors": [
+          "Yenilikçi ve İleri Teknolojiler GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/4DE819BA-33F1-4660-9A99-CF81E14A2EEA"
+      },
+      {
+        "date": "2023-09-08",
+        "stage": "",
+        "amountEur": 326981,
+        "investors": [
+          "Innovative and Advanced Technologies Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/1A832D4C-5D34-4B11-BD7D-B83462242EF3"
+      }
+    ],
+    "milestones": [
+      {
+        "kind": "eu",
+        "date": "2025-05-14",
+        "title": "Empowering Circular Operations in the Automotive Plastics Value Chain",
+        "step": "Horizon Europe",
+        "amountEur": 295619,
+        "url": "https://cordis.europa.eu/project/id/101182147"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-05-24",
+        "title": "Non-Destructive Inspection Services for Digitally Enhanced Zero Waste Manufacturing",
+        "step": "Horizon Europe",
+        "amountEur": 184328,
+        "url": "https://cordis.europa.eu/project/id/101057404"
+      },
+      {
+        "kind": "eu",
+        "date": "2022-05-16",
+        "title": "Physics-Informed AI platform for modeling of industrial cyber-physical systems",
+        "step": "Horizon Europe",
+        "amountEur": 75000,
+        "url": "https://cordis.europa.eu/project/id/101071734"
+      }
+    ]
   },
   {
     "id": "alchemist-tely-ai",
@@ -585509,7 +585594,14 @@
     },
     "id": "plugandplay-sertifier",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyprograms",
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyprograms-sertifier",
+      "turkeyraised-sertifier"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -588410,7 +588502,7 @@
     "programSlugs": [
       "plugandplay"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -588428,7 +588520,14 @@
     },
     "id": "plugandplay-kalder",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "acquirer": "Luumis",
+    "sameAs": [
+      "turkeyraised-kalder"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "getkalder.com"
@@ -636186,7 +636285,12 @@
     "extra": {},
     "id": "speedrun-loops-ai",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-loops-ai"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -637904,7 +638008,8 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "team@thirdbrainlabs.ai"
   },
   {
     "source": "speedrun",
@@ -654054,7 +654159,7 @@
       "era-moon"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-28",
+    "websiteCheckedAt": "2026-12-29",
     "rounds": [
       {
         "date": "2026-03-05",
@@ -659816,55 +659921,6 @@
         "step": "Study",
         "status": "unknown",
         "url": "https://clinicaltrials.gov/study/NCT06746844"
-      }
-    ]
-  },
-  {
-    "source": "cdl",
-    "name": "Virasoft",
-    "description": "Virasoft is focused on improving digital pathology through AI-powered diagnostic algorithms and workflow solutions. The algorithms analyze pathology slides for cancer detection, automating the process of identifying cancerous cells with greater accuracy, while the workflow solutions streamline lab processes by digitizing and managing data more efficiently. Its primary objective is to address the inefficiencies and subjectivity in pathology laboratories, providing scalable solutions for cancer diagnosis and research.",
-    "logo": "https://creativedestructionlab.com/wp-content/uploads/2025/06/Virasoft-CDL.jpg",
-    "website": "https://www.virasoft.com/",
-    "sourceUrl": "https://creativedestructionlab.com/companies/virasoft/",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Computational Health"
-    ],
-    "year": 2024,
-    "program": "Creative Destruction Lab Seattle",
-    "programSlugs": [
-      "cdl"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/virasoft",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "id": "cdl-virasoft",
-    "country": "United States",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@virasoft.com",
-    "countryVia": "fda",
-    "milestones": [
-      {
-        "kind": "fda",
-        "date": "2026-07-17",
-        "title": "Virasight",
-        "step": "510(k) cleared",
-        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K251952"
       }
     ]
   },
@@ -678767,7 +678823,7 @@
       "cdl-moon-technologies"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-28",
+    "websiteCheckedAt": "2026-12-29",
     "rounds": [
       {
         "date": "2026-03-05",
@@ -683212,11 +683268,13 @@
     "country": "United States",
     "alsoIn": [
       "turkeyprograms",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
       "workup-pivony",
-      "turkeyprograms-pivony"
+      "turkeyprograms-pivony",
+      "turkeyraised-pivony"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -683701,11 +683759,13 @@
     "country": "United States",
     "alsoIn": [
       "pilot",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
       "pilot-hardal",
-      "turkeyprograms-hardal"
+      "turkeyprograms-hardal",
+      "turkeyraised-hardal"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -783529,7 +783589,7 @@
     "alsoIn": [],
     "id": "sbir-llvr-systems",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-28"
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "sbir",
@@ -818453,6 +818513,44 @@
     "countryVia": "Wikidata",
     "founded": 2007,
     "foundedVia": "Wikidata"
+  },
+  {
+    "source": "a16z",
+    "name": "Niftmint",
+    "description": "At TF Labs, we combine strategic thinking with creative execution to build and grow brands that stand out. Our multidisciplinary team brings expertise across branding, marketing, web development, emerging technologies, and content production. We're not just service providers - we're partners in your brand's journey, committed to delivering innovative solutions that drive real business results",
+    "logo": "",
+    "website": "https://tflabs.io",
+    "sourceUrl": "https://a16z.com/portfolio/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Andreessen Horowitz portfolio",
+    "programSlugs": [
+      "a16z"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/tflabs/",
+      "twitter": "https://twitter.com/tflabs_",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "a16z-niftmint",
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@tflabs.io"
   },
   {
     "source": "a16z",
@@ -854849,11 +854947,13 @@
     "country": "United States",
     "alsoIn": [
       "500",
-      "techstars"
+      "techstars",
+      "turkeyraised"
     ],
     "sameAs": [
       "techstars-app-samurai",
-      "500-appsamurai"
+      "500-appsamurai",
+      "turkeyraised-app-samurai"
     ],
     "foundersFrom": "500-appsamurai",
     "websiteStatus": "ok",

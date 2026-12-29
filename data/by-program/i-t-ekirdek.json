@@ -69,7 +69,12 @@
     },
     "id": "itucekirdek-academicsight",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-academicsight"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "prosicht.com",
@@ -1115,7 +1120,12 @@
     },
     "id": "itucekirdek-bimcrone",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-bimcrone"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -1532,10 +1542,12 @@
     "id": "itucekirdek-buyutech",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-buyutech"
+      "turkeyprograms-buyutech",
+      "turkeyraised-buyutech"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -1607,6 +1619,16 @@
         "url": "https://funding.tech.eu/deals/1536CCCB-CC8A-40B6-93A4-FB6C4F2F5549"
       },
       {
+        "date": "2023-05-11",
+        "stage": "",
+        "amountEur": 555000,
+        "investors": [
+          "APY Ventures"
+        ],
+        "url": "https://webrazzi.com/2023/05/11/buyutech-apy-ventures-tan-600-bin-dolar-yatirim-aldi/",
+        "by": "webrazzi.com"
+      },
+      {
         "date": "2021-08-25",
         "stage": "",
         "amountEur": 2500000,
@@ -1650,7 +1672,12 @@
     },
     "id": "itucekirdek-byqee",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-byqee"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -2103,7 +2130,12 @@
     },
     "id": "itucekirdek-corezzle-electronics",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-corezzle-electronics"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -2307,7 +2339,12 @@
     },
     "id": "itucekirdek-datasance",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-datasance"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -2627,7 +2664,7 @@
     "programSlugs": [
       "itucekirdek"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -2643,7 +2680,16 @@
     },
     "id": "itucekirdek-drivee",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "acquirer": "Tera Yatırım Menkul Değerler AŞ",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://funding.tech.eu/companies/drivee-teknoloji-e21e76dd",
+    "sameAs": [
+      "turkeyraised-drivee-teknoloji"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@drivee.io"
@@ -2803,10 +2849,12 @@
     "id": "itucekirdek-exar",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-exar"
+      "turkeyprograms-exar",
+      "turkeyraised-exar"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -3205,7 +3253,12 @@
     },
     "id": "itucekirdek-fonradar",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-fon-radar"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -3519,10 +3572,26 @@
     },
     "id": "itucekirdek-glanceai",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-get-twin"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@glanceai.app"
+    "contactEmail": "hello@glanceai.app",
+    "rounds": [
+      {
+        "date": "2024-12-20",
+        "stage": "",
+        "amountEur": 115496,
+        "investors": [
+          "Grifon Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/8EFFE16D-2FB1-4C05-9392-E1C2FE424282"
+      }
+    ]
   },
   {
     "source": "itucekirdek",
@@ -3855,14 +3924,29 @@
     "country": "Turkey",
     "alsoIn": [
       "lonca",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
       "lonca-harcy",
-      "turkeyprograms-harcy"
+      "turkeyprograms-harcy",
+      "turkeyraised-harcy"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-06-11",
+        "stage": "Seed",
+        "amountEur": 303000,
+        "investors": [
+          "Kuveyt Türk Portföy",
+          "Arz Portföy"
+        ],
+        "url": "https://webrazzi.com/2024/06/11/atiklardan-yeni-nesil-yapi-malzemeleri-gelistiren-harcy-350-bin-dolar-yatirim-aldi/",
+        "by": "webrazzi.com"
+      }
+    ]
   },
   {
     "source": "itucekirdek",
@@ -3970,13 +4054,44 @@
     "id": "itucekirdek-hergele",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-hergele"
+      "turkeyprograms-hergele",
+      "turkeyraised-hergele-mobility"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-01-24",
+        "stage": "Crowdfunding",
+        "amountEur": 252296,
+        "investors": [
+          "Fonbulucu"
+        ],
+        "url": "https://funding.tech.eu/deals/73D603DA-84EB-4A55-86C5-A7BCC7D26F3F"
+      },
+      {
+        "date": "2024-12-23",
+        "stage": "",
+        "amountEur": 144328,
+        "investors": [
+          "Migros"
+        ],
+        "url": "https://funding.tech.eu/deals/A6BFFE0D-615A-4355-A4BD-9F9B94A1A724"
+      },
+      {
+        "date": "2023-01-03",
+        "stage": "",
+        "amountEur": 116417,
+        "investors": [
+          "Migros"
+        ],
+        "url": "https://funding.tech.eu/deals/726A154F-26DF-4CE4-803B-CD4A23801618"
+      }
+    ]
   },
   {
     "source": "itucekirdek",
@@ -4011,7 +4126,12 @@
     },
     "id": "itucekirdek-hextech-green",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-hextech-green"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -4132,10 +4252,12 @@
     "id": "itucekirdek-hummingdrone",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-humming-drone"
+      "turkeyprograms-humming-drone",
+      "turkeyraised-hummingdrone"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -4355,10 +4477,12 @@
     "id": "itucekirdek-interaktif-kredi",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-interaktif-kredi"
+      "workup-interaktif-kredi",
+      "turkeyraised-interaktif-kredi"
     ],
     "rounds": [
       {
@@ -4410,7 +4534,18 @@
     },
     "id": "itucekirdek-iugo",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2023-06-12",
+        "stage": "",
+        "amountEur": 928936,
+        "investors": [
+          "Otokoç Automotive"
+        ],
+        "url": "https://funding.tech.eu/deals/AE7C3E0D-0DA2-4303-8920-5D855B383BCA"
+      }
+    ]
   },
   {
     "source": "itucekirdek",
@@ -4593,10 +4728,12 @@
     "id": "itucekirdek-kidolog",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-kidolog"
+      "turkeyprograms-kidolog",
+      "turkeyraised-kidolog"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
@@ -4708,7 +4845,12 @@
     },
     "id": "itucekirdek-kolaj",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-kolaj"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -4796,10 +4938,28 @@
     },
     "id": "itucekirdek-laska",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-laska-technology"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@laska.com.tr"
+    "contactEmail": "info@laska.com.tr",
+    "rounds": [
+      {
+        "date": "2021-07-20",
+        "stage": "Seed",
+        "amountEur": 1188960,
+        "investors": [
+          "Smart Cities Venture Capital Investment Fund",
+          "Albaraka Portföy Yönetimi",
+          "RHEA Venture Capital Investment Trust"
+        ],
+        "url": "https://funding.tech.eu/deals/F0F605DE-F87A-458C-B92B-CFA04500027E"
+      }
+    ]
   },
   {
     "source": "itucekirdek",
@@ -4975,7 +5135,12 @@
     },
     "id": "itucekirdek-m-based",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-m-based"
+    ],
     "rounds": [
       {
         "date": "2026-10-01",
@@ -5186,10 +5351,12 @@
     "id": "itucekirdek-meetgate",
     "country": "Turkey",
     "alsoIn": [
-      "kworks"
+      "kworks",
+      "turkeyraised"
     ],
     "sameAs": [
-      "kworks-meetgate"
+      "kworks-meetgate",
+      "turkeyraised-meetgate"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -5539,10 +5706,12 @@
     "id": "itucekirdek-missafir",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-missafir"
+      "turkeyprograms-missafir",
+      "turkeyraised-missafir"
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
@@ -5699,7 +5868,12 @@
     },
     "id": "itucekirdek-myaircharger",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-myaircharger"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -5801,10 +5975,12 @@
     "id": "itucekirdek-myth-yapay-zeka-ve-tekstil-a-s",
     "country": "Turkey",
     "alsoIn": [
-      "pilot"
+      "pilot",
+      "turkeyraised"
     ],
     "sameAs": [
-      "pilot-myth-ai"
+      "pilot-myth-ai",
+      "turkeyraised-myth-ai"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -5914,15 +6090,43 @@
     "alsoIn": [
       "plugandplay",
       "turkeyprograms",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
       "plugandplay-nanomik-biotechnology-co",
       "workup-nanomik",
-      "turkeyprograms-nanomik"
+      "turkeyprograms-nanomik",
+      "turkeyraised-nanomik-biyoteknoloji"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-07-17",
+        "stage": "Seed",
+        "amountEur": 1000000,
+        "investors": [
+          "T3 Venture Capital Investment Fund (T3 GSYF)",
+          "APY Ventures",
+          "Arya VC",
+          "İTÜ ARI Teknokent",
+          "Derin Teknoloji GSYF",
+          "Technology and Innovation Fund",
+          "Turkish Development Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/6B84E904-C815-4DAA-A185-9ECAA7720EE8"
+      },
+      {
+        "date": "2024-12-24",
+        "stage": "",
+        "amountEur": 240500,
+        "investors": [
+          "The Take Off Startup Summit"
+        ],
+        "url": "https://funding.tech.eu/deals/B419BB23-AC44-4CF6-937E-D851AA2F8776"
+      }
+    ]
   },
   {
     "source": "itucekirdek",
@@ -5957,9 +6161,25 @@
     },
     "id": "itucekirdek-nativia-teknoloji",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-holoxone"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-12-20",
+        "stage": "",
+        "amountEur": 240616,
+        "investors": [
+          "CBOT"
+        ],
+        "url": "https://funding.tech.eu/deals/07D5B3D8-518C-4B4F-A5BA-372DCFD0F0DC"
+      }
+    ]
   },
   {
     "source": "itucekirdek",
@@ -6087,10 +6307,12 @@
     "id": "itucekirdek-newky",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-newky"
+      "turkeyprograms-newky",
+      "turkeyraised-newky"
     ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-25",
@@ -7145,10 +7367,35 @@
     },
     "id": "itucekirdek-repg",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-repg-energy"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@repg.com.tr"
+    "contactEmail": "info@repg.com.tr",
+    "rounds": [
+      {
+        "date": "2025-01-08",
+        "stage": "Seed",
+        "amountEur": 2333269,
+        "investors": [
+          "Derin Teknoloji GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/F0C73408-4332-46EB-9E8E-0A1B1EE8F624"
+      },
+      {
+        "date": "2023-05-26",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Keiretsu Forum Turkey"
+        ],
+        "url": "https://funding.tech.eu/deals/332C4AA6-0987-48B8-B967-84DC8967F6A7"
+      }
+    ]
   },
   {
     "source": "itucekirdek",
@@ -7258,10 +7505,12 @@
     "id": "itucekirdek-rownd-precision",
     "country": "Turkey",
     "alsoIn": [
-      "kworks"
+      "kworks",
+      "turkeyraised"
     ],
     "sameAs": [
-      "kworks-rownd-precision"
+      "kworks-rownd-precision",
+      "turkeyraised-rownd-precision"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -7311,10 +7560,12 @@
     "id": "itucekirdek-rumitech",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-rumitech"
+      "turkeyprograms-rumitech",
+      "turkeyraised-rumitech"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -7378,7 +7629,12 @@
     },
     "id": "itucekirdek-sanamekan",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-sanamekan"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -7582,7 +7838,12 @@
     },
     "id": "itucekirdek-sensiball-vr",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-sensiball-vr"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -7667,7 +7928,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Buryan Turan",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Erhan Turan",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -7679,7 +7951,15 @@
     },
     "id": "itucekirdek-simularge",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "alchemist",
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "alchemist-simularge",
+      "turkeyraised-simularge"
+    ],
+    "foundersFrom": "alchemist-simularge",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -7764,11 +8044,13 @@
     "country": "Turkey",
     "alsoIn": [
       "lonca",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
       "lonca-skymod",
-      "turkeyprograms-skymod"
+      "turkeyprograms-skymod",
+      "turkeyraised-skymod"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -8272,6 +8554,7 @@
       "cdl",
       "pilot",
       "turkeyprograms",
+      "turkeyraised",
       "vc212"
     ],
     "sameAs": [
@@ -8279,7 +8562,8 @@
       "cdl-syntonym",
       "pilot-syntonym",
       "turkeyprograms-syntonym",
-      "vc212-syntonym"
+      "vc212-syntonym",
+      "turkeyraised-syntonym"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -8394,11 +8678,13 @@
     "country": "Turkey",
     "alsoIn": [
       "qnbeyond",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
       "qnbeyond-tamamliyo",
-      "turkeyprograms-tamamliyo"
+      "turkeyprograms-tamamliyo",
+      "turkeyraised-tamamliyo"
     ],
     "rounds": [
       {
@@ -8496,10 +8782,12 @@
     "id": "itucekirdek-teklifimgelsin",
     "country": "Turkey",
     "alsoIn": [
-      "startupwiseguys"
+      "startupwiseguys",
+      "turkeyraised"
     ],
     "sameAs": [
-      "startupwiseguys-teklifimgelsin"
+      "startupwiseguys-teklifimgelsin",
+      "turkeyraised-teklifimgelsin"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -8991,11 +9279,13 @@
     "country": "Turkey",
     "alsoIn": [
       "turkeyprograms",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
       "workup-vignetim",
-      "turkeyprograms-vignetim"
+      "turkeyprograms-vignetim",
+      "turkeyraised-vignetim"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -9054,10 +9344,12 @@
     "id": "itucekirdek-viseur-ai",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-viseur-ai"
+      "turkeyprograms-viseur-ai",
+      "turkeyraised-viseur-ai"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -9307,11 +9599,14 @@
     "id": "itucekirdek-waste-log",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-waste-log"
+      "workup-waste-log",
+      "turkeyraised-waste-log"
     ],
+    "foundersFrom": "turkeyraised-waste-log",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "WASTE LOG",
@@ -9325,8 +9620,7 @@
         ],
         "url": "https://funding.tech.eu/deals/896164F9-4AC2-4012-B7D2-D6CB616D996C"
       }
-    ],
-    "foundersVia": "news"
+    ]
   },
   {
     "source": "itucekirdek",
@@ -9475,7 +9769,12 @@
     },
     "id": "itucekirdek-werer-energy",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-werer-energy"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@wererenergy.com",
@@ -9512,7 +9811,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Balca Yilmaz",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kazim Caglar Erat",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/werovercom",
       "twitter": "",
@@ -9525,15 +9835,20 @@
     "id": "itucekirdek-werover",
     "country": "Turkey",
     "alsoIn": [
+      "alchemist",
       "pilot",
+      "turkeyraised",
       "vc212",
       "workup"
     ],
     "sameAs": [
+      "alchemist-werover",
       "workup-werover",
       "pilot-werover",
-      "vc212-werover"
+      "vc212-werover",
+      "turkeyraised-werover"
     ],
+    "foundersFrom": "alchemist-werover",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@werover.com",
@@ -9599,10 +9914,12 @@
     "id": "itucekirdek-winfluencer",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-winfluencer"
+      "turkeyprograms-winfluencer",
+      "turkeyraised-winfluencer"
     ],
     "rounds": [
       {

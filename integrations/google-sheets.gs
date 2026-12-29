@@ -20,7 +20,7 @@ var CONFIG = {
                           //   startx, parallel18, era, seedcamp, startmate, startupwiseguys, jstartup,
                           //   iterative, surge, astanahub, platanus, baobab, startupchile, villageglobal, foundersfactory,
                           //   aef, zhenfund, miracleplus, eic,
-                          //   workup, kworks, lonca, pilot, qnbeyond, turkeyprograms, vc212)
+                          //   workup, kworks, lonca, pilot, qnbeyond, turkeyprograms, turkeyraised, vc212)
   industry: '',           // e.g. 'Fintech'
   status: '',             // e.g. 'active' (active, acquired, public, inactive)
   search: '',             // words in the name, description, founders, ...
@@ -52,7 +52,7 @@ var SOURCE_LABELS = {
   pointnine: 'Point Nine',
   khosla: 'Khosla Ventures',
   imec: 'imec.istart',
-  workup: 'Workup (İş Bankası)', kworks: 'KWORKS', lonca: 'Lonca (Kuveyt Türk)', pilot: 'PİLOT (Türk Telekom)', qnbeyond: 'QNBEYOND', turkeyprograms: 'More Turkish programs', vc212: '212 and Simya VC',
+  workup: 'Workup (İş Bankası)', kworks: 'KWORKS', lonca: 'Lonca (Kuveyt Türk)', pilot: 'PİLOT (Türk Telekom)', qnbeyond: 'QNBEYOND', turkeyprograms: 'More Turkish programs', turkeyraised: 'Turkish startups with a round or exit', vc212: '212 and Simya VC',
   aef: 'Alibaba Entrepreneurs Fund (HK)', zhenfund: 'ZhenFund', miracleplus: 'MiraclePlus', eic: 'EIC Accelerator (EU)'
 };
 var STATUS_LABELS = { active: 'Active', inactive: 'Inactive', acquired: 'Acquired', public: 'Public' };

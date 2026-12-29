@@ -19,12 +19,12 @@ window.Profile = (() => {
   }
 
   function badges(c) {
-    const jobs = /^https:\/\/www\.ycombinator\.com\/companies\/[^/?#]+$/.test(c.sourceUrl || "") ? `${c.sourceUrl}/jobs` : "";
+    const jobs = /^https:\/\/www\.ycombinator\.com\/companies\/[^/?#]+$/.test(c.sourceUrl || "") ? `${c.sourceUrl}/jobs` : /^https?:\/\//.test(c.jobsUrl || "") ? c.jobsUrl : "";
     return [
       c.isUnicorn && h("span", { class: "badge b-uni" }, "Unicorn"),
       c.isExit && h("span", { class: "badge b-exit" }, c.status === "public" ? "Public" : c.status === "acquired" ? "Acquired" : "Exit"),
       c.status === "inactive" && h("span", { class: "badge b-delisted" }, "Inactive"),
-      c.isHiring && (jobs ? extLink(jobs, c.openRoles ? `${c.openRoles} open ${c.openRoles === 1 ? "role" : "roles"} →` : "Hiring →", { class: "badge b-hiring", title: `Open roles at ${c.name}` }) : h("span", { class: "badge b-hiring" }, "Hiring")),
+      c.isHiring && (jobs ? extLink(jobs, c.openRoles ? `${c.openRoles} open ${c.openRoles === 1 ? "role" : "roles"} →` : "Hiring →", { class: "badge b-hiring", title: (c.openJobs || []).join(", ") || `Open roles at ${c.name}` }) : h("span", { class: "badge b-hiring" }, "Hiring")),
       c.notStartup && h("span", { class: "badge b-delisted", title: "In the list of its source, but not counted as a startup" }, { partner: "Partner, not a startup", fund: "Fund, not a startup" }[c.notStartup] || "Services, not a startup"),
       c.isBCorp && h("span", { class: "badge b-bcorp" }, "B Corp"),
     ].filter(Boolean);
@@ -132,7 +132,7 @@ window.Profile = (() => {
     const links = [
       extLink(N.site(c).url, N.site(c).label, { title: N.site(c).about || null }), extLink(soc.linkedin, "LinkedIn"), extLink(soc.person, "LinkedIn (a person)"), extLink(soc.twitter, "X"), extLink(soc.post, "A post about it"), extLink(soc.crunchbase, "Crunchbase"), extLink(soc.github, "GitHub"),
       N.hello(c) && emailButton(`Write to ${c.contactEmail}`, () => N.hello(c), "link-btn", { title: "The general address on its own website" }),
-      extLink(c.sourceUrl, `${N.accelerator(c.source)} page`), share, pipe || h("a", { href: `./?${new URLSearchParams({ ids: c.id, pipe: 1 })}` }, "Add to pipeline"),
+      extLink(c.sourceUrl, c.source === "turkeyraised" ? "Its last round" : `${N.accelerator(c.source)} page`), share, pipe || h("a", { href: `./?${new URLSearchParams({ ids: c.id, pipe: 1 })}` }, "Add to pipeline"),
     ].filter(Boolean);
     const head = h("header", { class: "p-head" }, logo(c), h("div", {},
       h(heading, {}, N.today(c), former.length > 0 && h("small", {}, `formerly ${former.join(", ")}`), c.nameOriginal && h("small", {}, /[^\u0000-\u024f\u2000-\u206f]/.test(c.nameOriginal) ? c.nameOriginal : `listed as ${c.nameOriginal}`)),

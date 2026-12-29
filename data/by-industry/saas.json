@@ -4943,7 +4943,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "deep.stream"
+    "websiteMovedTo": "deep.stream",
+    "contactEmail": "info@deepstreamtech.com"
   },
   {
     "source": "techstars",
@@ -28766,8 +28767,13 @@
     "extra": {},
     "id": "yc-zeplin",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "turkeyraised-zeplin"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -112868,7 +112874,7 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-28",
+    "websiteCheckedAt": "2026-12-29",
     "websiteMovedTo": "vxt.ai"
   },
   {
@@ -115283,7 +115289,12 @@
     },
     "id": "startupwiseguys-sorwe",
     "country": "United Kingdom",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-sorwe"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -115481,7 +115492,16 @@
     },
     "id": "startupwiseguys-agrovisio",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [
+      "pilot",
+      "turkeyraised",
+      "workup"
+    ],
+    "sameAs": [
+      "workup-agrovisio",
+      "pilot-agrovisio",
+      "turkeyraised-agrovisio"
+    ]
   },
   {
     "source": "startupwiseguys",
@@ -115768,11 +115788,13 @@
     "country": "United States",
     "alsoIn": [
       "turkeyprograms",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
       "workup-pivony",
-      "turkeyprograms-pivony"
+      "turkeyprograms-pivony",
+      "turkeyraised-pivony"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -116910,11 +116932,13 @@
     "country": "Turkey",
     "alsoIn": [
       "qnbeyond",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
       "qnbeyond-novus",
-      "turkeyprograms-novus"
+      "turkeyprograms-novus",
+      "turkeyraised-novus"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -117572,7 +117596,12 @@
     },
     "id": "startupwiseguys-erg-controls",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-erg-controls"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@ergcontrols.net",
@@ -118092,7 +118121,12 @@
     },
     "id": "startupwiseguys-beynex",
     "country": "Estonia",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-beynex"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@beynex.com"
@@ -119442,11 +119476,13 @@
     "country": "United States",
     "alsoIn": [
       "pilot",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
       "pilot-hardal",
-      "turkeyprograms-hardal"
+      "turkeyprograms-hardal",
+      "turkeyraised-hardal"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -138087,8 +138123,13 @@
     },
     "id": "workup-next-big-app",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "turkeyraised-next-big-app"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -138205,7 +138246,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/retterio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -138215,7 +138256,12 @@
     },
     "id": "workup-retter",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-retter"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25"
   },
@@ -138294,13 +138340,36 @@
     "id": "kworks-jetlexa",
     "country": "Turkey",
     "alsoIn": [
-      "lonca"
+      "lonca",
+      "turkeyraised"
     ],
     "sameAs": [
-      "lonca-jetlexa"
+      "lonca-jetlexa",
+      "turkeyraised-jetlexa"
     ],
     "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-03-28",
+        "stage": "Seed",
+        "amountEur": 182382,
+        "investors": [
+          "APY Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/5D481742-4AFD-4BF1-A2D9-4B40F117F849"
+      },
+      {
+        "date": "2021-05-17",
+        "stage": "",
+        "amountEur": 366022,
+        "investors": [
+          "Bensu Aydın",
+          "İrem Aydın"
+        ],
+        "url": "https://funding.tech.eu/deals/4D352E03-A735-4FB9-953D-3A74FA2A9BA8"
+      }
+    ]
   },
   {
     "source": "kworks",
@@ -138760,13 +138829,36 @@
     "id": "lonca-jetlexa",
     "country": "Turkey",
     "alsoIn": [
-      "kworks"
+      "kworks",
+      "turkeyraised"
     ],
     "sameAs": [
-      "kworks-jetlexa"
+      "kworks-jetlexa",
+      "turkeyraised-jetlexa"
     ],
     "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-03-28",
+        "stage": "Seed",
+        "amountEur": 182382,
+        "investors": [
+          "APY Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/5D481742-4AFD-4BF1-A2D9-4B40F117F849"
+      },
+      {
+        "date": "2021-05-17",
+        "stage": "",
+        "amountEur": 366022,
+        "investors": [
+          "Bensu Aydın",
+          "İrem Aydın"
+        ],
+        "url": "https://funding.tech.eu/deals/4D352E03-A735-4FB9-953D-3A74FA2A9BA8"
+      }
+    ]
   },
   {
     "source": "lonca",
@@ -139061,7 +139153,7 @@
     "programSlugs": [
       "qnbeyond"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -139077,7 +139169,16 @@
     },
     "id": "qnbeyond-mindbehind",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "acquirer": "Insider",
+    "acquiredYear": 2023,
+    "acquiredSource": "https://funding.tech.eu/companies/mindbehind-060ffa18",
+    "sameAs": [
+      "turkeyraised-mindbehind"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-24",
     "websiteMovedTo": "insiderone.com"
@@ -139351,7 +139452,7 @@
     "programSlugs": [
       "turkeyprograms"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -139367,7 +139468,16 @@
     },
     "id": "turkeyprograms-conectohub",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "acquirer": "idenfit",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://funding.tech.eu/companies/conectohub-e2b20487",
+    "sameAs": [
+      "turkeyraised-conectohub"
+    ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-26"
   },
@@ -139594,7 +139704,12 @@
     },
     "id": "turkeyprograms-nuvolog",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-nuvolog"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -139914,7 +140029,7 @@
     "name": "Sertifier",
     "description": "Digital certificates and badges.",
     "logo": "",
-    "website": "",
+    "website": "https://www.sertifier.com",
     "sourceUrl": "https://egirisim.com/2019/08/08/garanti-bbva-partnersin-2019-yili-yeni-donem-girisimcileri-belli-oldu/",
     "location": "",
     "region": "",
@@ -139954,7 +140069,33 @@
     },
     "id": "turkeyprograms-sertifier",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay",
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "plugandplay-sertifier",
+      "turkeyraised-sertifier"
+    ],
+    "websiteFrom": "plugandplay-sertifier",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-09-15",
+        "stage": "",
+        "amountEur": 253721,
+        "investors": [
+          "Alima Ventures",
+          "Çetin Dalva",
+          "Kemal Tamer",
+          "Portera Ventures",
+          "TechOne VC",
+          "Techventure"
+        ],
+        "url": "https://funding.tech.eu/deals/000E9276-49E9-458E-AD37-0CE0003D2CCC"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -140074,7 +140215,19 @@
       "plugandplay-twiser"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2022-09-23",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Plug and Play"
+        ],
+        "url": "https://webrazzi.com/2022/09/23/twiser-20-milyon-dolar-degerleme-uzerinden-yatirim-aldi/",
+        "by": "webrazzi.com"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -140110,7 +140263,32 @@
     },
     "id": "turkeyprograms-unomoi",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2023-01-27",
+        "stage": "",
+        "amountEur": 1840773,
+        "investors": [
+          "Özgür Ülkü",
+          "Emre Gönül",
+          "Kamil Sözen",
+          "Founder One"
+        ],
+        "url": "https://funding.tech.eu/deals/2E507E54-306F-4F6B-B08E-3135AF723C32"
+      },
+      {
+        "date": "2021-06-17",
+        "stage": "",
+        "amountEur": 335093,
+        "investors": [
+          "Eren Invesment",
+          "İsmail Kutlu",
+          "Nevzat Aydın"
+        ],
+        "url": "https://funding.tech.eu/deals/0986B57E-A2EC-4178-AEFD-2B901C2F5712"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -140264,7 +140442,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ali Beklen",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hotelrunner",
       "twitter": "https://x.com/hotelrunner",
@@ -140276,9 +140460,66 @@
     },
     "id": "vc212-hotelrunner",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-hotelrunner"
+    ],
+    "foundersFrom": "turkeyraised-hotelrunner",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-01-17",
+        "stage": "Series A",
+        "amountEur": 5994651,
+        "investors": [
+          "Melih Odemis",
+          "Gerry Samuels",
+          "Ascension Ventures",
+          "DHM",
+          "Niels Gron",
+          "Founders Factory",
+          "Wix Capital",
+          "Daniel King"
+        ],
+        "url": "https://funding.tech.eu/deals/CD00DB21-71B4-4CF0-87F0-335717346602"
+      },
+      {
+        "date": "2013-07-01",
+        "stage": "Series B",
+        "amountEur": null,
+        "investors": [
+          "212",
+          "Aslanoba Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/13C2C203-90E1-4B6A-A917-08D91092C887"
+      },
+      {
+        "date": "2012-10-01",
+        "stage": "Grant",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/9CC25DC0-1B63-4CD3-A916-08D91092C887"
+      },
+      {
+        "date": "2012-04-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "212"
+        ],
+        "url": "https://funding.tech.eu/deals/33B3FD2E-09C2-4BDC-A915-08D91092C887"
+      },
+      {
+        "date": "2011-09-01",
+        "stage": "Grant",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/178E16AC-5864-48BC-A914-08D91092C887"
+      }
+    ]
   },
   {
     "source": "vc212",
@@ -140300,7 +140541,7 @@
       "vc212"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [
@@ -140347,10 +140588,12 @@
     "id": "vc212-insider",
     "country": "Turkey",
     "alsoIn": [
-      "500"
+      "500",
+      "turkeyraised"
     ],
     "sameAs": [
-      "500-insider"
+      "500-insider",
+      "turkeyraised-insider"
     ],
     "foundersFrom": "500-insider",
     "websiteStatus": "ok",
@@ -140379,6 +140622,31 @@
           "Wamda Capital"
         ],
         "url": "https://funding.tech.eu/deals/37DF0180-B74A-4EE4-ACE1-A2F009C9BB4C"
+      },
+      {
+        "date": "2020-07-20",
+        "stage": "Series C",
+        "amountEur": 28032000,
+        "investors": [
+          "Riverwood Capital",
+          "Sequoia Capital India",
+          "Wamda Capital",
+          "Endeavor Catalyst"
+        ],
+        "url": "https://webrazzi.com/2020/07/20/insider-a-32-milyon-dolarlik-yatirim-dogrulandi/",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2018-04-02",
+        "stage": "Series B",
+        "amountEur": 9317000,
+        "investors": [
+          "Sequoia Capital India",
+          "Wamda Capital",
+          "Doğan Group"
+        ],
+        "url": "https://techcrunch.com/2018/04/02/insider-raises-11m/",
+        "by": "techcrunch.com"
       },
       {
         "date": "2016-09-01",

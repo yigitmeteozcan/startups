@@ -4947,11 +4947,13 @@
     "country": "United States",
     "alsoIn": [
       "techstars",
+      "turkeyraised",
       "vc212"
     ],
     "sameAs": [
       "techstars-app-samurai",
-      "vc212-appsamurai"
+      "vc212-appsamurai",
+      "turkeyraised-app-samurai"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -10391,7 +10393,12 @@
     },
     "id": "500-botanalytics",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-botanalytics"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -17036,9 +17043,25 @@
     },
     "id": "500-c2m",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-connected2-me"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2014-12-01",
+        "stage": "Early VC",
+        "amountEur": 412561,
+        "investors": [
+          "BIC Angels"
+        ],
+        "url": "https://funding.tech.eu/deals/43A21255-E4AD-45C0-A437-08D91092C887"
+      }
+    ]
   },
   {
     "source": "500",
@@ -25524,10 +25547,12 @@
     "id": "500-evreka",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-evreka"
+      "turkeyprograms-evreka",
+      "turkeyraised-evreka"
     ],
     "rounds": [
       {
@@ -26282,12 +26307,12 @@
     "alsoIn": [
       "plugandplay",
       "turkeyprograms",
+      "turkeyraised",
       "vc212"
     ],
     "sameAs": [
       "plugandplay-fazla-g-da",
-      "turkeyprograms-fazla",
-      "vc212-fazla"
+      "turkeyraised-fazla-gida"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -26927,7 +26952,12 @@
     },
     "id": "500-finedine",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-finedine"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@finedinemenu.com",
@@ -36796,10 +36826,12 @@
     "id": "500-ikas-ikas-teknoloji-as",
     "country": "Turkey",
     "alsoIn": [
-      "qnbeyond"
+      "qnbeyond",
+      "turkeyraised"
     ],
     "sameAs": [
-      "qnbeyond-ikas"
+      "qnbeyond-ikas",
+      "turkeyraised-ikas"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -36813,6 +36845,29 @@
           "Re-Pie Portföy"
         ],
         "url": "https://funding.tech.eu/deals/CE1A3C70-E20F-4AA6-9AB8-E89735D6CE5A"
+      },
+      {
+        "date": "2022-04-12",
+        "stage": "Seed",
+        "amountEur": 3325000,
+        "investors": [
+          "500 Global",
+          "Revo Capital",
+          "OYAK Yatırım",
+          "Finberg"
+        ],
+        "url": "https://webrazzi.com/2022/04/12/kobi-lere-e-ticaret-ve-e-ihracat-cozumleri-sunan-ikas-3-5-milyon-dolar-yatirim-aldi",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2021-11-22",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Revo Capital"
+        ],
+        "url": "https://webrazzi.com/2021/11/22/e-ticaret-altyapisi-sunan-ikas-revo-capital-liderliginde-yatirim-aldi",
+        "by": "webrazzi.com"
       }
     ],
     "wikidata": "Q138081639",
@@ -38350,7 +38405,7 @@
     ],
     "isExit": false,
     "stage": "Secondary Sale",
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [
@@ -38397,10 +38452,12 @@
     "id": "500-insider",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "vc212"
     ],
     "sameAs": [
-      "vc212-insider"
+      "vc212-insider",
+      "turkeyraised-insider"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -38428,6 +38485,31 @@
           "Wamda Capital"
         ],
         "url": "https://funding.tech.eu/deals/37DF0180-B74A-4EE4-ACE1-A2F009C9BB4C"
+      },
+      {
+        "date": "2020-07-20",
+        "stage": "Series C",
+        "amountEur": 28032000,
+        "investors": [
+          "Riverwood Capital",
+          "Sequoia Capital India",
+          "Wamda Capital",
+          "Endeavor Catalyst"
+        ],
+        "url": "https://webrazzi.com/2020/07/20/insider-a-32-milyon-dolarlik-yatirim-dogrulandi/",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2018-04-02",
+        "stage": "Series B",
+        "amountEur": 9317000,
+        "investors": [
+          "Sequoia Capital India",
+          "Wamda Capital",
+          "Doğan Group"
+        ],
+        "url": "https://techcrunch.com/2018/04/02/insider-raises-11m/",
+        "by": "techcrunch.com"
       },
       {
         "date": "2016-09-01",
@@ -42954,7 +43036,7 @@
     "programSlugs": [
       "500"
     ],
-    "isExit": false,
+    "isExit": true,
     "stage": "Series A",
     "isUnicorn": false,
     "isBCorp": false,
@@ -42992,8 +43074,15 @@
     },
     "id": "500-kolayik",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "acquirer": "Softtech Ventures",
     "tagsVia": "description",
+    "sameAs": [
+      "turkeyraised-kolayik"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -43244,7 +43333,12 @@
     "id": "500-kondukto",
     "country": "Turkey",
     "acquirer": "Invicti",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-kondukto"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "invicti.com"
@@ -45194,7 +45288,12 @@
     },
     "id": "500-lifemote",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-lifemote"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -99873,7 +99972,12 @@
     },
     "id": "500-adphorus",
     "country": "Germany",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-adphorus"
+    ],
     "rounds": [
       {
         "date": "2015-07-01",
@@ -104375,7 +104479,12 @@
     },
     "id": "500-parasut",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-parasut"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -106610,10 +106719,27 @@
     },
     "id": "500-inofab",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-spirohome"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "inofab.health"
+    "websiteMovedTo": "inofab.health",
+    "rounds": [
+      {
+        "date": "2017-05-04",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "ACT Venture Capital",
+          "500 Istanbul"
+        ],
+        "url": "https://funding.tech.eu/deals/44F5AC3F-3244-446F-C0CD-08D91092C887"
+      }
+    ]
   },
   {
     "source": "500",

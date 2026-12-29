@@ -2207,7 +2207,12 @@
     },
     "id": "kworks-materix",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-materix"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "contactEmail": "info@materix.tech",
@@ -2600,7 +2605,12 @@
     },
     "id": "turkeyprograms-nanoterial",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-nanoterial"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -2669,7 +2679,7 @@
     "name": "Novium",
     "description": "AI agents that speed up R&D.",
     "logo": "",
-    "website": "",
+    "website": "https://www.novium.info",
     "sourceUrl": "https://webrazzi.com/2025/04/30/sabanci-arf-hizlandirma-programinin-4-donemine-secilen-15-girisim/",
     "location": "",
     "region": "",
@@ -2699,7 +2709,26 @@
     },
     "id": "turkeyprograms-novium",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-novium"
+    ],
+    "websiteFrom": "turkeyraised-novium",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2026-04-08",
+        "stage": "Pre-Seed",
+        "amountEur": 17299,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/3743363E-2CA6-4532-81B9-49368D39D284"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -3103,6 +3132,71 @@
           "WEPA Ventures"
         ],
         "url": "https://funding.tech.eu/deals/028230A1-A155-45F7-8D54-24D6D02D5C2B"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Entekno",
+    "description": "Zinc oxide and other powders for cosmetics and ceramics.",
+    "logo": "",
+    "website": "https://www.enteknomaterials.com",
+    "sourceUrl": "https://www.capital.com.tr/haberler/tum-haberler/enteknoya-ingiliz-ortak",
+    "location": "Eskişehir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Materials"
+    ],
+    "year": 2017,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-entekno",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-entekno"
+    ],
+    "websiteFrom": "turkeyprograms-entekno",
+    "rounds": [
+      {
+        "date": "2020-08-28",
+        "stage": "",
+        "amountEur": 1687500,
+        "investors": [
+          "Croda"
+        ],
+        "url": "https://www.capital.com.tr/haberler/tum-haberler/enteknoya-ingiliz-ortak",
+        "by": "capital.com.tr"
+      },
+      {
+        "date": "2017-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Diffusion Capital Partners"
+        ],
+        "url": "https://webrazzi.com/2020/09/08/160-milyon-tl-degerlemesi-ile-dikkatleri-uzerine-ceken-teknoloji-sirketi-entekno/",
+        "by": "webrazzi.com"
       }
     ]
   }

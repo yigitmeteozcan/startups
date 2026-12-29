@@ -32,10 +32,12 @@
     "id": "turkeyprograms-abonesepeti",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-abonesepeti"
+      "workup-abonesepeti",
+      "turkeyraised-abonesepeti"
     ],
     "rounds": [
       {
@@ -72,7 +74,7 @@
     "name": "Agrio Finans",
     "description": "Finance for farming that is ready for the Green Deal.",
     "logo": "",
-    "website": "",
+    "website": "https://agriofinans.com",
     "sourceUrl": "https://egirisim.com/2023/06/20/visa-avrupa-inovasyon-programinin-2023-donemine-secilen-5-yerli-fintech/",
     "location": "",
     "region": "",
@@ -102,7 +104,31 @@
     },
     "id": "turkeyprograms-agrio-finans",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-agrio"
+    ],
+    "websiteFrom": "turkeyraised-agrio",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-25",
+    "websiteMovedTo": "agrio.tr",
+    "rounds": [
+      {
+        "date": "2025-01-13",
+        "stage": "Seed",
+        "amountEur": 346072,
+        "investors": [
+          "Akkök Holding",
+          "Idacapital Ivmelendirme GSYF"
+        ],
+        "unnamedInvestors": [
+          "Undisclosed Investor"
+        ],
+        "url": "https://funding.tech.eu/deals/C883EACF-22DE-481A-83B4-1DE623DB265B"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -124,7 +150,28 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Hakan Erdoğan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Lemi Orhan Ergin",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sabri Onur Tüzün",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Murathan Özcan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/craftgate",
       "twitter": "https://x.com/craftgateio",
@@ -136,7 +183,13 @@
     },
     "id": "turkeyprograms-craftgate",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-craftgate"
+    ],
+    "foundersFrom": "turkeyraised-craftgate",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@craftgate.io",
@@ -215,9 +268,32 @@
     },
     "id": "turkeyprograms-enqura",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-enqura"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-09-25",
+        "stage": "",
+        "amountEur": 2727358,
+        "investors": [
+          "Eksim Ventures",
+          "Mehmet Darendeli",
+          "Echo Call Center",
+          "Hedef Portföy Startup Here GSYF",
+          "Lima Ventures",
+          "Doğa Girişim",
+          "System Global",
+          "İsmail Emre Peser"
+        ],
+        "url": "https://funding.tech.eu/deals/7CBE6C77-2DBE-4D71-9464-C7819F2664B0"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -239,7 +315,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Mücahit Gündebahar",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Abdurrahman Çınar",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "",
       "twitter": "",
@@ -251,7 +338,13 @@
     },
     "id": "turkeyprograms-fimple",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-fimple"
+    ],
+    "foundersFrom": "turkeyraised-fimple",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -379,7 +472,12 @@
     },
     "id": "turkeyprograms-magicpay",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-magicpay"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "contactEmail": "hello@magicpay.ai",
@@ -574,7 +672,7 @@
     "name": "Text2Test",
     "description": "Tests software from commands in plain language.",
     "logo": "",
-    "website": "",
+    "website": "https://text2test.co",
     "sourceUrl": "https://egirisim.com/2025/12/02/visa-avrupa-inovasyon-programinin-7-doneminden-mezun-olan-girisimler/",
     "location": "",
     "region": "",
@@ -594,7 +692,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/text2test",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -614,7 +712,33 @@
     },
     "id": "turkeyprograms-text2test",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-text2test"
+    ],
+    "websiteFrom": "turkeyraised-text2test",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "websiteMovedTo": "text2test.ai",
+    "contactEmail": "hello@text2test.ai",
+    "rounds": [
+      {
+        "date": "2024-12-02",
+        "stage": "Pre-Seed",
+        "amountEur": 471114,
+        "investors": [
+          "Sanem Tatlıdil Özal",
+          "Özlem Eke Tümer",
+          "Arya Women's Investment Platform",
+          "Özgür Tümer",
+          "Selin Çelikel",
+          "Artificial Intelligence Factory"
+        ],
+        "url": "https://funding.tech.eu/deals/5569450C-E37D-44C8-90C2-CA3AE7ED5786"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -650,11 +774,13 @@
     "country": "Turkey",
     "alsoIn": [
       "pilot",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
       "workup-zuzzuu",
-      "pilot-zuzzuu"
+      "pilot-zuzzuu",
+      "turkeyraised-zuzzuu"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",

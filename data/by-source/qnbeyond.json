@@ -98,7 +98,7 @@
     "programSlugs": [
       "qnbeyond"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -114,9 +114,28 @@
     },
     "id": "qnbeyond-ango-ai",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "acquirer": "iMerit",
+    "sameAs": [
+      "turkeyraised-ango-ai"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2021-08-04",
+        "stage": "Seed",
+        "amountEur": 607031,
+        "investors": [
+          "QNBEYOND Ventures",
+          "500 Istanbul"
+        ],
+        "url": "https://funding.tech.eu/deals/A2B166B1-BA25-4166-8539-F6F00C1C07D9"
+      }
+    ]
   },
   {
     "source": "qnbeyond",
@@ -154,10 +173,12 @@
     "id": "qnbeyond-apollo-iot",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-apollo-iot"
+      "turkeyprograms-apollo-iot",
+      "turkeyraised-apollo"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -553,10 +574,12 @@
     "id": "qnbeyond-eluvium",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "vc212"
     ],
     "sameAs": [
-      "vc212-eluvium"
+      "vc212-eluvium",
+      "turkeyraised-eluvium"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -657,7 +680,7 @@
     "name": "FirstBatch",
     "description": "Tools for AI that respect a user's privacy.",
     "logo": "",
-    "website": "",
+    "website": "https://firstbatch.xyz",
     "sourceUrl": "https://egirisim.com/2022/04/11/qnbeyond-hizlandirma-programinin-dorduncu-donemine-secilen-8-girisim-belli-oldu/",
     "location": "",
     "region": "",
@@ -687,7 +710,29 @@
     },
     "id": "qnbeyond-firstbatch",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-firstbatch"
+    ],
+    "websiteFrom": "turkeyraised-firstbatch",
+    "rounds": [
+      {
+        "date": "2022-10-31",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "MEXC Global",
+          "Signum Capital",
+          "Foresight Ventures",
+          "Paribu Ventures",
+          "QNBEYOND Ventures",
+          "Animoca Brands Forj Network"
+        ],
+        "url": "https://funding.tech.eu/deals/70F2F392-8525-449C-AB10-867675931025"
+      }
+    ]
   },
   {
     "source": "qnbeyond",
@@ -1044,10 +1089,12 @@
     "id": "qnbeyond-ikas",
     "country": "Turkey",
     "alsoIn": [
-      "500"
+      "500",
+      "turkeyraised"
     ],
     "sameAs": [
-      "500-ikas-ikas-teknoloji-as"
+      "500-ikas-ikas-teknoloji-as",
+      "turkeyraised-ikas"
     ],
     "foundersFrom": "500-ikas-ikas-teknoloji-as",
     "websiteStatus": "ok",
@@ -1062,6 +1109,29 @@
           "Re-Pie Portföy"
         ],
         "url": "https://funding.tech.eu/deals/CE1A3C70-E20F-4AA6-9AB8-E89735D6CE5A"
+      },
+      {
+        "date": "2022-04-12",
+        "stage": "Seed",
+        "amountEur": 3325000,
+        "investors": [
+          "500 Global",
+          "Revo Capital",
+          "OYAK Yatırım",
+          "Finberg"
+        ],
+        "url": "https://webrazzi.com/2022/04/12/kobi-lere-e-ticaret-ve-e-ihracat-cozumleri-sunan-ikas-3-5-milyon-dolar-yatirim-aldi",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2021-11-22",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Revo Capital"
+        ],
+        "url": "https://webrazzi.com/2021/11/22/e-ticaret-altyapisi-sunan-ikas-revo-capital-liderliginde-yatirim-aldi",
+        "by": "webrazzi.com"
       }
     ],
     "wikidata": "Q138081639",
@@ -1147,10 +1217,12 @@
     "id": "qnbeyond-kamion",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "yc"
     ],
     "sameAs": [
-      "yc-kamion"
+      "yc-kamion",
+      "turkeyraised-kamion"
     ],
     "foundersFrom": "yc-kamion",
     "websiteStatus": "ok",
@@ -1399,9 +1471,61 @@
     },
     "id": "qnbeyond-midas",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-midas"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-08-20",
+        "stage": "Series B",
+        "amountEur": 68663634,
+        "investors": [
+          "QuantumLight",
+          "QED Investors",
+          "International Finance Corporation (IFC)",
+          "Nigel Morris",
+          "George Rzepecki",
+          "Bek Ventures",
+          "Spice Expeditions LP",
+          "Portage Ventures",
+          "HSG (formerly Sequoia China)",
+          "Spark Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/527AD3C5-0C09-4671-AF7E-6468D318DC8E"
+      },
+      {
+        "date": "2024-04-22",
+        "stage": "",
+        "amountEur": 42325056,
+        "investors": [
+          "Portage of Canada"
+        ],
+        "url": "https://funding.tech.eu/deals/6DD93CF6-6AC0-4A74-A78E-4694EAEC9A12"
+      },
+      {
+        "date": "2022-02-07",
+        "stage": "",
+        "amountEur": 9609505,
+        "investors": [
+          "Revo Capital",
+          "Earlybird Digital East Fund",
+          "Nigel Morris",
+          "Spark Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/E14EE3B6-B37B-4E28-AD04-CF79EE82EF5A"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 11,
+      "times": 2,
+      "phase": "later"
+    }
   },
   {
     "source": "qnbeyond",
@@ -1422,7 +1546,7 @@
     "programSlugs": [
       "qnbeyond"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -1438,7 +1562,16 @@
     },
     "id": "qnbeyond-mindbehind",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "acquirer": "Insider",
+    "acquiredYear": 2023,
+    "acquiredSource": "https://funding.tech.eu/companies/mindbehind-060ffa18",
+    "sameAs": [
+      "turkeyraised-mindbehind"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-24",
     "websiteMovedTo": "insiderone.com"
@@ -1477,11 +1610,13 @@
     "country": "Turkey",
     "alsoIn": [
       "plugandplay",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
       "plugandplay-navlungo",
-      "turkeyprograms-navlungo"
+      "turkeyprograms-navlungo",
+      "turkeyraised-navlungo"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -1500,6 +1635,14 @@
           "OBSS Ventures"
         ],
         "url": "https://funding.tech.eu/deals/19E58F7F-ECCC-4C1D-A5CB-B5BB0366A853"
+      },
+      {
+        "date": "2020-09-29",
+        "stage": "",
+        "amountEur": 219000,
+        "investors": [],
+        "url": "https://webrazzi.com/2020/09/29/yerli-lojistik-girisimi-navlungo-250-bin-dolar-yatirim-aldi",
+        "by": "webrazzi.com"
       }
     ]
   },
@@ -1538,7 +1681,12 @@
     },
     "id": "qnbeyond-newframe-ai",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-newframe"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "contactEmail": "team@newframe.ai",
@@ -1552,8 +1700,7 @@
         ],
         "url": "https://funding.tech.eu/deals/D859DA18-603D-4627-AA43-D32C51518367"
       }
-    ],
-    "countryVia": "round"
+    ]
   },
   {
     "source": "qnbeyond",
@@ -1626,11 +1773,13 @@
     "country": "Turkey",
     "alsoIn": [
       "startupwiseguys",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
       "startupwiseguys-novus",
-      "turkeyprograms-novus"
+      "turkeyprograms-novus",
+      "turkeyraised-novus"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
@@ -2205,11 +2354,13 @@
     "country": "Turkey",
     "alsoIn": [
       "itucekirdek",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
       "itucekirdek-tamamliyo-com",
-      "turkeyprograms-tamamliyo"
+      "turkeyprograms-tamamliyo",
+      "turkeyraised-tamamliyo"
     ],
     "rounds": [
       {
@@ -2392,11 +2543,13 @@
     "country": "Turkey",
     "alsoIn": [
       "pilot",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
       "pilot-venuex",
-      "turkeyprograms-venuex"
+      "turkeyprograms-venuex",
+      "turkeyraised-venuex"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -2569,9 +2722,26 @@
     },
     "id": "qnbeyond-workiom",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-workiom"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2021-06-24",
+        "stage": "",
+        "amountEur": 183041,
+        "investors": [
+          "Heaventures",
+          "StartersHub"
+        ],
+        "url": "https://funding.tech.eu/deals/18AC03FE-36B7-4527-99D9-B06DD70F6BC4"
+      }
+    ]
   },
   {
     "source": "qnbeyond",
@@ -2605,8 +2775,32 @@
     },
     "id": "qnbeyond-yap-radar",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-yap-radar"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2022-12-21",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Onur Kurugöl",
+          "Emre Açıkel",
+          "Ahu Serter",
+          "Melih Ödemiş",
+          "Mehmet Çelikol",
+          "Ahmet Giray Ölmez",
+          "Yılmaz Yıldız",
+          "Light Eagle",
+          "Partner and Join Venture"
+        ],
+        "url": "https://funding.tech.eu/deals/1CB66EA1-CFB7-4612-92F5-6AEE8F9602F6"
+      }
+    ]
   }
 ]

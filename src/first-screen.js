@@ -42,7 +42,7 @@ function firstScreen(all, generatedAt, raise, rises = new Map()) {
     unicorns: count((c) => c.isUnicorn),
     exits: count((c) => c.isExit),
     founders: companies.reduce((n, c) => n + (c.foundersFrom ? 0 : (c.founders || []).length), 0),
-    accelerators: new Set(companies.map((c) => c.source)).size,
+    accelerators: new Set(companies.map((c) => c.source).filter((s) => s !== 'turkeyraised')).size,
     boxes: {
       isNew: count((c) => c.newSince && c.newSince >= newSince && c.listed !== false),
       isFunded: count((c) => (c.rounds || []).length > 0 && c.rounds[0].date >= fundedSince),

@@ -83,7 +83,7 @@
     "name": "Defy",
     "description": "AI-based regulatory technology startup.",
     "logo": "",
-    "website": "",
+    "website": "https://www.getdefy.co",
     "sourceUrl": "https://webrazzi.com/2025/11/18/fintek-hizlandirma-programi-fintext-2025e-katilan-11-girisim/",
     "location": "",
     "region": "",
@@ -110,7 +110,27 @@
     },
     "id": "turkeyprograms-defy",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-defy"
+    ],
+    "websiteFrom": "turkeyraised-defy",
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2026-01-07",
+        "stage": "",
+        "amountEur": 342349,
+        "investors": [
+          "Finesta Yatırım",
+          "Sertaç Özinal"
+        ],
+        "url": "https://funding.tech.eu/deals/94807C86-9C34-4F9B-A16F-E6D8B200C394"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -188,10 +208,12 @@
     "id": "turkeyprograms-finsmart-ai",
     "country": "Turkey",
     "alsoIn": [
-      "pilot"
+      "pilot",
+      "turkeyraised"
     ],
     "sameAs": [
-      "pilot-finsmart-ai"
+      "pilot-finsmart-ai",
+      "turkeyraised-finsmart-ai"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",

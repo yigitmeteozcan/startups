@@ -420,10 +420,12 @@
     "id": "turkeyprograms-exar",
     "country": "Turkey",
     "alsoIn": [
-      "itucekirdek"
+      "itucekirdek",
+      "turkeyraised"
     ],
     "sameAs": [
-      "itucekirdek-exar"
+      "itucekirdek-exar",
+      "turkeyraised-exar"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -530,14 +532,29 @@
     "country": "Turkey",
     "alsoIn": [
       "itucekirdek",
-      "lonca"
+      "lonca",
+      "turkeyraised"
     ],
     "sameAs": [
       "itucekirdek-harcy",
-      "lonca-harcy"
+      "lonca-harcy",
+      "turkeyraised-harcy"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-06-11",
+        "stage": "Seed",
+        "amountEur": 303000,
+        "investors": [
+          "Kuveyt Türk Portföy",
+          "Arz Portföy"
+        ],
+        "url": "https://webrazzi.com/2024/06/11/atiklardan-yeni-nesil-yapi-malzemeleri-gelistiren-harcy-350-bin-dolar-yatirim-aldi/",
+        "by": "webrazzi.com"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -912,7 +929,7 @@
     "name": "SenkronData",
     "description": "Tracks competitors' prices online.",
     "logo": "",
-    "website": "",
+    "website": "https://senkrondata.com",
     "sourceUrl": "https://egirisim.com/2024/04/26/halkbank-ve-ytu-startup-house-is-birligiyle-hubrica-hizlandirma-programi-11-girisimle-basladi/",
     "location": "",
     "region": "",
@@ -932,7 +949,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/senkrondata-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -942,7 +959,29 @@
     },
     "id": "turkeyprograms-senkrondata",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "startupwiseguys",
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "startupwiseguys-senkrondata-ai",
+      "turkeyraised-senkrondata"
+    ],
+    "websiteFrom": "turkeyraised-senkrondata",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@senkrondata.com",
+    "rounds": [
+      {
+        "date": "2023-10-09",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Startup Wise Guys"
+        ],
+        "url": "https://funding.tech.eu/deals/188743BB-4182-4AEA-87B7-B61B326FF0B4"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",

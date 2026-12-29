@@ -35,10 +35,12 @@
     "id": "turkeyprograms-apollo-iot",
     "country": "Turkey",
     "alsoIn": [
-      "qnbeyond"
+      "qnbeyond",
+      "turkeyraised"
     ],
     "sameAs": [
-      "qnbeyond-apollo-iot"
+      "qnbeyond-apollo-iot",
+      "turkeyraised-apollo"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -173,7 +175,7 @@
     "name": "egaranti",
     "description": "Keeps the guarantees of all products in one place.",
     "logo": "",
-    "website": "",
+    "website": "https://bau-hub.com",
     "sourceUrl": "https://egirisim.com/2023/07/12/yapi-kredi-fast-frwrd-hizlandirma-programinin-2023-yili-demo-gununde-sunum-yapan-15-girisim/",
     "location": "",
     "region": "",
@@ -204,10 +206,46 @@
     "id": "turkeyprograms-egaranti",
     "country": "Turkey",
     "alsoIn": [
-      "pilot"
+      "pilot",
+      "turkeyraised"
     ],
     "sameAs": [
-      "pilot-egaranti"
+      "pilot-egaranti",
+      "turkeyraised-egaranti"
+    ],
+    "websiteFrom": "turkeyraised-egaranti",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-10-09",
+        "stage": "Seed",
+        "amountEur": 981617,
+        "investors": [
+          "Techpoint",
+          "Aloqa Ventures",
+          "Hedef Holding"
+        ],
+        "url": "https://funding.tech.eu/deals/DBC436AC-AF52-41E5-AE78-2F19C841677A"
+      },
+      {
+        "date": "2024-01-04",
+        "stage": "",
+        "amountEur": 552000,
+        "investors": [
+          "Startup Here"
+        ],
+        "url": "https://funding.tech.eu/deals/7D4A9C6E-9501-4917-ADBE-59B845074C38"
+      },
+      {
+        "date": "2022-08-05",
+        "stage": "Pre-Seed",
+        "amountEur": 152296,
+        "investors": [
+          "Startup Here"
+        ],
+        "url": "https://funding.tech.eu/deals/C8E1747C-BD34-40A4-8673-B19C781589D3"
+      }
     ]
   },
   {
@@ -282,10 +320,12 @@
     "id": "turkeyprograms-jobtogo",
     "country": "Turkey",
     "alsoIn": [
-      "lonca"
+      "lonca",
+      "turkeyraised"
     ],
     "sameAs": [
-      "lonca-jobtogo"
+      "lonca-jobtogo",
+      "turkeyraised-jobtogo"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -315,7 +355,7 @@
     "name": "Kuasar Video",
     "description": "Personalised videos for companies, made with AI.",
     "logo": "",
-    "website": "",
+    "website": "https://kuasarvideo.com",
     "sourceUrl": "https://egirisim.com/2023/10/09/yapi-kredi-frwrd-globale-secilen-10-yerli-girisim/",
     "location": "",
     "region": "",
@@ -345,7 +385,24 @@
     },
     "id": "turkeyprograms-kuasar-video",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-kuasar"
+    ],
+    "websiteFrom": "turkeyraised-kuasar",
+    "rounds": [
+      {
+        "date": "2023-07-21",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Alesta"
+        ],
+        "url": "https://funding.tech.eu/deals/8BCE0DD2-5E43-4669-9A5D-AEAAEEFF93A0"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -578,10 +635,12 @@
     "id": "turkeyprograms-ono",
     "country": "Turkey",
     "alsoIn": [
-      "pilot"
+      "pilot",
+      "turkeyraised"
     ],
     "sameAs": [
-      "pilot-ono"
+      "pilot-ono",
+      "turkeyraised-ono"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -606,6 +665,15 @@
           "Erkin Fındık"
         ],
         "url": "https://funding.tech.eu/deals/0F4EEFC8-6891-431C-97FF-A21BE4021EC6"
+      },
+      {
+        "date": "2023-09-05",
+        "stage": "",
+        "amountEur": 931880,
+        "investors": [
+          "Alesta Investment"
+        ],
+        "url": "https://funding.tech.eu/deals/E88B1D46-0111-430A-81AC-3F5072A5AB41"
       }
     ]
   },
@@ -643,7 +711,18 @@
     },
     "id": "turkeyprograms-orbina",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-06-25",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "ENA Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/6050C667-3D53-4AAE-B6A8-C74564EB5187"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -813,7 +892,7 @@
     "name": "Rototip",
     "description": "Lists small manufacturing workshops and their prices online.",
     "logo": "",
-    "website": "",
+    "website": "https://www.rototip.com",
     "sourceUrl": "https://egirisim.com/2023/07/12/yapi-kredi-fast-frwrd-hizlandirma-programinin-2023-yili-demo-gununde-sunum-yapan-15-girisim/",
     "location": "",
     "region": "",
@@ -842,7 +921,28 @@
     },
     "id": "turkeyprograms-rototip",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-rototip"
+    ],
+    "websiteFrom": "turkeyraised-rototip",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-02-26",
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "Heartfelt",
+          "APY Ventures",
+          "ACT Venture partners"
+        ],
+        "url": "https://funding.tech.eu/deals/DFC00075-60BB-4304-9504-C8FFB100A759"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -1001,11 +1101,13 @@
     "country": "Turkey",
     "alsoIn": [
       "itucekirdek",
-      "qnbeyond"
+      "qnbeyond",
+      "turkeyraised"
     ],
     "sameAs": [
       "itucekirdek-tamamliyo-com",
-      "qnbeyond-tamamliyo"
+      "qnbeyond-tamamliyo",
+      "turkeyraised-tamamliyo"
     ],
     "rounds": [
       {

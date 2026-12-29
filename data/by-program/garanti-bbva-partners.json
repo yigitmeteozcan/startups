@@ -31,9 +31,25 @@
     },
     "id": "turkeyprograms-artiwise",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-artiwise"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-06-01",
+        "stage": "",
+        "amountEur": 560905,
+        "investors": [
+          "Boğaziçi Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/B6A36DF2-BBE6-4727-AF1C-2961F9C2F5F0"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -211,12 +227,7 @@
     "founders": [
       {
         "name": "Olcay Silahlı",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Arda Eren",
-        "role": "",
+        "role": "Founder",
         "linkedin": ""
       }
     ],
@@ -234,14 +245,14 @@
     "alsoIn": [
       "500",
       "plugandplay",
+      "turkeyraised",
       "vc212"
     ],
     "sameAs": [
-      "500-fazla-gida",
-      "plugandplay-fazla-g-da",
-      "vc212-fazla"
+      "vc212-fazla",
+      "turkeyraised-fazla"
     ],
-    "foundersFrom": "500-fazla-gida",
+    "foundersFrom": "turkeyraised-fazla",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "fazla.com",
@@ -459,10 +470,12 @@
     "id": "turkeyprograms-ingosa",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-ingosa"
+      "workup-ingosa",
+      "turkeyraised-ingosa"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -642,10 +655,12 @@
     "id": "turkeyprograms-missafir",
     "country": "Turkey",
     "alsoIn": [
-      "itucekirdek"
+      "itucekirdek",
+      "turkeyraised"
     ],
     "sameAs": [
-      "itucekirdek-missafir"
+      "itucekirdek-missafir",
+      "turkeyraised-missafir"
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
@@ -921,16 +936,31 @@
     "id": "turkeyprograms-rudiq",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "vc212",
       "workup"
     ],
     "sameAs": [
       "workup-rudiq",
-      "vc212-rudiq"
+      "vc212-rudiq",
+      "turkeyraised-rudiq"
     ],
     "websiteFrom": "vc212-rudiq",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-12-24",
+        "stage": "",
+        "amountEur": 848392,
+        "investors": [
+          "Savco Yatırım",
+          "Simya VC",
+          "Repie GSYO"
+        ],
+        "url": "https://funding.tech.eu/deals/68D618DD-72A4-454C-97D2-06FC1E07A60D"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -974,7 +1004,7 @@
     "name": "Sertifier",
     "description": "Digital certificates and badges.",
     "logo": "",
-    "website": "",
+    "website": "https://www.sertifier.com",
     "sourceUrl": "https://egirisim.com/2019/08/08/garanti-bbva-partnersin-2019-yili-yeni-donem-girisimcileri-belli-oldu/",
     "location": "",
     "region": "",
@@ -1014,7 +1044,33 @@
     },
     "id": "turkeyprograms-sertifier",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "plugandplay",
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "plugandplay-sertifier",
+      "turkeyraised-sertifier"
+    ],
+    "websiteFrom": "plugandplay-sertifier",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2021-09-15",
+        "stage": "",
+        "amountEur": 253721,
+        "investors": [
+          "Alima Ventures",
+          "Çetin Dalva",
+          "Kemal Tamer",
+          "Portera Ventures",
+          "TechOne VC",
+          "Techventure"
+        ],
+        "url": "https://funding.tech.eu/deals/000E9276-49E9-458E-AD37-0CE0003D2CCC"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -1147,11 +1203,13 @@
     "country": "Turkey",
     "alsoIn": [
       "itucekirdek",
-      "lonca"
+      "lonca",
+      "turkeyraised"
     ],
     "sameAs": [
       "itucekirdek-skymod",
-      "lonca-skymod"
+      "lonca-skymod",
+      "turkeyraised-skymod"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -1296,6 +1354,31 @@
     },
     "id": "turkeyprograms-unomoi",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2023-01-27",
+        "stage": "",
+        "amountEur": 1840773,
+        "investors": [
+          "Özgür Ülkü",
+          "Emre Gönül",
+          "Kamil Sözen",
+          "Founder One"
+        ],
+        "url": "https://funding.tech.eu/deals/2E507E54-306F-4F6B-B08E-3135AF723C32"
+      },
+      {
+        "date": "2021-06-17",
+        "stage": "",
+        "amountEur": 335093,
+        "investors": [
+          "Eren Invesment",
+          "İsmail Kutlu",
+          "Nevzat Aydın"
+        ],
+        "url": "https://funding.tech.eu/deals/0986B57E-A2EC-4178-AEFD-2B901C2F5712"
+      }
+    ]
   }
 ]

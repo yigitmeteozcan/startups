@@ -77,10 +77,12 @@
     "id": "workup-abonesepeti",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-abonesepeti"
+      "turkeyprograms-abonesepeti",
+      "turkeyraised-abonesepeti"
     ],
     "rounds": [
       {
@@ -264,10 +266,14 @@
     "id": "workup-agrovisio",
     "country": "Turkey",
     "alsoIn": [
-      "pilot"
+      "pilot",
+      "startupwiseguys",
+      "turkeyraised"
     ],
     "sameAs": [
-      "pilot-agrovisio"
+      "startupwiseguys-agrovisio",
+      "pilot-agrovisio",
+      "turkeyraised-agrovisio"
     ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-27"
@@ -433,9 +439,32 @@
     },
     "id": "workup-artcomun",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-artcomun"
+    ],
     "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-26"
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2022-11-14",
+        "stage": "Pre-Seed",
+        "amountEur": 1938172,
+        "investors": [
+          "Kerem Özten",
+          "Ahmed Faruk Karsli",
+          "Gökhan Demir",
+          "Bülent Tekmen",
+          "Emre Kenci",
+          "UNVEST",
+          "Ahmet Salih Palamut",
+          "İlker Diker"
+        ],
+        "url": "https://funding.tech.eu/deals/13A7503D-B706-461C-A70D-01457D010116"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -525,7 +554,23 @@
       "vc212-b2metric"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-25"
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2024-01-04",
+        "stage": "",
+        "amountEur": 1080000,
+        "investors": [
+          "Simya VC",
+          "Maxis",
+          "Inveo Ventures",
+          "TT Ventures",
+          "Mindvest"
+        ],
+        "url": "https://212.vc/simya-vc-led-b2metrics-1-25m-fundraising-round/",
+        "by": "212.vc"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -713,7 +758,12 @@
     },
     "id": "workup-binamod",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-binamod"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -923,10 +973,12 @@
     "id": "workup-branchsight",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-branchsight"
+      "turkeyprograms-branchsight",
+      "turkeyraised-branchsight"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -1021,14 +1073,37 @@
     "id": "workup-bridgesoft",
     "country": "Turkey",
     "alsoIn": [
-      "kworks"
+      "kworks",
+      "turkeyraised"
     ],
     "sameAs": [
-      "kworks-bridgesoft"
+      "kworks-bridgesoft",
+      "turkeyraised-bridgesoft"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
-    "websiteMovedTo": "bridgesoft.com.tr"
+    "websiteMovedTo": "bridgesoft.com.tr",
+    "rounds": [
+      {
+        "date": "2022-10-14",
+        "stage": "",
+        "amountEur": 459200,
+        "investors": [
+          "Letven Capital"
+        ],
+        "url": "https://letvencapital.com/medya-yansimalari/tars-gsyf-den-bridgesoft-a-8-milyon-tl-yatirim",
+        "by": "letvencapital.com"
+      },
+      {
+        "date": "2021-12-30",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Actonn"
+        ],
+        "url": "https://funding.tech.eu/deals/F41CCA88-C2BC-4692-904B-592FCD900FC5"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -1063,10 +1138,12 @@
     "id": "workup-cameralyze",
     "country": "Turkey",
     "alsoIn": [
-      "pilot"
+      "pilot",
+      "turkeyraised"
     ],
     "sameAs": [
-      "pilot-cameralyze"
+      "pilot-cameralyze",
+      "turkeyraised-cameralyze"
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-25",
@@ -1190,12 +1267,14 @@
     "alsoIn": [
       "kworks",
       "pilot",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
       "kworks-co-one",
       "pilot-co-one",
-      "turkeyprograms-co-one"
+      "turkeyprograms-co-one",
+      "turkeyraised-co-one"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -1989,7 +2068,12 @@
     },
     "id": "workup-enhencer",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-enhencer"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -2117,14 +2201,31 @@
     "id": "workup-evimdekipsikolog",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-evimdekipsikolog"
+      "turkeyprograms-evimdekipsikolog",
+      "turkeyraised-evimdeki-psikolog"
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "healmeup.com"
+    "websiteMovedTo": "healmeup.com",
+    "rounds": [
+      {
+        "date": "2022-03-17",
+        "stage": "",
+        "amountEur": 332265,
+        "investors": [
+          "hiVC",
+          "EGİAD Angels Investment Network",
+          "Lima Ventures",
+          "Angel Effect",
+          "Startup Borsa"
+        ],
+        "url": "https://funding.tech.eu/deals/6A1CF96E-5378-4FE9-A03D-2F619321A454"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -2269,7 +2370,12 @@
     },
     "id": "workup-filika-co",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-filika-co"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -2316,10 +2422,30 @@
     },
     "id": "workup-finekra",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-finekra"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
-    "contactEmail": "info@finekra.com"
+    "contactEmail": "info@finekra.com",
+    "rounds": [
+      {
+        "date": "2023-05-09",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Alesta Yatırım",
+          "Sertaç Özinal",
+          "Venture Capital",
+          "Eksim Ventures",
+          "Mindvest GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/8AE49F44-C1F8-4FAF-975E-8B15C2996285"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -2339,7 +2465,7 @@
     "programSlugs": [
       "workup"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -2355,9 +2481,28 @@
     },
     "id": "workup-finfree",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "acquirer": "Papara",
+    "sameAs": [
+      "turkeyraised-finfree"
+    ],
     "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-26"
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2021-05-20",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Papara",
+          "Gedik Yatirim"
+        ],
+        "url": "https://funding.tech.eu/deals/6D8BBFDF-7E83-4D67-875F-67BAFFD7F1CC"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -2556,10 +2701,27 @@
     },
     "id": "workup-funrika",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-funrika"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
-    "contactEmail": "info@funrika.com"
+    "contactEmail": "info@funrika.com",
+    "rounds": [
+      {
+        "date": "2021-07-13",
+        "stage": "",
+        "amountEur": 261525,
+        "investors": [
+          "Boğaziçi Ventures"
+        ],
+        "url": "https://webrazzi.com/2021/07/13/bogazici-ventures-funrika-ya-2-milyon-750-bin-tl-yatirim-yapti/",
+        "by": "webrazzi.com"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -2595,7 +2757,12 @@
     },
     "id": "workup-gamer-arena",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-gamer-arena"
+    ],
     "rounds": [
       {
         "date": "2024-03-05",
@@ -2640,10 +2807,29 @@
     },
     "id": "workup-gamester",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-gamester-kids"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-24",
-    "websiteMovedTo": "tinyminies.com"
+    "websiteMovedTo": "tinyminies.com",
+    "rounds": [
+      {
+        "date": "2023-10-16",
+        "stage": "",
+        "amountEur": 806605,
+        "investors": [
+          "Ali Karakuş",
+          "N.Mert Kalkavan",
+          "APY Ventures",
+          "Semih Hakyemez"
+        ],
+        "url": "https://funding.tech.eu/deals/84C0975F-64A4-4466-A461-5E6DA6717BAD"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -2679,11 +2865,13 @@
     "country": "Turkey",
     "alsoIn": [
       "turkeyprograms",
+      "turkeyraised",
       "vc212"
     ],
     "sameAs": [
       "turkeyprograms-getmobil",
-      "vc212-getmobil"
+      "vc212-getmobil",
+      "turkeyraised-getmobil"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -2738,7 +2926,7 @@
     "name": "Grower",
     "description": "Digital marketing run by chatting: the AI reads the data and acts.",
     "logo": "",
-    "website": "",
+    "website": "https://withgrower.com",
     "sourceUrl": "https://egirisim.com/2026/05/25/workup-girisimcilik-programinin-14-donemine-secilen-10-girisim/",
     "location": "",
     "region": "",
@@ -2758,8 +2946,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/withgrower",
+      "twitter": "https://x.com/withgrower",
       "facebook": "",
       "crunchbase": ""
     },
@@ -2769,10 +2957,26 @@
     "id": "workup-grower",
     "country": "Turkey",
     "alsoIn": [
-      "kworks"
+      "kworks",
+      "turkeyraised"
     ],
     "sameAs": [
-      "kworks-grower"
+      "kworks-grower",
+      "turkeyraised-grower"
+    ],
+    "websiteFrom": "turkeyraised-grower",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-01-23",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "H2O Investment"
+        ],
+        "url": "https://funding.tech.eu/deals/87446369-6F7A-4006-9B57-BF76C28C82C7"
+      }
     ]
   },
   {
@@ -3036,7 +3240,12 @@
     },
     "id": "workup-hipicon",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-hipicon"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -3121,7 +3330,12 @@
     },
     "id": "workup-hogo-games",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-hogo-games"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
     "rounds": [
@@ -3382,10 +3596,12 @@
     "id": "workup-ingosa",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-ingosa"
+      "turkeyprograms-ingosa",
+      "turkeyraised-ingosa"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -3493,9 +3709,28 @@
     },
     "id": "workup-inspakt",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-inspakt"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2022-08-24",
+        "stage": "Pre-Seed",
+        "amountEur": 150997,
+        "investors": [
+          "Nurettin Şendoğan",
+          "Utkan Şanda",
+          "Dr. Local Investment Capital Initiative Heaventures",
+          "Erdem Yurdanur"
+        ],
+        "url": "https://funding.tech.eu/deals/9682C3A5-7578-4E45-813A-D50191EA7871"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -3530,10 +3765,12 @@
     "id": "workup-interaktif-kredi",
     "country": "Turkey",
     "alsoIn": [
-      "itucekirdek"
+      "itucekirdek",
+      "turkeyraised"
     ],
     "sameAs": [
-      "itucekirdek-interaktif-kredi"
+      "itucekirdek-interaktif-kredi",
+      "turkeyraised-interaktif-kredi"
     ],
     "rounds": [
       {
@@ -3908,13 +4145,27 @@
     "id": "workup-kuartismed",
     "country": "Turkey",
     "alsoIn": [
-      "eic"
+      "eic",
+      "turkeyraised"
     ],
     "sameAs": [
-      "eic-kuartismed"
+      "eic-kuartismed",
+      "turkeyraised-kuartismed"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-11-28",
+        "stage": "",
+        "amountEur": 1720348,
+        "investors": [
+          "APY Ventures",
+          "Arya Women's Investment Platform"
+        ],
+        "url": "https://funding.tech.eu/deals/DE062EDF-879D-4C55-A25C-59F53A2FB7FB"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -4036,11 +4287,31 @@
     },
     "id": "workup-livad",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-livad"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "websiteMovedTo": "livadstream.com",
-    "contactEmail": "hello@livad.stream"
+    "contactEmail": "hello@livad.stream",
+    "rounds": [
+      {
+        "date": "2021-09-07",
+        "stage": "",
+        "amountEur": 337268,
+        "investors": [
+          "Ömer Aras",
+          "TechOne VC",
+          "Can Tunçer",
+          "StartersHub",
+          "twozero Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/8AB4720C-739E-4D1A-A4B1-E608EEF2C5F6"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -4076,9 +4347,32 @@
     },
     "id": "workup-local-greens",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-local-greens"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-26"
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2021-09-27",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Village Global",
+          "Hande Enes",
+          "Hakan Erdoğan",
+          "Ece Akın Armutak",
+          "Tülin Karabük",
+          "Hasan Aslanoba",
+          "Melik Arslan",
+          "Danyal Arslan"
+        ],
+        "url": "https://funding.tech.eu/deals/17CCABC5-16A5-46D9-BB23-C369D16E4BAA"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -4103,7 +4397,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://www.linkedin.com/company/magfi",
-      "twitter": "",
+      "twitter": "https://x.com/MagfiAds",
       "facebook": "",
       "crunchbase": ""
     },
@@ -4112,7 +4406,12 @@
     },
     "id": "workup-magfi",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-magfi"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
     "rounds": [
@@ -4162,7 +4461,12 @@
     },
     "id": "workup-magnus",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-magnus"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "contactEmail": "info@getmagnus.com",
@@ -4295,7 +4599,12 @@
     },
     "id": "workup-memotive",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-memotive"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "contactEmail": "info@memotive.app",
@@ -4523,15 +4832,43 @@
     "alsoIn": [
       "itucekirdek",
       "plugandplay",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
       "plugandplay-nanomik-biotechnology-co",
       "itucekirdek-nanomik",
-      "turkeyprograms-nanomik"
+      "turkeyprograms-nanomik",
+      "turkeyraised-nanomik-biyoteknoloji"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-07-17",
+        "stage": "Seed",
+        "amountEur": 1000000,
+        "investors": [
+          "T3 Venture Capital Investment Fund (T3 GSYF)",
+          "APY Ventures",
+          "Arya VC",
+          "İTÜ ARI Teknokent",
+          "Derin Teknoloji GSYF",
+          "Technology and Innovation Fund",
+          "Turkish Development Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/6B84E904-C815-4DAA-A185-9ECAA7720EE8"
+      },
+      {
+        "date": "2024-12-24",
+        "stage": "",
+        "amountEur": 240500,
+        "investors": [
+          "The Take Off Startup Summit"
+        ],
+        "url": "https://funding.tech.eu/deals/B419BB23-AC44-4CF6-937E-D851AA2F8776"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -4622,8 +4959,13 @@
     },
     "id": "workup-next-big-app",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "turkeyraised-next-big-app"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -4671,7 +5013,12 @@
     },
     "id": "workup-novocycle",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-novocycle-technologies"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
     "contactEmail": "info@novocycle.com",
@@ -4766,13 +5113,27 @@
     "id": "workup-octovan",
     "country": "Turkey",
     "alsoIn": [
-      "pilot"
+      "pilot",
+      "turkeyraised"
     ],
     "sameAs": [
-      "pilot-octovan"
+      "pilot-octovan",
+      "turkeyraised-octovan"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-09-19",
+        "stage": "",
+        "amountEur": 629316,
+        "investors": [
+          "Arz Portfolio",
+          "Vinci Investment"
+        ],
+        "url": "https://funding.tech.eu/deals/A1B736F1-EECD-4272-B56D-038B12BEB43E"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -5200,15 +5561,28 @@
     "country": "Turkey",
     "alsoIn": [
       "startupwiseguys",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
       "startupwiseguys-pivony",
-      "turkeyprograms-pivony"
+      "turkeyprograms-pivony",
+      "turkeyraised-pivony"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@pivony.com"
+    "contactEmail": "hello@pivony.com",
+    "rounds": [
+      {
+        "date": "2021-05-04",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "Startup Wise Guys"
+        ],
+        "url": "https://funding.tech.eu/deals/A8CBBB90-FD70-4CD7-9A78-355968B32EFA"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -5242,10 +5616,36 @@
     },
     "id": "workup-plastic-move",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-plastic-move"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
-    "contactEmail": "hi@plasticmove.com"
+    "contactEmail": "hi@plasticmove.com",
+    "rounds": [
+      {
+        "date": "2022-03-08",
+        "stage": "",
+        "amountEur": 4131473,
+        "investors": [
+          "Kerim Kotan",
+          "Izel Levi Coşkun",
+          "Kamil Sözen",
+          "Korun Teknoloji Yatırımları AŞ",
+          "Yalın Karadoğan",
+          "Duran Sarıkaya",
+          "Methi Bengisu",
+          "Tuğrul Arıkan",
+          "Orkun Ürkmez",
+          "Özgür Ülkü",
+          "Cavit Oral"
+        ],
+        "url": "https://funding.tech.eu/deals/61573112-7103-462D-9E6B-4EBB3A1CD8BD"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -5571,11 +5971,13 @@
     "country": "Turkey",
     "alsoIn": [
       "kworks",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
       "kworks-raresum",
-      "turkeyprograms-raresum"
+      "turkeyprograms-raresum",
+      "turkeyraised-raresum"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -5655,7 +6057,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/retterio",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -5665,7 +6067,12 @@
     },
     "id": "workup-retter",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-retter"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25"
   },
@@ -5741,14 +6148,28 @@
     "country": "Turkey",
     "alsoIn": [
       "lonca",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
       "lonca-robeff",
-      "turkeyprograms-robeff"
+      "turkeyprograms-robeff",
+      "turkeyraised-robeff"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2023-03-02",
+        "stage": "Seed",
+        "amountEur": 1414427,
+        "investors": [
+          "Yıldız Tekno GSYO",
+          "Adventures Venture Capital Investment Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/E9767E24-5361-4DB0-9D7D-BB5ACC050130"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -5830,15 +6251,30 @@
     "country": "Turkey",
     "alsoIn": [
       "turkeyprograms",
+      "turkeyraised",
       "vc212"
     ],
     "sameAs": [
       "turkeyprograms-rudiq",
-      "vc212-rudiq"
+      "vc212-rudiq",
+      "turkeyraised-rudiq"
     ],
     "websiteFrom": "vc212-rudiq",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-12-24",
+        "stage": "",
+        "amountEur": 848392,
+        "investors": [
+          "Savco Yatırım",
+          "Simya VC",
+          "Repie GSYO"
+        ],
+        "url": "https://funding.tech.eu/deals/68D618DD-72A4-454C-97D2-06FC1E07A60D"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -6066,10 +6502,12 @@
     "id": "workup-shippn",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-shippn"
+      "turkeyprograms-shippn",
+      "turkeyraised-shippn"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -6401,7 +6839,12 @@
     },
     "id": "workup-teamfluencer",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-teamfluencer"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -6599,7 +7042,12 @@
     },
     "id": "workup-trendbox",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-trendbox"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@trendbox.io",
@@ -6690,7 +7138,12 @@
     },
     "id": "workup-tunga-games",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-tunga-games"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
     "contactEmail": "info@tungasoft.com"
@@ -6892,13 +7345,29 @@
     "id": "workup-userguiding",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-userguiding"
+      "turkeyprograms-userguiding",
+      "turkeyraised-userguiding"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2020-08-24",
+        "stage": "Seed",
+        "amountEur": 963600,
+        "investors": [
+          "Collective Spark",
+          "Galata Business Angels",
+          "Angel Effect"
+        ],
+        "url": "https://userguiding.com/blog/seed-funding-2020",
+        "by": "userguiding.com"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -6971,10 +7440,12 @@
     "id": "workup-verdantwave",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-verdantwave"
+      "turkeyprograms-verdantwave",
+      "turkeyraised-verdantwave"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
@@ -7105,11 +7576,13 @@
     "country": "Turkey",
     "alsoIn": [
       "itucekirdek",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
       "itucekirdek-vignetim",
-      "turkeyprograms-vignetim"
+      "turkeyprograms-vignetim",
+      "turkeyraised-vignetim"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -7215,11 +7688,14 @@
     "id": "workup-waste-log",
     "country": "Turkey",
     "alsoIn": [
-      "itucekirdek"
+      "itucekirdek",
+      "turkeyraised"
     ],
     "sameAs": [
-      "itucekirdek-waste-log"
+      "itucekirdek-waste-log",
+      "turkeyraised-waste-log"
     ],
+    "foundersFrom": "turkeyraised-waste-log",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -7232,8 +7708,7 @@
         ],
         "url": "https://funding.tech.eu/deals/896164F9-4AC2-4012-B7D2-D6CB616D996C"
       }
-    ],
-    "foundersVia": "news"
+    ]
   },
   {
     "source": "workup",
@@ -7268,13 +7743,35 @@
     "id": "workup-wastespresso",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-wastespresso"
+      "turkeyprograms-wastespresso",
+      "turkeyraised-wastespresso"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-08-15",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "This Is a Company"
+        ],
+        "url": "https://funding.tech.eu/deals/0AF383C2-FEA5-4273-9677-7EB42F914540"
+      },
+      {
+        "date": "2023-06-02",
+        "stage": "",
+        "amountEur": 2787327,
+        "investors": [
+          "Founder One"
+        ],
+        "url": "https://funding.tech.eu/deals/D7B50436-8DDA-43B0-8378-97158951B88A"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -7337,7 +7834,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Balca Yilmaz",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kazim Caglar Erat",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/werovercom",
       "twitter": "",
@@ -7350,15 +7858,20 @@
     "id": "workup-werover",
     "country": "Turkey",
     "alsoIn": [
+      "alchemist",
       "itucekirdek",
       "pilot",
+      "turkeyraised",
       "vc212"
     ],
     "sameAs": [
+      "alchemist-werover",
       "itucekirdek-werover",
       "pilot-werover",
-      "vc212-werover"
+      "vc212-werover",
+      "turkeyraised-werover"
     ],
+    "foundersFrom": "alchemist-werover",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@werover.com",
@@ -7462,8 +7975,13 @@
     },
     "id": "workup-wide-game-studio",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "turkeyraised-wide-game-studio"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
     "rounds": [
@@ -7705,11 +8223,13 @@
     "country": "Turkey",
     "alsoIn": [
       "pilot",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
       "pilot-zuzzuu",
-      "turkeyprograms-zuzzuu"
+      "turkeyprograms-zuzzuu",
+      "turkeyraised-zuzzuu"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",

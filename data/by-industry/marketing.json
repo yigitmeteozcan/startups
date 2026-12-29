@@ -20608,11 +20608,13 @@
     "country": "United States",
     "alsoIn": [
       "turkeyprograms",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
       "workup-pivony",
-      "turkeyprograms-pivony"
+      "turkeyprograms-pivony",
+      "turkeyraised-pivony"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -20658,11 +20660,13 @@
     "country": "Turkey",
     "alsoIn": [
       "qnbeyond",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
       "qnbeyond-novus",
-      "turkeyprograms-novus"
+      "turkeyprograms-novus",
+      "turkeyraised-novus"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -22261,7 +22265,7 @@
     "name": "Grower",
     "description": "Digital marketing run by chatting: the AI reads the data and acts.",
     "logo": "",
-    "website": "",
+    "website": "https://withgrower.com",
     "sourceUrl": "https://egirisim.com/2026/05/25/workup-girisimcilik-programinin-14-donemine-secilen-10-girisim/",
     "location": "",
     "region": "",
@@ -22281,8 +22285,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/withgrower",
+      "twitter": "https://x.com/withgrower",
       "facebook": "",
       "crunchbase": ""
     },
@@ -22292,10 +22296,26 @@
     "id": "workup-grower",
     "country": "Turkey",
     "alsoIn": [
-      "kworks"
+      "kworks",
+      "turkeyraised"
     ],
     "sameAs": [
-      "kworks-grower"
+      "kworks-grower",
+      "turkeyraised-grower"
+    ],
+    "websiteFrom": "turkeyraised-grower",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-01-23",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "H2O Investment"
+        ],
+        "url": "https://funding.tech.eu/deals/87446369-6F7A-4006-9B57-BF76C28C82C7"
+      }
     ]
   },
   {
@@ -22411,10 +22431,12 @@
     "id": "workup-ingosa",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-ingosa"
+      "turkeyprograms-ingosa",
+      "turkeyraised-ingosa"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -22525,11 +22547,31 @@
     },
     "id": "workup-livad",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-livad"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "websiteMovedTo": "livadstream.com",
-    "contactEmail": "hello@livad.stream"
+    "contactEmail": "hello@livad.stream",
+    "rounds": [
+      {
+        "date": "2021-09-07",
+        "stage": "",
+        "amountEur": 337268,
+        "investors": [
+          "Ömer Aras",
+          "TechOne VC",
+          "Can Tunçer",
+          "StartersHub",
+          "twozero Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/8AB4720C-739E-4D1A-A4B1-E608EEF2C5F6"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -22768,7 +22810,7 @@
     "name": "Grower",
     "description": "Digital marketing run by chatting: the AI reads the data and acts.",
     "logo": "",
-    "website": "",
+    "website": "https://withgrower.com",
     "sourceUrl": "https://egirisim.com/2026/04/15/kurum-ile-girisim-is-birliklerini-guclendiren-kworks-connect-programina-secilen-21-girisim/",
     "location": "",
     "region": "",
@@ -22788,8 +22830,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/withgrower",
+      "twitter": "https://x.com/withgrower",
       "facebook": "",
       "crunchbase": ""
     },
@@ -22799,10 +22841,26 @@
     "id": "kworks-grower",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-grower"
+      "workup-grower",
+      "turkeyraised-grower"
+    ],
+    "websiteFrom": "turkeyraised-grower",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-01-23",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "H2O Investment"
+        ],
+        "url": "https://funding.tech.eu/deals/87446369-6F7A-4006-9B57-BF76C28C82C7"
+      }
     ]
   },
   {
@@ -22964,7 +23022,7 @@
     "name": "Medialyzer",
     "description": "Measures advertising on TV and other media with AI.",
     "logo": "",
-    "website": "",
+    "website": "https://www.medialyzer.com",
     "sourceUrl": "https://egirisim.com/2023/08/07/tt-venturesin-girisim-hizlandirma-programi-pilotun-11-donemine-secilen-7-girisim/",
     "location": "",
     "region": "",
@@ -22984,8 +23042,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/medialyzercom",
+      "twitter": "https://x.com/medialyzercom",
       "facebook": "",
       "crunchbase": ""
     },
@@ -22994,7 +23052,30 @@
     },
     "id": "pilot-medialyzer",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-medialyzer"
+    ],
+    "websiteFrom": "turkeyraised-medialyzer",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-01-05",
+        "stage": "",
+        "amountEur": 1766941,
+        "investors": [
+          "TechOne VC",
+          "twozero Ventures",
+          "Behiç Pektaş",
+          "Ünal Cem Sungur",
+          "Kültepe Investment"
+        ],
+        "url": "https://funding.tech.eu/deals/94008828-AD0E-4554-9294-D3E8E88290FF"
+      }
+    ]
   },
   {
     "source": "qnbeyond",
@@ -23069,7 +23150,12 @@
     },
     "id": "qnbeyond-newframe-ai",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-newframe"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "contactEmail": "team@newframe.ai",
@@ -23083,8 +23169,7 @@
         ],
         "url": "https://funding.tech.eu/deals/D859DA18-603D-4627-AA43-D32C51518367"
       }
-    ],
-    "countryVia": "round"
+    ]
   },
   {
     "source": "qnbeyond",
@@ -23384,10 +23469,12 @@
     "id": "turkeyprograms-ingosa",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-ingosa"
+      "workup-ingosa",
+      "turkeyraised-ingosa"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -23495,10 +23582,26 @@
     },
     "id": "turkeyprograms-oppzone",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-oppzone"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-24",
-    "websiteMovedTo": "blogbettingtop.com"
+    "websiteMovedTo": "blogbettingtop.com",
+    "rounds": [
+      {
+        "date": "2021-11-04",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Koray Gültekin Bahar"
+        ],
+        "url": "https://funding.tech.eu/deals/173348C7-BFFB-48A2-B41C-B657305362A1"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -23832,11 +23935,13 @@
     "country": "United States",
     "alsoIn": [
       "500",
-      "techstars"
+      "techstars",
+      "turkeyraised"
     ],
     "sameAs": [
       "techstars-app-samurai",
-      "500-appsamurai"
+      "500-appsamurai",
+      "turkeyraised-app-samurai"
     ],
     "foundersFrom": "500-appsamurai",
     "websiteStatus": "ok",
@@ -23915,7 +24020,7 @@
       "vc212"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [
@@ -23962,10 +24067,12 @@
     "id": "vc212-insider",
     "country": "Turkey",
     "alsoIn": [
-      "500"
+      "500",
+      "turkeyraised"
     ],
     "sameAs": [
-      "500-insider"
+      "500-insider",
+      "turkeyraised-insider"
     ],
     "foundersFrom": "500-insider",
     "websiteStatus": "ok",
@@ -23994,6 +24101,31 @@
           "Wamda Capital"
         ],
         "url": "https://funding.tech.eu/deals/37DF0180-B74A-4EE4-ACE1-A2F009C9BB4C"
+      },
+      {
+        "date": "2020-07-20",
+        "stage": "Series C",
+        "amountEur": 28032000,
+        "investors": [
+          "Riverwood Capital",
+          "Sequoia Capital India",
+          "Wamda Capital",
+          "Endeavor Catalyst"
+        ],
+        "url": "https://webrazzi.com/2020/07/20/insider-a-32-milyon-dolarlik-yatirim-dogrulandi/",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2018-04-02",
+        "stage": "Series B",
+        "amountEur": 9317000,
+        "investors": [
+          "Sequoia Capital India",
+          "Wamda Capital",
+          "Doğan Group"
+        ],
+        "url": "https://techcrunch.com/2018/04/02/insider-raises-11m/",
+        "by": "techcrunch.com"
       },
       {
         "date": "2016-09-01",
@@ -24103,5 +24235,1688 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25"
+  },
+  {
+    "source": "turkeyraised",
+    "name": "AppNava",
+    "description": "AppNava, analytics that predicts how much a player or app user will spend.",
+    "logo": "",
+    "website": "https://appnava.com",
+    "sourceUrl": "https://egirisim.com/2026/10/08/isletmelerin-buyumesini-saglayan-yapay-zeka-girisimi-appnava-2-3-milyon-dolar-yatirim-aldi/",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Marketing"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-appnava",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-10-08",
+        "stage": "",
+        "amountEur": 1990000,
+        "investors": [
+          "Jet Ventures",
+          "Arya VC"
+        ],
+        "url": "https://egirisim.com/2026/10/08/isletmelerin-buyumesini-saglayan-yapay-zeka-girisimi-appnava-2-3-milyon-dolar-yatirim-aldi/",
+        "by": "egirisim.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Ingosa",
+    "description": "Advertising technology startup.",
+    "logo": "",
+    "website": "https://www.ingosa.ai",
+    "sourceUrl": "https://funding.tech.eu/deals/80281DE5-AB26-43B3-B01D-01116C1AF46F",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/ingosa-ai",
+      "twitter": "https://x.com/ingosaai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-ingosa",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms",
+      "workup"
+    ],
+    "sameAs": [
+      "workup-ingosa",
+      "turkeyprograms-ingosa"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-09-21",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "FutureBright Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/80281DE5-AB26-43B3-B01D-01116C1AF46F"
+      },
+      {
+        "date": "2026-08-07",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "FutureBright Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/27483C71-5931-4D19-9466-12551DA8D49A"
+      },
+      {
+        "date": "2023-10-12",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Aegean Ventures",
+          "Arya Angel Investment Network",
+          "Arya GSYF",
+          "Doğuş Yeni Girişimler"
+        ],
+        "url": "https://funding.tech.eu/deals/50CC4565-39D7-4E70-B304-A567CBC7126A"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "GoWit",
+    "description": "Advertising platform for marketplaces.",
+    "logo": "",
+    "website": "https://gowit.com",
+    "sourceUrl": "https://funding.tech.eu/deals/7655D549-A634-4BE0-BA21-B4E605007539",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-gowit",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-11-18",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "APY Ventures",
+          "DCP",
+          "Formus Capital",
+          "Nuwa Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/7655D549-A634-4BE0-BA21-B4E605007539"
+      },
+      {
+        "date": "2024-08-12",
+        "stage": "",
+        "amountEur": 1189931,
+        "investors": [
+          "APY Ventures",
+          "DCP",
+          "Formus Capital",
+          "Mindvest"
+        ],
+        "url": "https://funding.tech.eu/deals/DD9D912A-26D7-4D66-8F1F-3A1EE582CB84"
+      },
+      {
+        "date": "2023-06-01",
+        "stage": "",
+        "amountEur": 934842,
+        "investors": [
+          "Alarko Ventures",
+          "APY Ventures",
+          "Esas Ventures",
+          "Mindvest GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/5C76B83C-A31A-48B9-9B58-29A9ADDA6435"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Branchsight",
+    "description": "Digital marketing platform.",
+    "logo": "",
+    "website": "https://branchsight.com",
+    "sourceUrl": "https://funding.tech.eu/deals/FCAD8CF9-4750-4D3A-84E3-1F626307CDBC",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/branchsight",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-branchsight",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms",
+      "workup"
+    ],
+    "sameAs": [
+      "workup-branchsight",
+      "turkeyprograms-branchsight"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-06-05",
+        "stage": "",
+        "amountEur": 481485,
+        "investors": [
+          "Teknoloji Yatırım"
+        ],
+        "url": "https://funding.tech.eu/deals/FCAD8CF9-4750-4D3A-84E3-1F626307CDBC"
+      },
+      {
+        "date": "2023-12-21",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Arz Portföy",
+          "Bilişim Vadisi"
+        ],
+        "url": "https://funding.tech.eu/deals/2B737A3E-841B-457C-919A-99DD7DF4DFB2"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Insider",
+    "description": "A provider of an agentic customer engagement platform that unifies customer data, personalization, and journey orchestration for marketing teams.",
+    "logo": "",
+    "website": "http://useinsider.com",
+    "sourceUrl": "https://funding.tech.eu/deals/D0D11C7F-1FEE-4BA1-9404-9E3880C44B7A",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing",
+      "Software"
+    ],
+    "year": 2013,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2012,
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Serhat Soyuerel",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Okan Yedibela",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Hande Cilingir",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mehmet Sinan Toktay",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Arda Koterin",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Muharrem Derinkök",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/insiderone",
+      "twitter": "https://x.com/insideronehq",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-insider",
+    "country": "Turkey",
+    "alsoIn": [
+      "500",
+      "vc212"
+    ],
+    "sameAs": [
+      "500-insider",
+      "vc212-insider"
+    ],
+    "foundersFrom": "500-insider",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "insiderone.com",
+    "rounds": [
+      {
+        "date": "2024-11-01",
+        "stage": "Series D+",
+        "amountEur": 459347726,
+        "investors": [
+          "General Atlantic"
+        ],
+        "url": "https://funding.tech.eu/deals/D0D11C7F-1FEE-4BA1-9404-9E3880C44B7A"
+      },
+      {
+        "date": "2022-03-08",
+        "stage": "Series D+",
+        "amountEur": 111090709,
+        "investors": [
+          "Endeavor Catalyst",
+          "Esas Private Equity",
+          "QIA",
+          "Riverwood Capital",
+          "Sequoia Capital",
+          "Wamda Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/37DF0180-B74A-4EE4-ACE1-A2F009C9BB4C"
+      },
+      {
+        "date": "2020-07-20",
+        "stage": "Series C",
+        "amountEur": 28032000,
+        "investors": [
+          "Riverwood Capital",
+          "Sequoia Capital India",
+          "Wamda Capital",
+          "Endeavor Catalyst"
+        ],
+        "url": "https://webrazzi.com/2020/07/20/insider-a-32-milyon-dolarlik-yatirim-dogrulandi/",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2018-04-02",
+        "stage": "Series B",
+        "amountEur": 9317000,
+        "investors": [
+          "Sequoia Capital India",
+          "Wamda Capital",
+          "Doğan Group"
+        ],
+        "url": "https://techcrunch.com/2018/04/02/insider-raises-11m/",
+        "by": "techcrunch.com"
+      },
+      {
+        "date": "2016-09-01",
+        "stage": "Series A",
+        "amountEur": 2000000,
+        "investors": [
+          "212",
+          "Dogan Holding",
+          "Galata Business Angels",
+          "Wamda"
+        ],
+        "url": "https://funding.tech.eu/deals/FD9ACE1E-531F-47D3-BB5C-08D91092C887"
+      },
+      {
+        "date": "2015-02-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Aslanoba Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/04BE0799-E804-4135-BB5D-08D91092C887"
+      },
+      {
+        "date": "2013-01-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Galata Business Angels"
+        ],
+        "url": "https://funding.tech.eu/deals/1170C2E8-D127-4F4B-BB5E-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Edvido",
+    "description": "Marketplace for agencies and software firms.",
+    "logo": "",
+    "website": "https://www.edvido.com",
+    "sourceUrl": "https://funding.tech.eu/deals/5E2BE545-4767-4943-AE61-5C7AEAE98CB2",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/edvido",
+      "twitter": "https://x.com/Edvidocom",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-edvido",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-07-18",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Alesta Electronic Technology"
+        ],
+        "url": "https://funding.tech.eu/deals/5E2BE545-4767-4943-AE61-5C7AEAE98CB2"
+      },
+      {
+        "date": "2021-08-16",
+        "stage": "",
+        "amountEur": 501419,
+        "investors": [
+          "Alesta Elektronik Teknoloji",
+          "Keiretsu Forum Turkey",
+          "Korun Teknoloji Investments",
+          "Sertaç Özinal"
+        ],
+        "url": "https://funding.tech.eu/deals/583FF6E9-8A71-4BA6-8483-AC9B58497324"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Teamfluencer",
+    "description": "Influencer marketing platform & and agency with the largest network of nano, micro, and macro influencers.",
+    "logo": "",
+    "website": "https://teamfluencer.co",
+    "sourceUrl": "https://funding.tech.eu/deals/631718A1-3299-44C4-A4EA-BA048C1D3753",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/teamfluencerco",
+      "twitter": "https://x.com/teamfluencer",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-teamfluencer",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-teamfluencer"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-07-09",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "Nevzat Aydın"
+        ],
+        "url": "https://funding.tech.eu/deals/631718A1-3299-44C4-A4EA-BA048C1D3753"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Samplico",
+    "description": "Consumer experience and insight platform.",
+    "logo": "",
+    "website": "https://samplico.com",
+    "sourceUrl": "https://funding.tech.eu/deals/CC89BC8E-D56F-49AC-9323-D2BEDDE20A3E",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-samplico",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "contact@samplico.com",
+    "rounds": [
+      {
+        "date": "2024-02-28",
+        "stage": "Seed",
+        "amountEur": 1665433,
+        "investors": [
+          "APY Ventures",
+          "Arya VC",
+          "Eksim Ventures",
+          "Maxis Innovative GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/CC89BC8E-D56F-49AC-9323-D2BEDDE20A3E"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Geeklyzer",
+    "description": "Geeklyzer is an essential and unique influencer marketing tool that provides everything but better from more accurate and detailed AI analytics than ever to social media activity and productivity measurement to…",
+    "logo": "",
+    "website": "https://www.geeklyzer.com",
+    "sourceUrl": "https://funding.tech.eu/deals/3780F15F-A6A1-43A8-8DA1-69EE870E86DC",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-geeklyzer",
+    "country": "Turkey",
+    "alsoIn": [
+      "kworks"
+    ],
+    "sameAs": [
+      "kworks-geeklyzer"
+    ],
+    "rounds": [
+      {
+        "date": "2024-01-05",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "ŞirketOrtağım Angel Investor Network"
+        ],
+        "url": "https://funding.tech.eu/deals/3780F15F-A6A1-43A8-8DA1-69EE870E86DC"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "RecRam",
+    "description": "SaaS marketing solutions supported by artificial intelligence.",
+    "logo": "",
+    "website": "https://recram.com",
+    "sourceUrl": "https://funding.tech.eu/deals/F384BF96-8E2C-40CF-A82F-F3EEBE97A4D5",
+    "location": "Kocaeli, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/recram",
+      "twitter": "https://x.com/recramcom",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-recram",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2023-12-13",
+        "stage": "",
+        "amountEur": 101975,
+        "investors": [
+          "4th Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/F384BF96-8E2C-40CF-A82F-F3EEBE97A4D5"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "MotionWorks",
+    "description": "Video and advertising infrastructure.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://funding.tech.eu/deals/3DF71DAA-7150-41F1-AFDB-E7BF95300EBA",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-motionworks",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2023-07-06",
+        "stage": "",
+        "amountEur": 275255,
+        "investors": [
+          "APY Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3DF71DAA-7150-41F1-AFDB-E7BF95300EBA"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Wask",
+    "description": "A single platform digital advertisements.",
+    "logo": "",
+    "website": "https://www.wask.co",
+    "sourceUrl": "https://funding.tech.eu/deals/908D3EC8-2F43-459F-A760-440A02A13E92",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/waskco",
+      "twitter": "https://x.com/waskdigital",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-wask",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-03-28",
+        "stage": "",
+        "amountEur": 2213818,
+        "investors": [
+          "APY Ventures",
+          "TechOne VC",
+          "Eksim Ventures",
+          "Logo Ventures",
+          "Technology Investment TTGV1 Fund",
+          "Turkey Development Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/908D3EC8-2F43-459F-A760-440A02A13E92"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "TatildeKirala.com",
+    "description": "Homes and boats rental marketplace.",
+    "logo": "",
+    "website": "https://tatildekirala.com",
+    "sourceUrl": "https://funding.tech.eu/deals/B76AC99B-D13E-43CA-A15C-C8A3476512B1",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing"
+    ],
+    "year": 2018,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/tatildekirala",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-tatildekirala-com",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-tatildekirala"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2022-12-01",
+        "stage": "",
+        "amountEur": 12835125,
+        "investors": [
+          "Mehmet Fatih Trabzon",
+          "Re-Pie Portfolio",
+          "APY Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/B76AC99B-D13E-43CA-A15C-C8A3476512B1"
+      },
+      {
+        "date": "2018-03-01",
+        "stage": "",
+        "amountEur": 654986,
+        "investors": [
+          "Onur Atakay"
+        ],
+        "url": "https://funding.tech.eu/deals/C268CBDE-5653-455E-D123-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "ELYT.net",
+    "description": "The New Generation of Earning and Marketing Tool Based on NFTs Build on Avalanche.",
+    "logo": "",
+    "website": "http://www.elyt.net",
+    "sourceUrl": "https://funding.tech.eu/deals/3F0522A6-F386-41FC-883A-464DB46D0FC2",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-elyt-net",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-09-19",
+        "stage": "Seed",
+        "amountEur": 8008008,
+        "investors": [
+          "Akın İdil",
+          "Bilge Algül İdil",
+          "İlker Sözdinler",
+          "Cihan Demir"
+        ],
+        "url": "https://funding.tech.eu/deals/3F0522A6-F386-41FC-883A-464DB46D0FC2"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "OppZone",
+    "description": "Digital content marketing startup.",
+    "logo": "",
+    "website": "https://oppzone.co",
+    "sourceUrl": "https://funding.tech.eu/deals/173348C7-BFFB-48A2-B41C-B657305362A1",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-oppzone",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-oppzone"
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-24",
+    "websiteMovedTo": "blogbettingtop.com",
+    "rounds": [
+      {
+        "date": "2021-11-04",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Koray Gültekin Bahar"
+        ],
+        "url": "https://funding.tech.eu/deals/173348C7-BFFB-48A2-B41C-B657305362A1"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "LIVAD",
+    "description": "LIVAD enables brands to display advertisements in live broadcasts without compromising the audience experience.",
+    "logo": "",
+    "website": "https://www.livad.stream",
+    "sourceUrl": "https://funding.tech.eu/deals/8AB4720C-739E-4D1A-A4B1-E608EEF2C5F6",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/livad-technologies",
+      "twitter": "https://x.com/livadstream",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-livad",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-livad"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "websiteMovedTo": "livadstream.com",
+    "contactEmail": "hello@livad.stream",
+    "rounds": [
+      {
+        "date": "2021-09-07",
+        "stage": "",
+        "amountEur": 337268,
+        "investors": [
+          "Ömer Aras",
+          "TechOne VC",
+          "Can Tunçer",
+          "StartersHub",
+          "twozero Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/8AB4720C-739E-4D1A-A4B1-E608EEF2C5F6"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "capslock",
+    "description": "Instagram-focused media startup.",
+    "logo": "",
+    "website": "https://capslocknext.com",
+    "sourceUrl": "https://funding.tech.eu/deals/791164F1-CAEA-4C79-BCD4-8ACD6CD43F06",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-capslock",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2021-08-16",
+        "stage": "Pre-Seed",
+        "amountEur": 339789,
+        "investors": [
+          "Barbaros Özbuğutu",
+          "Koray Bahar"
+        ],
+        "url": "https://funding.tech.eu/deals/791164F1-CAEA-4C79-BCD4-8ACD6CD43F06"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "App Samurai",
+    "description": "App promoting system.",
+    "logo": "",
+    "website": "https://appsamurai.com",
+    "sourceUrl": "https://techcrunch.com/2020/02/25/app-samurai-closes-a-2-4m-series-a-funding-round-led-by-212-ventures",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing",
+      "Software"
+    ],
+    "year": 2017,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Soner Sensoy",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Mehmet Bilgin",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Selin Ezer",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Seyhmus Ölker",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Emre Fadıllıoğlu",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://linkedin.com/company/app-samurai",
+      "twitter": "https://twitter.com/AppSamurai",
+      "facebook": "https://facebook.com/appsamuraiofficial/",
+      "crunchbase": "https://crunchbase.com/organization/app-samurai"
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-app-samurai",
+    "country": "Turkey",
+    "alsoIn": [
+      "500",
+      "techstars",
+      "vc212"
+    ],
+    "sameAs": [
+      "techstars-app-samurai",
+      "500-appsamurai",
+      "vc212-appsamurai"
+    ],
+    "foundersFrom": "500-appsamurai",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2020-02-25",
+        "stage": "Series A",
+        "amountEur": 2102400,
+        "investors": [
+          "212",
+          "Collective Spark",
+          "500 Startups"
+        ],
+        "url": "https://techcrunch.com/2020/02/25/app-samurai-closes-a-2-4m-series-a-funding-round-led-by-212-ventures",
+        "by": "techcrunch.com"
+      },
+      {
+        "date": "2018-02-21",
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "ACT Venture Partners"
+        ],
+        "url": "https://webrazzi.com/2018/02/21/act-venture-partnerstan-app-samuraia-1-milyon-euro-yatirim/",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2017-07-06",
+        "stage": "Seed",
+        "amountEur": 882690,
+        "investors": [
+          "500 Istanbul",
+          "ACT Venture partners",
+          "Erdem Yurdanur",
+          "Tarkan Onar"
+        ],
+        "url": "https://funding.tech.eu/deals/C675CD0B-7698-4FD3-C611-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Smartiks",
+    "description": "Provides business solutions, software development and consultancy.",
+    "logo": "",
+    "website": "http://www.smartiks.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/BC1C27DC-5F2A-4579-B764-08D91092C887",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing",
+      "Software"
+    ],
+    "year": 2016,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2006,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-smartiks",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2016-01-01",
+        "stage": "Early VC",
+        "amountEur": 1900000,
+        "investors": [
+          "Verusaturk"
+        ],
+        "url": "https://funding.tech.eu/deals/BC1C27DC-5F2A-4579-B764-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Adphorus",
+    "description": "Developer of a travel marketing platform designed to provide automated, scalable and easy to execute a marketing science strategy. The company's travel marketing platform offers smart automation, algorithmic optimization, structured testing and customized reporting, enabling travel brands to scale their revenues through a scientific approach to travel advertising on Facebook and Instagram.",
+    "logo": "",
+    "website": "http://adphorus.com",
+    "sourceUrl": "https://funding.tech.eu/deals/1FAD8371-46CA-4750-BA66-08D91092C887",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing"
+    ],
+    "year": 2015,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2013,
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Volkan Cagsal",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-adphorus",
+    "country": "Turkey",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-adphorus"
+    ],
+    "foundersFrom": "500-adphorus",
+    "rounds": [
+      {
+        "date": "2015-07-01",
+        "stage": "Seed",
+        "amountEur": 893735,
+        "investors": [
+          "500 Startups"
+        ],
+        "url": "https://funding.tech.eu/deals/1FAD8371-46CA-4750-BA66-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Reachpod",
+    "description": "",
+    "logo": "",
+    "website": "http://reachpod.com",
+    "sourceUrl": "https://funding.tech.eu/deals/01AFC25E-F0BE-451D-B2F0-08D91092C887",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Media",
+      "Marketing"
+    ],
+    "year": 2014,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2014,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-reachpod",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2014-10-01",
+        "stage": "Seed",
+        "amountEur": 317889,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/01AFC25E-F0BE-451D-B2F0-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Mobilike",
+    "description": "Largest mobile advertising network in Turkey.",
+    "logo": "",
+    "website": "http://www.mobilike.com",
+    "sourceUrl": "https://funding.tech.eu/deals/91EC83C7-875E-40B4-A8ED-08D91092C887",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing"
+    ],
+    "year": 2013,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2009,
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Opera Mediaworks",
+    "id": "turkeyraised-mobilike",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2013-09-01",
+        "stage": "Series A",
+        "amountEur": null,
+        "investors": [
+          "Team Europe",
+          "Felicis Ventures",
+          "Point Nine Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/91EC83C7-875E-40B4-A8ED-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "CloudArena",
+    "description": "Smart hospitality solutions in the cloud.",
+    "logo": "",
+    "website": "http://www.cloudarena.com",
+    "sourceUrl": "https://funding.tech.eu/deals/8852A5DA-E75B-4356-8EDB-08D91092C887",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing",
+      "Travel"
+    ],
+    "year": 2011,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2011,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-cloudarena",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-24",
+    "websiteMovedTo": "hotelrunner.com",
+    "rounds": [
+      {
+        "date": "2013-07-01",
+        "stage": "Seed",
+        "amountEur": 1146789,
+        "investors": [
+          "Aslanoba Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/8852A5DA-E75B-4356-8EDB-08D91092C887"
+      },
+      {
+        "date": "2012-10-01",
+        "stage": "Grant",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/C7836149-828C-43CA-8EDA-08D91092C887"
+      },
+      {
+        "date": "2012-04-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/CCD4E6C7-CB7C-4215-8ED9-08D91092C887"
+      },
+      {
+        "date": "2011-09-01",
+        "stage": "Grant",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/A385D8B8-90F5-4CC7-8ED8-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Gastroclub",
+    "description": "Loyalty club for people who like dining.",
+    "logo": "",
+    "website": "http://gastroclub.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/E1ABA997-7BB0-4B99-A165-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech",
+      "Marketing"
+    ],
+    "year": 2013,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/gastroclubtr",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-gastroclub",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2013-06-01",
+        "stage": "Seed",
+        "amountEur": 76888,
+        "investors": [
+          "BIC Angels"
+        ],
+        "url": "https://funding.tech.eu/deals/E1ABA997-7BB0-4B99-A165-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Boni",
+    "description": "Visit stores inside the mall and get rewarded.",
+    "logo": "",
+    "website": "http://boni.me",
+    "sourceUrl": "https://funding.tech.eu/deals/B372F910-84CE-4A6A-9593-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing"
+    ],
+    "year": 2013,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2012,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-boni",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2013-01-01",
+        "stage": "Seed",
+        "amountEur": 757920,
+        "investors": [
+          "Aslanoba Capital",
+          "Hasan Aslanoba"
+        ],
+        "url": "https://funding.tech.eu/deals/B372F910-84CE-4A6A-9593-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Çiçeksepeti",
+    "description": "Turkey's largest online retailer for flowers and gifts.",
+    "logo": "",
+    "website": "http://www.ciceksepeti.com",
+    "sourceUrl": "https://funding.tech.eu/deals/11D830B2-7689-48BF-8EC8-08D91092C887",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing"
+    ],
+    "year": 2011,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2009,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-ciceksepeti",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2011-12-01",
+        "stage": "Series A",
+        "amountEur": null,
+        "investors": [
+          "Amazon"
+        ],
+        "url": "https://funding.tech.eu/deals/11D830B2-7689-48BF-8EC8-08D91092C887"
+      },
+      {
+        "date": "2011-01-01",
+        "stage": "Series A",
+        "amountEur": null,
+        "investors": [
+          "Hummingbird Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/44D88E78-7288-4176-8EC7-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "adMingle",
+    "description": "Allows users to edit and republish ads and share them on social media for more direct exposure of brands.",
+    "logo": "",
+    "website": "http://www.admingle.com",
+    "sourceUrl": "https://funding.tech.eu/deals/933B07E1-AE3D-4FFD-9883-08D91092C887",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing"
+    ],
+    "year": 2011,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-admingle",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2011-05-01",
+        "stage": "Seed",
+        "amountEur": 403769,
+        "investors": [
+          "Shlomi Selim Benbasat",
+          "Moshe Franko"
+        ],
+        "url": "https://funding.tech.eu/deals/933B07E1-AE3D-4FFD-9883-08D91092C887"
+      }
+    ]
   }
 ]

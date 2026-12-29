@@ -23349,7 +23349,12 @@
     },
     "id": "techstars-pardon",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-pardon"
+    ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -88408,12 +88413,14 @@
     "id": "yc-bluedot",
     "country": "United States",
     "alsoIn": [
-      "pilot"
+      "pilot",
+      "turkeyraised"
     ],
     "founded": 2021,
     "partner": "Aaron Epstein",
     "sameAs": [
-      "pilot-bluedot"
+      "pilot-bluedot",
+      "turkeyraised-bluedot"
     ],
     "latestNews": {
       "title": "How credit cards are getting in on the electric vehicle spending trend - MarketWatch",
@@ -106833,7 +106840,7 @@
     "country": "South Korea",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-28"
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "antler",
@@ -115516,10 +115523,12 @@
     "id": "500-ikas-ikas-teknoloji-as",
     "country": "Turkey",
     "alsoIn": [
-      "qnbeyond"
+      "qnbeyond",
+      "turkeyraised"
     ],
     "sameAs": [
-      "qnbeyond-ikas"
+      "qnbeyond-ikas",
+      "turkeyraised-ikas"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -115533,6 +115542,29 @@
           "Re-Pie Portföy"
         ],
         "url": "https://funding.tech.eu/deals/CE1A3C70-E20F-4AA6-9AB8-E89735D6CE5A"
+      },
+      {
+        "date": "2022-04-12",
+        "stage": "Seed",
+        "amountEur": 3325000,
+        "investors": [
+          "500 Global",
+          "Revo Capital",
+          "OYAK Yatırım",
+          "Finberg"
+        ],
+        "url": "https://webrazzi.com/2022/04/12/kobi-lere-e-ticaret-ve-e-ihracat-cozumleri-sunan-ikas-3-5-milyon-dolar-yatirim-aldi",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2021-11-22",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Revo Capital"
+        ],
+        "url": "https://webrazzi.com/2021/11/22/e-ticaret-altyapisi-sunan-ikas-revo-capital-liderliginde-yatirim-aldi",
+        "by": "webrazzi.com"
       }
     ],
     "wikidata": "Q138081639",
@@ -121721,7 +121753,12 @@
     },
     "id": "500-parasut",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-parasut"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -157073,7 +157110,7 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-28"
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "parallel18",
@@ -163586,7 +163623,12 @@
     },
     "id": "startupwiseguys-f-ray-fintech",
     "country": "Estonia",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-f-ray"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25"
   },
@@ -163666,10 +163708,12 @@
     "id": "startupwiseguys-teklifimgelsin",
     "country": "Turkey",
     "alsoIn": [
-      "itucekirdek"
+      "itucekirdek",
+      "turkeyraised"
     ],
     "sameAs": [
-      "itucekirdek-teklifimgelsin"
+      "itucekirdek-teklifimgelsin",
+      "turkeyraised-teklifimgelsin"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -178071,7 +178115,7 @@
     "programSlugs": [
       "workup"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -178087,9 +178131,28 @@
     },
     "id": "workup-finfree",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "acquirer": "Papara",
+    "sameAs": [
+      "turkeyraised-finfree"
+    ],
     "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-26"
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2021-05-20",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Papara",
+          "Gedik Yatirim"
+        ],
+        "url": "https://funding.tech.eu/deals/6D8BBFDF-7E83-4D67-875F-67BAFFD7F1CC"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -178217,7 +178280,12 @@
     },
     "id": "workup-magnus",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-magnus"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "contactEmail": "info@getmagnus.com",
@@ -178354,15 +178422,30 @@
     "country": "Turkey",
     "alsoIn": [
       "turkeyprograms",
+      "turkeyraised",
       "vc212"
     ],
     "sameAs": [
       "turkeyprograms-rudiq",
-      "vc212-rudiq"
+      "vc212-rudiq",
+      "turkeyraised-rudiq"
     ],
     "websiteFrom": "vc212-rudiq",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-12-24",
+        "stage": "",
+        "amountEur": 848392,
+        "investors": [
+          "Savco Yatırım",
+          "Simya VC",
+          "Repie GSYO"
+        ],
+        "url": "https://funding.tech.eu/deals/68D618DD-72A4-454C-97D2-06FC1E07A60D"
+      }
+    ]
   },
   {
     "source": "kworks",
@@ -178740,8 +178823,13 @@
     },
     "id": "lonca-goldtag",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "turkeyraised-goldtag"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "websiteMovedTo": "goldtag.com.tr",
@@ -178985,13 +179073,28 @@
     "id": "lonca-yancep",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-yancep"
+      "turkeyprograms-yancep",
+      "turkeyraised-yancep"
     ],
     "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-26"
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2022-04-05",
+        "stage": "",
+        "amountEur": 319081,
+        "investors": [
+          "hiBoost",
+          "Gedik Yatirim",
+          "Appcent"
+        ],
+        "url": "https://funding.tech.eu/deals/AF2271F7-E1EF-4F43-9100-309E39CDED12"
+      }
+    ]
   },
   {
     "source": "pilot",
@@ -179035,7 +179138,7 @@
     "name": "Finceptor",
     "description": "Capital and liquidity for crypto projects.",
     "logo": "",
-    "website": "",
+    "website": "https://finceptor.app",
     "sourceUrl": "https://egirisim.com/2023/08/07/tt-venturesin-girisim-hizlandirma-programi-pilotun-11-donemine-secilen-7-girisim/",
     "location": "",
     "region": "",
@@ -179055,7 +179158,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/finceptor",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -179065,7 +179168,26 @@
     },
     "id": "pilot-finceptor",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-finceptor"
+    ],
+    "websiteFrom": "turkeyraised-finceptor",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-07-28",
+        "stage": "",
+        "amountEur": 117936,
+        "investors": [
+          "Keiretsu Forum Turkey"
+        ],
+        "url": "https://funding.tech.eu/deals/CE79ACC9-2860-4C74-B3F5-E2B593657FFF"
+      }
+    ]
   },
   {
     "source": "pilot",
@@ -179103,10 +179225,12 @@
     "id": "pilot-finsmart-ai",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-finsmart-ai"
+      "turkeyprograms-finsmart-ai",
+      "turkeyraised-finsmart-ai"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -179534,7 +179658,7 @@
     "name": "Agrio Finans",
     "description": "Finance for farming that is ready for the Green Deal.",
     "logo": "",
-    "website": "",
+    "website": "https://agriofinans.com",
     "sourceUrl": "https://egirisim.com/2023/06/20/visa-avrupa-inovasyon-programinin-2023-donemine-secilen-5-yerli-fintech/",
     "location": "",
     "region": "",
@@ -179564,7 +179688,31 @@
     },
     "id": "turkeyprograms-agrio-finans",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-agrio"
+    ],
+    "websiteFrom": "turkeyraised-agrio",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-25",
+    "websiteMovedTo": "agrio.tr",
+    "rounds": [
+      {
+        "date": "2025-01-13",
+        "stage": "Seed",
+        "amountEur": 346072,
+        "investors": [
+          "Akkök Holding",
+          "Idacapital Ivmelendirme GSYF"
+        ],
+        "unnamedInvestors": [
+          "Undisclosed Investor"
+        ],
+        "url": "https://funding.tech.eu/deals/C883EACF-22DE-481A-83B4-1DE623DB265B"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -179691,8 +179839,13 @@
     },
     "id": "turkeyprograms-bottomup",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "turkeyraised-bottomup"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -180007,10 +180160,12 @@
     "id": "turkeyprograms-finsmart-ai",
     "country": "Turkey",
     "alsoIn": [
-      "pilot"
+      "pilot",
+      "turkeyraised"
     ],
     "sameAs": [
-      "pilot-finsmart-ai"
+      "pilot-finsmart-ai",
+      "turkeyraised-finsmart-ai"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -180689,16 +180844,31 @@
     "id": "turkeyprograms-rudiq",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "vc212",
       "workup"
     ],
     "sameAs": [
       "workup-rudiq",
-      "vc212-rudiq"
+      "vc212-rudiq",
+      "turkeyraised-rudiq"
     ],
     "websiteFrom": "vc212-rudiq",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-12-24",
+        "stage": "",
+        "amountEur": 848392,
+        "investors": [
+          "Savco Yatırım",
+          "Simya VC",
+          "Repie GSYO"
+        ],
+        "url": "https://funding.tech.eu/deals/68D618DD-72A4-454C-97D2-06FC1E07A60D"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -180869,13 +181039,28 @@
     "id": "turkeyprograms-yancep",
     "country": "Turkey",
     "alsoIn": [
-      "lonca"
+      "lonca",
+      "turkeyraised"
     ],
     "sameAs": [
-      "lonca-yancep"
+      "lonca-yancep",
+      "turkeyraised-yancep"
     ],
     "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-26"
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2022-04-05",
+        "stage": "",
+        "amountEur": 319081,
+        "investors": [
+          "hiBoost",
+          "Gedik Yatirim",
+          "Appcent"
+        ],
+        "url": "https://funding.tech.eu/deals/AF2271F7-E1EF-4F43-9100-309E39CDED12"
+      }
+    ]
   },
   {
     "source": "vc212",
@@ -180989,7 +181174,12 @@
     },
     "id": "vc212-iyzico",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-iyzico"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -181176,13 +181366,5319 @@
     "country": "Turkey",
     "alsoIn": [
       "turkeyprograms",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
       "workup-rudiq",
-      "turkeyprograms-rudiq"
+      "turkeyprograms-rudiq",
+      "turkeyraised-rudiq"
     ],
     "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-12-24",
+        "stage": "",
+        "amountEur": 848392,
+        "investors": [
+          "Savco Yatırım",
+          "Simya VC",
+          "Repie GSYO"
+        ],
+        "url": "https://funding.tech.eu/deals/68D618DD-72A4-454C-97D2-06FC1E07A60D"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "MehirApp",
+    "description": "Fintech and insurtech platform.",
+    "logo": "",
+    "website": "https://www.mehir.app",
+    "sourceUrl": "https://funding.tech.eu/deals/93B7FE2D-771B-44D9-8769-73F1CEDF66A5",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/mehirapp",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-mehirapp",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-12-28",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Mustafa Cihat Durmuş"
+        ],
+        "url": "https://funding.tech.eu/deals/93B7FE2D-771B-44D9-8769-73F1CEDF66A5"
+      },
+      {
+        "date": "2025-03-18",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Insha Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/B4A14086-D59D-49B8-9731-5C31D82EFF20"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Bitlab",
+    "description": "Bitlab develops a data analytics and decision-support platform for digital asset markets.",
+    "logo": "",
+    "website": "https://www.bitlab.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/BFB49830-DF35-43E7-BBBA-7EDEFB0316A6",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-bitlab",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-12-08",
+        "stage": "Seed",
+        "amountEur": 24389,
+        "investors": [
+          "Dekapar"
+        ],
+        "url": "https://funding.tech.eu/deals/BFB49830-DF35-43E7-BBBA-7EDEFB0316A6"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Leasingim",
+    "description": "Leasingim operates as a financial technology platform that facilitates businesses in finding financing for their machinery and equipment investments.",
+    "logo": "",
+    "website": "https://www.leasingim.com",
+    "sourceUrl": "https://funding.tech.eu/deals/FC41969A-6CD2-416A-AB23-88FC7C7B18D6",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-leasingim",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-10-20",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Insha GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/FC41969A-6CD2-416A-AB23-88FC7C7B18D6"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Craftgate",
+    "description": "A cloud-based payment gateway.",
+    "logo": "",
+    "website": "https://craftgate.io",
+    "sourceUrl": "https://funding.tech.eu/deals/26243273-7929-4DB1-A713-9805D5D54AEC",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Hakan Erdoğan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Lemi Orhan Ergin",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sabri Onur Tüzün",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Murathan Özcan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/craftgate",
+      "twitter": "https://x.com/craftgateio",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-craftgate",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-craftgate"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@craftgate.io",
+    "rounds": [
+      {
+        "date": "2026-10-12",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Turkven"
+        ],
+        "url": "https://funding.tech.eu/deals/26243273-7929-4DB1-A713-9805D5D54AEC"
+      },
+      {
+        "date": "2023-08-23",
+        "stage": "",
+        "amountEur": 925497,
+        "investors": [
+          "D4 Ventures",
+          "Hepsiburada"
+        ],
+        "url": "https://funding.tech.eu/deals/988FB99E-3F75-4B42-952A-1F630897D7DF"
+      },
+      {
+        "date": "2022-06-01",
+        "stage": "",
+        "amountEur": 1867065,
+        "investors": [
+          "Ak Portfolio Venture Capital",
+          "APY Ventures",
+          "Boğaziçi Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/011C05E7-AAFC-41B8-AAAE-CA05F20131DD"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Figopara",
+    "description": "Figo Commercial Information and Application Platform Inc. was established to develop financial technology applications in Turkey.",
+    "logo": "",
+    "website": "https://figopara.com",
+    "sourceUrl": "https://funding.tech.eu/deals/4C5D66FC-952A-4277-A829-8B2C024B59AF",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Koray Gültekin Bahar",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ahmet Bilgen",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/figopara",
+      "twitter": "https://x.com/figopara",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-figopara",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-08-26",
+        "stage": "",
+        "amountEur": 214243,
+        "investors": [
+          "Teknoloji ve İnovasyon Fonu"
+        ],
+        "url": "https://funding.tech.eu/deals/4C5D66FC-952A-4277-A829-8B2C024B59AF"
+      },
+      {
+        "date": "2022-10-13",
+        "stage": "Series A",
+        "amountEur": 11294794,
+        "investors": [
+          "ScaleX Ventures",
+          "Abdul Latif Jameel General Technology Ventures",
+          "Eczacıbaşı Momentum",
+          "Finberg",
+          "İşbank Maxis Innovative GDP",
+          "L2G Ventures",
+          "Logo Yazılım",
+          "Sabancı Ventures",
+          "TechOne Venture Capital",
+          "TKYB Capital Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/ABF95C91-1CF9-4954-B4B1-989739E3C638"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Vignetim",
+    "description": "Vignetim brings together digital road services for users traveling by car on a single platform.",
+    "logo": "",
+    "website": "https://vignetim.com",
+    "sourceUrl": "https://funding.tech.eu/deals/DBF792AB-283B-482F-ACA3-032523DA6DE2",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/vignetim",
+      "twitter": "https://x.com/vignetim",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-vignetim",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek",
+      "turkeyprograms",
+      "workup"
+    ],
+    "sameAs": [
+      "itucekirdek-vignetim",
+      "workup-vignetim",
+      "turkeyprograms-vignetim"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-07-03",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "İTÜ ARI Teknokent Venture Capital Investment Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/DBF792AB-283B-482F-ACA3-032523DA6DE2"
+      },
+      {
+        "date": "2026-03-27",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Driventure"
+        ],
+        "url": "https://funding.tech.eu/deals/8B69C952-DDCB-4E27-BBCA-730C80259672"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Occo",
+    "description": "Car loan comparison and solutions.",
+    "logo": "",
+    "website": "http://www.occoglobal.com",
+    "sourceUrl": "https://funding.tech.eu/deals/C8A1FCC2-42DE-43C6-A543-868C71029CAB",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "formerNames": [
+      "Tekbaş Teknoloji"
+    ],
+    "id": "turkeyraised-occo",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-04-02",
+        "stage": "Crowdfunding",
+        "amountEur": 334175,
+        "investors": [
+          "Startup Burada"
+        ],
+        "url": "https://funding.tech.eu/deals/C8A1FCC2-42DE-43C6-A543-868C71029CAB"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Fimple",
+    "description": "Fimple, a new generation technology company that offers modern solutions to the needs of the financial sector.",
+    "logo": "",
+    "website": "https://fimple.co.uk",
+    "sourceUrl": "https://funding.tech.eu/deals/01975DEE-1949-49DD-8C84-66FC53656FE6",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Mücahit Gündebahar",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Abdurrahman Çınar",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-fimple",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-fimple"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-01-20",
+        "stage": "",
+        "amountEur": 8526603,
+        "investors": [
+          "Ak Asset Management VC Fund",
+          "DN Capital",
+          "SmartFin"
+        ],
+        "url": "https://funding.tech.eu/deals/01975DEE-1949-49DD-8C84-66FC53656FE6"
+      },
+      {
+        "date": "2025-02-04",
+        "stage": "Series A",
+        "amountEur": 11611030,
+        "investors": [
+          "APY Ventures",
+          "DN Capital",
+          "SmartFin",
+          "Tera Portföy"
+        ],
+        "url": "https://funding.tech.eu/deals/95485239-40FC-4C7E-86E9-2BAE008F0723"
+      },
+      {
+        "date": "2023-12-26",
+        "stage": "",
+        "amountEur": 3175179,
+        "investors": [
+          "APY Ventures",
+          "KT Portföy",
+          "Tera Portföy"
+        ],
+        "url": "https://funding.tech.eu/deals/5D4D908B-1D91-4BD4-A45F-4C868B6CB403"
+      },
+      {
+        "date": "2022-06-03",
+        "stage": "",
+        "amountEur": 1863933,
+        "investors": [
+          "APY Ventures",
+          "KT Portfolio",
+          "Tera Portfolio"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/1239C303-5E6A-4A97-A69A-153F2B7BCCF7"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.9,
+      "phase": "a"
+    }
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Mükellef Teknoloji",
+    "description": "A digital accounting and tax technology startup.",
+    "logo": "",
+    "website": "https://mukellef.co",
+    "sourceUrl": "https://funding.tech.eu/deals/94891993-761B-4608-9457-ECE5E0DB49CB",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Software"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-mukellef-teknoloji",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-12-17",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "APY Ventures",
+          "Finberg",
+          "Turkish Development Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/94891993-761B-4608-9457-ECE5E0DB49CB"
+      },
+      {
+        "date": "2024-06-03",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Finberg",
+          "ANKA Ventures",
+          "Boğaziçi Ventures",
+          "3dots",
+          "APY Ventures",
+          "System Global"
+        ],
+        "url": "https://funding.tech.eu/deals/ED0A1CB3-6FF0-4C6A-B64B-DD46C8EBBB86"
+      },
+      {
+        "date": "2022-04-25",
+        "stage": "Seed",
+        "amountEur": 930579,
+        "investors": [
+          "hiVC",
+          "Oyak Asset Management",
+          "Colendi",
+          "Finberg"
+        ],
+        "url": "https://funding.tech.eu/deals/81E5151F-8E48-4C36-9E64-2A46927E3864"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Manibux",
+    "description": "Manibux provides children with pocket money management solutions.",
+    "logo": "",
+    "website": "http://www.manibux.com",
+    "sourceUrl": "https://funding.tech.eu/deals/F74AEDFC-62CC-49A5-A2B1-2EE3C986132D",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/manibuxharclik",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "İnsha Venture Capital Investment Fund",
+    "id": "turkeyraised-manibux",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-12-10",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Insha Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/F74AEDFC-62CC-49A5-A2B1-2EE3C986132D"
+      },
+      {
+        "date": "2021-10-08",
+        "stage": "",
+        "amountEur": 193968,
+        "investors": [
+          "APY Ventures",
+          "Ayla Cönger",
+          "Nilüfer Günhan"
+        ],
+        "url": "https://funding.tech.eu/deals/21AB1A0A-B844-4339-B1F4-2E496584203B"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Influencer Finance",
+    "description": "A company developing fintech solutions for content creators.",
+    "logo": "",
+    "website": "https://www.influencer.finance",
+    "sourceUrl": "https://funding.tech.eu/deals/3AACA028-47FA-4FA3-B384-32A3D334F98D",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-influencer-finance",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-12-04",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Pars VC"
+        ],
+        "url": "https://funding.tech.eu/deals/3AACA028-47FA-4FA3-B384-32A3D334F98D"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Agra Fintech",
+    "description": "Agra Fintech provides services with its product called CreditBarometer, which provides information flow to departments such as credit allocation, marketing, risk and analytics.",
+    "logo": "",
+    "website": "https://www.agrafintech.com",
+    "sourceUrl": "https://funding.tech.eu/deals/0BAB576E-63BF-4E08-B97F-CA5BE7D6306F",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/agrafintech",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-agra-fintech",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-11-28",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Sistem Global"
+        ],
+        "url": "https://funding.tech.eu/deals/0BAB576E-63BF-4E08-B97F-CA5BE7D6306F"
+      },
+      {
+        "date": "2023-10-23",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Re-Pie Katılım Karma GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/5231A211-1FBC-45D5-95A5-49EF856CA4F6"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "TeklifimGelsin",
+    "description": "TeklifimGelsin is a Personalized Financial Marketplace Platform that enables banks to provide personalized offers for banking demands.",
+    "logo": "",
+    "website": "https://teklifimgelsin.com",
+    "sourceUrl": "https://funding.tech.eu/deals/E0C90860-2BEF-4EF0-8C65-CCE43BD14449",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/teklifimgelsin",
+      "twitter": "https://x.com/TeklifimGelsin",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-teklifimgelsin",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek",
+      "startupwiseguys"
+    ],
+    "sameAs": [
+      "itucekirdek-teklifimgelsin",
+      "startupwiseguys-teklifimgelsin"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-11-06",
+        "stage": "Series A",
+        "amountEur": 3468308,
+        "investors": [
+          "Venture Capital Investment Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/E0C90860-2BEF-4EF0-8C65-CCE43BD14449"
+      },
+      {
+        "date": "2022-06-27",
+        "stage": "Seed",
+        "amountEur": 2270148,
+        "investors": [
+          "Ideal Financial Technologies"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/0EF2E990-2A4B-4E6D-ADCB-84B0F9E0C81E"
+      },
+      {
+        "date": "2022-04-14",
+        "stage": "",
+        "amountEur": 1257498,
+        "investors": [
+          "Keiretsu Forum Turkey"
+        ],
+        "url": "https://funding.tech.eu/deals/24612D1F-B862-41EA-8126-68D6BE9939D0"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Nef Solution",
+    "description": "Turkey-based fintech company specialising in financial risk management and compliance solutions.",
+    "logo": "",
+    "website": "https://www.nefsolution.com",
+    "sourceUrl": "https://funding.tech.eu/deals/8D83435A-830E-4972-973B-BDD537902E1A",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-nef-solution",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-11-05",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "TeamSystem"
+        ],
+        "url": "https://funding.tech.eu/deals/8D83435A-830E-4972-973B-BDD537902E1A"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Portfoy Financial Technologies",
+    "description": "Portfoy Financial Tech. Inc. is a pioneering fintech company based in Bilişim Vadisi, Turkey’s premier technology development hub.",
+    "logo": "",
+    "website": "https://theportfoy.com",
+    "sourceUrl": "https://funding.tech.eu/deals/3729D789-B837-4C71-99AC-19C8165C3A36",
+    "location": "Izmir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/theportfoy",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-portfoy-financial-technologies",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@theportfoy.com",
+    "rounds": [
+      {
+        "date": "2025-10-17",
+        "stage": "",
+        "amountEur": 171218,
+        "investors": [
+          "Inveo Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3729D789-B837-4C71-99AC-19C8165C3A36"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Interzoon Technology",
+    "description": "Interzoon is an integrated digital platform covering all stages of foreign trade processes.",
+    "logo": "",
+    "website": "https://interzoon.com",
+    "sourceUrl": "https://funding.tech.eu/deals/39C093B9-8A25-4D6E-8899-AFE9736322E2",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/interzoon",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-interzoon-technology",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@interzoon.com",
+    "rounds": [
+      {
+        "date": "2025-09-19",
+        "stage": "Pre-Seed",
+        "amountEur": 681663,
+        "investors": [
+          "Ange Makine Inc."
+        ],
+        "url": "https://funding.tech.eu/deals/39C093B9-8A25-4D6E-8899-AFE9736322E2"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Fonmap",
+    "description": "Fonmap, developed by Fonmap Portfolio Management Inc., offers digital access to Capital Markets Board (CMB)-approved venture capital investment funds (VCIFs) and real estate investment funds (REIFs) via a mobile app.",
+    "logo": "",
+    "website": "https://www.fonmap.com",
+    "sourceUrl": "https://funding.tech.eu/deals/F6FB3B1C-9CB3-4B6A-BBD0-1AA0CF5E4D01",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-fonmap",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-09-18",
+        "stage": "Seed",
+        "amountEur": 2538501,
+        "investors": [
+          "Tera GSYO",
+          "Turkcell New Technologies GSYF",
+          "RePie Portfolio"
+        ],
+        "url": "https://funding.tech.eu/deals/F6FB3B1C-9CB3-4B6A-BBD0-1AA0CF5E4D01"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "BottomUP",
+    "description": "A crypto-based social finance platform.",
+    "logo": "",
+    "website": "https://bottomup.app",
+    "sourceUrl": "https://funding.tech.eu/deals/BC76A414-F559-457E-8635-F8AE4678BE62",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bottomupsocial",
+      "twitter": "https://x.com/bottomupsocial",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-bottomup",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-bottomup"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-09-09",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Galata Business Angels (GBA)"
+        ],
+        "url": "https://funding.tech.eu/deals/BC76A414-F559-457E-8635-F8AE4678BE62"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Goldtag",
+    "description": "Goldtag uses blockchain technology to facilitate the trading of precious metals like gold, silver, and platinum, integrating its system across various platforms.",
+    "logo": "",
+    "website": "https://goldtagapp.com",
+    "sourceUrl": "https://funding.tech.eu/deals/6791225E-7140-4F4A-B72E-E4B3F71CB49E",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/goldtag",
+      "twitter": "https://x.com/Goldtag_TR",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-goldtag",
+    "country": "Turkey",
+    "alsoIn": [
+      "lonca"
+    ],
+    "sameAs": [
+      "lonca-goldtag"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "websiteMovedTo": "goldtag.com.tr",
+    "rounds": [
+      {
+        "date": "2025-09-09",
+        "stage": "Series A",
+        "amountEur": 8514986,
+        "investors": [
+          "Colendi",
+          "Finberg",
+          "Inveo Portfolio",
+          "RePie Portfolio",
+          "Turkcell Yeni Teknolojiler GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/6791225E-7140-4F4A-B72E-E4B3F71CB49E"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "MagicPay",
+    "description": "MagicPay serves a wide range of users, from financial institutions to e-commerce platforms.",
+    "logo": "",
+    "website": "https://magicpay.ai",
+    "sourceUrl": "https://funding.tech.eu/deals/91B6BF07-C381-4F46-888B-41A75A5A2736",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/magicpayai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-magicpay",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-magicpay"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "hello@magicpay.ai",
+    "rounds": [
+      {
+        "date": "2025-08-29",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "ENA Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/91B6BF07-C381-4F46-888B-41A75A5A2736"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "ThingsHappen",
+    "description": "ThingsHappen transforms the way you interact with your insurance policies.",
+    "logo": "",
+    "website": "http://www.thingshappen.ai",
+    "sourceUrl": "https://funding.tech.eu/deals/7FAAAF86-B9D0-404C-BCB2-CC7E4EB5B79D",
+    "location": "Izmir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-thingshappen",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2025-08-28",
+        "stage": "",
+        "amountEur": 1712915,
+        "investors": [
+          "ŞirketOrtağım Angel Investor Network"
+        ],
+        "url": "https://funding.tech.eu/deals/7FAAAF86-B9D0-404C-BCB2-CC7E4EB5B79D"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Midas",
+    "description": "Digital stock brokerage app.",
+    "logo": "",
+    "website": "https://www.getmidas.com",
+    "sourceUrl": "https://funding.tech.eu/deals/527AD3C5-0C09-4671-AF7E-6468D318DC8E",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/getmidas",
+      "twitter": "https://x.com/getmidas",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-midas",
+    "country": "Turkey",
+    "alsoIn": [
+      "qnbeyond"
+    ],
+    "sameAs": [
+      "qnbeyond-midas"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-08-20",
+        "stage": "Series B",
+        "amountEur": 68663634,
+        "investors": [
+          "QuantumLight",
+          "QED Investors",
+          "International Finance Corporation (IFC)",
+          "Nigel Morris",
+          "George Rzepecki",
+          "Bek Ventures",
+          "Spice Expeditions LP",
+          "Portage Ventures",
+          "HSG (formerly Sequoia China)",
+          "Spark Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/527AD3C5-0C09-4671-AF7E-6468D318DC8E"
+      },
+      {
+        "date": "2024-04-22",
+        "stage": "",
+        "amountEur": 42325056,
+        "investors": [
+          "Portage of Canada"
+        ],
+        "url": "https://funding.tech.eu/deals/6DD93CF6-6AC0-4A74-A78E-4694EAEC9A12"
+      },
+      {
+        "date": "2022-02-07",
+        "stage": "",
+        "amountEur": 9609505,
+        "investors": [
+          "Revo Capital",
+          "Earlybird Digital East Fund",
+          "Nigel Morris",
+          "Spark Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/E14EE3B6-B37B-4E28-AD04-CF79EE82EF5A"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 11,
+      "times": 2,
+      "phase": "later"
+    }
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Kuantist",
+    "description": "Kuantist is a cryptocurrency exchange platform that enables users to trade digital assets and provides educational resources on crypto markets.",
+    "logo": "",
+    "website": "https://www.kuantist.com",
+    "sourceUrl": "https://funding.tech.eu/deals/52955DEA-365E-436C-B507-4D2778D49241",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/kuantist",
+      "twitter": "https://x.com/kuantist",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-kuantist",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-07-23",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Alpogan Sabri Erdoğan",
+          "Gravity Team",
+          "Murat Çetinkaya"
+        ],
+        "url": "https://funding.tech.eu/deals/52955DEA-365E-436C-B507-4D2778D49241"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Vendapp",
+    "description": "Vendapp is a payment system for vending machines. It is a wallet where users can top-up money and transfer money between friends.",
+    "logo": "",
+    "website": "https://www.vendapp.co",
+    "sourceUrl": "https://funding.tech.eu/deals/FD3DC48A-8E42-4837-BCBE-EAA6D50046E5",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/vendapp-pay",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-vendapp",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-07-23",
+        "stage": "Crowdfunding",
+        "amountEur": 77008,
+        "investors": [
+          "Fonbulucu"
+        ],
+        "url": "https://funding.tech.eu/deals/FD3DC48A-8E42-4837-BCBE-EAA6D50046E5"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "ManageCash",
+    "description": "ManageCash is a mobile-based, insured marketplace platform that simplifies and digitizes end-to-end cash collection and logistics for businesses.",
+    "logo": "",
+    "website": "https://www.managecash.com",
+    "sourceUrl": "https://funding.tech.eu/deals/32DE2A60-8C17-445C-9570-04A565372802",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-managecash",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-06-26",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Pars VC"
+        ],
+        "url": "https://funding.tech.eu/deals/32DE2A60-8C17-445C-9570-04A565372802"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Tamamliyo",
+    "description": "Operating in the field of embedded insurance and travel technologies, Tamamlıyo develops insurance and ancillary income products that can be integrated into digital platforms.",
+    "logo": "",
+    "website": "https://www.tamamliyo.com",
+    "sourceUrl": "https://funding.tech.eu/deals/8E738CDA-48C2-4623-B27F-3A2D1885734E",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-tamamliyo",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek",
+      "qnbeyond",
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "itucekirdek-tamamliyo-com",
+      "qnbeyond-tamamliyo",
+      "turkeyprograms-tamamliyo"
+    ],
+    "rounds": [
+      {
+        "date": "2025-06-26",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Nexrone Global",
+          "Ahmet Taşpınar",
+          "Ali Çebi",
+          "Emre Akman",
+          "Sami Ergüneş",
+          "Şamil Demir",
+          "Selim Gündoğan",
+          "Selman Delir",
+          "Serpil Dedeoğlu",
+          "Taner Selamioğlu",
+          "Yeşim Çevik"
+        ],
+        "unnamedInvestors": [
+          "individual investors"
+        ],
+        "url": "https://funding.tech.eu/deals/8E738CDA-48C2-4623-B27F-3A2D1885734E"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Finrend",
+    "description": "Finrend is a robo-advisor that generates trading signals to help investment decisions with its AI (Artificial Intelligence) based algorithms and enables users to make investment decisions with minimum effort via its…",
+    "logo": "",
+    "website": "https://www.finrend.com",
+    "sourceUrl": "https://funding.tech.eu/deals/5F572D76-F766-4711-ABC2-649418C9F069",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-finrend",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "websiteMovedTo": "finrend.com.tr",
+    "rounds": [
+      {
+        "date": "2025-06-05",
+        "stage": "Crowdfunding",
+        "amountEur": 57197,
+        "investors": [
+          "Nar Fon"
+        ],
+        "url": "https://funding.tech.eu/deals/5F572D76-F766-4711-ABC2-649418C9F069"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Sipay",
+    "description": "End-to-end services in the field of financial technologies.",
+    "logo": "",
+    "website": "https://sipay.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/F55F8259-7309-4555-B0FF-83466FC53211",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2019,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/sipaycomtr",
+      "twitter": "https://x.com/sipaycomtr",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-sipay",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-04-08",
+        "stage": "Series B",
+        "amountEur": 71232877,
+        "investors": [
+          "Elephant VC",
+          "QuantumLight"
+        ],
+        "url": "https://funding.tech.eu/deals/F55F8259-7309-4555-B0FF-83466FC53211"
+      },
+      {
+        "date": "2024-06-04",
+        "stage": "",
+        "amountEur": 13805798,
+        "investors": [
+          "Amrish Rau",
+          "Anfa VC",
+          "Edward Lando",
+          "Jitendra Gupta",
+          "Kunal Shah",
+          "Ravish Naresh"
+        ],
+        "url": "https://funding.tech.eu/deals/26D701BB-1F3D-439E-B2B8-B9968B7A3E3D"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "later"
+    }
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Semosis",
+    "description": "Türkiye's bond platform.",
+    "logo": "",
+    "website": "http://www.semosis.com",
+    "sourceUrl": "https://funding.tech.eu/deals/582E65A4-D8E2-4F52-9AE1-DE3A24FD3FA3",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/semosis",
+      "twitter": "https://x.com/semosis",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-semosis",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-04-04",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Insha Ventures GSYF"
+        ],
+        "unnamedInvestors": [
+          "Undisclosed Investor"
+        ],
+        "url": "https://funding.tech.eu/deals/582E65A4-D8E2-4F52-9AE1-DE3A24FD3FA3"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Valenspara Payment Institution",
+    "description": "Valenspara Payment Institution Inc. provides services as a payment institution licensed by the Central Bank of the Republic of Turkey (CBRT) within the scope of Law No.",
+    "logo": "",
+    "website": "https://valenspara.com",
+    "sourceUrl": "https://funding.tech.eu/deals/0B7AA120-9E47-4D54-9EA9-EAC46D6E6C81",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Albaraka Turk",
+    "id": "turkeyraised-valenspara-payment-institution",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-04-04",
+        "stage": "Growth/Late",
+        "amountEur": 7375511,
+        "investors": [
+          "Insha Ventures GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/0B7AA120-9E47-4D54-9EA9-EAC46D6E6C81"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Finsmart AI",
+    "description": "Finsmart provides world-class financial management in a user-friendly way at an affordable price through its financial management platform and experienced Fractional CFOs.",
+    "logo": "",
+    "website": "https://www.finsmart.ai",
+    "sourceUrl": "https://funding.tech.eu/deals/9C8AD9DA-5E52-4390-88BE-342C98600448",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/finsmartai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-finsmart-ai",
+    "country": "Turkey",
+    "alsoIn": [
+      "pilot",
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "pilot-finsmart-ai",
+      "turkeyprograms-finsmart-ai"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-02-14",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "ENA Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/9C8AD9DA-5E52-4390-88BE-342C98600448"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Mundi",
+    "description": "Istanbul-based fintech making capital market products and investment opportunities accessible to Turkish SMEs.",
+    "logo": "",
+    "website": "https://www.getmundi.app",
+    "sourceUrl": "https://funding.tech.eu/deals/143496F2-A2ED-4387-A563-A9B06DBBA8F1",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-mundi",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-02-12",
+        "stage": "Seed",
+        "amountEur": 2410800,
+        "investors": [
+          "DeBa Ventures",
+          "SpeedInvest"
+        ],
+        "url": "https://funding.tech.eu/deals/143496F2-A2ED-4387-A563-A9B06DBBA8F1"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "TeamSec",
+    "description": "AI-based securitization initiative.",
+    "logo": "",
+    "website": "https://teamsecfin.com",
+    "sourceUrl": "https://funding.tech.eu/deals/AA773410-0BD0-466C-BFCF-BC9B446DF4F5",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-teamsec",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-01-30",
+        "stage": "",
+        "amountEur": 7305585,
+        "investors": [
+          "Deniz Ventures",
+          "Rasmal Ventures",
+          "Emirates NBD"
+        ],
+        "url": "https://funding.tech.eu/deals/AA773410-0BD0-466C-BFCF-BC9B446DF4F5"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Fundero",
+    "description": "Invoice financing for e-commerce companies.",
+    "logo": "",
+    "website": "https://www.fundero.co",
+    "sourceUrl": "https://funding.tech.eu/deals/00521C2E-827B-472B-A21A-96848B258D91",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Uğur Emre Baykal",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Tarık Hayat",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Mehmet Bora Aydın",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/funderoco",
+      "twitter": "https://x.com/funderoco",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-fundero",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-01-27",
+        "stage": "",
+        "amountEur": 379867,
+        "investors": [
+          "Akbank Venture Builder GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/00521C2E-827B-472B-A21A-96848B258D91"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Agrio",
+    "description": "Agrio is an agriculture-focused fintech startup that is Reimagining Agricultural Production and Value Chain Finance.",
+    "logo": "",
+    "website": "https://agriofinans.com",
+    "sourceUrl": "https://funding.tech.eu/deals/C883EACF-22DE-481A-83B4-1DE623DB265B",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-agrio",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-agrio-finans"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "websiteMovedTo": "agrio.tr",
+    "rounds": [
+      {
+        "date": "2025-01-13",
+        "stage": "Seed",
+        "amountEur": 346072,
+        "investors": [
+          "Akkök Holding",
+          "Idacapital Ivmelendirme GSYF"
+        ],
+        "unnamedInvestors": [
+          "Undisclosed Investor"
+        ],
+        "url": "https://funding.tech.eu/deals/C883EACF-22DE-481A-83B4-1DE623DB265B"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Lojipay",
+    "description": "LojiPAY is a fintech initiative that only provides infrastructure services for businesses and licensed payment institutions.",
+    "logo": "",
+    "website": "https://www.lojipay.com",
+    "sourceUrl": "https://funding.tech.eu/deals/D2D8BEEF-6D8F-4E5C-B657-FAD3BF69494B",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/lojipay",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-lojipay",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-01-10",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Diginak.com"
+        ],
+        "url": "https://funding.tech.eu/deals/D2D8BEEF-6D8F-4E5C-B657-FAD3BF69494B"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "DgPays",
+    "description": "Dgpays are into fintech which provides end-to-end payment system for Banks, E-Money Institutions, Telecom and Transportation Operators.",
+    "logo": "",
+    "website": "https://dgpays.com",
+    "sourceUrl": "https://funding.tech.eu/deals/2D8AB944-A536-4B52-AC2A-B73F1EF19727",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2017,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-dgpays",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-12-19",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Mastercard"
+        ],
+        "url": "https://funding.tech.eu/deals/2D8AB944-A536-4B52-AC2A-B73F1EF19727"
+      },
+      {
+        "date": "2024-02-27",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "European Bank for Reconstruction and Development (EBRD)",
+          "Truffle Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/80318E6A-9FCC-4384-B9F4-3F7AF90B2D56"
+      },
+      {
+        "date": "2021-03-24",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/CE911F97-37BB-4A25-F7DF-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "MARS",
+    "description": "Manages a company's whole financial process from one place.",
+    "logo": "",
+    "website": "https://www.marsneo.com",
+    "sourceUrl": "https://funding.tech.eu/deals/F62928A8-3754-4464-9CD3-F395DCAFDD3A",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/marsneotr",
+      "twitter": "https://x.com/marsneo_tr",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-mars",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2024-12-05",
+        "stage": "Seed",
+        "amountEur": 2650000,
+        "investors": [
+          "İCU Venture Capital Investment Partnership",
+          "Kultura",
+          "Startupfon"
+        ],
+        "url": "https://funding.tech.eu/deals/F62928A8-3754-4464-9CD3-F395DCAFDD3A"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Citrea",
+    "description": "Bitcoin rollup startup.",
+    "logo": "",
+    "website": "https://citrea.xyz",
+    "sourceUrl": "https://funding.tech.eu/deals/23FEB36E-1A42-4993-A44C-01479124A79A",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/citrea_xyz",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-citrea",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-11-01",
+        "stage": "Series A",
+        "amountEur": 12861736,
+        "investors": [
+          "Balaji Srinivasan",
+          "dao5",
+          "Erik Voorhees",
+          "Jameson Lopp",
+          "Maven11",
+          "Mert Mumtaz",
+          "Mirana Ventures",
+          "Nikil Viswanathan",
+          "Peter Thiel’s Founders Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/23FEB36E-1A42-4993-A44C-01479124A79A"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Hayhay",
+    "description": "Fintech company.",
+    "logo": "",
+    "website": "https://www.hayhay.com",
+    "sourceUrl": "https://funding.tech.eu/deals/FB18A7A5-EB4A-4450-B4A5-1D690E3A34D2",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/hayhay",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-hayhay",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-08-09",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Finberg"
+        ],
+        "url": "https://funding.tech.eu/deals/FB18A7A5-EB4A-4450-B4A5-1D690E3A34D2"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Colendi",
+    "description": "A multifunctional banking as a service platform that democratizes banking services.",
+    "logo": "",
+    "website": "https://www.colendi.com",
+    "sourceUrl": "https://funding.tech.eu/deals/91B8C5AB-B91A-48DD-A5ED-64C6A9E90B75",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2018,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2016,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Bülent Tekmen",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-colendi",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2024-05-22",
+        "stage": "",
+        "amountEur": 60018467,
+        "investors": [
+          "Citi Ventures",
+          "Finberg",
+          "Hedef Holding",
+          "Migros Ticaret AS",
+          "Re-Pie",
+          "Sepil Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/91B8C5AB-B91A-48DD-A5ED-64C6A9E90B75"
+      },
+      {
+        "date": "2021-09-15",
+        "stage": "Series A",
+        "amountEur": 25372124,
+        "investors": [
+          "Re Pie Portfolio"
+        ],
+        "url": "https://funding.tech.eu/deals/034D0B22-41C4-4303-A2B1-A79C56FC2D89"
+      },
+      {
+        "date": "2021-09-15",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/795BF087-AFB5-4A40-A119-DA68D6DC8BC8"
+      },
+      {
+        "date": "2018-08-28",
+        "stage": "",
+        "amountEur": 2149059,
+        "investors": [
+          "Aslanoba Capital",
+          "Bogazici Ventures",
+          "Next Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/56EA2286-4962-4DF1-D247-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Fingate.io",
+    "description": "Services in the fields of Service Banking (BaaS) and open banking.",
+    "logo": "",
+    "website": "https://fingate.io",
+    "sourceUrl": "https://funding.tech.eu/deals/0AD7DC69-7CF8-4F9B-AC62-DBE170E86373",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Alper Akcan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-fingate-io",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-04-17",
+        "stage": "",
+        "amountEur": 1128032,
+        "investors": [
+          "Koç Venture Capital Investment Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/0AD7DC69-7CF8-4F9B-AC62-DBE170E86373"
+      },
+      {
+        "date": "2023-12-07",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "İGSAŞ",
+          "Alper Çetinkaya"
+        ],
+        "url": "https://funding.tech.eu/deals/3365CC14-37CB-4B6F-8410-CD2BE4346CB3"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Bluedot",
+    "description": "Payment platform for electric vehicle users.",
+    "logo": "",
+    "website": "https://www.thebluedot.co",
+    "sourceUrl": "https://funding.tech.eu/deals/E6BC8191-1286-4E66-BA2C-28D408E57299",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2021,
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Selinay Parlak",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/selinayfilizparlak/",
+        "twitter": "https://twitter.com/selinayfilizp",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d6bb9fdc713e01ad2bf6caf255ded6a8da3716f9.jpg"
+      },
+      {
+        "name": "Ferhat Babacan",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ferhatbabacan/",
+        "twitter": "https://twitter.com/ferhaatbabacaan",
+        "bio": "I’m co-founder and CEO of Bluedot. I was working at Zipcar and Bosch before starting Bluedot. I’m a former national volleyball player in Turkey. I did in high school by feeding worms at home, I received awards from many companies such as Google and Microsoft at the age of 14. As a university climate activist, I participated in many studies. I dropped out of the Munich Technical University, where I went for my master's degree, and we founded Bluedot with my high school friend Selinay.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a8121f5ad1611054208685c0051910e1f1218fbf.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bluedottechnologies",
+      "twitter": "https://x.com/thebluedot_co",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Epic Charging",
+    "id": "turkeyraised-bluedot",
+    "country": "Turkey",
+    "alsoIn": [
+      "pilot",
+      "yc"
+    ],
+    "sameAs": [
+      "yc-bluedot",
+      "pilot-bluedot"
+    ],
+    "foundersFrom": "yc-bluedot",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-01-22",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Revo Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/E6BC8191-1286-4E66-BA2C-28D408E57299"
+      },
+      {
+        "date": "2023-06-26",
+        "stage": "",
+        "amountEur": 4579593,
+        "investors": [
+          "ScaleX Ventures",
+          "Caffeinated Capital",
+          "Ford Driventure",
+          "LACI Impact Fund",
+          "Leap Forward",
+          "Moonpay",
+          "Operator Stack",
+          "Plaid",
+          "Stripe",
+          "Y Combinator"
+        ],
+        "url": "https://funding.tech.eu/deals/D0C1C82E-B8E3-4A00-B939-956A8FBAA9A6"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Turan",
+    "description": "Neobank.",
+    "logo": "",
+    "website": "https://turan.app",
+    "sourceUrl": "https://funding.tech.eu/deals/4B1DB325-E407-493B-B502-3F5FF2A08565",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Özgür Bayraktar",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/turanapp",
+      "twitter": "https://x.com/turanapp",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "United Payment",
+    "id": "turkeyraised-turan",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2024-01-22",
+        "stage": "",
+        "amountEur": 1062728,
+        "investors": [
+          "APY Ventures",
+          "United Payment"
+        ],
+        "url": "https://funding.tech.eu/deals/4B1DB325-E407-493B-B502-3F5FF2A08565"
+      },
+      {
+        "date": "2023-03-14",
+        "stage": "Seed",
+        "amountEur": 981682,
+        "investors": [
+          "APY Ventures",
+          "Caucasus Ventures",
+          "Colendi Ventures",
+          "KT Portfolio",
+          "Neo Portfolio Türkaz Investment Fund",
+          "Re-Pie",
+          "Tera Portfolio",
+          "United Payment"
+        ],
+        "url": "https://funding.tech.eu/deals/E83DAD24-B880-463D-B52E-6020E9196944"
+      },
+      {
+        "date": "2022-09-19",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "Akif Cahit Erdoğan",
+          "Ali Altuğ Koca",
+          "İhsan Elgin",
+          "Joined Payments",
+          "Metin Tarakçı",
+          "Özgür Bayraktar",
+          "Re-Pie",
+          "SGLOBE Yönetim Global Gelişim Hizmetleri",
+          "Yakup Doğan"
+        ],
+        "url": "https://funding.tech.eu/deals/F3A77EE2-2F3B-4B0D-B81E-AD1140735026"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Ödüyo",
+    "description": "Fintech that develops solutions in the fields of online collection and open banking.",
+    "logo": "",
+    "website": "https://www.oduyo.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/3F1A145F-7D80-45C8-AB3E-F09034A978C3",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "QNB eSolutions",
+    "id": "turkeyraised-oduyo",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2023-12-28",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Global Trust Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/3F1A145F-7D80-45C8-AB3E-F09034A978C3"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Igor",
+    "description": "Banking and payment infrastructure services.",
+    "logo": "",
+    "website": "https://www.igor.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/008FB4E2-CD01-4CB2-AD9E-08DA6474E71E",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-igor",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2023-11-21",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Fikir Evi Research Development and Consultancy Inc.",
+          "Aegean Ventures",
+          "DOMiNO Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/008FB4E2-CD01-4CB2-AD9E-08DA6474E71E"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "İzmir Token",
+    "description": "İzmir, Turkey-based fan token concept company for crypto community.",
+    "logo": "",
+    "website": "https://izmirtoken.io",
+    "sourceUrl": "https://funding.tech.eu/deals/6A3E69BA-86FF-4A5C-8DFB-D4EAE02943F0",
+    "location": "Izmir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-izmir-token",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2023-11-07",
+        "stage": "",
+        "amountEur": 328358,
+        "investors": [
+          "TPR Bilişim brands",
+          "Sedart Ocakci"
+        ],
+        "url": "https://funding.tech.eu/deals/6A3E69BA-86FF-4A5C-8DFB-D4EAE02943F0"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "İnteraktif Kredi",
+    "description": "Credit profiles for individual users.",
+    "logo": "",
+    "website": "https://interaktifkredi.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/EEAB1980-9514-4B49-A956-0638994A653E",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-interaktif-kredi",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek",
+      "workup"
+    ],
+    "sameAs": [
+      "itucekirdek-interaktif-kredi",
+      "workup-interaktif-kredi"
+    ],
+    "rounds": [
+      {
+        "date": "2023-11-02",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Alesta Yatırım",
+          "Berkin Özer",
+          "Betül  Özer",
+          "İTÜ ARI Teknokent",
+          "Keiretsu Forum",
+          "Sertaç Özinal"
+        ],
+        "url": "https://funding.tech.eu/deals/EEAB1980-9514-4B49-A956-0638994A653E"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Erguvan",
+    "description": "Digital infrastructure for corporate climate action.",
+    "logo": "",
+    "website": "http://www.erguvan.co",
+    "sourceUrl": "https://funding.tech.eu/deals/19967141-97E7-4720-8AE3-C485DAE2FE70",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-erguvan",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-08-07",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Deniz Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/19967141-97E7-4720-8AE3-C485DAE2FE70"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Kredi Kartı",
+    "description": "Review credit cards, loans and other banking products, learn about their advantages, and apply quickly and easily.",
+    "logo": "",
+    "website": "https://www.kredikarti.co",
+    "sourceUrl": "https://funding.tech.eu/deals/97FD47CE-3403-4B84-95DA-D7FAA7125DFA",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/kredikartico",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-kredi-kart",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2023-08-04",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "Sevda Taner",
+          "Sema Sarsar",
+          "Nazan Zeybek"
+        ],
+        "url": "https://funding.tech.eu/deals/97FD47CE-3403-4B84-95DA-D7FAA7125DFA"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Finceptor",
+    "description": "Finceptor is a DeFi capital and liquidity financing platform natively built for Web3 protocols to access token financing at pre-token, token launch, and post-token stages.",
+    "logo": "",
+    "website": "https://finceptor.app",
+    "sourceUrl": "https://funding.tech.eu/deals/CE79ACC9-2860-4C74-B3F5-E2B593657FFF",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/finceptor",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-finceptor",
+    "country": "Turkey",
+    "alsoIn": [
+      "pilot"
+    ],
+    "sameAs": [
+      "pilot-finceptor"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-07-28",
+        "stage": "",
+        "amountEur": 117936,
+        "investors": [
+          "Keiretsu Forum Turkey"
+        ],
+        "url": "https://funding.tech.eu/deals/CE79ACC9-2860-4C74-B3F5-E2B593657FFF"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Basefunder",
+    "description": "Reliable Crowdfunding Platform Driving the Sustainable Growth of Technological Startups in Turkey.",
+    "logo": "",
+    "website": "https://www.basefunder.com",
+    "sourceUrl": "https://funding.tech.eu/deals/AFD175F4-F122-4F96-BF7D-C91817D5138C",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-basefunder",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2023-06-16",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Yahya Acun",
+          "Ertan Aksu",
+          "Nezih Sipahoğlu",
+          "Jamal Fayoumi"
+        ],
+        "url": "https://funding.tech.eu/deals/AFD175F4-F122-4F96-BF7D-C91817D5138C"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Alternatif SuperApp",
+    "description": "Use the digital wallet of dozens of brands in a single application with the alternative SuperApp, take advantage of the campaigns and pay securely with a QR code!",
+    "logo": "",
+    "website": "https://alternatif.app",
+    "sourceUrl": "https://funding.tech.eu/deals/E39CB6D3-12BB-4852-985A-D2B0876E801F",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-alternatif-superapp",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-24",
+    "websiteMovedTo": "macellan.app",
+    "rounds": [
+      {
+        "date": "2023-06-14",
+        "stage": "",
+        "amountEur": 4348228,
+        "investors": [
+          "Qinvest Portfolio",
+          "Fonangels",
+          "CapitalTurk Holding",
+          "APY Ventures Bilişim Vadisi GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/E39CB6D3-12BB-4852-985A-D2B0876E801F"
+      },
+      {
+        "date": "2022-11-08",
+        "stage": "",
+        "amountEur": 914023,
+        "investors": [
+          "Fonangels.com",
+          "Magellan Advanced Technology Venture Capital Investment Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/5CDACB1A-5CE5-4F64-905F-3BCF06F59D29"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Finekra",
+    "description": "Open banking startup.",
+    "logo": "",
+    "website": "https://finekra.com",
+    "sourceUrl": "https://funding.tech.eu/deals/8AE49F44-C1F8-4FAF-975E-8B15C2996285",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/finekra",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-finekra",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-finekra"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@finekra.com",
+    "rounds": [
+      {
+        "date": "2023-05-09",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Alesta Yatırım",
+          "Sertaç Özinal",
+          "Venture Capital",
+          "Eksim Ventures",
+          "Mindvest GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/8AE49F44-C1F8-4FAF-975E-8B15C2996285"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Techsign",
+    "description": "Full Suite eKYC Solutions For Secure Digital Businesses.",
+    "logo": "",
+    "website": "http://techsign.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/6F76F1C8-ACAF-415F-86BF-125D4116A3D4",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2016,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/techsigninc",
+      "twitter": "https://x.com/techsignit",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-techsign",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-techsign"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "websiteMovedTo": "techsign.ai",
+    "contactEmail": "info@techsign.com.tr",
+    "rounds": [
+      {
+        "date": "2023-05-03",
+        "stage": "",
+        "amountEur": 27166531,
+        "investors": [
+          "Papara"
+        ],
+        "url": "https://funding.tech.eu/deals/6F76F1C8-ACAF-415F-86BF-125D4116A3D4"
+      },
+      {
+        "date": "2021-09-20",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Techmine"
+        ],
+        "url": "https://funding.tech.eu/deals/349C0F79-4527-493D-B728-6FCD962EDB8A"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Metatime",
+    "description": "Financial Services.",
+    "logo": "",
+    "website": "https://metatime.com",
+    "sourceUrl": "https://funding.tech.eu/deals/1EA284B6-1EA9-4FCA-8EC6-CD975DFC6BEE",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-metatime",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2023-04-28",
+        "stage": "",
+        "amountEur": 10017303,
+        "investors": [
+          "Kalyon Ventures",
+          "Yıldız Tekno Venture Capital Investment Trust",
+          "Halkbank",
+          "Türk Telekom Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/1EA284B6-1EA9-4FCA-8EC6-CD975DFC6BEE"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Puan Harca",
+    "description": "Initiative that allows the points earned from different debit cards to be spent by combining them on a single platform.",
+    "logo": "",
+    "website": "https://www.puanharca.com",
+    "sourceUrl": "https://funding.tech.eu/deals/54FC64AC-D7D3-4645-8464-D71027A0650F",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/puanharca",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-puan-harca",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2023-03-09",
+        "stage": "",
+        "amountEur": 947508,
+        "investors": [
+          "iWallet"
+        ],
+        "url": "https://funding.tech.eu/deals/54FC64AC-D7D3-4645-8464-D71027A0650F"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Cenoa",
+    "description": "Blockchain-based based “borderless super wallet” that’s aimed at improving access to dollar-based products in emerging markets.",
+    "logo": "",
+    "website": "https://www.cenoa.com",
+    "sourceUrl": "https://funding.tech.eu/deals/48AA3CF6-ADC3-4FE3-B6BE-97D4ADFED1D5",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/cenoaapp",
+      "twitter": "https://x.com/cenoaapp",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-cenoa",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-02-06",
+        "stage": "Seed",
+        "amountEur": 6495917,
+        "investors": [
+          "Acrew Capital",
+          "Collective Spark",
+          "Human Capital",
+          "Ulu Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/48AA3CF6-ADC3-4FE3-B6BE-97D4ADFED1D5"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "FirstBatch",
+    "description": "At FirstBatch, we are laying the foundations for a more personalized, accessible and safer web3 for DApps and blockchain users.",
+    "logo": "",
+    "website": "https://firstbatch.xyz",
+    "sourceUrl": "https://funding.tech.eu/deals/70F2F392-8525-449C-AB10-867675931025",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-firstbatch",
+    "country": "Turkey",
+    "alsoIn": [
+      "qnbeyond"
+    ],
+    "sameAs": [
+      "qnbeyond-firstbatch"
+    ],
+    "rounds": [
+      {
+        "date": "2022-10-31",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "MEXC Global",
+          "Signum Capital",
+          "Foresight Ventures",
+          "Paribu Ventures",
+          "QNBEYOND Ventures",
+          "Animoca Brands Forj Network"
+        ],
+        "url": "https://funding.tech.eu/deals/70F2F392-8525-449C-AB10-867675931025"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Vepara",
+    "description": "Vepara , a startup that aims to offer services such as virtual pos, money transfer, e-wallet, prepaid cards under a single platform.",
+    "logo": "",
+    "website": "https://www.vepara.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/109A8ED5-BE48-4C14-8E05-BEA02A9099F6",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-vepara",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-09-26",
+        "stage": "",
+        "amountEur": 1713474,
+        "investors": [
+          "Hedef Girişim",
+          "Hedef Holding"
+        ],
+        "url": "https://funding.tech.eu/deals/109A8ED5-BE48-4C14-8E05-BEA02A9099F6"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "F-Ray",
+    "description": "F-Ray , develops machine learning software that saves time and efficiency for financial statement interpreters by making instant algorithmic financial analysis and evaluation of all public or closed companies.",
+    "logo": "",
+    "website": "https://f-rayscoring.com",
+    "sourceUrl": "https://funding.tech.eu/deals/A85CAC9C-191F-4A29-8EBD-C2B7EAD54BA8",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-f-ray",
+    "country": "Turkey",
+    "alsoIn": [
+      "startupwiseguys"
+    ],
+    "sameAs": [
+      "startupwiseguys-f-ray-fintech"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2022-08-17",
+        "stage": "Seed",
+        "amountEur": 93116,
+        "investors": [
+          "Startup Wise Guys"
+        ],
+        "url": "https://funding.tech.eu/deals/A85CAC9C-191F-4A29-8EBD-C2B7EAD54BA8"
+      },
+      {
+        "date": "2022-05-30",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Aktif Ventures",
+          "Mindvest"
+        ],
+        "url": "https://funding.tech.eu/deals/A11A7C97-E877-47F4-A41C-A11D453D6E56"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Param",
+    "description": "Param brand, offers financial services to its corporate and individual customers with accounts, wallets, prepaid cards, virtual POS, physical POS domestic and international money transfer products.",
+    "logo": "",
+    "website": "https://param.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/DBB9DB6B-8F8C-483A-B737-F2294969E18B",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/paramcomtr",
+      "twitter": "https://x.com/paramcomtr",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-param",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2022-06-15",
+        "stage": "",
+        "amountEur": 191736171,
+        "investors": [
+          "Revo Capital",
+          "Alpha Associates",
+          "European Bank for Reconstruction and Development (EBRD)",
+          "CEECAT Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/DBB9DB6B-8F8C-483A-B737-F2294969E18B"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Metavest",
+    "description": "Mobile crypto banking application.",
+    "logo": "",
+    "website": "https://metavest.app",
+    "sourceUrl": "https://funding.tech.eu/deals/9032EB21-F639-447B-9970-0158207739D9",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/metavestapp",
+      "twitter": "https://x.com/MetavestApp",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-metavest",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-05-11",
+        "stage": "Seed",
+        "amountEur": 1516157,
+        "investors": [
+          "Transfero Group"
+        ],
+        "url": "https://funding.tech.eu/deals/9032EB21-F639-447B-9970-0158207739D9"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Yancep",
+    "description": "Micro investment application.",
+    "logo": "",
+    "website": "https://www.yancep.com",
+    "sourceUrl": "https://funding.tech.eu/deals/AF2271F7-E1EF-4F43-9100-309E39CDED12",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-yancep",
+    "country": "Turkey",
+    "alsoIn": [
+      "lonca",
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "lonca-yancep",
+      "turkeyprograms-yancep"
+    ],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2022-04-05",
+        "stage": "",
+        "amountEur": 319081,
+        "investors": [
+          "hiBoost",
+          "Gedik Yatirim",
+          "Appcent"
+        ],
+        "url": "https://funding.tech.eu/deals/AF2271F7-E1EF-4F43-9100-309E39CDED12"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Ödeal",
+    "description": "Odeal is a online payment service company, dedicated in providing wide range of financial solutions to entrepreneurs.",
+    "logo": "",
+    "website": "https://ode.al",
+    "sourceUrl": "https://funding.tech.eu/deals/A319C04A-601D-4BE3-9220-E48ED07BFE7B",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Fevzi Güngör",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-odeal",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-03-29",
+        "stage": "",
+        "amountEur": 3184811,
+        "investors": [
+          "SaltPay"
+        ],
+        "url": "https://funding.tech.eu/deals/A319C04A-601D-4BE3-9220-E48ED07BFE7B"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "BitTurk",
+    "description": "Cryptocurrency exchange.",
+    "logo": "",
+    "website": "https://bitturk.com",
+    "sourceUrl": "https://funding.tech.eu/deals/FA3544DB-5769-41D0-9690-8720C5C44066",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-bitturk",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2021-12-14",
+        "stage": "",
+        "amountEur": 1768503,
+        "investors": [
+          "Başarsoft"
+        ],
+        "url": "https://funding.tech.eu/deals/FA3544DB-5769-41D0-9690-8720C5C44066"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Norma",
+    "description": "Platform that provides banking and financial management services for small businesses and freelancers.",
+    "logo": "",
+    "website": "https://www.norma.co",
+    "sourceUrl": "https://funding.tech.eu/deals/6A87E948-D2A4-47AC-BAEF-3718EE180572",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Pionr",
+    "id": "turkeyraised-norma",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2021-12-13",
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "D4 Ventures",
+          "Global Founders Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/6A87E948-D2A4-47AC-BAEF-3718EE180572"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Tarfin",
+    "description": "Farmers buy seed and fertiliser now and pay after the harvest.",
+    "logo": "",
+    "website": "https://www.tarfin.com",
+    "sourceUrl": "https://www.yara.com/news-and-media/news/archive/2021/yara-growth-ventures-invests-in-leading-turkish-agriculture-fintech-tarfin-as-part-of-usd-8m-financing/",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Agritech",
+      "Fintech"
+    ],
+    "year": 2018,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-tarfin",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2021-12-09",
+        "stage": "",
+        "amountEur": 6768000,
+        "investors": [
+          "Yara Growth Ventures",
+          "Quona Capital",
+          "Elevator Ventures",
+          "Syngenta Group Ventures",
+          "Collective Spark",
+          "Wamda Capital"
+        ],
+        "url": "https://www.yara.com/news-and-media/news/archive/2021/yara-growth-ventures-invests-in-leading-turkish-agriculture-fintech-tarfin-as-part-of-usd-8m-financing/",
+        "by": "yara.com"
+      },
+      {
+        "date": "2020-09-01",
+        "month": true,
+        "stage": "Series A",
+        "amountEur": 4380000,
+        "investors": [
+          "Quona Capital",
+          "Elevator Ventures",
+          "Syngenta Ventures",
+          "Collective Spark",
+          "Wamda Capital"
+        ],
+        "url": "https://www.wamda.com/en/2020/09/tarfin-closes-series-round-participation-wamda",
+        "by": "wamda.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "CryptoIndexSeries",
+    "description": "AI-driven, institutional-grade data, analytics and trading tools for Crypto Markets.",
+    "logo": "",
+    "website": "http://cryptoindexseries.com",
+    "sourceUrl": "https://funding.tech.eu/deals/A5D24314-E4D5-4F1D-BCFE-33EB2BBBA462",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-cryptoindexseries",
+    "country": "Turkey",
+    "alsoIn": [
+      "pilot"
+    ],
+    "sameAs": [
+      "pilot-cryptoindexseries"
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-24",
+    "websiteMovedTo": "puravidatreeservice.com",
+    "rounds": [
+      {
+        "date": "2021-12-03",
+        "stage": "",
+        "amountEur": 144411,
+        "investors": [
+          "F10 FinTech Incubator & Accelerator"
+        ],
+        "url": "https://funding.tech.eu/deals/A5D24314-E4D5-4F1D-BCFE-33EB2BBBA462"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Fongogo",
+    "description": "Fongogo is an investment supporting firm to any project to provide products and services related sub-supporters.",
+    "logo": "",
+    "website": "https://fongogo.com",
+    "sourceUrl": "https://funding.tech.eu/deals/E078F916-31EE-49F4-9AB3-EA97080F9B54",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/fongogo",
+      "twitter": "https://x.com/fongogo_",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-fongogo",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2021-07-01",
+        "stage": "",
+        "amountEur": 212957,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/E078F916-31EE-49F4-9AB3-EA97080F9B54"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "weepay",
+    "description": "Weepay is a payment receipt system management platform that offers.",
+    "logo": "",
+    "website": "https://weepay.co",
+    "sourceUrl": "https://funding.tech.eu/deals/DC047639-F5B5-4FC5-8215-E1BE03A9C6A7",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-weepay",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2021-06-18",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Rüz-gar Enerji"
+        ],
+        "url": "https://funding.tech.eu/deals/DC047639-F5B5-4FC5-8215-E1BE03A9C6A7"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Finfree",
+    "description": "Domestic investment platform.",
+    "logo": "",
+    "website": "https://www.finfree.co",
+    "sourceUrl": "https://funding.tech.eu/deals/6D8BBFDF-7E83-4D67-875F-67BAFFD7F1CC",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Papara",
+    "id": "turkeyraised-finfree",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-finfree"
+    ],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2021-05-20",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Papara",
+          "Gedik Yatirim"
+        ],
+        "url": "https://funding.tech.eu/deals/6D8BBFDF-7E83-4D67-875F-67BAFFD7F1CC"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "PayTR",
+    "description": "PayTR is a financial processes firm that provides payment channel solutions, virtual POS, money transfer and e-money services.",
+    "logo": "",
+    "website": "https://www.paytr.com",
+    "sourceUrl": "https://funding.tech.eu/deals/5F4BBCBB-D46E-454E-9BDC-5C265745ED4C",
+    "location": "Izmir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/paytr",
+      "twitter": "https://x.com/paytrcom",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-paytr",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2021-05-07",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Actera Group"
+        ],
+        "url": "https://funding.tech.eu/deals/5F4BBCBB-D46E-454E-9BDC-5C265745ED4C"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Mobilexpress",
+    "description": "Online payments for companies.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/2020/07/06/mobilexpress-collective-spark-2-milyon-dolar-yatirim/",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2020,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-mobilexpress",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2020-07-06",
+        "stage": "Series A",
+        "amountEur": 1752000,
+        "investors": [
+          "Collective Spark"
+        ],
+        "url": "https://webrazzi.com/2020/07/06/mobilexpress-collective-spark-2-milyon-dolar-yatirim/",
+        "by": "webrazzi.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Foriba",
+    "description": "E-invoices and other electronic tax documents.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/2018/02/12/foriba-b-serisi-yatirim-turunda-5-milyon-dolarlik-yatirim-aldi/",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Software"
+    ],
+    "year": 2018,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Sovos",
+    "id": "turkeyraised-foriba",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2018-02-12",
+        "stage": "Series B",
+        "amountEur": 4235000,
+        "investors": [
+          "International Finance Corporation",
+          "Revo Capital",
+          "Endeavor Catalyst"
+        ],
+        "url": "https://webrazzi.com/2018/02/12/foriba-b-serisi-yatirim-turunda-5-milyon-dolarlik-yatirim-aldi/",
+        "by": "webrazzi.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Iyzico",
+    "description": "Turkish online payment services provider.",
+    "logo": "",
+    "website": "https://www.iyzico.com",
+    "sourceUrl": "https://funding.tech.eu/deals/9A363F85-E512-4FB8-A3FE-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2013,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2012,
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/iyzico",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "PayU",
+    "id": "turkeyraised-iyzico",
+    "country": "Turkey",
+    "alsoIn": [
+      "vc212"
+    ],
+    "sameAs": [
+      "vc212-iyzico"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-07-01",
+        "stage": "Series C",
+        "amountEur": 2559727,
+        "investors": [
+          "Amadeus Capital Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/FF1788B1-0093-4CF6-A3FF-08D91092C887"
+      },
+      {
+        "date": "2017-01-01",
+        "stage": "Series C",
+        "amountEur": 11384119,
+        "investors": [
+          "212",
+          "International Finance Corporation",
+          "Vostok Emerging Finance (VEF)"
+        ],
+        "url": "https://funding.tech.eu/deals/9A363F85-E512-4FB8-A3FE-08D91092C887"
+      },
+      {
+        "date": "2015-05-01",
+        "stage": "Series C",
+        "amountEur": 5528310,
+        "investors": [
+          "212",
+          "Endeavor",
+          "International Finance Corporation",
+          "Speedinvest"
+        ],
+        "url": "https://funding.tech.eu/deals/F1DDFD3A-7CA7-47F9-A3FD-08D91092C887"
+      },
+      {
+        "date": "2014-08-01",
+        "stage": "Series A",
+        "amountEur": 1046416,
+        "investors": [
+          "212",
+          "Speedinvest"
+        ],
+        "url": "https://funding.tech.eu/deals/117E0B6D-A222-47CD-A3FC-08D91092C887"
+      },
+      {
+        "date": "2013-07-01",
+        "stage": "Seed",
+        "amountEur": 1070336,
+        "investors": [
+          "Netprice.com",
+          "Speedinvest"
+        ],
+        "url": "https://funding.tech.eu/deals/B2F120E1-7322-44E9-A3FB-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Parasut",
+    "description": "For small businesses and entrepreneurs easy recovery tracking and billing management.",
+    "logo": "",
+    "website": "https://www.parasut.com",
+    "sourceUrl": "https://funding.tech.eu/deals/36503F61-806A-4116-A4EF-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software",
+      "Fintech"
+    ],
+    "year": 2013,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2013,
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Sean X. Yu",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Andaç Türkmen",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Fahri Özkaramanlı",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/parasutcom",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Mikro and Zirve",
+    "id": "turkeyraised-parasut",
+    "country": "Turkey",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-parasut"
+    ],
+    "foundersFrom": "500-parasut",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2016-11-01",
+        "stage": "Series B",
+        "amountEur": 1820000,
+        "investors": [
+          "500 Startups",
+          "Diffusion Capital Partners",
+          "Revo Capital",
+          "Ribbit Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/36503F61-806A-4116-A4EF-08D91092C887"
+      },
+      {
+        "date": "2015-04-01",
+        "stage": "Series A",
+        "amountEur": 1858909,
+        "investors": [
+          "Revo Capital",
+          "Ribbit Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/2203B071-8E27-4795-A4EC-08D91092C887"
+      },
+      {
+        "date": "2014-01-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Revo Capital",
+          "Ribbit Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/2750B6A9-62D7-46D0-A4EE-08D91092C887"
+      },
+      {
+        "date": "2013-11-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Revo Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/433BDE91-7FD9-4CBB-A4ED-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Cardtek",
+    "description": "Global payment processing solution provider.",
+    "logo": "",
+    "website": "http://www.cardtek.com",
+    "sourceUrl": "https://funding.tech.eu/deals/ECA92875-7A14-451B-B7EB-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2016,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2001,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-cardtek",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2016-02-01",
+        "stage": "Series C",
+        "amountEur": 17500000,
+        "investors": [
+          "Revo Capital",
+          "MV Holding"
+        ],
+        "url": "https://funding.tech.eu/deals/ECA92875-7A14-451B-B7EB-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Coin-Turk",
+    "description": "Turkish bitcoin portal.",
+    "logo": "",
+    "website": "http://coin-turk.com",
+    "sourceUrl": "https://funding.tech.eu/deals/286808AD-D7D5-4A82-B7F4-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Media",
+      "Fintech"
+    ],
+    "year": 2016,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2014,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-coin-turk",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2016-01-01",
+        "stage": "",
+        "amountEur": 12859,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/286808AD-D7D5-4A82-B7F4-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Ininal",
+    "description": "Reloadable prepaid card provider.",
+    "logo": "",
+    "website": "http://ininal.com",
+    "sourceUrl": "https://funding.tech.eu/deals/942E107F-A54D-40AE-A306-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2012,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2012,
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/ininal",
+      "twitter": "https://x.com/ininal",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Multinet UP",
+    "id": "turkeyraised-ininal",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2015-09-01",
+        "stage": "Series B",
+        "amountEur": 735622,
+        "investors": [
+          "Aslanoba Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/942E107F-A54D-40AE-A306-08D91092C887"
+      },
+      {
+        "date": "2015-05-01",
+        "stage": "Growth/Late",
+        "amountEur": 178333,
+        "investors": [
+          "Aslanoba Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/DD009823-2D91-4B8E-A307-08D91092C887"
+      },
+      {
+        "date": "2014-08-01",
+        "stage": "Series B",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/6F21952A-B1F2-4A47-A309-08D91092C887"
+      },
+      {
+        "date": "2013-06-01",
+        "stage": "Series A",
+        "amountEur": null,
+        "investors": [
+          "Aslanoba Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/1C470766-FE87-436B-A30A-08D91092C887"
+      },
+      {
+        "date": "2012-05-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/B12C965F-D644-4F03-A30B-08D91092C887"
+      },
+      {
+        "date": "2012-03-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/C21D52FC-770B-4BFD-A30C-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Enuygun",
+    "description": "An online service comparing finance and insurance products.",
+    "logo": "",
+    "website": "http://www.enuygun.com",
+    "sourceUrl": "https://funding.tech.eu/deals/9DA42B74-E50D-4528-9F9F-08D91092C887",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Fintech"
+    ],
+    "year": 2008,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2008,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-enuygun",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2010-05-01",
+        "stage": "Seed",
+        "amountEur": 299662,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/9DA42B74-E50D-4528-9F9F-08D91092C887"
+      },
+      {
+        "date": "2008-12-01",
+        "stage": "Seed",
+        "amountEur": 110002,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/F81D6A4C-377D-426E-9F9E-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "turkeyraised-haso",
+    "source": "turkeyraised",
+    "name": "HASO",
+    "description": "HASO is a \"Buy Now, Pay Later\" (BNPL) platform.",
+    "logo": "",
+    "website": "https://www.haso.com.tr",
+    "sourceUrl": "https://funding.tech.eu/companies/haso-7d1df504",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Tarfin Flex",
+    "acquiredYear": 2026,
+    "acquiredSource": "https://funding.tech.eu/companies/haso-7d1df504",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "turkeyraised-oldubil",
+    "source": "turkeyraised",
+    "name": "OlduBil",
+    "description": "OlduBil offers its users digital financial solutions focused on convenience and profitability.",
+    "logo": "",
+    "website": "https://www.oldubil.com.tr",
+    "sourceUrl": "https://funding.tech.eu/companies/oldubil-3365dbe8",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "MARS",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://funding.tech.eu/companies/oldubil-3365dbe8",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "turkeyraised-yazara",
+    "source": "turkeyraised",
+    "name": "Yazara",
+    "description": "Turns Android phones into card terminals.",
+    "logo": "",
+    "website": "https://www.yazara.com",
+    "sourceUrl": "https://finextra.com/pressarticle/102198/global-payments-acquires-yazara",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Global Payments",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://finextra.com/pressarticle/102198/global-payments-acquires-yazara",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "id": "turkeyraised-paynet",
+    "source": "turkeyraised",
+    "name": "Paynet",
+    "description": "Paynet is a leading financial technology company that digitalizes the financial processes of 30,000 businesses operating in different sectors today.",
+    "logo": "",
+    "website": "https://www.paynet.com.tr",
+    "sourceUrl": "https://funding.tech.eu/companies/paynet-63509126",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/paynetodeme",
+      "twitter": "https://x.com/paynetodeme",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "iyzico",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://funding.tech.eu/companies/paynet-63509126",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "turkeyraised-stablex",
+    "source": "turkeyraised",
+    "name": "Stablex",
+    "description": "Cryptocurrency trading platform.",
+    "logo": "",
+    "website": "https://stablex.com.tr",
+    "sourceUrl": "https://funding.tech.eu/companies/stablex-3dfffc63",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/stablexturkiye",
+      "twitter": "https://x.com/Stablex_Turkiye",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Ak Yatırım",
+    "acquiredYear": 2023,
+    "acquiredSource": "https://funding.tech.eu/companies/stablex-3dfffc63",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "turkeyraised-startupmarket",
+    "source": "turkeyraised",
+    "name": "StartupMarket",
+    "description": "Digital platform of the entrepreneurial ecosystem.",
+    "logo": "",
+    "website": "https://startupmarket.co",
+    "sourceUrl": "https://funding.tech.eu/companies/startupmarket-854d5007",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/startupmarket",
+      "twitter": "https://x.com/StartupMarketSM",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Fongogo",
+    "acquiredYear": 2023,
+    "acquiredSource": "https://funding.tech.eu/companies/startupmarket-854d5007",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "turkeyraised-paypad",
+    "source": "turkeyraised",
+    "name": "PayPad",
+    "description": "High-end point-of-sale system provider.",
+    "logo": "",
+    "website": "https://www.paypadapp.com",
+    "sourceUrl": "https://funding.tech.eu/companies/paypad-8b5c819a",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "HotelRunner",
+    "acquiredYear": 2023,
+    "acquiredSource": "https://funding.tech.eu/companies/paypad-8b5c819a",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-24",
+    "websiteMovedTo": "hotelrunner.com"
+  },
+  {
+    "id": "turkeyraised-paycore",
+    "source": "turkeyraised",
+    "name": "Paycore",
+    "description": "End-to-end payment technology solutions to the banking, telecommunications, payment service providers, public services and retail sectors.",
+    "logo": "",
+    "website": "https://paycore.com",
+    "sourceUrl": "https://funding.tech.eu/companies/paycore-b3ea3613",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/paycoregroup",
+      "twitter": "https://x.com/paycoregroup",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Param",
+    "acquiredYear": 2023,
+    "acquiredSource": "https://funding.tech.eu/companies/paycore-b3ea3613",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "turkeyraised-takside-pos",
+    "source": "turkeyraised",
+    "name": "Takside POS",
+    "description": "Payment by credit card in taxis.",
+    "logo": "",
+    "website": "https://www.taksidepos.com",
+    "sourceUrl": "https://funding.tech.eu/companies/takside-pos-1787c567",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Ödeal",
+    "acquiredYear": 2022,
+    "acquiredSource": "https://funding.tech.eu/companies/takside-pos-1787c567",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "turkeyraised-pozitron",
+    "source": "turkeyraised",
+    "name": "Pozitron",
+    "description": "Mobile banking and payment apps.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://finextra.com/newsarticle/25684/monitise-buys-turkish-mobile-money-firm-pozitron-yazilim",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2000,
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Monitise",
+    "acquiredYear": 2014,
+    "acquiredSource": "https://finextra.com/newsarticle/25684/monitise-buys-turkish-mobile-money-firm-pozitron-yazilim",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "id": "turkeyraised-papara",
+    "source": "turkeyraised",
+    "name": "Papara",
+    "description": "Payment account and card for millions of people in Turkey, a unicorn since 2023.",
+    "logo": "",
+    "website": "https://www.papara.com",
+    "sourceUrl": "https://www.pymnts.com/digital-payments/2023/papara-becomes-turkeys-first-fintech-unicorn-with-beka-finance-deal/",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": "",
+    "program": "Known without a round",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": []
   }
 ]

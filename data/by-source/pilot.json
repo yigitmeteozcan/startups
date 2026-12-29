@@ -110,10 +110,14 @@
     "id": "pilot-agrovisio",
     "country": "Turkey",
     "alsoIn": [
+      "startupwiseguys",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-agrovisio"
+      "startupwiseguys-agrovisio",
+      "workup-agrovisio",
+      "turkeyraised-agrovisio"
     ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-27"
@@ -275,7 +279,23 @@
       "vc212-b2metric"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-25"
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2024-01-04",
+        "stage": "",
+        "amountEur": 1080000,
+        "investors": [
+          "Simya VC",
+          "Maxis",
+          "Inveo Ventures",
+          "TT Ventures",
+          "Mindvest"
+        ],
+        "url": "https://212.vc/simya-vc-led-b2metrics-1-25m-fundraising-round/",
+        "by": "212.vc"
+      }
+    ]
   },
   {
     "source": "pilot",
@@ -311,9 +331,37 @@
     },
     "id": "pilot-barty",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-barty"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2021-09-03",
+        "stage": "",
+        "amountEur": 1684636,
+        "investors": [
+          "Kültepe Investment",
+          "Faik Ulutaş",
+          "Alper Şener",
+          "Engin Aktürk",
+          "Figen Korun",
+          "Doğukan Alan",
+          "Geometri Venture Development",
+          "Sevi Bozoğlu",
+          "Alesta Yatırım",
+          "Erman Kumcu",
+          "Asuman Dayıcan Abdullatiff",
+          "Kanca Ventures",
+          "Keiretsu Forum Turkey"
+        ],
+        "url": "https://funding.tech.eu/deals/3CC2F7F5-1F55-49F4-9CBA-098147190579"
+      }
+    ]
   },
   {
     "source": "pilot",
@@ -348,10 +396,12 @@
     "id": "pilot-blok-z",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-blok-z"
+      "turkeyprograms-blok-z",
+      "turkeyraised-blok-z"
     ],
     "rounds": [
       {
@@ -381,7 +431,7 @@
     "programSlugs": [
       "pilot"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -414,10 +464,14 @@
     "id": "pilot-bluedot",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "yc"
     ],
+    "status": "acquired",
+    "acquirer": "Epic Charging",
     "sameAs": [
-      "yc-bluedot"
+      "yc-bluedot",
+      "turkeyraised-bluedot"
     ],
     "foundersFrom": "yc-bluedot",
     "websiteStatus": "ok",
@@ -522,10 +576,12 @@
     "id": "pilot-cameralyze",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-cameralyze"
+      "workup-cameralyze",
+      "turkeyraised-cameralyze"
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-25",
@@ -658,12 +714,14 @@
     "alsoIn": [
       "kworks",
       "turkeyprograms",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
       "workup-co-one",
       "kworks-co-one",
-      "turkeyprograms-co-one"
+      "turkeyprograms-co-one",
+      "turkeyraised-co-one"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -810,10 +868,26 @@
     },
     "id": "pilot-cryptoindexseries",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-cryptoindexseries"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-24",
-    "websiteMovedTo": "puravidatreeservice.com"
+    "websiteMovedTo": "puravidatreeservice.com",
+    "rounds": [
+      {
+        "date": "2021-12-03",
+        "stage": "",
+        "amountEur": 144411,
+        "investors": [
+          "F10 FinTech Incubator & Accelerator"
+        ],
+        "url": "https://funding.tech.eu/deals/A5D24314-E4D5-4F1D-BCFE-33EB2BBBA462"
+      }
+    ]
   },
   {
     "source": "pilot",
@@ -905,7 +979,7 @@
     "name": "egaranti",
     "description": "Keeps the guarantees of all products in one place.",
     "logo": "",
-    "website": "",
+    "website": "https://bau-hub.com",
     "sourceUrl": "https://egirisim.com/2023/08/07/tt-venturesin-girisim-hizlandirma-programi-pilotun-11-donemine-secilen-7-girisim/",
     "location": "",
     "region": "",
@@ -936,10 +1010,46 @@
     "id": "pilot-egaranti",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-egaranti"
+      "turkeyprograms-egaranti",
+      "turkeyraised-egaranti"
+    ],
+    "websiteFrom": "turkeyraised-egaranti",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-10-09",
+        "stage": "Seed",
+        "amountEur": 981617,
+        "investors": [
+          "Techpoint",
+          "Aloqa Ventures",
+          "Hedef Holding"
+        ],
+        "url": "https://funding.tech.eu/deals/DBC436AC-AF52-41E5-AE78-2F19C841677A"
+      },
+      {
+        "date": "2024-01-04",
+        "stage": "",
+        "amountEur": 552000,
+        "investors": [
+          "Startup Here"
+        ],
+        "url": "https://funding.tech.eu/deals/7D4A9C6E-9501-4917-ADBE-59B845074C38"
+      },
+      {
+        "date": "2022-08-05",
+        "stage": "Pre-Seed",
+        "amountEur": 152296,
+        "investors": [
+          "Startup Here"
+        ],
+        "url": "https://funding.tech.eu/deals/C8E1747C-BD34-40A4-8673-B19C781589D3"
+      }
     ]
   },
   {
@@ -1072,7 +1182,7 @@
     "name": "Finceptor",
     "description": "Capital and liquidity for crypto projects.",
     "logo": "",
-    "website": "",
+    "website": "https://finceptor.app",
     "sourceUrl": "https://egirisim.com/2023/08/07/tt-venturesin-girisim-hizlandirma-programi-pilotun-11-donemine-secilen-7-girisim/",
     "location": "",
     "region": "",
@@ -1092,7 +1202,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/finceptor",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -1102,7 +1212,26 @@
     },
     "id": "pilot-finceptor",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-finceptor"
+    ],
+    "websiteFrom": "turkeyraised-finceptor",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-07-28",
+        "stage": "",
+        "amountEur": 117936,
+        "investors": [
+          "Keiretsu Forum Turkey"
+        ],
+        "url": "https://funding.tech.eu/deals/CE79ACC9-2860-4C74-B3F5-E2B593657FFF"
+      }
+    ]
   },
   {
     "source": "pilot",
@@ -1140,10 +1269,12 @@
     "id": "pilot-finsmart-ai",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-finsmart-ai"
+      "turkeyprograms-finsmart-ai",
+      "turkeyraised-finsmart-ai"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -1428,11 +1559,13 @@
     "country": "Turkey",
     "alsoIn": [
       "startupwiseguys",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
       "startupwiseguys-hardal",
-      "turkeyprograms-hardal"
+      "turkeyprograms-hardal",
+      "turkeyraised-hardal"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -1487,7 +1620,12 @@
     },
     "id": "pilot-heviai",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-hevi-ai"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
     "rounds": [
@@ -1717,7 +1855,7 @@
     "name": "Medialyzer",
     "description": "Measures advertising on TV and other media with AI.",
     "logo": "",
-    "website": "",
+    "website": "https://www.medialyzer.com",
     "sourceUrl": "https://egirisim.com/2023/08/07/tt-venturesin-girisim-hizlandirma-programi-pilotun-11-donemine-secilen-7-girisim/",
     "location": "",
     "region": "",
@@ -1737,8 +1875,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/medialyzercom",
+      "twitter": "https://x.com/medialyzercom",
       "facebook": "",
       "crunchbase": ""
     },
@@ -1747,7 +1885,30 @@
     },
     "id": "pilot-medialyzer",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-medialyzer"
+    ],
+    "websiteFrom": "turkeyraised-medialyzer",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-01-05",
+        "stage": "",
+        "amountEur": 1766941,
+        "investors": [
+          "TechOne VC",
+          "twozero Ventures",
+          "Behiç Pektaş",
+          "Ünal Cem Sungur",
+          "Kültepe Investment"
+        ],
+        "url": "https://funding.tech.eu/deals/94008828-AD0E-4554-9294-D3E8E88290FF"
+      }
+    ]
   },
   {
     "source": "pilot",
@@ -1861,10 +2022,12 @@
     "id": "pilot-myth-ai",
     "country": "Turkey",
     "alsoIn": [
-      "itucekirdek"
+      "itucekirdek",
+      "turkeyraised"
     ],
     "sameAs": [
-      "itucekirdek-myth-yapay-zeka-ve-tekstil-a-s"
+      "itucekirdek-myth-yapay-zeka-ve-tekstil-a-s",
+      "turkeyraised-myth-ai"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -2020,13 +2183,27 @@
     "id": "pilot-octovan",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-octovan"
+      "workup-octovan",
+      "turkeyraised-octovan"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-09-19",
+        "stage": "",
+        "amountEur": 629316,
+        "investors": [
+          "Arz Portfolio",
+          "Vinci Investment"
+        ],
+        "url": "https://funding.tech.eu/deals/A1B736F1-EECD-4272-B56D-038B12BEB43E"
+      }
+    ]
   },
   {
     "source": "pilot",
@@ -2064,10 +2241,12 @@
     "id": "pilot-ono",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-ono"
+      "turkeyprograms-ono",
+      "turkeyraised-ono"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -2092,6 +2271,15 @@
           "Erkin Fındık"
         ],
         "url": "https://funding.tech.eu/deals/0F4EEFC8-6891-431C-97FF-A21BE4021EC6"
+      },
+      {
+        "date": "2023-09-05",
+        "stage": "",
+        "amountEur": 931880,
+        "investors": [
+          "Alesta Investment"
+        ],
+        "url": "https://funding.tech.eu/deals/E88B1D46-0111-430A-81AC-3F5072A5AB41"
       }
     ]
   },
@@ -2735,9 +2923,31 @@
     },
     "id": "pilot-robomotion",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-robomotion"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2021-06-09",
+        "stage": "",
+        "amountEur": 985523,
+        "investors": [
+          "hiVC",
+          "Ahmet Bilgen",
+          "Lima Ventures",
+          "Koray Bahar",
+          "Agah Uğur",
+          "İzzet Halyo",
+          "Arman Eker"
+        ],
+        "url": "https://funding.tech.eu/deals/C597830E-FE90-4E34-87A4-A094E9D70BAA"
+      }
+    ]
   },
   {
     "source": "pilot",
@@ -3099,6 +3309,7 @@
       "cdl",
       "itucekirdek",
       "turkeyprograms",
+      "turkeyraised",
       "vc212"
     ],
     "sameAs": [
@@ -3106,7 +3317,8 @@
       "itucekirdek-syntonym",
       "cdl-syntonym",
       "turkeyprograms-syntonym",
-      "vc212-syntonym"
+      "vc212-syntonym",
+      "turkeyraised-syntonym"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -3255,11 +3467,13 @@
     "country": "Turkey",
     "alsoIn": [
       "qnbeyond",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
       "qnbeyond-venuex",
-      "turkeyprograms-venuex"
+      "turkeyprograms-venuex",
+      "turkeyraised-venuex"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -3340,7 +3554,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Balca Yilmaz",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kazim Caglar Erat",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/werovercom",
       "twitter": "",
@@ -3353,15 +3578,20 @@
     "id": "pilot-werover",
     "country": "Turkey",
     "alsoIn": [
+      "alchemist",
       "itucekirdek",
+      "turkeyraised",
       "vc212",
       "workup"
     ],
     "sameAs": [
+      "alchemist-werover",
       "itucekirdek-werover",
       "workup-werover",
-      "vc212-werover"
+      "vc212-werover",
+      "turkeyraised-werover"
     ],
+    "foundersFrom": "alchemist-werover",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@werover.com",
@@ -3471,11 +3701,13 @@
     "country": "Turkey",
     "alsoIn": [
       "turkeyprograms",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
       "workup-zuzzuu",
-      "turkeyprograms-zuzzuu"
+      "turkeyprograms-zuzzuu",
+      "turkeyraised-zuzzuu"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",

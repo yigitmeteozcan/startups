@@ -47455,7 +47455,7 @@
     "name": "Rototip",
     "description": "Lists small manufacturing workshops and their prices online.",
     "logo": "",
-    "website": "",
+    "website": "https://www.rototip.com",
     "sourceUrl": "https://egirisim.com/2023/07/12/yapi-kredi-fast-frwrd-hizlandirma-programinin-2023-yili-demo-gununde-sunum-yapan-15-girisim/",
     "location": "",
     "region": "",
@@ -47484,7 +47484,28 @@
     },
     "id": "turkeyprograms-rototip",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-rototip"
+    ],
+    "websiteFrom": "turkeyraised-rototip",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-02-26",
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "Heartfelt",
+          "APY Ventures",
+          "ACT Venture partners"
+        ],
+        "url": "https://funding.tech.eu/deals/DFC00075-60BB-4304-9504-C8FFB100A759"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -47767,7 +47788,12 @@
     },
     "id": "vc212-trio-mobil",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-trio-mobil"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -47780,6 +47806,58 @@
           "TIBAS Ventures"
         ],
         "url": "https://funding.tech.eu/deals/D5827BE3-7930-4A5B-86E5-510778704D82"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Thread In Motion",
+    "description": "Wearable scanners for factory and warehouse workers.",
+    "logo": "",
+    "website": "https://www.threadinmotion.com",
+    "sourceUrl": "https://webrazzi.com/2022/10/04/thread-in-motion-esor-investments-ve-ttgv1-fonundan-500-milyon-tl-degerleme-uzerinden-yatirim-aldi/",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Manufacturing"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/thread-in-motion",
+      "twitter": "https://x.com/threadinmotion",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-thread-in-motion",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@threadinmotion.com",
+    "rounds": [
+      {
+        "date": "2022-10-04",
+        "stage": "",
+        "amountEur": 1662500,
+        "investors": [
+          "Esor Investments",
+          "TTGV"
+        ],
+        "url": "https://webrazzi.com/2022/10/04/thread-in-motion-esor-investments-ve-ttgv1-fonundan-500-milyon-tl-degerleme-uzerinden-yatirim-aldi/",
+        "by": "webrazzi.com"
       }
     ]
   }

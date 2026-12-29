@@ -4150,8 +4150,13 @@
     "extra": {},
     "id": "yc-zeplin",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
     "founded": 2015,
+    "sameAs": [
+      "turkeyraised-zeplin"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -23097,8 +23102,13 @@
     "extra": {},
     "id": "yc-refine",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
     "founded": 2022,
+    "sameAs": [
+      "turkeyraised-refine"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@refine.dev",
@@ -39618,7 +39628,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Jared Friedman"
+    "partner": "Jared Friedman",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "yc",
@@ -40396,9 +40408,14 @@
     "extra": {},
     "id": "yc-herdr",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
     "founded": 2026,
     "partner": "Pete Koomen",
+    "sameAs": [
+      "turkeyraised-herdr"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -41799,5 +41816,72 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "turkeyraised",
+    "name": "herdr",
+    "description": "Building the open agent runtime.",
+    "logo": "",
+    "website": "https://herdr.dev",
+    "sourceUrl": "https://herdr.dev/blog/herdr-raised-a-seed/",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Engineering, Product and Design",
+      "Developer Tools",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2026,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Can Celik",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/ogulcancelik/",
+        "twitter": "https://x.com/cancelik",
+        "bio": "Founder of herdr, the open runtime for coding agents. Previously built AI-assisted ultrasound technology and led AI teams in fintech. Now I live in the terminal and build tools for people who do too.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7131c637a3491db1d0febb680d1e4d2ba3bdd743.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/herdrdev",
+      "twitter": "https://x.com/herdrdev",
+      "facebook": "",
+      "crunchbase": "",
+      "github": "https://github.com/herdrdev"
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-herdr",
+    "country": "Turkey",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-herdr"
+    ],
+    "foundersFrom": "yc-herdr",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-09-08",
+        "stage": "Seed",
+        "amountEur": 5190000,
+        "investors": [],
+        "url": "https://herdr.dev/blog/herdr-raised-a-seed/",
+        "by": "herdr.dev"
+      }
+    ]
   }
 ]

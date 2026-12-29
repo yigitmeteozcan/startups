@@ -5741,12 +5741,14 @@
     "id": "yc-kamion",
     "country": "Turkey",
     "alsoIn": [
-      "qnbeyond"
+      "qnbeyond",
+      "turkeyraised"
     ],
     "founded": 2020,
     "partner": "Aaron Epstein",
     "sameAs": [
-      "qnbeyond-kamion"
+      "qnbeyond-kamion",
+      "turkeyraised-kamion"
     ],
     "latestNews": {
       "title": "Turkey's Kamion raises $2M SEED | MAGNiTT",
@@ -13109,12 +13111,14 @@
     "country": "Turkey",
     "alsoIn": [
       "qnbeyond",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "tagsVia": "description",
     "sameAs": [
       "qnbeyond-navlungo",
-      "turkeyprograms-navlungo"
+      "turkeyprograms-navlungo",
+      "turkeyraised-navlungo"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -13133,6 +13137,14 @@
           "OBSS Ventures"
         ],
         "url": "https://funding.tech.eu/deals/19E58F7F-ECCC-4C1D-A5CB-B5BB0366A853"
+      },
+      {
+        "date": "2020-09-29",
+        "stage": "",
+        "amountEur": 219000,
+        "investors": [],
+        "url": "https://webrazzi.com/2020/09/29/yerli-lojistik-girisimi-navlungo-250-bin-dolar-yatirim-aldi",
+        "by": "webrazzi.com"
       }
     ]
   },
@@ -21209,13 +21221,27 @@
     "id": "workup-octovan",
     "country": "Turkey",
     "alsoIn": [
-      "pilot"
+      "pilot",
+      "turkeyraised"
     ],
     "sameAs": [
-      "pilot-octovan"
+      "pilot-octovan",
+      "turkeyraised-octovan"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-09-19",
+        "stage": "",
+        "amountEur": 629316,
+        "investors": [
+          "Arz Portfolio",
+          "Vinci Investment"
+        ],
+        "url": "https://funding.tech.eu/deals/A1B736F1-EECD-4272-B56D-038B12BEB43E"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -21332,10 +21358,12 @@
     "id": "workup-shippn",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-shippn"
+      "turkeyprograms-shippn",
+      "turkeyraised-shippn"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -21707,13 +21735,27 @@
     "id": "pilot-octovan",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-octovan"
+      "workup-octovan",
+      "turkeyraised-octovan"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-09-19",
+        "stage": "",
+        "amountEur": 629316,
+        "investors": [
+          "Arz Portfolio",
+          "Vinci Investment"
+        ],
+        "url": "https://funding.tech.eu/deals/A1B736F1-EECD-4272-B56D-038B12BEB43E"
+      }
+    ]
   },
   {
     "source": "pilot",
@@ -22019,7 +22061,12 @@
     },
     "id": "turkeyprograms-nuvolog",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-nuvolog"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -22226,10 +22273,12 @@
     "id": "turkeyprograms-shippn",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-shippn"
+      "workup-shippn",
+      "turkeyraised-shippn"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -22285,7 +22334,12 @@
     },
     "id": "turkeyprograms-t-rport",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-t-rport"
+    ],
     "rounds": [
       {
         "date": "2024-03-28",
@@ -22417,5 +22471,142 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Navlungo",
+    "description": "E-commerce-focused digital logistics platform.",
+    "logo": "",
+    "website": "https://navlungo.com",
+    "sourceUrl": "https://funding.tech.eu/deals/19E58F7F-ECCC-4C1D-A5CB-B5BB0366A853",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Logistics"
+    ],
+    "year": 2020,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-navlungo",
+    "country": "Turkey",
+    "alsoIn": [
+      "plugandplay",
+      "qnbeyond",
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "plugandplay-navlungo",
+      "qnbeyond-navlungo",
+      "turkeyprograms-navlungo"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-03-11",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Akiş Gayrimenkul Yatırım Ortaklığı",
+          "Akkök Holding",
+          "Arya VC",
+          "Arz Portföy",
+          "İda Capital",
+          "MOST Ventures",
+          "OBSS Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/19E58F7F-ECCC-4C1D-A5CB-B5BB0366A853"
+      },
+      {
+        "date": "2020-09-29",
+        "stage": "",
+        "amountEur": 219000,
+        "investors": [],
+        "url": "https://webrazzi.com/2020/09/29/yerli-lojistik-girisimi-navlungo-250-bin-dolar-yatirim-aldi",
+        "by": "webrazzi.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Logiwa",
+    "description": "Warehouse software for online shops.",
+    "logo": "",
+    "website": "https://www.logiwa.com",
+    "sourceUrl": "https://www.businesswire.com/news/home/20221103006039/en/Logiwa-Completes-Series-B-Funding-with-New-Investment-Partners-Prologis-Ventures-and-BAM-Elevate",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Logistics",
+      "Software"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-logiwa",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-11-03",
+        "stage": "Series B",
+        "amountEur": 9500000,
+        "investors": [
+          "Prologis Ventures",
+          "BAM Elevate"
+        ],
+        "url": "https://www.businesswire.com/news/home/20221103006039/en/Logiwa-Completes-Series-B-Funding-with-New-Investment-Partners-Prologis-Ventures-and-BAM-Elevate",
+        "by": "businesswire.com"
+      },
+      {
+        "date": "2022-07-06",
+        "stage": "Series B",
+        "amountEur": 15580000,
+        "investors": [
+          "NewRoad Capital Partners",
+          "Valor Siren Ventures",
+          "Runway Venture Partners",
+          "Spider Capital",
+          "Launch Capital"
+        ],
+        "url": "https://www.businesswire.com/news/home/20220706005048/en/Logiwa-Raises-16.4M-in-Series-B-Funding-as-Company-Aims-to-Modernize-the-WMS-Market",
+        "by": "businesswire.com"
+      }
+    ]
   }
 ]

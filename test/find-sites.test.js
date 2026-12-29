@@ -162,7 +162,7 @@ test('the words a founding year came from are kept without the names of people',
   assert.equal(withoutNames('Daka 2014 yılında Ahmet Yılmaz ve Ayşe Kaya tarafından kurulan bir firmadır', ['daka']), 'Daka 2014 yılında … ve … tarafından kurulan bir firmadır');
   assert.equal(withoutNames('Founded in March 2019 by Jane Doe, Daka builds', ['daka']), 'Founded in March 2019 by … Daka builds');
   const site = [{ id: '1', name: 'Daka', website: 'https://daka.com', country: 'Turkey', description: 'x y z', atPark: true, social: {} }];
-  const again = (r) => pickSites(site, { 'daka.com': { at: '2026-12-22', s: 'ok', d: 'x', ...r } }, { now: Date.parse('2026-12-23') }).length;
+  const again = (r) => pickSites(site, { 'daka.com': { at: '2026-12-22', ja: '2026-12-22', s: 'ok', d: 'x', ...r } }, { now: Date.parse('2026-12-23') }).length;
   assert.deepEqual([again({ f: 2014 }), again({ f: 2014, fs: 'x' }), again({ f: 0 })], [1, 0, 0], 'a year without its words is read once more');
 });
 

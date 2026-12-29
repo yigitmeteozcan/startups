@@ -23973,12 +23973,14 @@
     "country": "Turkey",
     "alsoIn": [
       "qnbeyond",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "tagsVia": "description",
     "sameAs": [
       "qnbeyond-navlungo",
-      "turkeyprograms-navlungo"
+      "turkeyprograms-navlungo",
+      "turkeyraised-navlungo"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -23997,6 +23999,14 @@
           "OBSS Ventures"
         ],
         "url": "https://funding.tech.eu/deals/19E58F7F-ECCC-4C1D-A5CB-B5BB0366A853"
+      },
+      {
+        "date": "2020-09-29",
+        "stage": "",
+        "amountEur": 219000,
+        "investors": [],
+        "url": "https://webrazzi.com/2020/09/29/yerli-lojistik-girisimi-navlungo-250-bin-dolar-yatirim-aldi",
+        "by": "webrazzi.com"
       }
     ]
   },
@@ -57031,9 +57041,32 @@
     },
     "id": "workup-artcomun",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-artcomun"
+    ],
     "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-26"
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2022-11-14",
+        "stage": "Pre-Seed",
+        "amountEur": 1938172,
+        "investors": [
+          "Kerem Özten",
+          "Ahmed Faruk Karsli",
+          "Gökhan Demir",
+          "Bülent Tekmen",
+          "Emre Kenci",
+          "UNVEST",
+          "Ahmet Salih Palamut",
+          "İlker Diker"
+        ],
+        "url": "https://funding.tech.eu/deals/13A7503D-B706-461C-A70D-01457D010116"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -57149,7 +57182,12 @@
     },
     "id": "workup-hipicon",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-hipicon"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -57392,10 +57430,12 @@
     "id": "workup-shippn",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-shippn"
+      "turkeyprograms-shippn",
+      "turkeyraised-shippn"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -57678,9 +57718,40 @@
     },
     "id": "kworks-pulpoar",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-pulpo"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-07-13",
+        "stage": "",
+        "amountEur": 2363445,
+        "investors": [
+          "ENA Venture Capital",
+          "Alix Avien",
+          "Decacorn Angels",
+          "Fintegral Holding",
+          "Helo Angel Network",
+          "LEAP Investment",
+          "Nev Cap",
+          "Nurol Portfolio - İdacapital Acceleration GSYF",
+          "OBSS Ventures",
+          "Pastel Cosmetics",
+          "Q Angels",
+          "RePie Portfolio",
+          "Sharks&Partners",
+          "StartersHub",
+          "Teknasyon",
+          "Yahya Ülker"
+        ],
+        "url": "https://funding.tech.eu/deals/1A7CF4CD-7BF9-48C3-9E15-F177BAB8B240"
+      }
+    ]
   },
   {
     "source": "kworks",
@@ -58498,8 +58569,13 @@
     },
     "id": "turkeyprograms-pricing-coach",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "turkeyraised-pricing-coach"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -58524,7 +58600,7 @@
     "name": "SenkronData",
     "description": "Tracks competitors' prices online.",
     "logo": "",
-    "website": "",
+    "website": "https://senkrondata.com",
     "sourceUrl": "https://egirisim.com/2024/04/26/halkbank-ve-ytu-startup-house-is-birligiyle-hubrica-hizlandirma-programi-11-girisimle-basladi/",
     "location": "",
     "region": "",
@@ -58544,7 +58620,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/senkrondata-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -58554,7 +58630,29 @@
     },
     "id": "turkeyprograms-senkrondata",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "startupwiseguys",
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "startupwiseguys-senkrondata-ai",
+      "turkeyraised-senkrondata"
+    ],
+    "websiteFrom": "turkeyraised-senkrondata",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@senkrondata.com",
+    "rounds": [
+      {
+        "date": "2023-10-09",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Startup Wise Guys"
+        ],
+        "url": "https://funding.tech.eu/deals/188743BB-4182-4AEA-87B7-B61B326FF0B4"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -58636,10 +58734,12 @@
     "id": "turkeyprograms-shippn",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-shippn"
+      "workup-shippn",
+      "turkeyraised-shippn"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -58845,11 +58945,13 @@
     "country": "Turkey",
     "alsoIn": [
       "turkeyprograms",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
       "workup-getmobil",
-      "turkeyprograms-getmobil"
+      "turkeyprograms-getmobil",
+      "turkeyraised-getmobil"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -58937,5 +59039,3018 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25"
+  },
+  {
+    "source": "turkeyraised",
+    "name": "HiCCUP",
+    "description": "HiCCUP provides a cross-border e-commerce platform that enables brands to sell through global marketplaces while managing product listings, pricing, inventory, logistics, returns and customer service.",
+    "logo": "",
+    "website": "https://hiccup.com",
+    "sourceUrl": "https://funding.tech.eu/deals/610FD66C-01DD-4747-9864-E3FFF78F60E4",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-hiccup",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-12-08",
+        "stage": "",
+        "amountEur": 38723954,
+        "investors": [
+          "Atlantic Labs",
+          "Balderton Capital",
+          "Bek Ventures",
+          "G Squared",
+          "Şükrü Dağdelen"
+        ],
+        "url": "https://funding.tech.eu/deals/610FD66C-01DD-4747-9864-E3FFF78F60E4"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Butiko",
+    "description": "Butiko operates an AI-powered fashion marketplace connecting independent boutiques and designers with consumers, with virtual try-on and personalised recommendations.",
+    "logo": "",
+    "website": "https://butiko.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/4A65C089-8586-4C97-B083-4536C197AB6C",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/butikotr",
+      "twitter": "https://x.com/butikotr",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-butiko",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-08-01",
+        "stage": "Seed",
+        "amountEur": 653026,
+        "investors": [
+          "Hakan Polat"
+        ],
+        "url": "https://funding.tech.eu/deals/4A65C089-8586-4C97-B083-4536C197AB6C"
+      },
+      {
+        "date": "2023-08-01",
+        "stage": "Pre-Seed",
+        "amountEur": 45579,
+        "investors": [
+          "Hakan Polat"
+        ],
+        "url": "https://funding.tech.eu/deals/3B7DAD96-80B8-4193-990C-6C330015C61F"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Revogo",
+    "description": "Revogo is a next-generation FamilyTech startup that brings together selected products, reliable service, AI-powered experiences, and circular living on the parenting journey.",
+    "logo": "",
+    "website": "https://revogo.co",
+    "sourceUrl": "https://funding.tech.eu/deals/470B742F-874B-4EFE-A70A-2629D31C48EF",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Nur Aras",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Önder Hakan Topuz",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Melih Aydın",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-revogo",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-06-22",
+        "stage": "",
+        "amountEur": 261872,
+        "investors": [
+          "Akbank"
+        ],
+        "url": "https://funding.tech.eu/deals/470B742F-874B-4EFE-A70A-2629D31C48EF"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Hepsiburada",
+    "description": "Hepsiburada is a leading e-commerce platform based in Türkiye.",
+    "logo": "",
+    "website": "http://www.hepsiburada.com",
+    "sourceUrl": "https://funding.tech.eu/deals/A88AA748-9191-42E4-9214-87E7C349DEAA",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 1998,
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/hepsiburada",
+      "twitter": "https://x.com/hepsiburada",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-hepsiburada",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-12-17",
+        "stage": "",
+        "amountEur": 83265443,
+        "investors": [
+          "Kaspi.kz"
+        ],
+        "url": "https://funding.tech.eu/deals/A88AA748-9191-42E4-9214-87E7C349DEAA"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Lastik Borsası",
+    "description": "Lastikborsasi.com is an e-commerce platform where suppliers from all over Türkiye upload their tires, batteries, rims, and engine oil products, allowing you to shop at advantageous prices.",
+    "logo": "",
+    "website": "https://lastikborsasi.com",
+    "sourceUrl": "https://funding.tech.eu/deals/8B6C6681-EB3F-4E8E-9ADB-AE382C68DE6A",
+    "location": "Izmir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/lastikborsasi",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-lastik-borsas",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-12-10",
+        "stage": "Crowdfunding",
+        "amountEur": 220952,
+        "investors": [
+          "Fonangels"
+        ],
+        "url": "https://funding.tech.eu/deals/8B6C6681-EB3F-4E8E-9ADB-AE382C68DE6A"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Easycep",
+    "description": "EasyCep is a marketplace e-commerce platform for buying and selling second hand (refurbished) electronic devices.",
+    "logo": "",
+    "website": "https://easycep.com",
+    "sourceUrl": "https://funding.tech.eu/deals/2930FFB9-A808-47F4-AB16-32D9666277DD",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/easycep",
+      "twitter": "https://x.com/easycep",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-easycep",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-11-26",
+        "stage": "",
+        "amountEur": 38870174,
+        "investors": [
+          "Oleka Capital",
+          "RePie Portfolio",
+          "Ziraat Portfolio"
+        ],
+        "url": "https://funding.tech.eu/deals/2930FFB9-A808-47F4-AB16-32D9666277DD"
+      },
+      {
+        "date": "2023-09-11",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Fibabanka"
+        ],
+        "url": "https://funding.tech.eu/deals/22FB9BC3-44B0-4D1E-A812-79A612C60E75"
+      },
+      {
+        "date": "2022-03-28",
+        "stage": "Series A",
+        "amountEur": 10031005,
+        "investors": [
+          "GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/BD9FF2F4-5AE9-4561-82C1-D26354F0AEED"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "The Good Wild",
+    "description": "E-commerce food platform.",
+    "logo": "",
+    "website": "https://thegoodwild.co",
+    "sourceUrl": "https://funding.tech.eu/deals/8EBA1FCF-69CF-4979-8B88-9FB09D3AA1EB",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-the-good-wild",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-the-good-wild"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-11-25",
+        "stage": "",
+        "amountEur": 1038871,
+        "investors": [
+          "ÜNLÜ Ventures"
+        ],
+        "unnamedInvestors": [
+          "international funds"
+        ],
+        "url": "https://funding.tech.eu/deals/8EBA1FCF-69CF-4979-8B88-9FB09D3AA1EB"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Bilet.com",
+    "description": "Bilet.com is the only online ticketing site that offers online travel, event and transportation tickets.",
+    "logo": "",
+    "website": "https://www.bilet.com",
+    "sourceUrl": "https://funding.tech.eu/deals/27275ECA-89BC-4EF1-96DB-A5259C6B361A",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-bilet-com",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-08-15",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Insha Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/27275ECA-89BC-4EF1-96DB-A5259C6B361A"
+      },
+      {
+        "date": "2022-09-12",
+        "stage": "Series A",
+        "amountEur": 1181684,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/0AC3427D-E3C7-4E6E-A107-F93D824D89A1"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Pempati",
+    "description": "Vertical marketplace platform specializing in mother, baby and child product categories.",
+    "logo": "",
+    "website": "https://www.pempati.com",
+    "sourceUrl": "https://funding.tech.eu/deals/86D7E736-EBFE-4B2C-BEE8-F099EB4D017C",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-pempati",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2025-05-18",
+        "stage": "Crowdfunding",
+        "amountEur": 220414,
+        "investors": [
+          "Fonangels"
+        ],
+        "url": "https://funding.tech.eu/deals/86D7E736-EBFE-4B2C-BEE8-F099EB4D017C"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Rundle",
+    "description": "Turkish-founded device-as-a-service (DaaS) company.",
+    "logo": "",
+    "website": "http://www.userundle.com",
+    "sourceUrl": "https://funding.tech.eu/deals/94BEBAA9-9A0F-468F-AB0D-6D57F74D0155",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/use-rundle",
+      "twitter": "https://x.com/userundle",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-rundle",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-04-25",
+        "stage": "Seed",
+        "amountEur": 792463,
+        "investors": [
+          "Arya VC",
+          "QNBEYOND Ventures",
+          "TIBAS Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/94BEBAA9-9A0F-468F-AB0D-6D57F74D0155"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Navlungo",
+    "description": "E-commerce-focused digital logistics platform.",
+    "logo": "",
+    "website": "https://navlungo.com",
+    "sourceUrl": "https://funding.tech.eu/deals/19E58F7F-ECCC-4C1D-A5CB-B5BB0366A853",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Logistics"
+    ],
+    "year": 2020,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-navlungo",
+    "country": "Turkey",
+    "alsoIn": [
+      "plugandplay",
+      "qnbeyond",
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "plugandplay-navlungo",
+      "qnbeyond-navlungo",
+      "turkeyprograms-navlungo"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-03-11",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Akiş Gayrimenkul Yatırım Ortaklığı",
+          "Akkök Holding",
+          "Arya VC",
+          "Arz Portföy",
+          "İda Capital",
+          "MOST Ventures",
+          "OBSS Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/19E58F7F-ECCC-4C1D-A5CB-B5BB0366A853"
+      },
+      {
+        "date": "2020-09-29",
+        "stage": "",
+        "amountEur": 219000,
+        "investors": [],
+        "url": "https://webrazzi.com/2020/09/29/yerli-lojistik-girisimi-navlungo-250-bin-dolar-yatirim-aldi",
+        "by": "webrazzi.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Szone",
+    "description": "Vending Machines Mobile Shopping Platform.",
+    "logo": "",
+    "website": "https://www.szoneapp.com",
+    "sourceUrl": "https://funding.tech.eu/deals/D4659684-98E3-4005-B517-5723366F1DB6",
+    "location": "Izmir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-szone",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-szone"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-12-05",
+        "stage": "",
+        "amountEur": 95635,
+        "investors": [
+          "Asya Ventures"
+        ],
+        "unnamedInvestors": [
+          "angel investor"
+        ],
+        "url": "https://funding.tech.eu/deals/D4659684-98E3-4005-B517-5723366F1DB6"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "RNV.ai",
+    "description": "AI-based solutions for the retail sector.",
+    "logo": "",
+    "website": "https://rnv.ai",
+    "sourceUrl": "https://funding.tech.eu/deals/E88BAC5C-1D3F-440A-9E9F-B09A83E85E0B",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2021,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/rnv-analytics",
+      "twitter": "https://x.com/RnvAnalytics",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-rnv-ai",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-11-28",
+        "stage": "",
+        "amountEur": 1043445,
+        "investors": [
+          "Arz Portfolio",
+          "Inveo Ventures",
+          "Invest 101 Fund",
+          "Maxis 100",
+          "Yıl GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/E88BAC5C-1D3F-440A-9E9F-B09A83E85E0B"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Pricing Coach",
+    "description": "Artificial intelligence-based dynamic pricing.",
+    "logo": "",
+    "website": "https://pricing-coach.com",
+    "sourceUrl": "https://funding.tech.eu/deals/7717432F-456C-4E6D-AED3-A0112DB6B5FD",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/pricingcoach",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-pricing-coach",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-pricing-coach"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-11-27",
+        "stage": "",
+        "amountEur": 1044535,
+        "investors": [
+          "APY Ventures",
+          "Asır Group",
+          "H2O Investment",
+          "Kuveyt Türk Ventures",
+          "Maxis Ventures",
+          "Sustaintech GSYO"
+        ],
+        "url": "https://funding.tech.eu/deals/7717432F-456C-4E6D-AED3-A0112DB6B5FD"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Getir",
+    "description": "Getir combines urban logistics and mobile technology to provide instant delivery of goods in urban areas.",
+    "logo": "",
+    "website": "http://getir.com",
+    "sourceUrl": "https://funding.tech.eu/deals/6C417F42-1876-4182-9943-4BE095790C2C",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Delivery"
+    ],
+    "year": 2020,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2015,
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Nazım Salur",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Serkan Borançılı",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Tuncay Tütek",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Uber",
+    "id": "turkeyraised-getir",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-06-24",
+        "stage": "",
+        "amountEur": 232991612,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/6C417F42-1876-4182-9943-4BE095790C2C"
+      },
+      {
+        "date": "2023-02-21",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Mubadala"
+        ],
+        "url": "https://funding.tech.eu/deals/51B236A2-3C54-41A0-A643-2DD6FAC37A7B"
+      },
+      {
+        "date": "2022-03-17",
+        "stage": "Series D+",
+        "amountEur": 694959732,
+        "investors": [
+          "Abu Dhabi Growth Fund (ADG)",
+          "Alpha Wave Global",
+          "Mubadala Investment Company",
+          "Sequoia Capital",
+          "Tiger Global"
+        ],
+        "url": "https://funding.tech.eu/deals/AEC5712F-D3CA-48CC-8388-E8E2F2E0405C"
+      },
+      {
+        "date": "2021-06-04",
+        "stage": "",
+        "amountEur": 453907733,
+        "investors": [
+          "DisruptAD",
+          "Mubadala Ventures",
+          "Sequoia Capital",
+          "Silver Lake",
+          "Tiger Global"
+        ],
+        "url": "https://funding.tech.eu/deals/672BD8BB-B34B-44AE-BA64-66631C15B99A"
+      },
+      {
+        "date": "2021-01-08",
+        "stage": "",
+        "amountEur": 13848159,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/E9DA589F-E4F7-4944-F8A1-08D91092C887"
+      },
+      {
+        "date": "2020-09-11",
+        "stage": "Series A",
+        "amountEur": 32070217,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/0C550D1C-7227-44EE-F8A0-08D91092C887"
+      },
+      {
+        "date": "2020-01-15",
+        "stage": "Series A",
+        "amountEur": 33288000,
+        "investors": [
+          "Crankstart"
+        ],
+        "url": "https://webrazzi.com/2020/01/15/getir-seri-a-temmuz/",
+        "by": "webrazzi.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Hipicon",
+    "description": "Online shopping platform.",
+    "logo": "",
+    "website": "https://www.hipicon.com",
+    "sourceUrl": "https://funding.tech.eu/deals/A1FF0D90-6D2A-42D5-90CB-51B588AFD8B6",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-hipicon",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-hipicon"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-04-25",
+        "stage": "",
+        "amountEur": 932836,
+        "investors": [
+          "Ergün Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/A1FF0D90-6D2A-42D5-90CB-51B588AFD8B6"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "ikas",
+    "description": "Ikas has developed an e-commerce platform that enables SMEs and entrepreneurs to open e-commerce sites without technical knowledge, making it possible to sell to the whole world by offering the opportunity to manage…",
+    "logo": "",
+    "website": "https://ikas.com",
+    "sourceUrl": "https://funding.tech.eu/deals/CE1A3C70-E20F-4AA6-9AB8-E89735D6CE5A",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software",
+      "E-commerce"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2017,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Mustafa Namoglu",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Tugay Karaçay",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Omercan Celikler",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Umut Yildirim",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/ikascommerce",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-ikas",
+    "country": "Turkey",
+    "alsoIn": [
+      "500",
+      "qnbeyond"
+    ],
+    "sameAs": [
+      "500-ikas-ikas-teknoloji-as",
+      "qnbeyond-ikas"
+    ],
+    "foundersFrom": "500-ikas-ikas-teknoloji-as",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-04-04",
+        "stage": "Series A",
+        "amountEur": 18429783,
+        "investors": [
+          "IFC",
+          "Re-Pie Portföy"
+        ],
+        "url": "https://funding.tech.eu/deals/CE1A3C70-E20F-4AA6-9AB8-E89735D6CE5A"
+      },
+      {
+        "date": "2022-04-12",
+        "stage": "Seed",
+        "amountEur": 3325000,
+        "investors": [
+          "500 Global",
+          "Revo Capital",
+          "OYAK Yatırım",
+          "Finberg"
+        ],
+        "url": "https://webrazzi.com/2022/04/12/kobi-lere-e-ticaret-ve-e-ihracat-cozumleri-sunan-ikas-3-5-milyon-dolar-yatirim-aldi",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2021-11-22",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Revo Capital"
+        ],
+        "url": "https://webrazzi.com/2021/11/22/e-ticaret-altyapisi-sunan-ikas-revo-capital-liderliginde-yatirim-aldi",
+        "by": "webrazzi.com"
+      }
+    ],
+    "wikidata": "Q138081639"
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Topi",
+    "description": "A wholesale-focused digital shopping initiative.",
+    "logo": "",
+    "website": "https://www.topitoptan.com",
+    "sourceUrl": "https://funding.tech.eu/deals/2CBA0AAA-A36E-4F1E-9550-1B02ADDA4EE7",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-topi",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-03-11",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "Ahmet Bilgen"
+        ],
+        "url": "https://funding.tech.eu/deals/2CBA0AAA-A36E-4F1E-9550-1B02ADDA4EE7"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Yenir",
+    "description": "Yenir is an online platform where fresh products are offered for sale without wastage and at a discount.",
+    "logo": "",
+    "website": "http://yenirapp.com",
+    "sourceUrl": "https://funding.tech.eu/deals/940D3DAD-9191-4944-9FC9-AEC82DBFA803",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-yenir",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2024-03-05",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Founder One"
+        ],
+        "url": "https://funding.tech.eu/deals/940D3DAD-9191-4944-9FC9-AEC82DBFA803"
+      },
+      {
+        "date": "2022-11-14",
+        "stage": "Pre-Seed",
+        "amountEur": 1563127,
+        "investors": [
+          "Eksim Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/5A50CCB6-0811-4D59-8BCF-5F54BB331094"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Shippn",
+    "description": "Shippn is a community of trusted members helping each other unlock a world of opportunities to shop from anywhere in the world. At Shippn there are shoppers and hosts.",
+    "logo": "",
+    "website": "http://www.shippn.com",
+    "sourceUrl": "https://funding.tech.eu/deals/0647BDF7-1C15-43EF-9638-6A445CAF5461",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-shippn",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms",
+      "workup"
+    ],
+    "sameAs": [
+      "workup-shippn",
+      "turkeyprograms-shippn"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-03-04",
+        "stage": "",
+        "amountEur": 504333,
+        "investors": [
+          "APY Ventures",
+          "Cem Bahar",
+          "Faik Ulutaş",
+          "KT Portföy",
+          "Kültepe Yatırım",
+          "Lima Next Ventures",
+          "Mindvest GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/0647BDF7-1C15-43EF-9638-6A445CAF5461"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Trendbox",
+    "description": "Startup that analyzes the shopping data of the retail sector in real time.",
+    "logo": "",
+    "website": "https://trendbox.io",
+    "sourceUrl": "https://funding.tech.eu/deals/86FFDFDE-C473-4120-B257-DC94EDC732BE",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/trendboxcompany",
+      "twitter": "https://x.com/trendbx",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-trendbox",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-trendbox"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@trendbox.io",
+    "rounds": [
+      {
+        "date": "2024-01-17",
+        "stage": "Seed",
+        "amountEur": 610123,
+        "investors": [
+          "Finberg"
+        ],
+        "url": "https://funding.tech.eu/deals/86FFDFDE-C473-4120-B257-DC94EDC732BE"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Usersdot",
+    "description": "AI-Powered, Real Time E-Commerce Data Analytics.",
+    "logo": "",
+    "website": "https://www.usersdot.com",
+    "sourceUrl": "https://funding.tech.eu/deals/99296CE6-5792-4F32-881C-864132239A82",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-usersdot",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-usersdot"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "usersdot.ai",
+    "rounds": [
+      {
+        "date": "2023-11-02",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Fırat İşbecer",
+          "Emre Erciyas",
+          "Tolga Ulutaş",
+          "Mehmet Kurtuluş Eker",
+          "Arya GSYF",
+          "Alper Akcan",
+          "Nevzat Aydın",
+          "Varol Civil",
+          "Onur Erbay",
+          "Nuwa Capital",
+          "Emre Hayretçi",
+          "ÜNLÜ & Co"
+        ],
+        "url": "https://funding.tech.eu/deals/99296CE6-5792-4F32-881C-864132239A82"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Ecomercek",
+    "description": "Platform that accompanies consumers' purchasing and discovery journeys for a healthy and sustainable life.",
+    "logo": "",
+    "website": "https://ecomercek.com",
+    "sourceUrl": "https://funding.tech.eu/deals/58B1F5B0-884F-4DF8-A7C5-0A79AC84DDAF",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-ecomercek",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2023-10-23",
+        "stage": "",
+        "amountEur": 125000,
+        "investors": [
+          "Eczacıbaşı Momentum"
+        ],
+        "url": "https://funding.tech.eu/deals/58B1F5B0-884F-4DF8-A7C5-0A79AC84DDAF"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "RubiBrands",
+    "description": "E-commerce aggregator.",
+    "logo": "",
+    "website": "https://rubibrands.com",
+    "sourceUrl": "https://funding.tech.eu/deals/27161659-6379-417A-BD67-13ADF213488C",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/rubibrands",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-rubibrands",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-10-04",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Esas Ventures",
+          "Istcapital",
+          "Finberg",
+          "Formus Capital",
+          "Mentors Fund",
+          "Alarko Ventures",
+          "D4 Ventures",
+          "Atempo Growth",
+          "JAM Fund",
+          "Fidelis Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/27161659-6379-417A-BD67-13ADF213488C"
+      },
+      {
+        "date": "2022-05-26",
+        "stage": "Seed",
+        "amountEur": 21501356,
+        "investors": [
+          "D4 Ventures",
+          "JAM Fund",
+          "Esas Ventures",
+          "Atempo Growth",
+          "Alarko Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/F7BC5F25-6B8D-4E2E-A161-C0128A687BEF"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Ekmob",
+    "description": "Digitalization of the sales processes.",
+    "logo": "",
+    "website": "https://ekmob.com",
+    "sourceUrl": "https://funding.tech.eu/deals/2F229313-42C6-4C1F-8FC1-1E6685231872",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2017,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/ekmob-sfa",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-ekmob",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-ekmob"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "iletisim@ekmob.com",
+    "rounds": [
+      {
+        "date": "2023-07-26",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Koray Gültekin Bahar",
+          "Finberg",
+          "TechOne VC",
+          "Yıldız Tekno GSYO"
+        ],
+        "url": "https://funding.tech.eu/deals/2F229313-42C6-4C1F-8FC1-1E6685231872"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Segmentify",
+    "description": "Personal product suggestions for online shops.",
+    "logo": "",
+    "website": "https://www.segmentify.com",
+    "sourceUrl": "https://webrazzi.com/2023/07/12/segmentify-koc-gsyf-ve-sabanci-ventures-tan-yatirim-aldi/",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Software"
+    ],
+    "year": 2016,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Unifonic",
+    "id": "turkeyraised-segmentify",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2023-07-12",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Koç GSYF",
+          "Sabancı Ventures"
+        ],
+        "url": "https://webrazzi.com/2023/07/12/segmentify-koc-gsyf-ve-sabanci-ventures-tan-yatirim-aldi/",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2022-09-22",
+        "stage": "",
+        "amountEur": 950000,
+        "investors": [
+          "Esor Investments"
+        ],
+        "url": "https://webrazzi.com/2022/09/22/segmentify-esor-investments-tan-1-milyon-dolar-yatirim-aldi/",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2019-12-02",
+        "stage": "",
+        "amountEur": 1339500,
+        "investors": [
+          "Esor Investments"
+        ],
+        "url": "https://webrazzi.com/2019/12/02/saas-girisimi-segmentify-1-5-milyon-dolar-yatirim-aldigini-duyurdu/",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2018-06-30",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Esor Investments"
+        ],
+        "url": "https://webrazzi.com/2018/06/30/yerli-saas-girisimi-segmentifya-almanyadan-yatirim/",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2017-11-07",
+        "stage": "",
+        "amountEur": 700000,
+        "investors": [
+          "ACT Venture Partners"
+        ],
+        "url": "https://webrazzi.com/2017/11/07/segmentify-act-venture-partners/",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2016-06-06",
+        "stage": "",
+        "amountEur": 300000,
+        "investors": [
+          "ACT Venture Partners",
+          "StartersHub"
+        ],
+        "url": "https://webrazzi.com/2016/06/06/segmentify-act-venture-partners-startershub-istanbul/",
+        "by": "webrazzi.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Pazardan",
+    "description": "Pazardan is an online marketplace that allows ordering vegetables and fruits from stalls in neighborhood markets.",
+    "logo": "",
+    "website": "https://pazardan.app",
+    "sourceUrl": "https://funding.tech.eu/deals/51E4D9C1-D1B3-4C9C-87CD-27A162B31C17",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/pazardan",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-pazardan",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@pazardan.app",
+    "rounds": [
+      {
+        "date": "2023-04-26",
+        "stage": "",
+        "amountEur": 228519,
+        "investors": [
+          "Startup Here"
+        ],
+        "url": "https://funding.tech.eu/deals/51E4D9C1-D1B3-4C9C-87CD-27A162B31C17"
+      },
+      {
+        "date": "2022-07-19",
+        "stage": "",
+        "amountEur": 172050,
+        "investors": [
+          "VeVentures",
+          "Keiretsu Melek Investment Network",
+          "OTTO Holding"
+        ],
+        "url": "https://funding.tech.eu/deals/F062C1DB-1662-49B4-87B6-1AD6CD9E5D69"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "B4mar",
+    "description": "Marketplace.",
+    "logo": "",
+    "website": "https://www.b4mar.com",
+    "sourceUrl": "https://funding.tech.eu/deals/F5234CDA-8DB8-41DB-B06D-A4AFA4A86CB5",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-b4mar",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2023-04-18",
+        "stage": "",
+        "amountEur": 84582,
+        "investors": [
+          "Melih Borderci"
+        ],
+        "url": "https://funding.tech.eu/deals/F5234CDA-8DB8-41DB-B06D-A4AFA4A86CB5"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "BiSU",
+    "description": "Initiative that digitizes water orders.",
+    "logo": "",
+    "website": "https://bisu.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/89E51B24-54C2-4B09-9950-567992F14A8A",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-bisu",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2023-03-27",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Integral Private Equity Portfolio Management"
+        ],
+        "url": "https://funding.tech.eu/deals/89E51B24-54C2-4B09-9950-567992F14A8A"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "VavaCars",
+    "description": "Second-hand vehicle buying and selling online trading platform.",
+    "logo": "",
+    "website": "https://tr.vava.cars",
+    "sourceUrl": "https://funding.tech.eu/deals/07E51516-7E08-4F0A-BF4D-38E3A6EAD91F",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-vavacars",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-09-20",
+        "stage": "Series C",
+        "amountEur": 37051873,
+        "investors": [
+          "Vitol"
+        ],
+        "url": "https://funding.tech.eu/deals/07E51516-7E08-4F0A-BF4D-38E3A6EAD91F"
+      },
+      {
+        "date": "2021-10-04",
+        "stage": "Series B",
+        "amountEur": 42970093,
+        "investors": [
+          "GIC",
+          "Vitol",
+          "Duquesne"
+        ],
+        "url": "https://funding.tech.eu/deals/0F194AA1-148A-49D8-A850-C0083F9D9071"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Nivogo",
+    "description": "The re-commerce initiative that comes before us with the goal of circularizing the fashion industry.",
+    "logo": "",
+    "website": "https://nivogo.com",
+    "sourceUrl": "https://funding.tech.eu/deals/17C88B6D-E57C-4F5C-A6A7-141965D9A2FB",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-nivogo",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-06-17",
+        "stage": "",
+        "amountEur": 9536525,
+        "investors": [
+          "Akiş REIT"
+        ],
+        "url": "https://funding.tech.eu/deals/17C88B6D-E57C-4F5C-A6A7-141965D9A2FB"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Glocalzone",
+    "description": "Glocalzone is a platform that connects shoppers who want to buy products from abroad and travelers who want to make a profit.",
+    "logo": "",
+    "website": "https://glocalzone.com",
+    "sourceUrl": "https://funding.tech.eu/deals/FF2EEE7A-2574-4BAD-B507-1FA2120D2825",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "MovitOn",
+    "id": "turkeyraised-glocalzone",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-02-23",
+        "stage": "",
+        "amountEur": 420000,
+        "investors": [
+          "Angel Effect",
+          "Erman Turan",
+          "İlker Diker",
+          "Uğur Şeker",
+          "Gülin Ölçer",
+          "Kerem Seçkin",
+          "Bülent Tekmen",
+          "Ahmed Faruk Karslı",
+          "Koray Gültekin Bahar",
+          "Muhammet Kaya"
+        ],
+        "url": "https://funding.tech.eu/deals/FF2EEE7A-2574-4BAD-B507-1FA2120D2825"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Kiralabunu",
+    "description": "Consumer electronics rental platform.",
+    "logo": "",
+    "website": "https://kiralabunu.com",
+    "sourceUrl": "https://funding.tech.eu/deals/9C0CCF45-6EF6-4556-AF03-362B3DAE1BD4",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-kiralabunu",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2021-12-16",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/9C0CCF45-6EF6-4556-AF03-362B3DAE1BD4"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Servislet",
+    "description": "Servislet is a full solution SAAS and marketplace provider in the automotive industry.",
+    "logo": "",
+    "website": "https://www.servislet.com",
+    "sourceUrl": "https://funding.tech.eu/deals/B2CA1C34-1B14-44B3-8700-EFB5F4DDC61C",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-servislet",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2021-12-01",
+        "stage": "Series A",
+        "amountEur": 10606328,
+        "investors": [
+          "Ethos",
+          "Attributed Holdings Turkey"
+        ],
+        "url": "https://funding.tech.eu/deals/B2CA1C34-1B14-44B3-8700-EFB5F4DDC61C"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Akinon",
+    "description": "Akinon is a Cloud-based omnichannel commerce platform, a next-generation application.",
+    "logo": "",
+    "website": "https://www.akinon.com",
+    "sourceUrl": "https://funding.tech.eu/deals/030D62E0-5E33-4437-85AB-5DDD636A39D3",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software",
+      "Cloud",
+      "E-commerce"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Ahmet Emre Sarı",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Tolga Tatari",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-akinon",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2021-10-12",
+        "stage": "Series B",
+        "amountEur": 17308524,
+        "investors": [
+          "Endeavor Catalyst",
+          "Revo Capital",
+          "SmartFin Capital",
+          "Actera Group"
+        ],
+        "url": "https://funding.tech.eu/deals/030D62E0-5E33-4437-85AB-5DDD636A39D3"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Barty",
+    "description": "Barty redesigns innovative traditional bartering in second-hand shopping with technology and machine learning algorithms.",
+    "logo": "",
+    "website": "https://www.barty.app",
+    "sourceUrl": "https://funding.tech.eu/deals/3CC2F7F5-1F55-49F4-9CBA-098147190579",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/bartyapp_",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-barty",
+    "country": "Turkey",
+    "alsoIn": [
+      "pilot"
+    ],
+    "sameAs": [
+      "pilot-barty"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2021-09-03",
+        "stage": "",
+        "amountEur": 1684636,
+        "investors": [
+          "Kültepe Investment",
+          "Faik Ulutaş",
+          "Alper Şener",
+          "Engin Aktürk",
+          "Figen Korun",
+          "Doğukan Alan",
+          "Geometri Venture Development",
+          "Sevi Bozoğlu",
+          "Alesta Yatırım",
+          "Erman Kumcu",
+          "Asuman Dayıcan Abdullatiff",
+          "Kanca Ventures",
+          "Keiretsu Forum Turkey"
+        ],
+        "url": "https://funding.tech.eu/deals/3CC2F7F5-1F55-49F4-9CBA-098147190579"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Trendyol",
+    "description": "Trendyol.com is the leading fashion e-commerce site in Turkey.",
+    "logo": "",
+    "website": "http://www.trendyol.com",
+    "sourceUrl": "https://funding.tech.eu/deals/EC952F6D-87AF-4538-ACCC-50CEA69668F5",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Fashion"
+    ],
+    "year": 2010,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2009,
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Alibaba",
+    "id": "turkeyraised-trendyol",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2021-08-11",
+        "stage": "",
+        "amountEur": 1280081925,
+        "investors": [
+          "Princeville Capital",
+          "SoftBank Vision Fund 2",
+          "Qatar Investment Authority",
+          "General Atlantic",
+          "ADQ"
+        ],
+        "url": "https://funding.tech.eu/deals/EC952F6D-87AF-4538-ACCC-50CEA69668F5"
+      },
+      {
+        "date": "2021-04-21",
+        "stage": "Growth/Late",
+        "amountEur": 273836196,
+        "investors": [
+          "Alibaba"
+        ],
+        "url": "https://funding.tech.eu/deals/AF9D616E-A3B0-4474-FCF1-08D91092C887"
+      },
+      {
+        "date": "2011-07-01",
+        "stage": "Series C",
+        "amountEur": 17297447,
+        "investors": [
+          "Kleiner Perkins Caufield & Byers",
+          "Tiger Global Management"
+        ],
+        "url": "https://funding.tech.eu/deals/9E72C573-A832-42B2-FCF0-08D91092C887"
+      },
+      {
+        "date": "2010-11-01",
+        "stage": "Series B",
+        "amountEur": 6552241,
+        "investors": [
+          "Tiger Global Management"
+        ],
+        "url": "https://funding.tech.eu/deals/CD48D160-89B1-4A66-FCEF-08D91092C887"
+      },
+      {
+        "date": "2010-07-01",
+        "stage": "Series A",
+        "amountEur": 2218150,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/21F6DBA4-4272-4511-FCEE-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Enucuzoyun",
+    "description": "Compares prices of PC and console games.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/2021/05/12/yerli-oyun-karsilastirma-platformu-enucuzoyuncom-23-studiostan-1-milyon-euro-degerleme-uzerinden-300-bin-euro-yatirim-aldi",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming",
+      "E-commerce"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-enucuzoyun",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2021-05-12",
+        "stage": "",
+        "amountEur": 300000,
+        "investors": [
+          "23 Studios"
+        ],
+        "url": "https://webrazzi.com/2021/05/12/yerli-oyun-karsilastirma-platformu-enucuzoyuncom-23-studiostan-1-milyon-euro-degerleme-uzerinden-300-bin-euro-yatirim-aldi",
+        "by": "webrazzi.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Vivense",
+    "description": "Furniture e-commerce platform.",
+    "logo": "",
+    "website": "http://www.vivense.com",
+    "sourceUrl": "https://funding.tech.eu/deals/C40BA352-A699-4CE5-F5EC-08D91092C887",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Consumer"
+    ],
+    "year": 2014,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2013,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/vivense",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-vivense",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2020-07-15",
+        "stage": "",
+        "amountEur": 113596645,
+        "investors": [
+          "Actera Group"
+        ],
+        "url": "https://funding.tech.eu/deals/C40BA352-A699-4CE5-F5EC-08D91092C887"
+      },
+      {
+        "date": "2016-03-01",
+        "stage": "Series B",
+        "amountEur": 4592212,
+        "investors": [
+          "Aslanoba Capital",
+          "Earlybird Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/219013B9-8245-4390-F5EB-08D91092C887"
+      },
+      {
+        "date": "2014-06-01",
+        "stage": "Series A",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/12707D5A-1120-4F27-F5EA-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Armut",
+    "description": "Turkish online marketplace for local services.",
+    "logo": "",
+    "website": "http://armut.com",
+    "sourceUrl": "https://funding.tech.eu/deals/0B9C9AE3-2587-4952-96EE-08D91092C887",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Consumer"
+    ],
+    "year": 2014,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2011,
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/armut",
+      "twitter": "https://x.com/armutcom",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "ProntoPro",
+    "id": "turkeyraised-armut",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2016-06-01",
+        "stage": "Series A",
+        "amountEur": 2900000,
+        "investors": [
+          "Hummingbird Ventures",
+          "AddVenture"
+        ],
+        "url": "https://funding.tech.eu/deals/0B9C9AE3-2587-4952-96EE-08D91092C887"
+      },
+      {
+        "date": "2014-01-01",
+        "stage": "Series A",
+        "amountEur": 725111,
+        "investors": [
+          "Hummingbird Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/E6D23C42-F0F9-4D27-96ED-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "temizlikyolda.com",
+    "description": "Online directory of house cleaning and laundry products.",
+    "logo": "",
+    "website": "http://www.temizlikyolda.com",
+    "sourceUrl": "https://funding.tech.eu/deals/83B6DE38-498D-4A24-A8E4-08D91092C887",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Consumer"
+    ],
+    "year": 2015,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2013,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-temizlikyolda-com",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2016-04-01",
+        "stage": "Series A",
+        "amountEur": null,
+        "investors": [
+          "BIC Angels",
+          "Sina Afra"
+        ],
+        "url": "https://funding.tech.eu/deals/83B6DE38-498D-4A24-A8E4-08D91092C887"
+      },
+      {
+        "date": "2015-02-01",
+        "stage": "Seed",
+        "amountEur": 176913,
+        "investors": [
+          "BIC Angels"
+        ],
+        "url": "https://funding.tech.eu/deals/A15E5944-BA81-4B53-A8E5-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Düğün.com",
+    "description": "A leading wedding planning platform.",
+    "logo": "",
+    "website": "http://dugun.com",
+    "sourceUrl": "https://funding.tech.eu/deals/98D6B8F4-51B2-4527-A300-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Wellness & Beauty",
+      "E-commerce"
+    ],
+    "year": 2013,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2007,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-dugun-com",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2013-07-01",
+        "stage": "Series A",
+        "amountEur": 1529052,
+        "investors": [
+          "Aslanoba Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/98D6B8F4-51B2-4527-A300-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Evim.net",
+    "description": "Turkish home and furniture e-commerce platform.",
+    "logo": "",
+    "website": "http://evim.net",
+    "sourceUrl": "https://funding.tech.eu/deals/8C32688C-6B82-4879-A42E-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Consumer"
+    ],
+    "year": 2013,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2010,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-evim-net",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2013-07-01",
+        "stage": "Series A",
+        "amountEur": 3822630,
+        "investors": [
+          "212"
+        ],
+        "url": "https://funding.tech.eu/deals/8C32688C-6B82-4879-A42E-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Grupanya",
+    "description": "A group shopping site.",
+    "logo": "",
+    "website": "http://www.grupanya.com",
+    "sourceUrl": "https://funding.tech.eu/deals/68C6FD91-82DB-4E9A-A5FD-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2010,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2009,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-grupanya",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2011-10-01",
+        "stage": "Series A",
+        "amountEur": null,
+        "investors": [
+          "Intel Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/68C6FD91-82DB-4E9A-A5FD-08D91092C887"
+      },
+      {
+        "date": "2010-05-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/3FC7659D-33C5-4ECE-A5FC-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Enuygun",
+    "description": "An online service comparing finance and insurance products.",
+    "logo": "",
+    "website": "http://www.enuygun.com",
+    "sourceUrl": "https://funding.tech.eu/deals/9DA42B74-E50D-4528-9F9F-08D91092C887",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Fintech"
+    ],
+    "year": 2008,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2008,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-enuygun",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2010-05-01",
+        "stage": "Seed",
+        "amountEur": 299662,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/9DA42B74-E50D-4528-9F9F-08D91092C887"
+      },
+      {
+        "date": "2008-12-01",
+        "stage": "Seed",
+        "amountEur": 110002,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/F81D6A4C-377D-426E-9F9E-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Markafoni",
+    "description": "Acquired by MIH Allegro - Turkish shopping portal offering clothing and fashion accessories.",
+    "logo": "",
+    "website": "http://www.markafoni.com",
+    "sourceUrl": "https://funding.tech.eu/deals/2A43DDCE-63F6-452F-903E-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Fashion"
+    ],
+    "year": 2010,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2008,
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Naspers",
+    "id": "turkeyraised-markafoni",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2010-03-01",
+        "stage": "Series A",
+        "amountEur": 5526898,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/2A43DDCE-63F6-452F-903E-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "turkeyraised-ticimax",
+    "source": "turkeyraised",
+    "name": "Ticimax",
+    "description": "Ticimax provides e-commerce infrastructure services to over 14.000 companies, including Turkey's largest e-commerce sites.",
+    "logo": "",
+    "website": "https://www.ticimax.com",
+    "sourceUrl": "https://funding.tech.eu/companies/ticimax-9b06d865",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/ticimax",
+      "twitter": "https://x.com/ticimax",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "team.blue",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://funding.tech.eu/companies/ticimax-9b06d865",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "turkeyraised-istegelsin",
+    "source": "turkeyraised",
+    "name": "İstegelsin",
+    "description": "E-commerce platform.",
+    "logo": "",
+    "website": "https://www.istegelsin.com",
+    "sourceUrl": "https://funding.tech.eu/companies/istegelsin-3265f41d",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Şok Market",
+    "acquiredYear": 2024,
+    "acquiredSource": "https://funding.tech.eu/companies/istegelsin-3265f41d",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "id": "turkeyraised-mindbehind",
+    "source": "turkeyraised",
+    "name": "MindBehind",
+    "description": "Conversational e-commerce and messaging software.",
+    "logo": "",
+    "website": "https://www.mindbehind.com",
+    "sourceUrl": "https://funding.tech.eu/companies/mindbehind-060ffa18",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Insider",
+    "acquiredYear": 2023,
+    "acquiredSource": "https://funding.tech.eu/companies/mindbehind-060ffa18",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [
+      "qnbeyond"
+    ],
+    "sameAs": [
+      "qnbeyond-mindbehind"
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-24",
+    "websiteMovedTo": "insiderone.com"
+  },
+  {
+    "id": "turkeyraised-yemeksepeti",
+    "source": "turkeyraised",
+    "name": "Yemeksepeti",
+    "description": "Food ordered online from restaurants.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://tech.eu/2015/05/05/delivery-hero-yemeksepeti/",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Foodtech"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2001,
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Delivery Hero",
+    "acquiredYear": 2015,
+    "acquiredSource": "https://tech.eu/2015/05/05/delivery-hero-yemeksepeti/",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "id": "turkeyraised-gittigidiyor",
+    "source": "turkeyraised",
+    "name": "GittiGidiyor",
+    "description": "Online marketplace and auctions.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001065088/000106508812000006/ebay2011q4_10k.htm",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2001,
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "eBay",
+    "acquiredYear": 2011,
+    "acquiredSource": "https://www.sec.gov/Archives/edgar/data/0001065088/000106508812000006/ebay2011q4_10k.htm",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": []
   }
 ]

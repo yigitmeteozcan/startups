@@ -282,11 +282,13 @@
     "country": "United States",
     "alsoIn": [
       "500",
-      "techstars"
+      "techstars",
+      "turkeyraised"
     ],
     "sameAs": [
       "techstars-app-samurai",
-      "500-appsamurai"
+      "500-appsamurai",
+      "turkeyraised-app-samurai"
     ],
     "foundersFrom": "500-appsamurai",
     "websiteStatus": "ok",
@@ -451,7 +453,23 @@
       "turkeyprograms-b2metric"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-25"
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2024-01-04",
+        "stage": "",
+        "amountEur": 1080000,
+        "investors": [
+          "Simya VC",
+          "Maxis",
+          "Inveo Ventures",
+          "TT Ventures",
+          "Mindvest"
+        ],
+        "url": "https://212.vc/simya-vc-led-b2metrics-1-25m-fundraising-round/",
+        "by": "212.vc"
+      }
+    ]
   },
   {
     "source": "vc212",
@@ -588,10 +606,12 @@
     "id": "vc212-eluvium",
     "country": "Turkey",
     "alsoIn": [
-      "qnbeyond"
+      "qnbeyond",
+      "turkeyraised"
     ],
     "sameAs": [
-      "qnbeyond-eluvium"
+      "qnbeyond-eluvium",
+      "turkeyraised-eluvium"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -798,12 +818,7 @@
     "founders": [
       {
         "name": "Olcay Silahlı",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Arda Eren",
-        "role": "",
+        "role": "Founder",
         "linkedin": ""
       }
     ],
@@ -821,14 +836,14 @@
     "alsoIn": [
       "500",
       "plugandplay",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "500-fazla-gida",
-      "plugandplay-fazla-g-da",
-      "turkeyprograms-fazla"
+      "turkeyprograms-fazla",
+      "turkeyraised-fazla"
     ],
-    "foundersFrom": "500-fazla-gida",
+    "foundersFrom": "turkeyraised-fazla",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -1093,11 +1108,13 @@
     "country": "Turkey",
     "alsoIn": [
       "turkeyprograms",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
       "workup-getmobil",
-      "turkeyprograms-getmobil"
+      "turkeyprograms-getmobil",
+      "turkeyraised-getmobil"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -1230,7 +1247,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Ali Beklen",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/hotelrunner",
       "twitter": "https://x.com/hotelrunner",
@@ -1242,9 +1265,66 @@
     },
     "id": "vc212-hotelrunner",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-hotelrunner"
+    ],
+    "foundersFrom": "turkeyraised-hotelrunner",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-01-17",
+        "stage": "Series A",
+        "amountEur": 5994651,
+        "investors": [
+          "Melih Odemis",
+          "Gerry Samuels",
+          "Ascension Ventures",
+          "DHM",
+          "Niels Gron",
+          "Founders Factory",
+          "Wix Capital",
+          "Daniel King"
+        ],
+        "url": "https://funding.tech.eu/deals/CD00DB21-71B4-4CF0-87F0-335717346602"
+      },
+      {
+        "date": "2013-07-01",
+        "stage": "Series B",
+        "amountEur": null,
+        "investors": [
+          "212",
+          "Aslanoba Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/13C2C203-90E1-4B6A-A917-08D91092C887"
+      },
+      {
+        "date": "2012-10-01",
+        "stage": "Grant",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/9CC25DC0-1B63-4CD3-A916-08D91092C887"
+      },
+      {
+        "date": "2012-04-01",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "212"
+        ],
+        "url": "https://funding.tech.eu/deals/33B3FD2E-09C2-4BDC-A915-08D91092C887"
+      },
+      {
+        "date": "2011-09-01",
+        "stage": "Grant",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/178E16AC-5864-48BC-A914-08D91092C887"
+      }
+    ]
   },
   {
     "source": "vc212",
@@ -1266,7 +1346,7 @@
       "vc212"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [
@@ -1313,10 +1393,12 @@
     "id": "vc212-insider",
     "country": "Turkey",
     "alsoIn": [
-      "500"
+      "500",
+      "turkeyraised"
     ],
     "sameAs": [
-      "500-insider"
+      "500-insider",
+      "turkeyraised-insider"
     ],
     "foundersFrom": "500-insider",
     "websiteStatus": "ok",
@@ -1345,6 +1427,31 @@
           "Wamda Capital"
         ],
         "url": "https://funding.tech.eu/deals/37DF0180-B74A-4EE4-ACE1-A2F009C9BB4C"
+      },
+      {
+        "date": "2020-07-20",
+        "stage": "Series C",
+        "amountEur": 28032000,
+        "investors": [
+          "Riverwood Capital",
+          "Sequoia Capital India",
+          "Wamda Capital",
+          "Endeavor Catalyst"
+        ],
+        "url": "https://webrazzi.com/2020/07/20/insider-a-32-milyon-dolarlik-yatirim-dogrulandi/",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2018-04-02",
+        "stage": "Series B",
+        "amountEur": 9317000,
+        "investors": [
+          "Sequoia Capital India",
+          "Wamda Capital",
+          "Doğan Group"
+        ],
+        "url": "https://techcrunch.com/2018/04/02/insider-raises-11m/",
+        "by": "techcrunch.com"
       },
       {
         "date": "2016-09-01",
@@ -1412,7 +1519,12 @@
     },
     "id": "vc212-iyzico",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-iyzico"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -1671,7 +1783,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Oğuz Alper Öktem",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/marti-technologies",
       "twitter": "https://x.com/martiteknoloji",
@@ -1683,9 +1801,36 @@
     },
     "id": "vc212-marti",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-mart"
+    ],
+    "foundersFrom": "turkeyraised-mart",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2021-06-28",
+        "stage": "Series B",
+        "amountEur": null,
+        "investors": [
+          "Actera",
+          "European Bank for Reconstruction and Development (EBRD)"
+        ],
+        "url": "https://webrazzi.com/2021/06/28/ebrd-actera-marti-yatirim",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2020-07-21",
+        "stage": "",
+        "amountEur": 21900000,
+        "investors": [],
+        "url": "https://webrazzi.com/2020/07/21/elektrikli-scooter-kiralama-girisimi-marti-25-milyon-dolar-yatirim-aldi/",
+        "by": "webrazzi.com"
+      }
+    ]
   },
   {
     "source": "vc212",
@@ -1973,10 +2118,12 @@
     "id": "vc212-phitech",
     "country": "Turkey",
     "alsoIn": [
-      "alchemist"
+      "alchemist",
+      "turkeyraised"
     ],
     "sameAs": [
-      "alchemist-phitech"
+      "alchemist-phitech",
+      "turkeyraised-phitech"
     ],
     "foundersFrom": "alchemist-phitech",
     "websiteStatus": "ok",
@@ -2220,7 +2367,12 @@
     },
     "id": "vc212-robolaunch",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-robolaunch"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "contactEmail": "info@robolaunch.io",
@@ -2275,14 +2427,29 @@
     "country": "Turkey",
     "alsoIn": [
       "turkeyprograms",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
       "workup-rudiq",
-      "turkeyprograms-rudiq"
+      "turkeyprograms-rudiq",
+      "turkeyraised-rudiq"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-12-24",
+        "stage": "",
+        "amountEur": 848392,
+        "investors": [
+          "Savco Yatırım",
+          "Simya VC",
+          "Repie GSYO"
+        ],
+        "url": "https://funding.tech.eu/deals/68D618DD-72A4-454C-97D2-06FC1E07A60D"
+      }
+    ]
   },
   {
     "source": "vc212",
@@ -2363,11 +2530,16 @@
     },
     "id": "vc212-socradar",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-socradar"
+    ],
+    "foundersFrom": "turkeyraised-socradar",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
-    "contactEmail": "contact@socradar.io",
-    "foundersVia": "news"
+    "contactEmail": "contact@socradar.io"
   },
   {
     "source": "vc212",
@@ -2485,14 +2657,16 @@
       "cdl",
       "itucekirdek",
       "pilot",
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
       "alchemist-syntonym",
       "itucekirdek-syntonym",
       "cdl-syntonym",
       "pilot-syntonym",
-      "turkeyprograms-syntonym"
+      "turkeyprograms-syntonym",
+      "turkeyraised-syntonym"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -2570,7 +2744,12 @@
     },
     "id": "vc212-trio-mobil",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-trio-mobil"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -2657,7 +2836,12 @@
     },
     "id": "vc212-wellbees",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-wellbees"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@wellbees.co",
@@ -2712,7 +2896,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Balca Yilmaz",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Kazim Caglar Erat",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/werovercom",
       "twitter": "",
@@ -2725,15 +2920,20 @@
     "id": "vc212-werover",
     "country": "Turkey",
     "alsoIn": [
+      "alchemist",
       "itucekirdek",
       "pilot",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
+      "alchemist-werover",
       "itucekirdek-werover",
       "workup-werover",
-      "pilot-werover"
+      "pilot-werover",
+      "turkeyraised-werover"
     ],
+    "foundersFrom": "alchemist-werover",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@werover.com",

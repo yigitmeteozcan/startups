@@ -17707,7 +17707,7 @@
     "name": "egaranti",
     "description": "Keeps the guarantees of all products in one place.",
     "logo": "",
-    "website": "",
+    "website": "https://bau-hub.com",
     "sourceUrl": "https://egirisim.com/2023/08/07/tt-venturesin-girisim-hizlandirma-programi-pilotun-11-donemine-secilen-7-girisim/",
     "location": "",
     "region": "",
@@ -17738,10 +17738,46 @@
     "id": "pilot-egaranti",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-egaranti"
+      "turkeyprograms-egaranti",
+      "turkeyraised-egaranti"
+    ],
+    "websiteFrom": "turkeyraised-egaranti",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-10-09",
+        "stage": "Seed",
+        "amountEur": 981617,
+        "investors": [
+          "Techpoint",
+          "Aloqa Ventures",
+          "Hedef Holding"
+        ],
+        "url": "https://funding.tech.eu/deals/DBC436AC-AF52-41E5-AE78-2F19C841677A"
+      },
+      {
+        "date": "2024-01-04",
+        "stage": "",
+        "amountEur": 552000,
+        "investors": [
+          "Startup Here"
+        ],
+        "url": "https://funding.tech.eu/deals/7D4A9C6E-9501-4917-ADBE-59B845074C38"
+      },
+      {
+        "date": "2022-08-05",
+        "stage": "Pre-Seed",
+        "amountEur": 152296,
+        "investors": [
+          "Startup Here"
+        ],
+        "url": "https://funding.tech.eu/deals/C8E1747C-BD34-40A4-8673-B19C781589D3"
+      }
     ]
   },
   {
@@ -17899,7 +17935,7 @@
     "name": "egaranti",
     "description": "Keeps the guarantees of all products in one place.",
     "logo": "",
-    "website": "",
+    "website": "https://bau-hub.com",
     "sourceUrl": "https://egirisim.com/2023/07/12/yapi-kredi-fast-frwrd-hizlandirma-programinin-2023-yili-demo-gununde-sunum-yapan-15-girisim/",
     "location": "",
     "region": "",
@@ -17930,10 +17966,46 @@
     "id": "turkeyprograms-egaranti",
     "country": "Turkey",
     "alsoIn": [
-      "pilot"
+      "pilot",
+      "turkeyraised"
     ],
     "sameAs": [
-      "pilot-egaranti"
+      "pilot-egaranti",
+      "turkeyraised-egaranti"
+    ],
+    "websiteFrom": "turkeyraised-egaranti",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-10-09",
+        "stage": "Seed",
+        "amountEur": 981617,
+        "investors": [
+          "Techpoint",
+          "Aloqa Ventures",
+          "Hedef Holding"
+        ],
+        "url": "https://funding.tech.eu/deals/DBC436AC-AF52-41E5-AE78-2F19C841677A"
+      },
+      {
+        "date": "2024-01-04",
+        "stage": "",
+        "amountEur": 552000,
+        "investors": [
+          "Startup Here"
+        ],
+        "url": "https://funding.tech.eu/deals/7D4A9C6E-9501-4917-ADBE-59B845074C38"
+      },
+      {
+        "date": "2022-08-05",
+        "stage": "Pre-Seed",
+        "amountEur": 152296,
+        "investors": [
+          "Startup Here"
+        ],
+        "url": "https://funding.tech.eu/deals/C8E1747C-BD34-40A4-8673-B19C781589D3"
+      }
     ]
   },
   {
@@ -18148,7 +18220,12 @@
     },
     "id": "turkeyprograms-szone",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-szone"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [

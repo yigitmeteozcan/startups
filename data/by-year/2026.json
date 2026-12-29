@@ -20012,7 +20012,9 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jared Friedman",
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "yc",
@@ -39842,7 +39844,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Jared Friedman"
+    "partner": "Jared Friedman",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "yc",
@@ -47979,9 +47983,14 @@
     "extra": {},
     "id": "yc-herdr",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
     "founded": 2026,
     "partner": "Pete Koomen",
+    "sameAs": [
+      "turkeyraised-herdr"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -48734,7 +48743,9 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Charlie Warren",
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "yc",
@@ -87518,7 +87529,12 @@
     },
     "id": "workup-filika-co",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-filika-co"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -87538,7 +87554,7 @@
     "name": "Grower",
     "description": "Digital marketing run by chatting: the AI reads the data and acts.",
     "logo": "",
-    "website": "",
+    "website": "https://withgrower.com",
     "sourceUrl": "https://egirisim.com/2026/05/25/workup-girisimcilik-programinin-14-donemine-secilen-10-girisim/",
     "location": "",
     "region": "",
@@ -87558,8 +87574,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/withgrower",
+      "twitter": "https://x.com/withgrower",
       "facebook": "",
       "crunchbase": ""
     },
@@ -87569,10 +87585,26 @@
     "id": "workup-grower",
     "country": "Turkey",
     "alsoIn": [
-      "kworks"
+      "kworks",
+      "turkeyraised"
     ],
     "sameAs": [
-      "kworks-grower"
+      "kworks-grower",
+      "turkeyraised-grower"
+    ],
+    "websiteFrom": "turkeyraised-grower",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-01-23",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "H2O Investment"
+        ],
+        "url": "https://funding.tech.eu/deals/87446369-6F7A-4006-9B57-BF76C28C82C7"
+      }
     ]
   },
   {
@@ -87607,7 +87639,12 @@
     },
     "id": "workup-hogo-games",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-hogo-games"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
     "rounds": [
@@ -88040,8 +88077,13 @@
     },
     "id": "workup-wide-game-studio",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "turkeyraised-wide-game-studio"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
     "rounds": [
@@ -88300,7 +88342,7 @@
     "name": "Grower",
     "description": "Digital marketing run by chatting: the AI reads the data and acts.",
     "logo": "",
-    "website": "",
+    "website": "https://withgrower.com",
     "sourceUrl": "https://egirisim.com/2026/04/15/kurum-ile-girisim-is-birliklerini-guclendiren-kworks-connect-programina-secilen-21-girisim/",
     "location": "",
     "region": "",
@@ -88320,8 +88362,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/withgrower",
+      "twitter": "https://x.com/withgrower",
       "facebook": "",
       "crunchbase": ""
     },
@@ -88331,10 +88373,26 @@
     "id": "kworks-grower",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-grower"
+      "workup-grower",
+      "turkeyraised-grower"
+    ],
+    "websiteFrom": "turkeyraised-grower",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-01-23",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "H2O Investment"
+        ],
+        "url": "https://funding.tech.eu/deals/87446369-6F7A-4006-9B57-BF76C28C82C7"
+      }
     ]
   },
   {
@@ -88565,11 +88623,13 @@
     "country": "Turkey",
     "alsoIn": [
       "turkeyprograms",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
       "workup-raresum",
-      "turkeyprograms-raresum"
+      "turkeyprograms-raresum",
+      "turkeyraised-raresum"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -90495,7 +90555,12 @@
     },
     "id": "turkeyprograms-hrpanda",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-hrpanda"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -90827,7 +90892,7 @@
     "name": "Marqby",
     "description": "Trademark and legal work from start to end with AI.",
     "logo": "",
-    "website": "",
+    "website": "https://app.marqby.us",
     "sourceUrl": "https://webrazzi.com/2026/01/15/boost-the-future-in-7-donem-demo-day-inde-sunum-yapan-8-girisim/",
     "location": "",
     "region": "",
@@ -90858,10 +90923,27 @@
     "id": "turkeyprograms-marqby",
     "country": "Turkey",
     "alsoIn": [
-      "lonca"
+      "lonca",
+      "turkeyraised"
     ],
     "sameAs": [
-      "lonca-marqby"
+      "lonca-marqby",
+      "turkeyraised-marqby"
+    ],
+    "websiteFrom": "turkeyraised-marqby",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "websiteMovedTo": "marqby.com",
+    "rounds": [
+      {
+        "date": "2025-10-01",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Sistem Global"
+        ],
+        "url": "https://funding.tech.eu/deals/2FA8D6DD-1430-4035-BB6F-9DEB37FB2A46"
+      }
     ]
   },
   {
@@ -91008,11 +91090,13 @@
     "country": "Turkey",
     "alsoIn": [
       "qnbeyond",
-      "startupwiseguys"
+      "startupwiseguys",
+      "turkeyraised"
     ],
     "sameAs": [
       "startupwiseguys-novus",
-      "qnbeyond-novus"
+      "qnbeyond-novus",
+      "turkeyraised-novus"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
@@ -91484,16 +91568,31 @@
     "id": "turkeyprograms-rudiq",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "vc212",
       "workup"
     ],
     "sameAs": [
       "workup-rudiq",
-      "vc212-rudiq"
+      "vc212-rudiq",
+      "turkeyraised-rudiq"
     ],
     "websiteFrom": "vc212-rudiq",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-12-24",
+        "stage": "",
+        "amountEur": 848392,
+        "investors": [
+          "Savco Yatırım",
+          "Simya VC",
+          "Repie GSYO"
+        ],
+        "url": "https://funding.tech.eu/deals/68D618DD-72A4-454C-97D2-06FC1E07A60D"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -91884,10 +91983,12 @@
     "id": "turkeyprograms-viseur-ai",
     "country": "Turkey",
     "alsoIn": [
-      "itucekirdek"
+      "itucekirdek",
+      "turkeyraised"
     ],
     "sameAs": [
-      "itucekirdek-viseur-ai"
+      "itucekirdek-viseur-ai",
+      "turkeyraised-viseur-ai"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -91960,5 +92061,5711 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
     "contactEmail": "contact@yesgamesstudio.com"
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Garawell Games",
+    "description": "Garawell Games is a mobile gaming studio that develops and publishes casual, hyper-casual and hybrid-casual games for iOS and Android.",
+    "logo": "",
+    "website": "https://www.garawell.com",
+    "sourceUrl": "https://funding.tech.eu/deals/F9FACB58-B313-4091-B0BA-2942695F70FF",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/garawell-games",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-garawell-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "contactEmail": "info@garawell.com",
+    "rounds": [
+      {
+        "date": "2026-12-25",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Laton Ventures",
+          "Tencent"
+        ],
+        "url": "https://funding.tech.eu/deals/F9FACB58-B313-4091-B0BA-2942695F70FF"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "DP Flow",
+    "description": "Develops advanced flow control components and hydraulic, mechanical and electromechanical systems.",
+    "logo": "",
+    "website": "https://dpflowtech.com",
+    "sourceUrl": "https://funding.tech.eu/deals/1075C3A9-CFF4-415F-8BE3-7803D5B24DE4",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hardware"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-dp-flow",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@dpflowtech.com",
+    "rounds": [
+      {
+        "date": "2026-12-18",
+        "stage": "Seed",
+        "amountEur": 254373,
+        "investors": [
+          "Teknopark İstanbul High Technology VC Fund (Arz Portföy)"
+        ],
+        "url": "https://funding.tech.eu/deals/1075C3A9-CFF4-415F-8BE3-7803D5B24DE4"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Hyperitem",
+    "description": "Develops specialised mechanical systems and equipment for defence and industrial applications.",
+    "logo": "",
+    "website": "https://www.hyperitem.net",
+    "sourceUrl": "https://funding.tech.eu/deals/A1AF3550-9145-4FA7-B19F-8B81B1C0FE90",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "Defense"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-hyperitem",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29",
+    "rounds": [
+      {
+        "date": "2026-12-18",
+        "stage": "Seed",
+        "amountEur": 308882,
+        "investors": [
+          "Teknopark İstanbul High Technology VC Fund (Arz Portföy)"
+        ],
+        "url": "https://funding.tech.eu/deals/A1AF3550-9145-4FA7-B19F-8B81B1C0FE90"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Külünk Makine",
+    "description": "Develops gyroscopic stabilisation systems for marine vessels.",
+    "logo": "",
+    "website": "https://www.kulunkmakine.com",
+    "sourceUrl": "https://funding.tech.eu/deals/C6C4A96B-5428-4D10-BC9E-05FA18EBE649",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hardware"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-kulunk-makine",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-12-18",
+        "stage": "Pre-Seed",
+        "amountEur": 54509,
+        "investors": [
+          "Çağla GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/C6C4A96B-5428-4D10-BC9E-05FA18EBE649"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Miraimot",
+    "description": "Miraimot designs and manufactures specialised electric motors and electromechanical actuation systems.",
+    "logo": "",
+    "website": "https://www.miraimot.com",
+    "sourceUrl": "https://funding.tech.eu/deals/1F8F97C4-E8E3-4369-B823-F12943C6C04E",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hardware"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-miraimot",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29",
+    "contactEmail": "info@miraimot.com",
+    "rounds": [
+      {
+        "date": "2026-12-18",
+        "stage": "Pre-Seed",
+        "amountEur": 145356,
+        "investors": [
+          "Teknopark İstanbul Çağla VC Fund (Deniz Portföy)"
+        ],
+        "url": "https://funding.tech.eu/deals/1F8F97C4-E8E3-4369-B823-F12943C6C04E"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Nardan",
+    "description": "Develops electric motors, motor drives and power electronics systems for industrial applications.",
+    "logo": "",
+    "website": "https://nardanmotor.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/8C8C8547-261D-4989-8BF4-07D572286980",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hardware",
+      "Defense",
+      "Energy"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-nardan",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@nardanmotor.com.tr",
+    "rounds": [
+      {
+        "date": "2026-12-18",
+        "stage": "Seed",
+        "amountEur": 363391,
+        "investors": [
+          "Teknopark İstanbul High Technology VC Fund (Arz Portföy)"
+        ],
+        "url": "https://funding.tech.eu/deals/8C8C8547-261D-4989-8BF4-07D572286980"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Neurolabs",
+    "description": "Neurolabs develops neuromorphic sensing technology for drone detection and tracking.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://funding.tech.eu/deals/DE40F067-7201-4C43-96D2-3DF0CC89A49B",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "Defense"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-neurolabs",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-12-18",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "Teknopark İstanbul Çağla VC Fund (Deniz Portföy)"
+        ],
+        "url": "https://funding.tech.eu/deals/DE40F067-7201-4C43-96D2-3DF0CC89A49B"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Q Mariteam",
+    "description": "Q Mariteam develops autonomous drones and AI-powered maritime inspection solutions.",
+    "logo": "",
+    "website": "https://qmariteam.com",
+    "sourceUrl": "https://funding.tech.eu/deals/B69BAE8A-22BF-47A1-A27A-3175FE2407C4",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-q-mariteam",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29",
+    "contactEmail": "info@qmariteam.com",
+    "rounds": [
+      {
+        "date": "2026-12-18",
+        "stage": "Pre-Seed",
+        "amountEur": 154441,
+        "investors": [
+          "Cansuyu Investment Network",
+          "Teknopark İstanbul Çağla VC Fund (Deniz Portföy)"
+        ],
+        "url": "https://funding.tech.eu/deals/B69BAE8A-22BF-47A1-A27A-3175FE2407C4"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Heepimiz",
+    "description": "",
+    "logo": "",
+    "website": "https://heepimiz.com",
+    "sourceUrl": "https://egirisim.com/2026/12/17/yeni-nesil-medya-girisimi-heepimiz-10-melek-yatirimci-ile-ilk-turunu-tamamladi/",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Media"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-heepimiz",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-12-17",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Angel investors"
+        ],
+        "url": "https://egirisim.com/2026/12/17/yeni-nesil-medya-girisimi-heepimiz-10-melek-yatirimci-ile-ilk-turunu-tamamladi/",
+        "by": "egirisim.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Cormind",
+    "description": "Cormind is an AI-powered production operating system leveraging Large Language Models (LLMs) to deliver real-time insights into production workflows.",
+    "logo": "",
+    "website": "https://cormind.com",
+    "sourceUrl": "https://funding.tech.eu/deals/DECA8AFA-97A9-4FC1-BE1B-44128044B3AE",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/cormindtech",
+      "twitter": "https://x.com/CormindTech",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-cormind",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "contactEmail": "hi@cormind.com",
+    "rounds": [
+      {
+        "date": "2026-12-16",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Defense Industry Technology Fund (SSTEK)"
+        ],
+        "url": "https://funding.tech.eu/deals/DECA8AFA-97A9-4FC1-BE1B-44128044B3AE"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "AgroEva",
+    "description": "AgroEva develops nature-based solutions focused on soil health and regenerative agriculture.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://funding.tech.eu/deals/53A59093-9DA6-47F3-818F-3063DB5CFF74",
+    "location": "Düzce, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Agritech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-agroeva",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-12-08",
+        "stage": "Seed",
+        "amountEur": 180656,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/53A59093-9DA6-47F3-818F-3063DB5CFF74"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Bitlab",
+    "description": "Bitlab develops a data analytics and decision-support platform for digital asset markets.",
+    "logo": "",
+    "website": "https://www.bitlab.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/BFB49830-DF35-43E7-BBBA-7EDEFB0316A6",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-bitlab",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-12-08",
+        "stage": "Seed",
+        "amountEur": 24389,
+        "investors": [
+          "Dekapar"
+        ],
+        "url": "https://funding.tech.eu/deals/BFB49830-DF35-43E7-BBBA-7EDEFB0316A6"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "EndoRobotics",
+    "description": "Digital patient monitoring application for urinary tract stone disease solution.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://funding.tech.eu/deals/19EFE8E1-334A-4996-ACFD-D847462380F3",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-endorobotics",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-12-08",
+        "stage": "Seed",
+        "amountEur": 9033,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/19EFE8E1-334A-4996-ACFD-D847462380F3"
+      },
+      {
+        "date": "2026-01-06",
+        "stage": "Pre-Seed",
+        "amountEur": 18066,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/DDCE2189-ADAC-47E4-9830-0F6606D4CC8D"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "HiCCUP",
+    "description": "HiCCUP provides a cross-border e-commerce platform that enables brands to sell through global marketplaces while managing product listings, pricing, inventory, logistics, returns and customer service.",
+    "logo": "",
+    "website": "https://hiccup.com",
+    "sourceUrl": "https://funding.tech.eu/deals/610FD66C-01DD-4747-9864-E3FFF78F60E4",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-hiccup",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-12-08",
+        "stage": "",
+        "amountEur": 38723954,
+        "investors": [
+          "Atlantic Labs",
+          "Balderton Capital",
+          "Bek Ventures",
+          "G Squared",
+          "Şükrü Dağdelen"
+        ],
+        "url": "https://funding.tech.eu/deals/610FD66C-01DD-4747-9864-E3FFF78F60E4"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "TechForSport",
+    "description": "TechForSport develops an AI-powered sports performance analytics platform using computer vision and camera footage.",
+    "logo": "",
+    "website": "https://t4fsport.com",
+    "sourceUrl": "https://funding.tech.eu/deals/534570D8-3115-436E-805F-CEF98784214F",
+    "location": "Düzce, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Sports"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/t4fsport",
+      "twitter": "https://x.com/t4fsport",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-techforsport",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29",
+    "contactEmail": "info@t4fsport.com",
+    "rounds": [
+      {
+        "date": "2026-12-08",
+        "stage": "Seed",
+        "amountEur": 90328,
+        "investors": [
+          "Proto Yazılım"
+        ],
+        "unnamedInvestors": [
+          "Undisclosed Investor"
+        ],
+        "url": "https://funding.tech.eu/deals/534570D8-3115-436E-805F-CEF98784214F"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Winter Wolves Studios",
+    "description": "Winter Wolves Studios develops strategy, simulation and story-driven games for Roblox.",
+    "logo": "",
+    "website": "https://winterwolvesstudios.com",
+    "sourceUrl": "https://funding.tech.eu/deals/338E1610-B4B3-4F33-A33A-B5069E1608B9",
+    "location": "Düzce, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/winterwolvesstd",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-winter-wolves-studios",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "contactEmail": "hello@winterwolvesstudios.com",
+    "rounds": [
+      {
+        "date": "2026-12-08",
+        "stage": "Seed",
+        "amountEur": 97554,
+        "investors": [],
+        "unnamedInvestors": [
+          "undisclosed investors"
+        ],
+        "url": "https://funding.tech.eu/deals/338E1610-B4B3-4F33-A33A-B5069E1608B9"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Machina Games",
+    "description": "Machina Games is a mobile gaming studio that develops original puzzle games, combining innovative gameplay mechanics with data-driven design and development.",
+    "logo": "",
+    "website": "https://machinagames.xyz",
+    "sourceUrl": "https://funding.tech.eu/deals/EBF88087-6E3F-40C4-A52A-4EE0B4A33EAE",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Volkan Erinç",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Cem Özdemir",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Başar Oğuz",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/machina-games",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-machina-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2026-12-04",
+        "stage": "Seed",
+        "amountEur": 4860661,
+        "investors": [
+          "Arcadia",
+          "e2vc",
+          "Play Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/EBF88087-6E3F-40C4-A52A-4EE0B4A33EAE"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Noktune",
+    "description": "Noktune is a mobile gaming studio that develops games for iOS and Android devices.",
+    "logo": "",
+    "website": "https://noktune.com",
+    "sourceUrl": "https://funding.tech.eu/deals/40CC9B56-5B7C-4BF5-9BDC-D978145B3084",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/noktune-ai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-noktune",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-11-30",
+        "stage": "Pre-Seed",
+        "amountEur": 367175,
+        "investors": [],
+        "unnamedInvestors": [
+          "undisclosed investors"
+        ],
+        "url": "https://funding.tech.eu/deals/40CC9B56-5B7C-4BF5-9BDC-D978145B3084"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Appsilon Diamond Technologies",
+    "description": "Appsilon Diamond Technologies develops engineered diamond materials for applications in electronics, semiconductors, quantum sensing, optics, medical devices and industrial tools.",
+    "logo": "",
+    "website": "https://appsilon.tech",
+    "sourceUrl": "https://funding.tech.eu/deals/1BF4A008-6BD4-4971-AE70-0223B2A6CDA0",
+    "location": "Kocaeli, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Deeptech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-appsilon-diamond-technologies",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-11-23",
+        "stage": "",
+        "amountEur": 914160,
+        "investors": [
+          "Neo Portfolio"
+        ],
+        "url": "https://funding.tech.eu/deals/1BF4A008-6BD4-4971-AE70-0223B2A6CDA0"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "AnadoLogic",
+    "description": "AnadoLogic develops FPGA, ASIC and system-on-chip designs, reusable semiconductor IP cores and embedded software solutions.",
+    "logo": "",
+    "website": "https://www.anadologic.com",
+    "sourceUrl": "https://ssbulten.com.tr/en/gundem/detay/turkeys-sstek-invests-in-three-deep-tech-defense-startups-through-venture-fund--30273",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Semiconductors",
+      "Defense"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2024,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/anadologic",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-anadologic",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@anadologic.com",
+    "rounds": [
+      {
+        "date": "2026-11-20",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "SSTEK",
+          "Turkish Development Fund"
+        ],
+        "url": "https://ssbulten.com.tr/en/gundem/detay/turkeys-sstek-invests-in-three-deep-tech-defense-startups-through-venture-fund--30273",
+        "by": "ssbulten.com.tr"
+      },
+      {
+        "date": "2026-09-07",
+        "stage": "Seed",
+        "amountEur": 215109,
+        "investors": [
+          "Yenilikçi ve İleri Teknolojiler GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/B2E36410-E3DA-44B0-8005-CAAAF3AFCE5D"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Listnivo",
+    "description": "Listnivo develops a social networking platform that allows users to create and share personalised lists, organise ideas, track goals, discover recommendations and connect with others through shared interests.",
+    "logo": "",
+    "website": "https://www.listnivo.com",
+    "sourceUrl": "https://funding.tech.eu/deals/2512C498-0F1B-48D7-9F0B-EE6E1971F9F0",
+    "location": "Kocaeli, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/listnivo",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-listnivo",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-11-09",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "FutureBright Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/2512C498-0F1B-48D7-9F0B-EE6E1971F9F0"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Oylio",
+    "description": "Oylio develops a social decision-making platform for collective voting, predictions and opinion-based insights.",
+    "logo": "",
+    "website": "https://oylio.app",
+    "sourceUrl": "https://funding.tech.eu/deals/C09F0F8C-5FFE-4410-89DE-9282977A0FFD",
+    "location": "Kocaeli, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-oylio",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-11-05",
+        "stage": "Seed",
+        "amountEur": 91430,
+        "investors": [
+          "Fonangels Crowdfunding Platform"
+        ],
+        "url": "https://funding.tech.eu/deals/C09F0F8C-5FFE-4410-89DE-9282977A0FFD"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Arke Telekom",
+    "description": "Arke Telekom is a company developing defense and communications technologies.",
+    "logo": "",
+    "website": "https://arketel.com",
+    "sourceUrl": "https://funding.tech.eu/deals/95464EC4-5A5E-4AFA-AE4A-6F80F55CDC56",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Telecom"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/arke-telekom",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-arke-telekom",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-10-22",
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "ACT Venture partners"
+        ],
+        "url": "https://funding.tech.eu/deals/95464EC4-5A5E-4AFA-AE4A-6F80F55CDC56"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Leasingim",
+    "description": "Leasingim operates as a financial technology platform that facilitates businesses in finding financing for their machinery and equipment investments.",
+    "logo": "",
+    "website": "https://www.leasingim.com",
+    "sourceUrl": "https://funding.tech.eu/deals/FC41969A-6CD2-416A-AB23-88FC7C7B18D6",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-leasingim",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-10-20",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Insha GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/FC41969A-6CD2-416A-AB23-88FC7C7B18D6"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Yongatek",
+    "description": "Yongatek develops semiconductor designs, integrated circuits and communication technologies.",
+    "logo": "",
+    "website": "https://www.yongatek.com",
+    "sourceUrl": "https://funding.tech.eu/deals/161955DC-2842-4ED8-A560-8B111A18E1D6",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Semiconductors"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/yongatek",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-yongatek",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@yongatek.com",
+    "rounds": [
+      {
+        "date": "2026-10-15",
+        "stage": "Seed",
+        "amountEur": 1784440,
+        "investors": [
+          "Yenilikçi ve İleri Teknolojiler GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/161955DC-2842-4ED8-A560-8B111A18E1D6"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Flow Games",
+    "description": "Flow Games develops mobile games, including physics-based casual gaming experiences.",
+    "logo": "",
+    "website": "https://www.flowgames.net",
+    "sourceUrl": "https://funding.tech.eu/deals/830586B8-19A7-44A2-8D64-E7526DA9B4DD",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Mehmet Emin Taşcı",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Baturay Üstündağ",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Aygün Kaplan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/flowgs",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-flow-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29",
+    "contactEmail": "contact@flowgames.net",
+    "rounds": [
+      {
+        "date": "2026-10-13",
+        "stage": "Seed",
+        "amountEur": 43796925,
+        "investors": [
+          "Arcadia Gaming Partners",
+          "Ludus Ventures",
+          "Makers Fund",
+          "Tencent"
+        ],
+        "url": "https://funding.tech.eu/deals/830586B8-19A7-44A2-8D64-E7526DA9B4DD"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "AppNava",
+    "description": "AppNava, analytics that predicts how much a player or app user will spend.",
+    "logo": "",
+    "website": "https://appnava.com",
+    "sourceUrl": "https://egirisim.com/2026/10/08/isletmelerin-buyumesini-saglayan-yapay-zeka-girisimi-appnava-2-3-milyon-dolar-yatirim-aldi/",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Marketing"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-appnava",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-10-08",
+        "stage": "",
+        "amountEur": 1990000,
+        "investors": [
+          "Jet Ventures",
+          "Arya VC"
+        ],
+        "url": "https://egirisim.com/2026/10/08/isletmelerin-buyumesini-saglayan-yapay-zeka-girisimi-appnava-2-3-milyon-dolar-yatirim-aldi/",
+        "by": "egirisim.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Mobge",
+    "description": "Mobge is a mobile game studio.",
+    "logo": "",
+    "website": "https://mobge.net",
+    "sourceUrl": "https://funding.tech.eu/deals/D5A408C8-E84A-47FA-933E-D39DFBE6DA50",
+    "location": "Izmir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2014,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-mobge",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-10-06",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Joygrid Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/D5A408C8-E84A-47FA-933E-D39DFBE6DA50"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Athletic Labs",
+    "description": "Athletic Labs develops a sports technology platform for measuring, analysing and tracking athletes’ physical performance.",
+    "logo": "",
+    "website": "https://www.athleticlabs.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/9BCFDD21-215C-4378-8158-0EA1A2CBD7E6",
+    "location": "Bursa, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Sports"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/athletic-labs-tr",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-athletic-labs",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29",
+    "contactEmail": "info@athleticlabs.com.tr",
+    "rounds": [
+      {
+        "date": "2026-09-26",
+        "stage": "Seed",
+        "amountEur": 136252,
+        "investors": [
+          "Fonangels"
+        ],
+        "url": "https://funding.tech.eu/deals/9BCFDD21-215C-4378-8158-0EA1A2CBD7E6"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Intellium",
+    "description": "Intellium develops an AI-powered enterprise platform combining data management, advanced analytics and low-code application development.",
+    "logo": "",
+    "website": "https://intellium.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/B2943604-B033-4641-BBA8-F5CA51C54B12",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/intellium",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-intellium",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@intellium.com.tr",
+    "rounds": [
+      {
+        "date": "2026-09-17",
+        "stage": "Crowdfunding",
+        "amountEur": 180298,
+        "investors": [
+          "Nar Fon"
+        ],
+        "url": "https://funding.tech.eu/deals/B2943604-B033-4641-BBA8-F5CA51C54B12"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Karavan",
+    "description": "A next -generation trade and logistics infrastructure.",
+    "logo": "",
+    "website": "https://karavan.net",
+    "sourceUrl": "https://funding.tech.eu/deals/9FA750EA-F406-459B-ACBF-79071B689447",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Transportation"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/karavanofficial",
+      "twitter": "https://x.com/KaravanConnect",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-karavan",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-09-17",
+        "stage": "Seed",
+        "amountEur": 178556,
+        "investors": [
+          "StartupCentrum Alpha GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/9FA750EA-F406-459B-ACBF-79071B689447"
+      },
+      {
+        "date": "2026-05-04",
+        "stage": "Pre-Seed",
+        "amountEur": 189088,
+        "investors": [
+          "Arz Portfolio",
+          "StartupCentrum",
+          "StartupCentrum Alpha Venture Capital Investment Fund (VCIF)"
+        ],
+        "url": "https://funding.tech.eu/deals/80D14F93-FB59-4BCB-81E7-1CDBB1046D40"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Arcustin Games",
+    "description": "Arcustin Games develops hybrid-casual puzzle games using what it describes as an AI-native approach to game development.",
+    "logo": "",
+    "website": "https://www.arcustin.com",
+    "sourceUrl": "https://funding.tech.eu/deals/9C5F3E14-51DE-4B13-BDAC-91D399B9F219",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/arcustin",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-arcustin-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-09-14",
+        "stage": "Pre-Seed",
+        "amountEur": 432863,
+        "investors": [
+          "Webrazzi GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/9C5F3E14-51DE-4B13-BDAC-91D399B9F219"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Forcerta",
+    "description": "Forcerta provides cybersecurity consulting, managed security and IT governance solutions for businesses and public sector organisations.",
+    "logo": "",
+    "website": "https://www.forcerta.com",
+    "sourceUrl": "https://funding.tech.eu/deals/9EB98851-B9AE-405B-ACF2-5D2C6050FACD",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/forcerta",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-forcerta",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-09-11",
+        "stage": "Seed",
+        "amountEur": 388199,
+        "investors": [
+          "Neo Portföy VBT Yazılım GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/9EB98851-B9AE-405B-ACF2-5D2C6050FACD"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Safahat.ai",
+    "description": "Safahat.ai is the company that automates legal processes using artificial intelligence.",
+    "logo": "",
+    "website": "https://safahat.ai",
+    "sourceUrl": "https://funding.tech.eu/deals/DCAC5815-D173-400E-9F21-7EFE68A03FDD",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Legaltech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2025,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-safahat-ai",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-09-10",
+        "stage": "Pre-Seed",
+        "amountEur": 507920,
+        "investors": [
+          "Insha Venture Capital Investment Fund (Insha GSYF)"
+        ],
+        "url": "https://funding.tech.eu/deals/DCAC5815-D173-400E-9F21-7EFE68A03FDD"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "herdr",
+    "description": "Building the open agent runtime.",
+    "logo": "",
+    "website": "https://herdr.dev",
+    "sourceUrl": "https://herdr.dev/blog/herdr-raised-a-seed/",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Engineering, Product and Design",
+      "Developer Tools",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2026,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Can Celik",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/ogulcancelik/",
+        "twitter": "https://x.com/cancelik",
+        "bio": "Founder of herdr, the open runtime for coding agents. Previously built AI-assisted ultrasound technology and led AI teams in fintech. Now I live in the terminal and build tools for people who do too.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7131c637a3491db1d0febb680d1e4d2ba3bdd743.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/herdrdev",
+      "twitter": "https://x.com/herdrdev",
+      "facebook": "",
+      "crunchbase": "",
+      "github": "https://github.com/herdrdev"
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-herdr",
+    "country": "Turkey",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-herdr"
+    ],
+    "foundersFrom": "yc-herdr",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2026-09-08",
+        "stage": "Seed",
+        "amountEur": 5190000,
+        "investors": [],
+        "url": "https://herdr.dev/blog/herdr-raised-a-seed/",
+        "by": "herdr.dev"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Hevi AI",
+    "description": "Hevi AI develops AI-powered medical imaging software to support radiologists in detecting and diagnosing diseases.",
+    "logo": "",
+    "website": "https://hevi.ai",
+    "sourceUrl": "https://funding.tech.eu/deals/E65BA1E6-12BD-4A7C-BBE2-9CCB51C333AD",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/hevi-ai",
+      "twitter": "https://x.com/hevi_ai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-hevi-ai",
+    "country": "Turkey",
+    "alsoIn": [
+      "pilot"
+    ],
+    "sameAs": [
+      "pilot-heviai"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2026-09-02",
+        "stage": "",
+        "amountEur": 1882817,
+        "investors": [
+          "Abdurrahman Fuat Yücel",
+          "SZA Gayrimenkul Yatırım"
+        ],
+        "unnamedInvestors": [
+          "Undisclosed Investor"
+        ],
+        "url": "https://funding.tech.eu/deals/E65BA1E6-12BD-4A7C-BBE2-9CCB51C333AD"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "HubX",
+    "description": "HubX is a company developing AI-focused mobile and web products.",
+    "logo": "",
+    "website": "https://hubx.co",
+    "sourceUrl": "https://funding.tech.eu/deals/5EAE7479-8DE2-46BB-9615-26DAD78442A6",
+    "location": "Izmir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/hubxstudios",
+      "twitter": "https://x.com/hubxstudios",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-hubx",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-08-28",
+        "stage": "",
+        "amountEur": 64416388,
+        "investors": [
+          "Point72 Private Investments"
+        ],
+        "url": "https://funding.tech.eu/deals/5EAE7479-8DE2-46BB-9615-26DAD78442A6"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Surge Games",
+    "description": "Surge Games develops puzzle games that are easy to learn and offer a short gameplay experience, utilizes artificial intelligence in its game development and production processes.",
+    "logo": "",
+    "website": "https://surgegames.co",
+    "sourceUrl": "https://funding.tech.eu/deals/232014EC-F0BA-4544-A67A-A199D163BEE0",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Onur Uras",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Rabia Konuk Uras",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Muhammed Atlam",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Yiğit Yücel Neğiş",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/surgegs",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-surge-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@surgegames.co",
+    "rounds": [
+      {
+        "date": "2026-08-24",
+        "stage": "",
+        "amountEur": 2572016,
+        "investors": [
+          "Drilo",
+          "Play Ventures",
+          "Simya VC"
+        ],
+        "url": "https://funding.tech.eu/deals/232014EC-F0BA-4544-A67A-A199D163BEE0"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Rotatelab",
+    "description": "Rotatelab is an independent game studio based in Gaziantep/Turkey.",
+    "logo": "",
+    "website": "https://rotatelab.com",
+    "sourceUrl": "https://funding.tech.eu/deals/529A2D31-1E60-4E7E-9F0E-A49B2526A55F",
+    "location": "Gaziantep, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-rotatelab",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2026-08-13",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Arcadia Gaming Partners",
+          "Laton Ventures",
+          "Mert Gür"
+        ],
+        "url": "https://funding.tech.eu/deals/529A2D31-1E60-4E7E-9F0E-A49B2526A55F"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Corbiq",
+    "description": "Corbiq develops a cloud-based manufacturing execution system integrating ERP software with real-time production data.",
+    "logo": "",
+    "website": "https://corbiq.com",
+    "sourceUrl": "https://funding.tech.eu/deals/939E3218-ADFE-41A8-8E5B-D17CE96F1DEC",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-corbiq",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@corbiq.com",
+    "rounds": [
+      {
+        "date": "2026-08-08",
+        "stage": "Crowdfunding",
+        "amountEur": 186389,
+        "investors": [
+          "Fonangels"
+        ],
+        "url": "https://funding.tech.eu/deals/939E3218-ADFE-41A8-8E5B-D17CE96F1DEC"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "kayIQ.ai",
+    "description": "kayIQ.ai is an AI-powered platform focusing on digital product quality processes.",
+    "logo": "",
+    "website": "https://kayiq.ai",
+    "sourceUrl": "https://funding.tech.eu/deals/FA79189C-EE05-4897-A132-E05762EDADDB",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/kayiq-ai",
+      "twitter": "https://x.com/kayIQai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-kayiq-ai",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-08-06",
+        "stage": "Seed",
+        "amountEur": 433200,
+        "investors": [
+          "Magis Technology"
+        ],
+        "url": "https://funding.tech.eu/deals/FA79189C-EE05-4897-A132-E05762EDADDB"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Butiko",
+    "description": "Butiko operates an AI-powered fashion marketplace connecting independent boutiques and designers with consumers, with virtual try-on and personalised recommendations.",
+    "logo": "",
+    "website": "https://butiko.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/4A65C089-8586-4C97-B083-4536C197AB6C",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/butikotr",
+      "twitter": "https://x.com/butikotr",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-butiko",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-08-01",
+        "stage": "Seed",
+        "amountEur": 653026,
+        "investors": [
+          "Hakan Polat"
+        ],
+        "url": "https://funding.tech.eu/deals/4A65C089-8586-4C97-B083-4536C197AB6C"
+      },
+      {
+        "date": "2023-08-01",
+        "stage": "Pre-Seed",
+        "amountEur": 45579,
+        "investors": [
+          "Hakan Polat"
+        ],
+        "url": "https://funding.tech.eu/deals/3B7DAD96-80B8-4193-990C-6C330015C61F"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Koi Games",
+    "description": "",
+    "logo": "",
+    "website": "https://koi.gs",
+    "sourceUrl": "https://www.baseak.com/en/facts-about-baseak/news/2026/august/our-firm-advised-koi-games-on-its-seed-investment-round-led-by-vgames",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-koi-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-08-01",
+        "month": true,
+        "stage": "Seed",
+        "amountEur": 3420000,
+        "investors": [
+          "Vgames"
+        ],
+        "url": "https://www.baseak.com/en/facts-about-baseak/news/2026/august/our-firm-advised-koi-games-on-its-seed-investment-round-led-by-vgames",
+        "by": "baseak.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "NewFrame",
+    "description": "Newframe is a platform that transforms brands' content creation processes end-to-end with the help of artificial intelligence.",
+    "logo": "",
+    "website": "https://newframe.ai",
+    "sourceUrl": "https://funding.tech.eu/deals/D859DA18-603D-4627-AA43-D32C51518367",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-newframe",
+    "country": "Turkey",
+    "alsoIn": [
+      "qnbeyond"
+    ],
+    "sameAs": [
+      "qnbeyond-newframe-ai"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "team@newframe.ai",
+    "rounds": [
+      {
+        "date": "2026-07-24",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "FutureBright Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/D859DA18-603D-4627-AA43-D32C51518367"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "RABAM",
+    "description": "RABAM was established with the aim of digitizing automotive after-sales services.",
+    "logo": "",
+    "website": "https://www.rabam.com",
+    "sourceUrl": "https://funding.tech.eu/deals/711DE908-D958-4B8C-B85B-F4872B8B4105",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/rabam",
+      "twitter": "https://x.com/rabamcom",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-rabam",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-07-23",
+        "stage": "Seed",
+        "amountEur": 438904,
+        "investors": [],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/711DE908-D958-4B8C-B85B-F4872B8B4105"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Kant Labs",
+    "description": "Kant Labs is an AI-driven education technology company building tools that help people think, not just learn.",
+    "logo": "",
+    "website": "https://kantlabs.co",
+    "sourceUrl": "https://funding.tech.eu/deals/91902A13-020C-4475-A08D-DE7F4DCFDB8E",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-kant-labs",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-07-15",
+        "stage": "",
+        "amountEur": 219183,
+        "investors": [
+          "ANKA Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/91902A13-020C-4475-A08D-DE7F4DCFDB8E"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Pulpo",
+    "description": "Pulpo is a Turkish startup developing artificial intelligence and deep image processing technologies.",
+    "logo": "",
+    "website": "https://pulpoar.com",
+    "sourceUrl": "https://funding.tech.eu/deals/1A7CF4CD-7BF9-48C3-9E15-F177BAB8B240",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/pulpoar",
+      "twitter": "https://x.com/pulpoarcom",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-pulpo",
+    "country": "Turkey",
+    "alsoIn": [
+      "kworks"
+    ],
+    "sameAs": [
+      "kworks-pulpoar"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-07-13",
+        "stage": "",
+        "amountEur": 2363445,
+        "investors": [
+          "ENA Venture Capital",
+          "Alix Avien",
+          "Decacorn Angels",
+          "Fintegral Holding",
+          "Helo Angel Network",
+          "LEAP Investment",
+          "Nev Cap",
+          "Nurol Portfolio - İdacapital Acceleration GSYF",
+          "OBSS Ventures",
+          "Pastel Cosmetics",
+          "Q Angels",
+          "RePie Portfolio",
+          "Sharks&Partners",
+          "StartersHub",
+          "Teknasyon",
+          "Yahya Ülker"
+        ],
+        "url": "https://funding.tech.eu/deals/1A7CF4CD-7BF9-48C3-9E15-F177BAB8B240"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Bold Games",
+    "description": "The company primarily develops casual mobile games, focusing on creating highly interactive games that players can enjoy for many years.",
+    "logo": "",
+    "website": "https://bold.games",
+    "sourceUrl": "https://funding.tech.eu/deals/243041ED-9B87-4294-931D-BC89C7BCE105",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Ulaş Mergen",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Atakan Tuğlu",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Candaş Demirel",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Barış İncesu",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/boldgame",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-bold-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-07-09",
+        "stage": "",
+        "amountEur": 5247049,
+        "investors": [
+          "Arcadia Gaming Partners",
+          "e2vc",
+          "JIMCO",
+          "Makers Fund"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/243041ED-9B87-4294-931D-BC89C7BCE105"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Orfeo Labs",
+    "description": "Orfeo Labs developed an AI-powered music and audio middleware that simplifies sound production processes for game developers, enables game studios to work faster and more efficiently by bringing together processes…",
+    "logo": "",
+    "website": "https://orfeolabs.com",
+    "sourceUrl": "https://funding.tech.eu/deals/3CBD3137-F94F-4EE0-A079-776F30A59767",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-orfeo-labs",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-07-03",
+        "stage": "",
+        "amountEur": 436758,
+        "investors": [
+          "Webrazzi GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/3CBD3137-F94F-4EE0-A079-776F30A59767"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Vignetim",
+    "description": "Vignetim brings together digital road services for users traveling by car on a single platform.",
+    "logo": "",
+    "website": "https://vignetim.com",
+    "sourceUrl": "https://funding.tech.eu/deals/DBF792AB-283B-482F-ACA3-032523DA6DE2",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/vignetim",
+      "twitter": "https://x.com/vignetim",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-vignetim",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek",
+      "turkeyprograms",
+      "workup"
+    ],
+    "sameAs": [
+      "itucekirdek-vignetim",
+      "workup-vignetim",
+      "turkeyprograms-vignetim"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-07-03",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "İTÜ ARI Teknokent Venture Capital Investment Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/DBF792AB-283B-482F-ACA3-032523DA6DE2"
+      },
+      {
+        "date": "2026-03-27",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Driventure"
+        ],
+        "url": "https://funding.tech.eu/deals/8B69C952-DDCB-4E27-BBCA-730C80259672"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Cypien AI",
+    "description": "Artificial intelligence platform that analyzes visitor behavior on websites in real time and instantly regenerates content, page structure, and narrative language using a Generative UI approach.",
+    "logo": "",
+    "website": "https://www.cypien.ai",
+    "sourceUrl": "https://funding.tech.eu/deals/642A228B-F846-41E6-95DE-FAE8DD8D78BA",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-cypien-ai",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-06-25",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "Orbit Ventures",
+          "AJI Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/642A228B-F846-41E6-95DE-FAE8DD8D78BA"
+      },
+      {
+        "date": "2026-01-07",
+        "stage": "",
+        "amountEur": 256761,
+        "investors": [
+          "Webrazzi GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/880983FD-6EC0-4323-9B57-74AB66940311"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Ideasets",
+    "description": "The company combines artificial intelligence, data science, and predictive systems in a single production model.",
+    "logo": "",
+    "website": "https://www.ideasets.com",
+    "sourceUrl": "https://funding.tech.eu/deals/8D07A713-28B7-467A-B3FA-8460E388AAD3",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/ideasets",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-ideasets",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "contact@ideasets.com",
+    "rounds": [
+      {
+        "date": "2026-06-23",
+        "stage": "Pre-Seed",
+        "amountEur": 1097261,
+        "investors": [
+          "Gelecek Holding"
+        ],
+        "url": "https://funding.tech.eu/deals/8D07A713-28B7-467A-B3FA-8460E388AAD3"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Revogo",
+    "description": "Revogo is a next-generation FamilyTech startup that brings together selected products, reliable service, AI-powered experiences, and circular living on the parenting journey.",
+    "logo": "",
+    "website": "https://revogo.co",
+    "sourceUrl": "https://funding.tech.eu/deals/470B742F-874B-4EFE-A70A-2629D31C48EF",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Nur Aras",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Önder Hakan Topuz",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Melih Aydın",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-revogo",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-06-22",
+        "stage": "",
+        "amountEur": 261872,
+        "investors": [
+          "Akbank"
+        ],
+        "url": "https://funding.tech.eu/deals/470B742F-874B-4EFE-A70A-2629D31C48EF"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Turbo Law",
+    "description": "Turbo Law develops an AI-powered litigation platform designed for defence law firms and insurance carriers handling complex legal matters, including medical malpractice, insurance defence, and tort litigation.",
+    "logo": "",
+    "website": "https://turbolaw.ai",
+    "sourceUrl": "https://funding.tech.eu/deals/7ED77AEF-F522-47F5-9BDE-EFFAD09592C5",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Legaltech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/turbolaw",
+      "twitter": "https://x.com/turbolawai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-turbo-law",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-06-18",
+        "stage": "Seed",
+        "amountEur": 3315592,
+        "investors": [
+          "Alchemist Accelerator",
+          "BridgeX Ventures",
+          "Gokul Rajaram",
+          "Revo Capital",
+          "Treeo VC"
+        ],
+        "unnamedInvestors": [
+          "other investors"
+        ],
+        "url": "https://funding.tech.eu/deals/7ED77AEF-F522-47F5-9BDE-EFFAD09592C5"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "IronBee",
+    "description": "IronBee is the verification and intelligence Layer for agentic development.",
+    "logo": "",
+    "website": "https://ironbee.ai",
+    "sourceUrl": "https://funding.tech.eu/deals/741DD1CD-7703-49B5-8802-B98F4C307472",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/ironbee-ai",
+      "twitter": "https://x.com/ironbee_ai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-ironbee",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-06-16",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "ScaleX Ventures (Fund II)"
+        ],
+        "url": "https://funding.tech.eu/deals/741DD1CD-7703-49B5-8802-B98F4C307472"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Poltio",
+    "description": "A company offering e-commerce shopping assistant solutions.",
+    "logo": "",
+    "website": "https://www.poltio.com",
+    "sourceUrl": "https://funding.tech.eu/deals/EC6EF501-D543-4E62-8DA4-F804A16A5A53",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/poltio",
+      "twitter": "https://x.com/poltio",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-poltio",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "websiteMovedTo": "usepoltio.com",
+    "rounds": [
+      {
+        "date": "2026-06-16",
+        "stage": "",
+        "amountEur": 862515,
+        "investors": [
+          "Rota Portfolio Technology GSYF",
+          "BFV Investments",
+          "InMerge Ventures",
+          "Inveo Ventures",
+          "Mentor's Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/EC6EF501-D543-4E62-8DA4-F804A16A5A53"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Blue Hybrid Solutions",
+    "description": "As Blue Hybrid Solutions Energy, our innovative solutions for a more sustainable environment will soon lead the way worldwide.",
+    "logo": "",
+    "website": "https://www.bluehybridsolutions.com",
+    "sourceUrl": "https://funding.tech.eu/deals/2BB87778-DF39-4D6B-A757-4CCE8206B624",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-blue-hybrid-solutions",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-06-11",
+        "stage": "Crowdfunding",
+        "amountEur": 142301,
+        "investors": [
+          "fonVenture"
+        ],
+        "url": "https://funding.tech.eu/deals/2BB87778-DF39-4D6B-A757-4CCE8206B624"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Promake",
+    "description": "Turkey-based AI startup , has launched its AI-powered business creation and management platform globally.",
+    "logo": "",
+    "website": "https://promake.ai",
+    "sourceUrl": "https://funding.tech.eu/deals/B887816E-1AA6-4CEF-BB49-63667BA95EE5",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-promake",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-06-10",
+        "stage": "",
+        "amountEur": 3466505,
+        "investors": [
+          "Ak Portföy GSYF",
+          "Arya VC",
+          "Gelecek Etki Fonu",
+          "JIMCO",
+          "Maxis Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/B887816E-1AA6-4CEF-BB49-63667BA95EE5"
+      },
+      {
+        "date": "2026-02-05",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/A57B1985-95AA-4BA2-BD51-A23D045371CF"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "early"
+    }
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Vendorside",
+    "description": "VendorSide is an innovative SaaS procure-to-pay platform transforming corporate procurement processes.",
+    "logo": "",
+    "website": "https://vendorside.com",
+    "sourceUrl": "https://funding.tech.eu/deals/A706D083-4420-42CB-B71E-E31E49A0E38D",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-vendorside",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-05-25",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Turkish Airlines Venture Capital Investment Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/A706D083-4420-42CB-B71E-E31E49A0E38D"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "kolsara",
+    "description": "Appointment platform for imaging centers, private laboratories and veterinary imaging centers.",
+    "logo": "",
+    "website": "https://www.kolsara.com",
+    "sourceUrl": "https://funding.tech.eu/deals/B6BC80CB-F7AA-417A-BE1B-31E7AFE77D63",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-kolsara",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-05-25",
+        "stage": "Crowdfunding",
+        "amountEur": 184956,
+        "investors": [
+          "Fonangels"
+        ],
+        "url": "https://funding.tech.eu/deals/B6BC80CB-F7AA-417A-BE1B-31E7AFE77D63"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Driven AVS",
+    "description": "Driven Advanced Vehicle Solutions (Driven AVS) is at the forefront of the automotive and motorsports sectors, specializing in data analysis.",
+    "logo": "",
+    "website": "https://www.drivenavs.com",
+    "sourceUrl": "https://funding.tech.eu/deals/4D35BF66-7CC2-4DC1-9F54-EFA07EC00C83",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-driven-avs",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-05-20",
+        "stage": "Growth/Late",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/4D35BF66-7CC2-4DC1-9F54-EFA07EC00C83"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Hardal",
+    "description": "Hardal manages web, mobile, and CRM data from a single point.",
+    "logo": "",
+    "website": "https://usehardal.com",
+    "sourceUrl": "https://funding.tech.eu/deals/4005E20D-4D03-4F02-A254-5484DE211898",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/usehardal",
+      "twitter": "https://x.com/usehardal",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/hardal"
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-hardal",
+    "country": "Turkey",
+    "alsoIn": [
+      "pilot",
+      "startupwiseguys",
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "startupwiseguys-hardal",
+      "pilot-hardal",
+      "turkeyprograms-hardal"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-05-11",
+        "stage": "",
+        "amountEur": 1317467,
+        "investors": [
+          "INVEST101",
+          "Maxis Ventures",
+          "Sharks and Partners",
+          "Simya VC",
+          "Turkish Development Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/4005E20D-4D03-4F02-A254-5484DE211898"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Mindtail",
+    "description": "Turkish mobile game studio.",
+    "logo": "",
+    "website": "https://mindtail.co",
+    "sourceUrl": "https://funding.tech.eu/deals/5D46F151-2B18-4676-92DC-3499FC12FD39",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "R. Tamer Özgen",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Umut Yıldız",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sarper Karabağ",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Doğuşcan Öztürk",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/mindtail-games",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-mindtail",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-05-05",
+        "stage": "Pre-Seed",
+        "amountEur": 1711450,
+        "investors": [
+          "Ak Portföy GSYF",
+          "APY Ventures",
+          "Inveo Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/5D46F151-2B18-4676-92DC-3499FC12FD39"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Maxi Mobilite",
+    "description": "A company operating in the field of mobility technologies and fleet management.",
+    "logo": "",
+    "website": "https://maximobilite.com",
+    "sourceUrl": "https://funding.tech.eu/deals/5FD29379-1C23-4C17-83A6-84BE1F1599E0",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Transportation"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-maxi-mobilite",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-04-17",
+        "stage": "Pre-Seed",
+        "amountEur": 190726,
+        "investors": [
+          "ŞirketOrtağım Angel Investor Network"
+        ],
+        "url": "https://funding.tech.eu/deals/5FD29379-1C23-4C17-83A6-84BE1F1599E0"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "OmiBuddy",
+    "description": "OmiBuddy is an integrated Geriatric Life Assistant that eases the burden of the \"Sandwich Generation\" in elderly care, offering health monitoring, fall risk management, and loneliness management on a single platform…",
+    "logo": "",
+    "website": "https://www.omibuddy.com",
+    "sourceUrl": "https://funding.tech.eu/deals/AC1F4FF9-B55F-4770-8C95-DFF34DB915EA",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-omibuddy",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@omibuddy.com",
+    "rounds": [
+      {
+        "date": "2026-04-17",
+        "stage": "Crowdfunding",
+        "amountEur": 47743,
+        "investors": [
+          "TrinkFon"
+        ],
+        "url": "https://funding.tech.eu/deals/AC1F4FF9-B55F-4770-8C95-DFF34DB915EA"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Shubuo",
+    "description": "An outdoor advertising platform integrated into taxis.",
+    "logo": "",
+    "website": "https://www.shubuo.net",
+    "sourceUrl": "https://funding.tech.eu/deals/1AAACED9-8809-48F8-8F0B-A5CB4EFDE21A",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/shubuoad",
+      "twitter": "https://x.com/shubuo_social",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-shubuo",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29",
+    "contactEmail": "info@shubuo.net",
+    "rounds": [
+      {
+        "date": "2026-04-15",
+        "stage": "",
+        "amountEur": 848896,
+        "investors": [
+          "Turpe"
+        ],
+        "url": "https://funding.tech.eu/deals/1AAACED9-8809-48F8-8F0B-A5CB4EFDE21A"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Novium",
+    "description": "Agentic AI platform that accelerates R&D cycles, unifies patent intelligence, and deploys enterprise grade AI fully on infrastructure.",
+    "logo": "",
+    "website": "https://www.novium.info",
+    "sourceUrl": "https://funding.tech.eu/deals/3743363E-2CA6-4532-81B9-49368D39D284",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-novium",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-novium"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2026-04-08",
+        "stage": "Pre-Seed",
+        "amountEur": 17299,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/3743363E-2CA6-4532-81B9-49368D39D284"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Occo",
+    "description": "Car loan comparison and solutions.",
+    "logo": "",
+    "website": "http://www.occoglobal.com",
+    "sourceUrl": "https://funding.tech.eu/deals/C8A1FCC2-42DE-43C6-A543-868C71029CAB",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "formerNames": [
+      "Tekbaş Teknoloji"
+    ],
+    "id": "turkeyraised-occo",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-04-02",
+        "stage": "Crowdfunding",
+        "amountEur": 334175,
+        "investors": [
+          "Startup Burada"
+        ],
+        "url": "https://funding.tech.eu/deals/C8A1FCC2-42DE-43C6-A543-868C71029CAB"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "SECWAI",
+    "description": "Solutions to ensure data security and privacy against increasing cybersecurity threats in the use of generative AI tools.",
+    "logo": "",
+    "website": "https://secwai.com",
+    "sourceUrl": "https://funding.tech.eu/deals/892BDA12-2B41-40F7-B2DF-1EFDC58A35CF",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-secwai",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-secwai"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-04-01",
+        "stage": "Crowdfunding",
+        "amountEur": 17449,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/892BDA12-2B41-40F7-B2DF-1EFDC58A35CF"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Intechne",
+    "description": "We develop products and services for the robotics and automation sectors.",
+    "logo": "",
+    "website": "http://intechne.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/B60849B4-35F7-4F9B-A1DA-503E6A173977",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/intechne-tech",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-intechne",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2026-03-27",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "GearUP"
+        ],
+        "url": "https://funding.tech.eu/deals/B60849B4-35F7-4F9B-A1DA-503E6A173977"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Aidea",
+    "description": "Aidea offers a platform that transforms documents, information resources, or simple prompts into interactive and animated content in minutes.",
+    "logo": "",
+    "website": "https://www.aideapro.ai",
+    "sourceUrl": "https://funding.tech.eu/deals/A0E45AD9-4CB2-4B15-AD22-77FF9F294548",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-aidea",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2026-03-26",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "RePie Portfolio",
+          "ENA Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/A0E45AD9-4CB2-4B15-AD22-77FF9F294548"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Bulbi",
+    "description": "Bulbi is an inclusive online platform and marketplace where parents can discover and book educational and recreational events and courses for their children, aged 0-12, while teachers and instructors can list their…",
+    "logo": "",
+    "website": "https://bulbi.co",
+    "sourceUrl": "https://funding.tech.eu/deals/1715B8EC-A546-4D39-BD72-F261668A00DA",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Edtech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bulbi-co",
+      "twitter": "https://x.com/bulbi_co",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-bulbi",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2026-03-26",
+        "stage": "",
+        "amountEur": 433313,
+        "investors": [
+          "Neo Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/1715B8EC-A546-4D39-BD72-F261668A00DA"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Datasance",
+    "description": "Company developing an open-source EdgeOps platform for enterprise clients.",
+    "logo": "",
+    "website": "https://datasance.com",
+    "sourceUrl": "https://funding.tech.eu/deals/769561B5-3457-45AD-998B-190D8D60942E",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/datasance",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-datasance",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek"
+    ],
+    "sameAs": [
+      "itucekirdek-datasance"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-03-26",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "TRAngels Financial Services Inc.",
+          "İTÜ ARI Teknokent",
+          "TRAngels individual angel investors"
+        ],
+        "url": "https://funding.tech.eu/deals/769561B5-3457-45AD-998B-190D8D60942E"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Pocket eSIM",
+    "description": "A company developing eSIM-based mobile connectivity solutions.",
+    "logo": "",
+    "website": "https://www.pocketesim.com",
+    "sourceUrl": "https://funding.tech.eu/deals/07B97035-D031-4943-A664-0BC85DBC7683",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-pocket-esim",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-03-25",
+        "stage": "",
+        "amountEur": 1293996,
+        "investors": [
+          "Bacacı Yatırım Holding",
+          "Milenium VC",
+          "Negmar Venture",
+          "Ziraat Portföy"
+        ],
+        "url": "https://funding.tech.eu/deals/07B97035-D031-4943-A664-0BC85DBC7683"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Sanamekan",
+    "description": "Sanamekan , a platform that digitizes the process of finding and renting venues for events, productions, and special occasions.",
+    "logo": "",
+    "website": "https://sanamekan.com",
+    "sourceUrl": "https://funding.tech.eu/deals/D7BD616B-2531-401D-B1BF-6B957452B7F3",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-sanamekan",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek"
+    ],
+    "sameAs": [
+      "itucekirdek-sanamekan"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-03-17",
+        "stage": "",
+        "amountEur": 346891,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/D7BD616B-2531-401D-B1BF-6B957452B7F3"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Startsub",
+    "description": "Startsub , a startup that facilitates subscription-based e-commerce and recurring payments.",
+    "logo": "",
+    "website": "https://www.startsub.com",
+    "sourceUrl": "https://funding.tech.eu/deals/38E375F0-342D-4314-935B-CA1C81DFA9C7",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-startsub",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-03-10",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Luvu"
+        ],
+        "url": "https://funding.tech.eu/deals/38E375F0-342D-4314-935B-CA1C81DFA9C7"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "YED Teknoloji",
+    "description": "YED Teknoloji develops battery energy-storage powered EV chargers, power distribution and smart energy management technologies for ESS and EV applications.",
+    "logo": "",
+    "website": "http://www.yedt.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/B21A2440-E4D5-4310-9B4F-14D9206FC617",
+    "location": "Kocaeli, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/yed-teknoloji",
+      "twitter": "https://x.com/YedTeknoloji",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-yed-teknoloji",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@yedt.com.tr",
+    "rounds": [
+      {
+        "date": "2026-03-09",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Driventure"
+        ],
+        "url": "https://funding.tech.eu/deals/B21A2440-E4D5-4310-9B4F-14D9206FC617"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Quark Optical",
+    "description": "Quark Optical is a deeptech company that develops advanced electro-optical, photonic, and acoustic sensing technologies for applications in defense, industrial, biomedical, and scientific markets.",
+    "logo": "",
+    "website": "https://www.quarkoptical.com",
+    "sourceUrl": "https://funding.tech.eu/deals/39339913-9EBA-4D9C-8F00-F1604E7E574D",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Deeptech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2022,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-quark-optical",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-03-03",
+        "stage": "Seed",
+        "amountEur": 430812,
+        "investors": [
+          "Yenilikçi ve İleri Teknolojiler GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/39339913-9EBA-4D9C-8F00-F1604E7E574D"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Vento Games",
+    "description": "Turkey-based mobile games studio.",
+    "logo": "",
+    "website": "https://www.ventogames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/35BB53FA-56ED-47E4-A73C-F6C83ADB41A5",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Mustafa Dağlı",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Onur Aydınay",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Emir Bilgin",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Murat Turan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/vento-games",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-vento-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-03-03",
+        "stage": "Seed",
+        "amountEur": 3446493,
+        "investors": [
+          "Arcadia Gaming Partners",
+          "Makers Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/35BB53FA-56ED-47E4-A73C-F6C83ADB41A5"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Vimesoft",
+    "description": "Vimesoft is an AI-powered integrated communication platform that offers corporate messaging, video conferencing, enterprise video and interactive learning as an all in one solution.",
+    "logo": "",
+    "website": "https://www.vimesoft.com",
+    "sourceUrl": "https://funding.tech.eu/deals/F7CCBB36-F002-4FFA-A97E-BAA6110FFE79",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2021,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/vime-soft",
+      "twitter": "https://x.com/vime_soft",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-vimesoft",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-02-19",
+        "stage": "",
+        "amountEur": 1276270,
+        "investors": [
+          "Bülent Tekmen",
+          "MADA Venture Capital",
+          "Murat Tanrıöver",
+          "Mustafa Alpay Güler",
+          "Re-Pie Portfolio Management",
+          "Rubellius Capital",
+          "Soner Gedik",
+          "Ziraat Portfolio"
+        ],
+        "url": "https://funding.tech.eu/deals/F7CCBB36-F002-4FFA-A97E-BAA6110FFE79"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "G&D",
+    "description": "G&D is an environmentally friendly cooling system that obtains cooling from the waste heat of factories or businesses.",
+    "logo": "",
+    "website": "https://www.gdsorption.com",
+    "sourceUrl": "https://funding.tech.eu/deals/A57A055F-B7C0-4C59-8534-80E3D429A461",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-g-d",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-02-16",
+        "stage": "Crowdfunding",
+        "amountEur": 422918,
+        "investors": [
+          "Ecofolio"
+        ],
+        "url": "https://funding.tech.eu/deals/A57A055F-B7C0-4C59-8534-80E3D429A461"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Orion Twin",
+    "description": "A company developing digital twins.",
+    "logo": "",
+    "website": "https://oriontwin.com",
+    "sourceUrl": "https://funding.tech.eu/deals/31137C5E-A776-4BCE-BD0D-B90AE327BB79",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-orion-twin",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-02-05",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Playgate Ventures",
+          "TÜBİTAK BİGG Fund"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/31137C5E-A776-4BCE-BD0D-B90AE327BB79"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "AnimAI",
+    "description": "Developer of AI-powered veterinary radiology diagnostic and triage software.",
+    "logo": "",
+    "website": "http://animai.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/E359CD89-2600-42C8-8E49-1C5DEE724AA0",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2026,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-animai",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-02-02",
+        "stage": "Pre-Seed",
+        "amountEur": 17863,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/E359CD89-2600-42C8-8E49-1C5DEE724AA0"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Stemcure ArGe",
+    "description": "Biotech and software solutions.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://funding.tech.eu/deals/AE35A748-C74A-4A68-8140-8223906D471F",
+    "location": "Antalya, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-stemcure-arge",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-02-02",
+        "stage": "Pre-Seed",
+        "amountEur": 17863,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/AE35A748-C74A-4A68-8140-8223906D471F"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "arabamon",
+    "description": "ArabamOn is an automotive services platform that connects vehicle owners across all 81 provinces of Türkiye with car wash, maintenance, tire change, inspection, and similar automotive services.",
+    "logo": "",
+    "website": "https://arabamon.com",
+    "sourceUrl": "https://funding.tech.eu/deals/AC5ADC59-AF10-42A9-9D02-DF971BCD2E5F",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-arabamon",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "merhaba@arabamon.com",
+    "rounds": [
+      {
+        "date": "2026-02-02",
+        "stage": "Crowdfunding",
+        "amountEur": 164520,
+        "investors": [
+          "Fonangels"
+        ],
+        "url": "https://funding.tech.eu/deals/AC5ADC59-AF10-42A9-9D02-DF971BCD2E5F"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "AlgBe",
+    "description": "Sustainable, tested, and applicable solutions with microalgae biotechnology.",
+    "logo": "",
+    "website": "https://algbe.com",
+    "sourceUrl": "https://funding.tech.eu/deals/FDE8DB09-4307-4FF6-B59E-90678A265BB0",
+    "location": "Burdur, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cleantech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-algbe",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2026-01-30",
+        "stage": "Crowdfunding",
+        "amountEur": 162606,
+        "investors": [
+          "Fonlabüyüsün"
+        ],
+        "url": "https://funding.tech.eu/deals/FDE8DB09-4307-4FF6-B59E-90678A265BB0"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "BacteriaX",
+    "description": "Artificial intelligence-supported bacterial identification system.",
+    "logo": "",
+    "website": "https://bacteria-x.com",
+    "sourceUrl": "https://funding.tech.eu/deals/888BAA6D-3118-4500-8449-AF73B525442D",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-bacteriax",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-01-30",
+        "stage": "Pre-Seed",
+        "amountEur": 17745,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/888BAA6D-3118-4500-8449-AF73B525442D"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Corezzle Electronics",
+    "description": "A company operating in the chip industry.",
+    "logo": "",
+    "website": "https://www.corezzle.com",
+    "sourceUrl": "https://funding.tech.eu/deals/2E9F2B25-A623-486E-B481-27D336BDE965",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Deeptech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/corezzle",
+      "twitter": "https://x.com/corezzle",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-corezzle-electronics",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek"
+    ],
+    "sameAs": [
+      "itucekirdek-corezzle-electronics"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-01-29",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Gedik Holding"
+        ],
+        "url": "https://funding.tech.eu/deals/2E9F2B25-A623-486E-B481-27D336BDE965"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Polyreco",
+    "description": "Polyreco specialises in developing novel, industrial-scale methods for recovering high-quality polyamide materials from post-consumer waste.",
+    "logo": "",
+    "website": "https://polyre.co",
+    "sourceUrl": "https://funding.tech.eu/deals/91E1E2D4-49D5-4DD1-9E7B-C68AF69BAA3B",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cleantech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-polyreco",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-24",
+    "websiteMovedTo": "textile-regen.preview.emergentagent.com",
+    "rounds": [
+      {
+        "date": "2026-01-28",
+        "stage": "Pre-Seed",
+        "amountEur": 29230,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/91E1E2D4-49D5-4DD1-9E7B-C68AF69BAA3B"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "VesioLab",
+    "description": "Hardware-based security solutions in the field of data security.",
+    "logo": "",
+    "website": "https://vesiolab.com",
+    "sourceUrl": "https://funding.tech.eu/deals/74283D79-F099-4DBF-A485-6EAF3F3807AA",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hardware"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-vesiolab",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2026-01-27",
+        "stage": "Pre-Seed",
+        "amountEur": 17730,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/74283D79-F099-4DBF-A485-6EAF3F3807AA"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Game Actor",
+    "description": "The company offers a social hub where players can share their game statistics, achievements, and experiences under a single profile, while also providing opportunities to find gaming friends and socialize.",
+    "logo": "",
+    "website": "https://www.game.actor",
+    "sourceUrl": "https://funding.tech.eu/deals/B362FDF7-86ED-4A26-9C43-06B1A8602C3C",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-game-actor",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-01-23",
+        "stage": "",
+        "amountEur": 340657,
+        "investors": [
+          "Entertech First Venture Capital Investment Fund",
+          "Entertech Istanbul Technopark",
+          "PlayGate Venture Capital Investment Fund",
+          "Yapı Kredi Portfolio"
+        ],
+        "url": "https://funding.tech.eu/deals/B362FDF7-86ED-4A26-9C43-06B1A8602C3C"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Runik",
+    "description": "Artificial intelligence solutions, software development, digital transformation, and digital marketing services.",
+    "logo": "",
+    "website": "https://runiksoft.com",
+    "sourceUrl": "https://funding.tech.eu/deals/4C746ED1-052D-4D6D-A8FC-E0A69E399618",
+    "location": "Samsun, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-runik",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-01-23",
+        "stage": "Pre-Seed",
+        "amountEur": 18012,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/4C746ED1-052D-4D6D-A8FC-E0A69E399618"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "TimWeb",
+    "description": "TimWeb is a blockchain-based platform for journalists and content creators.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://funding.tech.eu/deals/53A38D86-B928-4CF7-8D3C-F19FAC40F9C9",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-timweb",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-01-23",
+        "stage": "Crowdfunding",
+        "amountEur": 23513,
+        "investors": [
+          "TrinkFon"
+        ],
+        "url": "https://funding.tech.eu/deals/53A38D86-B928-4CF7-8D3C-F19FAC40F9C9"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Starge",
+    "description": "STARGE is a research and development company specialising in biomedical devices, artificial intelligence, and digital solutions.",
+    "logo": "",
+    "website": "https://www.starge.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/C923BB94-4E01-4B3F-8CCF-67B24AD52F5A",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-starge",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-01-20",
+        "stage": "Pre-Seed",
+        "amountEur": 18034,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/C923BB94-4E01-4B3F-8CCF-67B24AD52F5A"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Guardpot",
+    "description": "Guardpot is an innovative honeypot and deception platform that can be deployed both physically and virtually.",
+    "logo": "",
+    "website": "https://guardpot.com",
+    "sourceUrl": "https://funding.tech.eu/deals/B10D25D7-D25C-49FF-8092-F0407F2366DC",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-guardpot",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-01-15",
+        "stage": "Crowdfunding",
+        "amountEur": 258148,
+        "investors": [
+          "Fonangels"
+        ],
+        "url": "https://funding.tech.eu/deals/B10D25D7-D25C-49FF-8092-F0407F2366DC"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "MycoFab",
+    "description": "MycoFab is growing next generation materials by turning mycelium into a scalable technology platform that grows, adapts, and replaces carbon intensive materials across industries, with furniture and interiors as…",
+    "logo": "",
+    "website": "https://mycofab.tech",
+    "sourceUrl": "https://funding.tech.eu/deals/BCAFA9BC-50FD-4457-9E67-636607227C51",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cleantech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/mycofab",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-mycofab",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2026-01-14",
+        "stage": "Pre-Seed",
+        "amountEur": 30040,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/BCAFA9BC-50FD-4457-9E67-636607227C51"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Astak Robotik",
+    "description": "ASTAK Robotics is a company that develops robotic systems to optimize inspection and safety processes in both indoor and outdoor environments of industrial facilities.",
+    "logo": "",
+    "website": "https://astakrobotik.com",
+    "sourceUrl": "https://funding.tech.eu/deals/2C45B507-B640-47C0-8F70-B3DCF317682D",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/astak-robotik",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-astak-robotik",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@astakrobotik.com",
+    "rounds": [
+      {
+        "date": "2026-01-13",
+        "stage": "Pre-Seed",
+        "amountEur": 18148,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/2C45B507-B640-47C0-8F70-B3DCF317682D"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Aurixtech",
+    "description": "Natural-looking, long-lasting, low-maintenance, and eco-friendly plant designs.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://funding.tech.eu/deals/F6E8A654-C0D3-4451-BCCC-EE4ADDA0FD1E",
+    "location": "Izmir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Agritech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-aurixtech",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-01-13",
+        "stage": "Pre-Seed",
+        "amountEur": 18148,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/F6E8A654-C0D3-4451-BCCC-EE4ADDA0FD1E"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Donna.ai",
+    "description": "Artificial intelligence-based legal education and professional assistance platform.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://funding.tech.eu/deals/9C1FF80D-E611-4A55-8CA6-94BEBAC26845",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Legaltech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-donna-ai",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-01-13",
+        "stage": "Pre-Seed",
+        "amountEur": 18148,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/9C1FF80D-E611-4A55-8CA6-94BEBAC26845"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Free Bird Medical",
+    "description": "Free Bird Medical is a company specializing in HealthTech, medical scientific research, and clinical trial operations.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://funding.tech.eu/deals/17B1513A-67BB-45CA-B274-7BF7CC00D507",
+    "location": "Izmir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-free-bird-medical",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-01-13",
+        "stage": "Pre-Seed",
+        "amountEur": 18148,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/17B1513A-67BB-45CA-B274-7BF7CC00D507"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Palinga Yazılım",
+    "description": "Palinga Yazilim inc. develops software solutions in the field of healthcare technologies.",
+    "logo": "",
+    "website": "https://aphasiareverbis.com",
+    "sourceUrl": "https://funding.tech.eu/deals/A75E6D9E-18C7-4C2F-A006-FD91FD4C1FAB",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/palingayazilim",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-palinga-yaz-l-m",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-01-08",
+        "stage": "Pre-Seed",
+        "amountEur": 18116,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/A75E6D9E-18C7-4C2F-A006-FD91FD4C1FAB"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "RoftCore",
+    "description": "Roftcore is a deep tech and R&D-focused firm specializing in the architecture of high-integrity digital systems where security and privacy are engineered into the foundation.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://funding.tech.eu/deals/7847A20D-1C1E-446C-B5DA-D4F053E1A341",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Deeptech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-roftcore",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-01-08",
+        "stage": "Pre-Seed",
+        "amountEur": 18116,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/7847A20D-1C1E-446C-B5DA-D4F053E1A341"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "App On Yazılım",
+    "description": "Clinical decision support assistant.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://funding.tech.eu/deals/DE312BDB-CF65-495E-B452-9B4789CCCEE5",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-app-on-yaz-l-m",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-01-07",
+        "stage": "Pre-Seed",
+        "amountEur": 18102,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/DE312BDB-CF65-495E-B452-9B4789CCCEE5"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Defy",
+    "description": "AI-based regulatory technology startup.",
+    "logo": "",
+    "website": "https://www.getdefy.co",
+    "sourceUrl": "https://funding.tech.eu/deals/94807C86-9C34-4F9B-A16F-E6D8B200C394",
+    "location": "Izmir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-defy",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-defy"
+    ],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2026-01-07",
+        "stage": "",
+        "amountEur": 342349,
+        "investors": [
+          "Finesta Yatırım",
+          "Sertaç Özinal"
+        ],
+        "url": "https://funding.tech.eu/deals/94807C86-9C34-4F9B-A16F-E6D8B200C394"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Emissary",
+    "description": "Emissary is an AI-powered SaaS platform that digitizes sustainability processes for exporting companies and environmental consultants.",
+    "logo": "",
+    "website": "https://emissary.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/5C7171E6-EB1C-4DCB-9067-E3CE19626E35",
+    "location": "Izmir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-emissary",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-01-06",
+        "stage": "Pre-Seed",
+        "amountEur": 18066,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/5C7171E6-EB1C-4DCB-9067-E3CE19626E35"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Genomx",
+    "description": "Development of personalized modeling software specifically for family genogramming in periodic health examinations.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://funding.tech.eu/deals/CD6DF683-9858-4338-B4A6-1E9BB88E37CC",
+    "location": "Izmir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-genomx",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-01-06",
+        "stage": "Pre-Seed",
+        "amountEur": 18066,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/CD6DF683-9858-4338-B4A6-1E9BB88E37CC"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Geoco Yazılım",
+    "description": "GIS-based decision support platform that optimizes agriculture and sustainable energy on the same land.",
+    "logo": "",
+    "website": "https://geoco.net",
+    "sourceUrl": "https://funding.tech.eu/deals/5179457C-BA9D-4ECE-A823-9E46A0D83660",
+    "location": "Izmir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/geoco-yaz%C4%B1l%C4%B1m",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-geoco-yaz-l-m",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-01-06",
+        "stage": "Pre-Seed",
+        "amountEur": 18066,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/5179457C-BA9D-4ECE-A823-9E46A0D83660"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Demirören Robotik",
+    "description": "Industrial 2 DOF robotic manipulator.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://funding.tech.eu/deals/3C159737-1A34-4120-80C5-383D4AFF32E0",
+    "location": "Konya, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Robotics"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-demiroren-robotik",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-01-05",
+        "stage": "Pre-Seed",
+        "amountEur": 18133,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/3C159737-1A34-4120-80C5-383D4AFF32E0"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Pixel Flow",
+    "description": "Hybrid-casual puzzle game.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://funding.tech.eu/deals/3EE58097-CE6C-44EF-8B5F-C86C5434D06E",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-pixel-flow",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-01-05",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Akın Babayiğit",
+          "e2vc"
+        ],
+        "url": "https://funding.tech.eu/deals/3EE58097-CE6C-44EF-8B5F-C86C5434D06E"
+      }
+    ]
   }
 ]

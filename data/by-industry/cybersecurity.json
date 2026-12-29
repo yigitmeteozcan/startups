@@ -10497,7 +10497,12 @@
     "id": "500-kondukto",
     "country": "Turkey",
     "acquirer": "Invicti",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-kondukto"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "invicti.com"
@@ -12530,6 +12535,7 @@
       "itucekirdek",
       "pilot",
       "turkeyprograms",
+      "turkeyraised",
       "vc212"
     ],
     "tagsVia": "description",
@@ -12538,7 +12544,8 @@
       "cdl-syntonym",
       "pilot-syntonym",
       "turkeyprograms-syntonym",
-      "vc212-syntonym"
+      "vc212-syntonym",
+      "turkeyraised-syntonym"
     ],
     "websiteFrom": "itucekirdek-syntonym",
     "websiteStatus": "ok",
@@ -17410,7 +17417,14 @@
     },
     "id": "startupwiseguys-senkrondata-ai",
     "country": "Estonia",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyprograms",
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyprograms-senkrondata",
+      "turkeyraised-senkrondata"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@senkrondata.com"
@@ -27718,7 +27732,12 @@
     },
     "id": "turkeyprograms-secwai",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-secwai"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -27917,10 +27936,1061 @@
     },
     "id": "vc212-socradar",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-socradar"
+    ],
+    "foundersFrom": "turkeyraised-socradar",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
-    "contactEmail": "contact@socradar.io",
-    "foundersVia": "news"
+    "contactEmail": "contact@socradar.io"
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Hyperitem",
+    "description": "Develops specialised mechanical systems and equipment for defence and industrial applications.",
+    "logo": "",
+    "website": "https://www.hyperitem.net",
+    "sourceUrl": "https://funding.tech.eu/deals/A1AF3550-9145-4FA7-B19F-8B81B1C0FE90",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "Defense"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-hyperitem",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29",
+    "rounds": [
+      {
+        "date": "2026-12-18",
+        "stage": "Seed",
+        "amountEur": 308882,
+        "investors": [
+          "Teknopark İstanbul High Technology VC Fund (Arz Portföy)"
+        ],
+        "url": "https://funding.tech.eu/deals/A1AF3550-9145-4FA7-B19F-8B81B1C0FE90"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Neurolabs",
+    "description": "Neurolabs develops neuromorphic sensing technology for drone detection and tracking.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://funding.tech.eu/deals/DE40F067-7201-4C43-96D2-3DF0CC89A49B",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "Defense"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-neurolabs",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-12-18",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "Teknopark İstanbul Çağla VC Fund (Deniz Portföy)"
+        ],
+        "url": "https://funding.tech.eu/deals/DE40F067-7201-4C43-96D2-3DF0CC89A49B"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Brandefense",
+    "description": "Digital risk protection platform.",
+    "logo": "",
+    "website": "https://brandefense.io",
+    "sourceUrl": "https://funding.tech.eu/deals/A4F90B79-A674-40FC-B017-E53EF39B1E69",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/brandefense",
+      "twitter": "https://x.com/brandefense",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-brandefense",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@brandefense.io",
+    "rounds": [
+      {
+        "date": "2026-11-23",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Artificial Intelligence Factory",
+          "Finberg",
+          "Future Impact Fund",
+          "Maxis",
+          "Sabancı Ventures",
+          "Sharks & Partners",
+          "TechOne VC",
+          "Zorlu Capital Partners"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
+        ],
+        "url": "https://funding.tech.eu/deals/A4F90B79-A674-40FC-B017-E53EF39B1E69"
+      },
+      {
+        "date": "2023-12-21",
+        "stage": "Seed",
+        "amountEur": 2503870,
+        "investors": [
+          "Ak Portföy",
+          "Finberg",
+          "Sabancı Ventures",
+          "Tacirler Portföy Future Impact Fund",
+          "TechOne VC",
+          "Teknoloji Yatırım",
+          "Vestel Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/14E95EE1-4591-4F22-8563-B797E1876299"
+      },
+      {
+        "date": "2022-02-22",
+        "stage": "",
+        "amountEur": 570000,
+        "investors": [],
+        "url": "https://webrazzi.com/2022/02/22/dijital-risk-koruma-platformu-brandefense-600-bin-dolar-yatirim-aldi/",
+        "by": "webrazzi.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Forcerta",
+    "description": "Forcerta provides cybersecurity consulting, managed security and IT governance solutions for businesses and public sector organisations.",
+    "logo": "",
+    "website": "https://www.forcerta.com",
+    "sourceUrl": "https://funding.tech.eu/deals/9EB98851-B9AE-405B-ACF2-5D2C6050FACD",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/forcerta",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-forcerta",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-09-11",
+        "stage": "Seed",
+        "amountEur": 388199,
+        "investors": [
+          "Neo Portföy VBT Yazılım GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/9EB98851-B9AE-405B-ACF2-5D2C6050FACD"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "SECWAI",
+    "description": "Solutions to ensure data security and privacy against increasing cybersecurity threats in the use of generative AI tools.",
+    "logo": "",
+    "website": "https://secwai.com",
+    "sourceUrl": "https://funding.tech.eu/deals/892BDA12-2B41-40F7-B2DF-1EFDC58A35CF",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-secwai",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-secwai"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-04-01",
+        "stage": "Crowdfunding",
+        "amountEur": 17449,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/892BDA12-2B41-40F7-B2DF-1EFDC58A35CF"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Grizzle Technology",
+    "description": "The company specializes in developing Privileged Access Management (PAM) solutions, enabling the secure management, monitoring, and control of authorized user accounts with access to critical systems, servers, and…",
+    "logo": "",
+    "website": "https://www.grizzletech.com",
+    "sourceUrl": "https://funding.tech.eu/deals/C548A378-22F2-41B7-A4AC-A131EDC2C631",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-grizzle-technology",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-12-23",
+        "stage": "",
+        "amountEur": 883530,
+        "investors": [
+          "DOF Robotics"
+        ],
+        "url": "https://funding.tech.eu/deals/C548A378-22F2-41B7-A4AC-A131EDC2C631"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Gardiyan",
+    "description": "A systems security and enterprise IT management startup.",
+    "logo": "",
+    "website": "https://www.gardiyan.com",
+    "sourceUrl": "https://funding.tech.eu/deals/BB3CE422-E66A-4147-8C86-8F06B175FCF6",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/gardiyan",
+      "twitter": "https://x.com/gardiyansystem",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-gardiyan",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-12-17",
+        "stage": "",
+        "amountEur": 1706193,
+        "investors": [
+          "APY Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/BB3CE422-E66A-4147-8C86-8F06B175FCF6"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "S4E",
+    "description": "SaaS cybersecurity platform.",
+    "logo": "",
+    "website": "https://s4e.io",
+    "sourceUrl": "https://funding.tech.eu/deals/34D6E709-F63E-4611-8A25-36822B3DF9FB",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/s4e-io",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-s4e",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-08-28",
+        "stage": "Pre-Seed",
+        "amountEur": 428229,
+        "investors": [],
+        "unnamedInvestors": [
+          "Undisclosed Investor"
+        ],
+        "url": "https://funding.tech.eu/deals/34D6E709-F63E-4611-8A25-36822B3DF9FB"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "OctoXLabs",
+    "description": "OctoXLabs provides instant and holistic visibility of all digital assets of institutions with its advanced CAASM platform.",
+    "logo": "",
+    "website": "https://www.octoxlabs.com",
+    "sourceUrl": "https://funding.tech.eu/deals/96E2FE3C-1322-451C-8849-6B6DF0B44686",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2021,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/octoxlabs",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-octoxlabs",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-06-20",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Finberg",
+          "Gelecek Etki GSYF",
+          "Maxis Ventures",
+          "Technology and Innovation Fund",
+          "TT Ventures GSYF",
+          "Turkey Development Fund",
+          "Yapı Kredi FRWRD GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/96E2FE3C-1322-451C-8849-6B6DF0B44686"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "DefensX",
+    "description": "A cybersecurity startup that offers secure internet access to institutions .",
+    "logo": "",
+    "website": "https://www.defensx.com",
+    "sourceUrl": "https://funding.tech.eu/deals/1F38690E-D60F-49BB-8F90-E1CFEF1A63B0",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/defensxy",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-defensx",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-05-21",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Eksim Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/1F38690E-D60F-49BB-8F90-E1CFEF1A63B0"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Mostas Technology",
+    "description": "Develops unmanned aerial vehicles (UAVs) and their subsystems in the civil industry sectors such as agriculture, energy, maritime, logistics, etc.,.",
+    "logo": "",
+    "website": "https://mostastech.com",
+    "sourceUrl": "https://funding.tech.eu/deals/F8A8CF00-0FA6-485D-A159-47E1F8F2E52A",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity",
+      "Defense"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-mostas-technology",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-12-27",
+        "stage": "",
+        "amountEur": 249443,
+        "investors": [],
+        "unnamedInvestors": [
+          "Various investors"
+        ],
+        "url": "https://funding.tech.eu/deals/F8A8CF00-0FA6-485D-A159-47E1F8F2E52A"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "ThreatMon",
+    "description": "ThreatMon is an End-to-End Intelligence platform that leverages the core element of threat actors' strength: communication.",
+    "logo": "",
+    "website": "https://threatmon.io",
+    "sourceUrl": "https://funding.tech.eu/deals/8E76B575-8D9A-4E1D-A30A-E10F6F835F83",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/threatmon",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-threatmon",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-11-19",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Pragma Capital Partners (PCP)"
+        ],
+        "url": "https://funding.tech.eu/deals/8E76B575-8D9A-4E1D-A30A-E10F6F835F83"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "RobotEye",
+    "description": "Smart surveillance and reconnaissance systems.",
+    "logo": "",
+    "website": "https://roboteye.ai",
+    "sourceUrl": "https://funding.tech.eu/deals/9155DD3B-4771-4F55-BF16-2A84D4B16A8C",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/roboteyeai",
+      "twitter": "https://x.com/roboteyeai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-roboteye",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2024-04-18",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Arz Portföy"
+        ],
+        "url": "https://funding.tech.eu/deals/9155DD3B-4771-4F55-BF16-2A84D4B16A8C"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Newky",
+    "description": "Newky is the digital key of physical world that matches vehicles, doors, devices, and folders with users through its cyber security software.",
+    "logo": "",
+    "website": "https://www.newky.co",
+    "sourceUrl": "https://funding.tech.eu/deals/2845D28F-F237-4B39-9C6C-7C0E9A4C1F89",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-newky",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek",
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "itucekirdek-newky",
+      "turkeyprograms-newky"
+    ],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2024-01-03",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Arz Portföy"
+        ],
+        "url": "https://funding.tech.eu/deals/2845D28F-F237-4B39-9C6C-7C0E9A4C1F89"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Picus Security",
+    "description": "Picus developed a novel and holistic approach to IT security: Continuous Security Validation.",
+    "logo": "",
+    "website": "https://www.picussecurity.com",
+    "sourceUrl": "https://funding.tech.eu/deals/644814C5-868A-401C-B3AE-7ADC9F1A16B8",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/picus-security",
+      "twitter": "https://x.com/PicusSecurity",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-picus-security",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@picussecurity.com",
+    "rounds": [
+      {
+        "date": "2022-05-25",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Mastercard"
+        ],
+        "url": "https://funding.tech.eu/deals/644814C5-868A-401C-B3AE-7ADC9F1A16B8"
+      },
+      {
+        "date": "2021-10-21",
+        "stage": "Series B",
+        "amountEur": 20623872,
+        "investors": [
+          "Earlybird Venture Capital",
+          "Nathan Dornbrook",
+          "Turkven"
+        ],
+        "url": "https://funding.tech.eu/deals/BECC49BB-327D-48D8-8690-FD6B3848BF4C"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Securify",
+    "description": "Identity verification and cyber security technologies.",
+    "logo": "",
+    "website": "https://securifyid.com",
+    "sourceUrl": "https://funding.tech.eu/deals/0D865750-1388-422B-85F1-6BED2E2FCF6E",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2016,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-securify",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-01-18",
+        "stage": "Crowdfunding",
+        "amountEur": 712218,
+        "investors": [
+          "Fonbulucu"
+        ],
+        "url": "https://funding.tech.eu/deals/0D865750-1388-422B-85F1-6BED2E2FCF6E"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "ATAR Labs",
+    "description": "Cybersecurity software.",
+    "logo": "",
+    "website": "http://www.atarlabs.io",
+    "sourceUrl": "https://funding.tech.eu/deals/BA02F58A-4668-4BFC-C541-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2017,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Micro Focus",
+    "id": "turkeyraised-atar-labs",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2017-08-02",
+        "stage": "Seed",
+        "amountEur": 2500000,
+        "investors": [
+          "Diffusion Capital Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/BA02F58A-4668-4BFC-C541-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "turkeyraised-timus-networks",
+    "source": "turkeyraised",
+    "name": "Timus Networks",
+    "description": "Cloud service that lets staff reach company systems safely.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://egirisim.com/2026/06/30/amerika-merkezli-cyberfox-yerli-sirket-timus-networksu-satin-aldi/",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "CyberFOX",
+    "acquiredYear": 2026,
+    "acquiredSource": "https://egirisim.com/2026/06/30/amerika-merkezli-cyberfox-yerli-sirket-timus-networksu-satin-aldi/",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "id": "turkeyraised-kondukto",
+    "source": "turkeyraised",
+    "name": "Kondukto",
+    "description": "Keeps the results of a company's software security tests in one place.",
+    "logo": "",
+    "website": "https://kondukto.io",
+    "sourceUrl": "https://www.invicti.com/blog/news/invicti-acquires-kondukto-to-deliver-proof-based-aspm",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Cenk Kalpakoğlu",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Can Bilgin",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Invicti Security",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://www.invicti.com/blog/news/invicti-acquires-kondukto-to-deliver-proof-based-aspm",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-kondukto"
+    ],
+    "foundersFrom": "500-kondukto",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "invicti.com"
+  },
+  {
+    "id": "turkeyraised-sybercode",
+    "source": "turkeyraised",
+    "name": "SyberCode",
+    "description": "Cyber security initiative.",
+    "logo": "",
+    "website": "https://www.sybercode.com",
+    "sourceUrl": "https://funding.tech.eu/companies/sybercode-5a6e0cbc",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/tuvsybercode",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "TÜV AUSTRIA Group",
+    "acquiredYear": 2022,
+    "acquiredSource": "https://funding.tech.eu/companies/sybercode-5a6e0cbc",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "bilgi@www.sybercode.com"
   }
 ]

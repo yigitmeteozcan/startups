@@ -190,7 +190,7 @@ async function readTalk(sites, { fetchFn, now }) {
 // day anybody looked. One that stopped is forgotten, and new when it is back.
 function keepHiring(companies, kept, now) {
   const anyBefore = Object.keys(kept).length > 0;
-  return Object.fromEntries(companies.filter((c) => c.isHiring).map((c) => [c.id, kept[c.id] ?? (anyBefore ? day(now) : '')]));
+  return Object.fromEntries(companies.filter((c) => c.isHiring && c.hiringVia !== 'website').map((c) => [c.id, kept[c.id] ?? (anyBefore ? day(now) : '')]));
 }
 function hiringRows(companies, kept, now) {
   const today = day(now), from = day(now - HIRING_DAYS * DAY);

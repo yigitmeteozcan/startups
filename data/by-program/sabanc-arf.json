@@ -957,7 +957,12 @@
     },
     "id": "turkeyprograms-nanoterial",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-nanoterial"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -1062,7 +1067,7 @@
     "name": "Novium",
     "description": "AI agents that speed up R&D.",
     "logo": "",
-    "website": "",
+    "website": "https://www.novium.info",
     "sourceUrl": "https://webrazzi.com/2025/04/30/sabanci-arf-hizlandirma-programinin-4-donemine-secilen-15-girisim/",
     "location": "",
     "region": "",
@@ -1092,7 +1097,26 @@
     },
     "id": "turkeyprograms-novium",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-novium"
+    ],
+    "websiteFrom": "turkeyraised-novium",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2026-04-08",
+        "stage": "Pre-Seed",
+        "amountEur": 17299,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/3743363E-2CA6-4532-81B9-49368D39D284"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -1169,11 +1193,13 @@
     "country": "Turkey",
     "alsoIn": [
       "kworks",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
       "workup-raresum",
-      "kworks-raresum"
+      "kworks-raresum",
+      "turkeyraised-raresum"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -1258,10 +1284,12 @@
     "id": "turkeyprograms-rumitech",
     "country": "Turkey",
     "alsoIn": [
-      "itucekirdek"
+      "itucekirdek",
+      "turkeyraised"
     ],
     "sameAs": [
-      "itucekirdek-rumitech"
+      "itucekirdek-rumitech",
+      "turkeyraised-rumitech"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -1327,7 +1355,12 @@
     },
     "id": "turkeyprograms-secwai",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-secwai"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -1564,10 +1597,12 @@
     "id": "turkeyprograms-verdantwave",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-verdantwave"
+      "workup-verdantwave",
+      "turkeyraised-verdantwave"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",

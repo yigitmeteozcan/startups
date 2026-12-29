@@ -46867,7 +46867,9 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jared Friedman",
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "yc",
@@ -48529,7 +48531,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Jared Friedman"
+    "partner": "Jared Friedman",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "yc",
@@ -55277,10 +55281,27 @@
     },
     "id": "500-inofab",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-spirohome"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "inofab.health"
+    "websiteMovedTo": "inofab.health",
+    "rounds": [
+      {
+        "date": "2017-05-04",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "ACT Venture Capital",
+          "500 Istanbul"
+        ],
+        "url": "https://funding.tech.eu/deals/44F5AC3F-3244-446F-C0CD-08D91092C887"
+      }
+    ]
   },
   {
     "source": "500",
@@ -60726,12 +60747,14 @@
     },
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "vc212"
     ],
     "tagsVia": "description",
     "websiteVia": "Tech.eu",
     "sameAs": [
-      "vc212-phitech"
+      "vc212-phitech",
+      "turkeyraised-phitech"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -75498,7 +75521,16 @@
     },
     "id": "startupwiseguys-agrovisio",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [
+      "pilot",
+      "turkeyraised",
+      "workup"
+    ],
+    "sameAs": [
+      "workup-agrovisio",
+      "pilot-agrovisio",
+      "turkeyraised-agrovisio"
+    ]
   },
   {
     "source": "startupwiseguys",
@@ -75804,7 +75836,12 @@
     },
     "id": "startupwiseguys-beynex",
     "country": "Estonia",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-beynex"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@beynex.com"
@@ -101299,14 +101336,28 @@
     ],
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "id": "eic-kuartismed",
     "sameAs": [
-      "workup-kuartismed"
+      "workup-kuartismed",
+      "turkeyraised-kuartismed"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-11-28",
+        "stage": "",
+        "amountEur": 1720348,
+        "investors": [
+          "APY Ventures",
+          "Arya Women's Investment Platform"
+        ],
+        "url": "https://funding.tech.eu/deals/DE062EDF-879D-4C55-A25C-59F53A2FB7FB"
+      }
+    ],
     "milestones": [
       {
         "kind": "eu",
@@ -117911,14 +117962,31 @@
     "id": "workup-evimdekipsikolog",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-evimdekipsikolog"
+      "turkeyprograms-evimdekipsikolog",
+      "turkeyraised-evimdeki-psikolog"
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "healmeup.com"
+    "websiteMovedTo": "healmeup.com",
+    "rounds": [
+      {
+        "date": "2022-03-17",
+        "stage": "",
+        "amountEur": 332265,
+        "investors": [
+          "hiVC",
+          "EGİAD Angels Investment Network",
+          "Lima Ventures",
+          "Angel Effect",
+          "Startup Borsa"
+        ],
+        "url": "https://funding.tech.eu/deals/6A1CF96E-5378-4FE9-A03D-2F619321A454"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -118872,7 +118940,12 @@
     },
     "id": "pilot-heviai",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-hevi-ai"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
     "rounds": [
@@ -119153,9 +119226,26 @@
     },
     "id": "turkeyprograms-anda-burada",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-anda-burada"
+    ],
     "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-03-09",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Canan Ergüder",
+          "Adnan Akdemir"
+        ],
+        "url": "https://funding.tech.eu/deals/8F84C342-5873-4BF0-B54C-87B076FE7077"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -119380,9 +119470,23 @@
     },
     "id": "turkeyprograms-digime3d",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-digime"
+    ],
     "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-26"
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2022-04-27",
+        "stage": "",
+        "amountEur": 708684,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/25CA83D9-E9D4-411A-A604-4F57963F5346"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -119566,14 +119670,31 @@
     "id": "turkeyprograms-evimdekipsikolog",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-evimdekipsikolog"
+      "workup-evimdekipsikolog",
+      "turkeyraised-evimdeki-psikolog"
     ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "healmeup.com"
+    "websiteMovedTo": "healmeup.com",
+    "rounds": [
+      {
+        "date": "2022-03-17",
+        "stage": "",
+        "amountEur": 332265,
+        "investors": [
+          "hiVC",
+          "EGİAD Angels Investment Network",
+          "Lima Ventures",
+          "Angel Effect",
+          "Startup Borsa"
+        ],
+        "url": "https://funding.tech.eu/deals/6A1CF96E-5378-4FE9-A03D-2F619321A454"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -119721,7 +119842,12 @@
     },
     "id": "turkeyprograms-hiwell",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-hiwell"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -119737,6 +119863,28 @@
           "Ünlü Portföy Ar-Ge GSYF"
         ],
         "url": "https://funding.tech.eu/deals/9415A842-958D-4807-A8EA-BEAEF6667B26"
+      },
+      {
+        "date": "2022-11-02",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Boğaziçi Ventures",
+          "Eksim Ventures",
+          "Sankonline"
+        ],
+        "url": "https://webrazzi.com/2022/11/02/online-psikolojik-terapi-girisimi-hiwell-11-milyon-dolar-degerleme-uzerinden-yatirim-aldi/",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2021-04-20",
+        "stage": "",
+        "amountEur": 380400,
+        "investors": [
+          "Boğaziçi Ventures"
+        ],
+        "url": "https://webrazzi.com/2021/04/20/hiwell-online-psikolojik-danismanlik-bogazici-ventures-tan-4-milyon-tl-yatirim-aldi",
+        "by": "webrazzi.com"
       }
     ]
   },
@@ -120550,10 +120698,12 @@
     "id": "vc212-phitech",
     "country": "Turkey",
     "alsoIn": [
-      "alchemist"
+      "alchemist",
+      "turkeyraised"
     ],
     "sameAs": [
-      "alchemist-phitech"
+      "alchemist-phitech",
+      "turkeyraised-phitech"
     ],
     "foundersFrom": "alchemist-phitech",
     "websiteStatus": "ok",

@@ -31,7 +31,12 @@
     },
     "id": "workup-binamod",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-binamod"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -425,10 +430,12 @@
     "id": "workup-verdantwave",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-verdantwave"
+      "turkeyprograms-verdantwave",
+      "turkeyraised-verdantwave"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
@@ -489,11 +496,14 @@
     "id": "workup-waste-log",
     "country": "Turkey",
     "alsoIn": [
-      "itucekirdek"
+      "itucekirdek",
+      "turkeyraised"
     ],
     "sameAs": [
-      "itucekirdek-waste-log"
+      "itucekirdek-waste-log",
+      "turkeyraised-waste-log"
     ],
+    "foundersFrom": "turkeyraised-waste-log",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -506,8 +516,7 @@
         ],
         "url": "https://funding.tech.eu/deals/896164F9-4AC2-4012-B7D2-D6CB616D996C"
       }
-    ],
-    "foundersVia": "news"
+    ]
   },
   {
     "source": "workup",

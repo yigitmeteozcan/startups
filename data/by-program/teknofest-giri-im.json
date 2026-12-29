@@ -80,7 +80,12 @@
     },
     "id": "turkeyprograms-agrovech",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-agrovech"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -495,7 +500,12 @@
     },
     "id": "turkeyprograms-kodgem",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-kodgem"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -710,10 +720,12 @@
     "id": "turkeyprograms-newky",
     "country": "Turkey",
     "alsoIn": [
-      "itucekirdek"
+      "itucekirdek",
+      "turkeyraised"
     ],
     "sameAs": [
-      "itucekirdek-newky"
+      "itucekirdek-newky",
+      "turkeyraised-newky"
     ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-25",
@@ -853,10 +865,26 @@
     },
     "id": "turkeyprograms-rise-teknoloji",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-rise-x"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@rise-x.com.tr"
+    "contactEmail": "info@rise-x.com.tr",
+    "rounds": [
+      {
+        "date": "2021-09-01",
+        "stage": "",
+        "amountEur": 1000000,
+        "investors": [
+          "TTAF Elektronik"
+        ],
+        "url": "https://funding.tech.eu/deals/81126F0C-C515-4C8B-ADEB-E021ED40E866"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -1007,11 +1035,13 @@
     "country": "Turkey",
     "alsoIn": [
       "itucekirdek",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
       "itucekirdek-vignetim",
-      "workup-vignetim"
+      "workup-vignetim",
+      "turkeyraised-vignetim"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -1079,12 +1109,34 @@
     "id": "turkeyprograms-wastespresso",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-wastespresso"
+      "workup-wastespresso",
+      "turkeyraised-wastespresso"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-08-15",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "This Is a Company"
+        ],
+        "url": "https://funding.tech.eu/deals/0AF383C2-FEA5-4273-9677-7EB42F914540"
+      },
+      {
+        "date": "2023-06-02",
+        "stage": "",
+        "amountEur": 2787327,
+        "investors": [
+          "Founder One"
+        ],
+        "url": "https://funding.tech.eu/deals/D7B50436-8DDA-43B0-8378-97158951B88A"
+      }
+    ]
   }
 ]

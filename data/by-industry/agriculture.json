@@ -3605,16 +3605,44 @@
     "alsoIn": [
       "itucekirdek",
       "turkeyprograms",
+      "turkeyraised",
       "workup"
     ],
     "tagsVia": "description",
     "sameAs": [
       "itucekirdek-nanomik",
       "workup-nanomik",
-      "turkeyprograms-nanomik"
+      "turkeyprograms-nanomik",
+      "turkeyraised-nanomik-biyoteknoloji"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-07-17",
+        "stage": "Seed",
+        "amountEur": 1000000,
+        "investors": [
+          "T3 Venture Capital Investment Fund (T3 GSYF)",
+          "APY Ventures",
+          "Arya VC",
+          "İTÜ ARI Teknokent",
+          "Derin Teknoloji GSYF",
+          "Technology and Innovation Fund",
+          "Turkish Development Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/6B84E904-C815-4DAA-A185-9ECAA7720EE8"
+      },
+      {
+        "date": "2024-12-24",
+        "stage": "",
+        "amountEur": 240500,
+        "investors": [
+          "The Take Off Startup Summit"
+        ],
+        "url": "https://funding.tech.eu/deals/B419BB23-AC44-4CF6-937E-D851AA2F8776"
+      }
+    ]
   },
   {
     "source": "plugandplay",
@@ -3945,7 +3973,12 @@
     },
     "id": "itucekirdek-hextech-green",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-hextech-green"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -7972,7 +8005,16 @@
     },
     "id": "startupwiseguys-agrovisio",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [
+      "pilot",
+      "turkeyraised",
+      "workup"
+    ],
+    "sameAs": [
+      "workup-agrovisio",
+      "pilot-agrovisio",
+      "turkeyraised-agrovisio"
+    ]
   },
   {
     "source": "startupwiseguys",
@@ -8077,10 +8119,26 @@
     },
     "id": "startupwiseguys-freshsens",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-freshsens"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "freshsens.ai"
+    "websiteMovedTo": "freshsens.ai",
+    "rounds": [
+      {
+        "date": "2023-03-27",
+        "stage": "",
+        "amountEur": 82644,
+        "investors": [
+          "Startup Wise Guys"
+        ],
+        "url": "https://funding.tech.eu/deals/921B4E0F-A0E3-4535-9A1E-698FD8E9B5D2"
+      }
+    ]
   },
   {
     "source": "surge",
@@ -8815,7 +8873,7 @@
     "founders": [],
     "social": {
       "linkedin": "https://tr.linkedin.com/company/argosai",
-      "twitter": "",
+      "twitter": "https://x.com/ArgosAItech",
       "facebook": "",
       "crunchbase": ""
     },
@@ -8826,7 +8884,12 @@
     "founded": 2023,
     "id": "catalonia-argosai",
     "country": "Spain",
-    "alsoIn": []
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-argosai"
+    ]
   },
   {
     "source": "catalonia",
@@ -22235,9 +22298,32 @@
     },
     "id": "workup-local-greens",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-local-greens"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-26"
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2021-09-27",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Village Global",
+          "Hande Enes",
+          "Hakan Erdoğan",
+          "Ece Akın Armutak",
+          "Tülin Karabük",
+          "Hasan Aslanoba",
+          "Melik Arslan",
+          "Danyal Arslan"
+        ],
+        "url": "https://funding.tech.eu/deals/17CCABC5-16A5-46D9-BB23-C369D16E4BAA"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -22705,7 +22791,7 @@
     "name": "Agrio Finans",
     "description": "Finance for farming that is ready for the Green Deal.",
     "logo": "",
-    "website": "",
+    "website": "https://agriofinans.com",
     "sourceUrl": "https://egirisim.com/2023/06/20/visa-avrupa-inovasyon-programinin-2023-donemine-secilen-5-yerli-fintech/",
     "location": "",
     "region": "",
@@ -22735,7 +22821,31 @@
     },
     "id": "turkeyprograms-agrio-finans",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-agrio"
+    ],
+    "websiteFrom": "turkeyraised-agrio",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-25",
+    "websiteMovedTo": "agrio.tr",
+    "rounds": [
+      {
+        "date": "2025-01-13",
+        "stage": "Seed",
+        "amountEur": 346072,
+        "investors": [
+          "Akkök Holding",
+          "Idacapital Ivmelendirme GSYF"
+        ],
+        "unnamedInvestors": [
+          "Undisclosed Investor"
+        ],
+        "url": "https://funding.tech.eu/deals/C883EACF-22DE-481A-83B4-1DE623DB265B"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",

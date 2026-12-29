@@ -31,8 +31,8 @@ const repaired = (text) => String(text || '').replace(/[√ƒ≈]./gu, (x) => {
   return b[1] >= 128 && b[1] < 192 ? Buffer.from(b).toString('utf8') : x;
 });
 
-// Listed as Turkish or as startups there, and neither: a Canadian company, an electricity producer, a bank, a bank app in Berlin.
-const NOT_OURS = new Set(['verafin', 'akenerji elektrik uretim', 'fibabanka', 'insha']);
+// Listed as Turkish or as startups there, and neither: a Canadian company, an electricity producer, a bank, a bank app in Berlin, a Saudi company.
+const NOT_OURS = new Set(['oto', 'verafin', 'akenerji elektrik uretim', 'fibabanka', 'insha']);
 
 // A district, or another way to write the city.
 const TOWNS = { 'İzmir': 'Izmir', 'İstanbul': 'Istanbul', ista: 'Istanbul', Sariyer: 'Istanbul', Besiktas: 'Istanbul', 'Ataşehir': 'Istanbul', 'Maslak Mahallesi': 'Istanbul', 'Levent Köyü': 'Istanbul', 'Çankaya': 'Ankara', Gebze: 'Kocaeli', Serdivan: 'Sakarya', Tepebasi: 'Eskişehir', Canakkale: 'Çanakkale', Balikesir: 'Balıkesir' };

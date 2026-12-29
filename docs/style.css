@@ -1987,6 +1987,15 @@ p.since { display: block; }
 @media (min-width: 641px) and (max-width: 1000px) { #ask-row > .map-btn { width: 50px; padding: 0; } .map-btn > span { display: none; } }
 .map-btn[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--paper); }
 #ask-row > .btn-go:disabled { opacity: .75; }
+/* Who raised, may raise, hires: within the filters above it. */
+.now { display: flex; align-items: center; gap: 7px; margin: -6px 0 16px; min-height: 34px; font-size: 13.5px; }
+.now > span { margin-right: 5px; color: var(--text2); white-space: nowrap; }
+.now .toggle { display: inline-flex; gap: 7px; padding: 6px 12px; font-size: 13.5px; white-space: nowrap; background: var(--card); border-color: var(--line2); color: var(--ink); }
+.now .toggle[hidden] { display: none; }
+.now .toggle b { font-weight: 500; color: var(--text2); font-variant-numeric: tabular-nums; }
+.now .toggle[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+.now .toggle[aria-pressed="true"] b { color: inherit; }
+@media (max-width: 640px) { .now { overflow-x: auto; scrollbar-width: none; margin-right: calc(var(--edge) * -1); padding-right: var(--edge); } .now > * { flex: none; } }
 #filters { margin-bottom: 18px; padding: 14px; background: var(--side); }
 #filters > .picks { flex: 1 0 100%; margin: 0 0 4px; }
 .more-row { flex: 1 0 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
@@ -1997,7 +2006,7 @@ p.since { display: block; }
 footer > .stats { display: flex; flex-wrap: wrap; gap: 12px 0; margin: 0 0 22px; }
 @media (min-width: 901px) {
   .bar:not(:has(.view-row > :not([hidden]), .toolbar-actions > :not([hidden]), .toolbar > .toolbar-left:not([hidden]), .count:not(.is-said))) { display: none; }
-  body:has(#ask-row) { --above: 386px; }
+  body:has(#ask-row) { --above: 430px; }
   /* A line between the search and the window: the window gets shorter. */
   body:has(#ask-row):has(.count:not(.is-said)) { --strip: 34px; }
   body:has(#ask-row):has(#view-row > :not([hidden])) { --strip: 52px; }
@@ -2009,7 +2018,7 @@ footer > .stats { display: flex; flex-wrap: wrap; gap: 12px 0; margin: 0 0 22px;
   .hero:has(> #ask-row) > .what { font-size: 15.5px; margin-bottom: 14px; }
   #ask-row { margin-bottom: 14px; }
   #ask-row > * { height: 46px; }
-  body:has(#ask-row) { --above: 352px; --least: 282px; }
+  body:has(#ask-row) { --above: 396px; --least: 282px; }
 }
 @media (max-width: 900px) {
   .bar:not(.tools-open):not(:has(.view-row > :not([hidden]), .toolbar-actions > :not([hidden]))) { display: none; }

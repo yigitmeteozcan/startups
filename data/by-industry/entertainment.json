@@ -7292,7 +7292,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Erkan Gürel",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Hakan Ulvan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/biggergames",
       "twitter": "",
@@ -7304,11 +7315,16 @@
     },
     "id": "indexventures-bigger-games",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-bigger-games"
+    ],
+    "foundersFrom": "turkeyraised-bigger-games",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@biggergames.com",
-    "countryVia": "known"
+    "contactEmail": "info@biggergames.com"
   },
   {
     "source": "indexventures",
@@ -7394,10 +7410,36 @@
       "indexventures"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Soner Aydemir",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "İkbal Namlı",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Hakan Sağlam",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Eren Şengül",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Serdar Yılmaz",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/dreamgames",
       "twitter": "https://x.com/dreamgames",
@@ -7410,7 +7452,13 @@
     "founded": 2019,
     "id": "indexventures-dream-games",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-dream-games"
+    ],
+    "foundersFrom": "turkeyraised-dream-games",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -7455,9 +7503,19 @@
           "Index Ventures"
         ],
         "url": "https://funding.tech.eu/deals/21B520A8-A8CF-4991-F7ED-08D91092C887"
+      },
+      {
+        "date": "2019-11-20",
+        "stage": "Seed",
+        "amountEur": 6697500,
+        "investors": [
+          "Makers Fund",
+          "Balderton Capital"
+        ],
+        "url": "https://www.balderton.com/news/dream-games-raises-7-5m-seed-round-to-create-high-quality-puzzle-games/",
+        "by": "balderton.com"
       }
     ],
-    "countryVia": "round",
     "wikidata": "Q112131968"
   },
   {

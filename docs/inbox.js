@@ -92,7 +92,7 @@ window.Inbox = (() => {
       const b = h("button", { type: "button", class: `mail${saved ? " is-saved" : ""}`, "aria-current": c === current ? "true" : null, dataset: { id: c.id } },
         hooks.isNew(c) && !marks.has("opened", c.id) && h("span", { class: "mail-dot", title: "Just joined its accelerator" }),
         h("span", { class: "mail-top" }, h("b", {}, window.StartupNote.today(c)), h("span", why || raised || hooks.isNew(c) ? { class: "mail-raised", title: why ? why.title : raised ? "Its last known round" : `Listed since ${c.newSince}` } : {}, saved && "★ ", when)),
-        h("span", { class: "mail-sub" }, [M.ACCELERATOR_NAMES[c.source] || c.source, c.country].filter(Boolean).join(" · ")),
+        h("span", { class: "mail-sub" }, [c.source === "turkeyraised" ? String(c.location || "").split(",").slice(0, -1).join(",") : M.ACCELERATOR_NAMES[c.source] || c.source, c.country].filter(Boolean).join(" · ")),
         c.description && h("span", { class: "mail-text" }, c.description),
         tags.length > 0 && h("span", { class: "mail-tags" }, tags.join(" · ")));
       b.addEventListener("click", () => open(c, true));

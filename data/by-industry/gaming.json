@@ -20175,7 +20175,12 @@
     "extra": {},
     "id": "speedrun-talemonster-games",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-talemonster-games"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "contact@talemonster.games",
@@ -20355,7 +20360,12 @@
     "extra": {},
     "id": "speedrun-alpaka-games",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-alpaka-games"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -20482,7 +20492,12 @@
     "extra": {},
     "id": "speedrun-circle-games",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-circle-games"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -29575,7 +29590,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Erkan Gürel",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Hakan Ulvan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/biggergames",
       "twitter": "",
@@ -29587,11 +29613,16 @@
     },
     "id": "indexventures-bigger-games",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-bigger-games"
+    ],
+    "foundersFrom": "turkeyraised-bigger-games",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@biggergames.com",
-    "countryVia": "known"
+    "contactEmail": "info@biggergames.com"
   },
   {
     "source": "indexventures",
@@ -29677,10 +29708,36 @@
       "indexventures"
     ],
     "isExit": false,
-    "isUnicorn": false,
+    "isUnicorn": true,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Soner Aydemir",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "İkbal Namlı",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Hakan Sağlam",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Eren Şengül",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Serdar Yılmaz",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/dreamgames",
       "twitter": "https://x.com/dreamgames",
@@ -29693,7 +29750,13 @@
     "founded": 2019,
     "id": "indexventures-dream-games",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-dream-games"
+    ],
+    "foundersFrom": "turkeyraised-dream-games",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -29738,9 +29801,19 @@
           "Index Ventures"
         ],
         "url": "https://funding.tech.eu/deals/21B520A8-A8CF-4991-F7ED-08D91092C887"
+      },
+      {
+        "date": "2019-11-20",
+        "stage": "Seed",
+        "amountEur": 6697500,
+        "investors": [
+          "Makers Fund",
+          "Balderton Capital"
+        ],
+        "url": "https://www.balderton.com/news/dream-games-raises-7-5m-seed-round-to-create-high-quality-puzzle-games/",
+        "by": "balderton.com"
       }
     ],
-    "countryVia": "round",
     "wikidata": "Q112131968"
   },
   {
@@ -33283,7 +33356,12 @@
     },
     "id": "workup-gamer-arena",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-gamer-arena"
+    ],
     "rounds": [
       {
         "date": "2024-03-05",
@@ -33447,11 +33525,31 @@
     },
     "id": "workup-livad",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-livad"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "websiteMovedTo": "livadstream.com",
-    "contactEmail": "hello@livad.stream"
+    "contactEmail": "hello@livad.stream",
+    "rounds": [
+      {
+        "date": "2021-09-07",
+        "stage": "",
+        "amountEur": 337268,
+        "investors": [
+          "Ömer Aras",
+          "TechOne VC",
+          "Can Tunçer",
+          "StartersHub",
+          "twozero Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/8AB4720C-739E-4D1A-A4B1-E608EEF2C5F6"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -34627,7 +34725,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Şeyhmus Ölker",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Burak Göncü",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/megafortunaco",
       "twitter": "https://x.com/megafortunaco",
@@ -34639,7 +34748,13 @@
     },
     "id": "turkeyprograms-mega-fortuna",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-mega-fortuna"
+    ],
+    "foundersFrom": "turkeyraised-mega-fortuna",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
     "contactEmail": "info@megafortuna.co",
@@ -35018,7 +35133,7 @@
     "name": "Tiplay",
     "description": "Mobile game company.",
     "logo": "",
-    "website": "",
+    "website": "https://www.tiplaystudio.com",
     "sourceUrl": "https://egirisim.com/2022/12/16/scaleup-girisimci-hizlandirma-programinin-dorduncu-donemine-secilen-12-girisim/",
     "location": "",
     "region": "",
@@ -35047,7 +35162,28 @@
     },
     "id": "turkeyprograms-tiplay",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-tiplay-studio"
+    ],
+    "websiteFrom": "turkeyraised-tiplay-studio",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2021-12-06",
+        "stage": "Series A",
+        "amountEur": 442988,
+        "investors": [
+          "Saruhan Tan",
+          "Kerim Kotan",
+          "Re-Pie Portfolio"
+        ],
+        "url": "https://funding.tech.eu/deals/54B4D56C-C151-4DD0-9BCE-967D4A3B44F8"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -35166,5 +35302,5884 @@
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
     "contactEmail": "hello@philosopherking.ai"
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Cypher Games",
+    "description": "Mobile game startup.",
+    "logo": "",
+    "website": "https://www.cyphergames.co",
+    "sourceUrl": "https://funding.tech.eu/deals/77DC2422-04D9-4663-B24B-D58AA51A4197",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Anıl Şimşek",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-cypher-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "websiteMovedTo": "cyphergames.com",
+    "rounds": [
+      {
+        "date": "2026-12-28",
+        "stage": "Series B",
+        "amountEur": 70244451,
+        "investors": [
+          "MIT Investment Company",
+          "The Raine Group"
+        ],
+        "url": "https://funding.tech.eu/deals/77DC2422-04D9-4663-B24B-D58AA51A4197"
+      },
+      {
+        "date": "2025-10-02",
+        "stage": "Series A",
+        "amountEur": 25523226,
+        "investors": [
+          "Akin Babayigit",
+          "Big Bets VC",
+          "e2vc",
+          "Humam Sakhnini",
+          "MIT",
+          "Play Ventures",
+          "Riccardo Zacconi",
+          "The Raine Group"
+        ],
+        "url": "https://funding.tech.eu/deals/85022309-5206-43EA-AFF5-48FC946E35D9"
+      },
+      {
+        "date": "2024-09-10",
+        "stage": "Seed",
+        "amountEur": 9065361,
+        "investors": [
+          "500 Emerging Europe",
+          "Akın Babayiğit",
+          "Barry Cottle",
+          "Humam Sakhnini",
+          "Play Ventures",
+          "Riccardo Zacconi",
+          "The Raine Group"
+        ],
+        "url": "https://funding.tech.eu/deals/AAC93915-ED7D-42EC-9DE5-D71BEC848B57"
+      },
+      {
+        "date": "2022-05-31",
+        "stage": "Pre-Seed",
+        "amountEur": 2987025,
+        "investors": [
+          "500 Global",
+          "Akın Babayiğit",
+          "Joakim Achrén",
+          "Next Games",
+          "Play Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/901A516F-63F9-4C5D-8838-8BABCCA179D6"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Garawell Games",
+    "description": "Garawell Games is a mobile gaming studio that develops and publishes casual, hyper-casual and hybrid-casual games for iOS and Android.",
+    "logo": "",
+    "website": "https://www.garawell.com",
+    "sourceUrl": "https://funding.tech.eu/deals/F9FACB58-B313-4091-B0BA-2942695F70FF",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/garawell-games",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-garawell-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "contactEmail": "info@garawell.com",
+    "rounds": [
+      {
+        "date": "2026-12-25",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Laton Ventures",
+          "Tencent"
+        ],
+        "url": "https://funding.tech.eu/deals/F9FACB58-B313-4091-B0BA-2942695F70FF"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Winter Wolves Studios",
+    "description": "Winter Wolves Studios develops strategy, simulation and story-driven games for Roblox.",
+    "logo": "",
+    "website": "https://winterwolvesstudios.com",
+    "sourceUrl": "https://funding.tech.eu/deals/338E1610-B4B3-4F33-A33A-B5069E1608B9",
+    "location": "Düzce, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/winterwolvesstd",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-winter-wolves-studios",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "contactEmail": "hello@winterwolvesstudios.com",
+    "rounds": [
+      {
+        "date": "2026-12-08",
+        "stage": "Seed",
+        "amountEur": 97554,
+        "investors": [],
+        "unnamedInvestors": [
+          "undisclosed investors"
+        ],
+        "url": "https://funding.tech.eu/deals/338E1610-B4B3-4F33-A33A-B5069E1608B9"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Machina Games",
+    "description": "Machina Games is a mobile gaming studio that develops original puzzle games, combining innovative gameplay mechanics with data-driven design and development.",
+    "logo": "",
+    "website": "https://machinagames.xyz",
+    "sourceUrl": "https://funding.tech.eu/deals/EBF88087-6E3F-40C4-A52A-4EE0B4A33EAE",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Volkan Erinç",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Cem Özdemir",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Başar Oğuz",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/machina-games",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-machina-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2026-12-04",
+        "stage": "Seed",
+        "amountEur": 4860661,
+        "investors": [
+          "Arcadia",
+          "e2vc",
+          "Play Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/EBF88087-6E3F-40C4-A52A-4EE0B4A33EAE"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Noktune",
+    "description": "Noktune is a mobile gaming studio that develops games for iOS and Android devices.",
+    "logo": "",
+    "website": "https://noktune.com",
+    "sourceUrl": "https://funding.tech.eu/deals/40CC9B56-5B7C-4BF5-9BDC-D978145B3084",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/noktune-ai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-noktune",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-11-30",
+        "stage": "Pre-Seed",
+        "amountEur": 367175,
+        "investors": [],
+        "unnamedInvestors": [
+          "undisclosed investors"
+        ],
+        "url": "https://funding.tech.eu/deals/40CC9B56-5B7C-4BF5-9BDC-D978145B3084"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Bucked Games",
+    "description": "Bucked Games, which combines a fun mobile gaming experience with education, contributes to children's learning by creating interactive solutions.",
+    "logo": "",
+    "website": "https://buckedgames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/2A914D99-A468-4180-A7F3-DBDF6A83F2A5",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/buckedgames",
+      "twitter": "https://x.com/buckedgames",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-bucked-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "contact@buckedgames.com",
+    "rounds": [
+      {
+        "date": "2026-11-13",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Startupfon Co-Invest",
+          "Startupfon Seed Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/2A914D99-A468-4180-A7F3-DBDF6A83F2A5"
+      },
+      {
+        "date": "2025-11-05",
+        "stage": "",
+        "amountEur": 435085,
+        "investors": [
+          "Albaraka Portfolio Management 's  Insha GSYF fund",
+          "Furkan Tanrıverdi",
+          "Kayacan Ventures",
+          "Nazan Demir",
+          "Playgate Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/B4FF0FFE-E8C5-48E6-AB4E-2A8CD5DAF2CE"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Flow Games",
+    "description": "Flow Games develops mobile games, including physics-based casual gaming experiences.",
+    "logo": "",
+    "website": "https://www.flowgames.net",
+    "sourceUrl": "https://funding.tech.eu/deals/830586B8-19A7-44A2-8D64-E7526DA9B4DD",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Mehmet Emin Taşcı",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Baturay Üstündağ",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Aygün Kaplan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/flowgs",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-flow-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29",
+    "contactEmail": "contact@flowgames.net",
+    "rounds": [
+      {
+        "date": "2026-10-13",
+        "stage": "Seed",
+        "amountEur": 43796925,
+        "investors": [
+          "Arcadia Gaming Partners",
+          "Ludus Ventures",
+          "Makers Fund",
+          "Tencent"
+        ],
+        "url": "https://funding.tech.eu/deals/830586B8-19A7-44A2-8D64-E7526DA9B4DD"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Mobge",
+    "description": "Mobge is a mobile game studio.",
+    "logo": "",
+    "website": "https://mobge.net",
+    "sourceUrl": "https://funding.tech.eu/deals/D5A408C8-E84A-47FA-933E-D39DFBE6DA50",
+    "location": "Izmir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2014,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-mobge",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-10-06",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Joygrid Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/D5A408C8-E84A-47FA-933E-D39DFBE6DA50"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Circle Games",
+    "description": "Circle Games is an Istanbul-based mobile gaming company dedicated to creating high-quality experiences with user-centered design.",
+    "logo": "",
+    "website": "https://circle.gs",
+    "sourceUrl": "https://funding.tech.eu/deals/B84D02B2-BBC8-45CB-81AD-D5543C2E6B04",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Göktürk Balıkcı",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Arda Özarslan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Mehmet Zahit Ay",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Mustafa Özdemir",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://linkedin.com/company/circle-games",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-circle-games",
+    "country": "Turkey",
+    "alsoIn": [
+      "speedrun"
+    ],
+    "sameAs": [
+      "speedrun-circle-games"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-09-24",
+        "stage": "Series A",
+        "amountEur": 21993490,
+        "investors": [
+          "BITKRAFT Ventures",
+          "e2vc",
+          "Eksim Ventures",
+          "Tencent"
+        ],
+        "url": "https://funding.tech.eu/deals/B84D02B2-BBC8-45CB-81AD-D5543C2E6B04"
+      },
+      {
+        "date": "2025-07-10",
+        "stage": "Seed",
+        "amountEur": 6191818,
+        "investors": [
+          "a16z Speedrun",
+          "APY Ventures",
+          "BITKRAFT Ventures",
+          "e2vc",
+          "Play Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/FCC85773-8E25-429D-A20D-240FE5A89C29"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Arcustin Games",
+    "description": "Arcustin Games develops hybrid-casual puzzle games using what it describes as an AI-native approach to game development.",
+    "logo": "",
+    "website": "https://www.arcustin.com",
+    "sourceUrl": "https://funding.tech.eu/deals/9C5F3E14-51DE-4B13-BDAC-91D399B9F219",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/arcustin",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-arcustin-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-09-14",
+        "stage": "Pre-Seed",
+        "amountEur": 432863,
+        "investors": [
+          "Webrazzi GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/9C5F3E14-51DE-4B13-BDAC-91D399B9F219"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Surge Games",
+    "description": "Surge Games develops puzzle games that are easy to learn and offer a short gameplay experience, utilizes artificial intelligence in its game development and production processes.",
+    "logo": "",
+    "website": "https://surgegames.co",
+    "sourceUrl": "https://funding.tech.eu/deals/232014EC-F0BA-4544-A67A-A199D163BEE0",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Onur Uras",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Rabia Konuk Uras",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Muhammed Atlam",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Yiğit Yücel Neğiş",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/surgegs",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-surge-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@surgegames.co",
+    "rounds": [
+      {
+        "date": "2026-08-24",
+        "stage": "",
+        "amountEur": 2572016,
+        "investors": [
+          "Drilo",
+          "Play Ventures",
+          "Simya VC"
+        ],
+        "url": "https://funding.tech.eu/deals/232014EC-F0BA-4544-A67A-A199D163BEE0"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Rotatelab",
+    "description": "Rotatelab is an independent game studio based in Gaziantep/Turkey.",
+    "logo": "",
+    "website": "https://rotatelab.com",
+    "sourceUrl": "https://funding.tech.eu/deals/529A2D31-1E60-4E7E-9F0E-A49B2526A55F",
+    "location": "Gaziantep, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-rotatelab",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2026-08-13",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Arcadia Gaming Partners",
+          "Laton Ventures",
+          "Mert Gür"
+        ],
+        "url": "https://funding.tech.eu/deals/529A2D31-1E60-4E7E-9F0E-A49B2526A55F"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Koi Games",
+    "description": "",
+    "logo": "",
+    "website": "https://koi.gs",
+    "sourceUrl": "https://www.baseak.com/en/facts-about-baseak/news/2026/august/our-firm-advised-koi-games-on-its-seed-investment-round-led-by-vgames",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-koi-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-08-01",
+        "month": true,
+        "stage": "Seed",
+        "amountEur": 3420000,
+        "investors": [
+          "Vgames"
+        ],
+        "url": "https://www.baseak.com/en/facts-about-baseak/news/2026/august/our-firm-advised-koi-games-on-its-seed-investment-round-led-by-vgames",
+        "by": "baseak.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Bold Games",
+    "description": "The company primarily develops casual mobile games, focusing on creating highly interactive games that players can enjoy for many years.",
+    "logo": "",
+    "website": "https://bold.games",
+    "sourceUrl": "https://funding.tech.eu/deals/243041ED-9B87-4294-931D-BC89C7BCE105",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Ulaş Mergen",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Atakan Tuğlu",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Candaş Demirel",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Barış İncesu",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/boldgame",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-bold-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-07-09",
+        "stage": "",
+        "amountEur": 5247049,
+        "investors": [
+          "Arcadia Gaming Partners",
+          "e2vc",
+          "JIMCO",
+          "Makers Fund"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/243041ED-9B87-4294-931D-BC89C7BCE105"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Spektra Games",
+    "description": "Mobile racing and simulation games.",
+    "logo": "",
+    "website": "http://www.spektra.games",
+    "sourceUrl": "https://funding.tech.eu/deals/83FDBEE3-3803-465B-94D1-DC7093F99244",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/spektra-games",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-spektra-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "business@spektra.games",
+    "rounds": [
+      {
+        "date": "2026-06-08",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "APY Ventures",
+          "İvedik Real Estate Investment Fund (İvedik GÖS)",
+          "New Generation Technology Real Estate Investment Fund (YÖS)"
+        ],
+        "url": "https://funding.tech.eu/deals/83FDBEE3-3803-465B-94D1-DC7093F99244"
+      },
+      {
+        "date": "2023-06-05",
+        "stage": "",
+        "amountEur": 1169317,
+        "investors": [
+          "Alfa Games & Partners",
+          "Ludus Ventures",
+          "The Games Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/475AD920-9701-4895-B6A9-7799B3EF949D"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Grand Games",
+    "description": "Grand Games produces new games rapidly, shortening the feedback loop from beta customers.",
+    "logo": "",
+    "website": "https://grand.gs",
+    "sourceUrl": "https://funding.tech.eu/deals/C8AF25D4-E3B5-4A4A-8705-54203F07CBCD",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Bekir Batuhan Çelebi",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Mustafa Fırtına",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Mehmet Çalım",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/grandgames",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-grand-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2026-05-11",
+        "stage": "Series B",
+        "amountEur": 59498513,
+        "investors": [
+          "Balderton Capital",
+          "Bek Ventures",
+          "Laton Ventures",
+          "Mert Gür"
+        ],
+        "url": "https://funding.tech.eu/deals/C8AF25D4-E3B5-4A4A-8705-54203F07CBCD"
+      },
+      {
+        "date": "2025-01-09",
+        "stage": "Series A",
+        "amountEur": 29112082,
+        "investors": [
+          "Balderton Capital",
+          "Bek Ventures",
+          "Laton Ventures",
+          "Mert Gür"
+        ],
+        "url": "https://funding.tech.eu/deals/E58D6DD3-C684-44DC-B795-CAF6E741927A"
+      },
+      {
+        "date": "2024-07-15",
+        "stage": "Pre-Seed",
+        "amountEur": 2750527,
+        "investors": [
+          "Earlybird Digital East Fund",
+          "Laton Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/88667AB1-E727-4A54-A152-C262249CF387"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "later"
+    }
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Mindtail",
+    "description": "Turkish mobile game studio.",
+    "logo": "",
+    "website": "https://mindtail.co",
+    "sourceUrl": "https://funding.tech.eu/deals/5D46F151-2B18-4676-92DC-3499FC12FD39",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "R. Tamer Özgen",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Umut Yıldız",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Sarper Karabağ",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Doğuşcan Öztürk",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/mindtail-games",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-mindtail",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-05-05",
+        "stage": "Pre-Seed",
+        "amountEur": 1711450,
+        "investors": [
+          "Ak Portföy GSYF",
+          "APY Ventures",
+          "Inveo Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/5D46F151-2B18-4676-92DC-3499FC12FD39"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Vento Games",
+    "description": "Turkey-based mobile games studio.",
+    "logo": "",
+    "website": "https://www.ventogames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/35BB53FA-56ED-47E4-A73C-F6C83ADB41A5",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Mustafa Dağlı",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Onur Aydınay",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Emir Bilgin",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Murat Turan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/vento-games",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-vento-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-03-03",
+        "stage": "Seed",
+        "amountEur": 3446493,
+        "investors": [
+          "Arcadia Gaming Partners",
+          "Makers Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/35BB53FA-56ED-47E4-A73C-F6C83ADB41A5"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "HOGO Games",
+    "description": "Innovative gaming startup.",
+    "logo": "",
+    "website": "http://www.hogogames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/4E8A6D6C-A039-4E1D-A287-0A2B6700D0E5",
+    "location": "Kocaeli, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/hogo-games",
+      "twitter": "https://x.com/HogoGames",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-hogo-games",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-hogo-games"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2026-02-11",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Nokta Games"
+        ],
+        "url": "https://funding.tech.eu/deals/4E8A6D6C-A039-4E1D-A287-0A2B6700D0E5"
+      },
+      {
+        "date": "2025-04-24",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Red Axe Games"
+        ],
+        "unnamedInvestors": [
+          "undisclosed investors"
+        ],
+        "url": "https://funding.tech.eu/deals/C8982137-FA4B-4D38-AE40-B8DB276590BF"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Game Actor",
+    "description": "The company offers a social hub where players can share their game statistics, achievements, and experiences under a single profile, while also providing opportunities to find gaming friends and socialize.",
+    "logo": "",
+    "website": "https://www.game.actor",
+    "sourceUrl": "https://funding.tech.eu/deals/B362FDF7-86ED-4A26-9C43-06B1A8602C3C",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2023,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-game-actor",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-01-23",
+        "stage": "",
+        "amountEur": 340657,
+        "investors": [
+          "Entertech First Venture Capital Investment Fund",
+          "Entertech Istanbul Technopark",
+          "PlayGate Venture Capital Investment Fund",
+          "Yapı Kredi Portfolio"
+        ],
+        "url": "https://funding.tech.eu/deals/B362FDF7-86ED-4A26-9C43-06B1A8602C3C"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "TaleMonster Games",
+    "description": "An Istanbul studio founded by Peak Games veterans on a mission to bring depth and creativity back to casual puzzle games.",
+    "logo": "",
+    "website": "https://talemonster.games",
+    "sourceUrl": "https://funding.tech.eu/deals/5ABF2D97-31EE-4363-923A-4FCA880682A6",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Eren Sarıçiçek",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Berk Yaşar",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Irem Sumer",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Emre Yanik",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Simay Kahraman",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://linkedin.com/company/talemonster-games",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-talemonster-games",
+    "country": "Turkey",
+    "alsoIn": [
+      "speedrun"
+    ],
+    "sameAs": [
+      "speedrun-talemonster-games"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@talemonster.games",
+    "rounds": [
+      {
+        "date": "2026-01-15",
+        "stage": "Series A",
+        "amountEur": 25808672,
+        "investors": [
+          "Andreessen Horowitz (a16z)",
+          "Arcadia Gaming Partners",
+          "General Catalyst",
+          "Point72 Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/5ABF2D97-31EE-4363-923A-4FCA880682A6"
+      },
+      {
+        "date": "2025-05-14",
+        "stage": "Seed",
+        "amountEur": 6242197,
+        "investors": [
+          "a16z Speedrun",
+          "Arcadia",
+          "General Catalyst",
+          "Ludus Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/6977D42B-28C4-4BF4-9825-70410C9AB85E"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "a"
+    }
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Pixel Flow",
+    "description": "Hybrid-casual puzzle game.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://funding.tech.eu/deals/3EE58097-CE6C-44EF-8B5F-C86C5434D06E",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2026,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-pixel-flow",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-01-05",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Akın Babayiğit",
+          "e2vc"
+        ],
+        "url": "https://funding.tech.eu/deals/3EE58097-CE6C-44EF-8B5F-C86C5434D06E"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "GameByte",
+    "description": "GameByte focuses on transforming mobile game studios' ideas from text-based descriptions into playable experiences in minutes, as a platform for creating playable ads and games powered by AI.",
+    "logo": "",
+    "website": "https://gamebyte.ai",
+    "sourceUrl": "https://funding.tech.eu/deals/4C25FA40-D994-4ACA-9727-CD276B04F7F5",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/gamebyte-ai",
+      "twitter": "https://x.com/gamebyte_ai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-gamebyte",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-12-26",
+        "stage": "",
+        "amountEur": 848392,
+        "investors": [
+          "Webrazzi GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/4C25FA40-D994-4ACA-9727-CD276B04F7F5"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Abrakadabra Games",
+    "description": "Initiative that develops gamification technologies for Metaverse.",
+    "logo": "",
+    "website": "https://abrakadabra.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/65D67231-E416-432C-AB14-99AE18A2689A",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-abrakadabra-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "hello@abrakadabra.com.tr",
+    "rounds": [
+      {
+        "date": "2025-12-10",
+        "stage": "",
+        "amountEur": 1719099,
+        "investors": [
+          "Link Computer"
+        ],
+        "url": "https://funding.tech.eu/deals/65D67231-E416-432C-AB14-99AE18A2689A"
+      },
+      {
+        "date": "2025-11-28",
+        "stage": "",
+        "amountEur": 432302,
+        "investors": [
+          "MİA Technology"
+        ],
+        "url": "https://funding.tech.eu/deals/031ECB1B-0F41-43DD-9EAF-1B961F594E57"
+      },
+      {
+        "date": "2022-02-23",
+        "stage": "",
+        "amountEur": 132228,
+        "investors": [
+          "Zihni Holding"
+        ],
+        "url": "https://funding.tech.eu/deals/DDC14B7F-40F0-4D91-8CB6-F945399F844F"
+      },
+      {
+        "date": "2021-12-21",
+        "stage": "",
+        "amountEur": 4426737,
+        "investors": [
+          "WePlay Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/9895BCDA-C170-4243-8E3D-34184CA2697C"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "SuperGears Games",
+    "description": "SuperGears Games is a game studio founded by game industry veterans Yasin & Yakup Demirden brothers in Istanbul in January 2022.",
+    "logo": "",
+    "website": "https://supergears.games",
+    "sourceUrl": "https://funding.tech.eu/deals/C01D3F30-452C-4D20-9C52-D1F478692B62",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/supergears-games",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-supergears-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-11-24",
+        "stage": "Seed",
+        "amountEur": 1819127,
+        "investors": [
+          "ACK Ventures",
+          "APY Ventures",
+          "Emre Yıldız",
+          "Hedef Portföy Startup Here GSYF",
+          "İbrahim Akman",
+          "KRAFTON",
+          "The TMRW Foundation",
+          "Yıldız Tekno GSYO"
+        ],
+        "url": "https://funding.tech.eu/deals/C01D3F30-452C-4D20-9C52-D1F478692B62"
+      },
+      {
+        "date": "2023-11-06",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "The TMRW Foundation"
+        ],
+        "url": "https://funding.tech.eu/deals/C8D62E32-B384-4C3F-AB24-798C915CC381"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Teto Games",
+    "description": "TETO Games is \"the only esports agency in Turkey with its own tournament platform\", which offers the best tournament experience to esports players while placing technology at the center of this goal.",
+    "logo": "",
+    "website": "https://www.tetogames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/17CF03CF-C888-496B-AB8E-2840CE583A06",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/tetogamestv",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-teto-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "contactEmail": "info@tetogames.com",
+    "rounds": [
+      {
+        "date": "2025-10-27",
+        "stage": "Crowdfunding",
+        "amountEur": 145347,
+        "investors": [
+          "Fonbulucu"
+        ],
+        "url": "https://funding.tech.eu/deals/17CF03CF-C888-496B-AB8E-2840CE583A06"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Pax Animi Games",
+    "description": "Mobile/web-based game design, development and marketing.",
+    "logo": "",
+    "website": "http://paxanimigames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/FF70B209-7349-4585-BB68-4858EBCAE067",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/pax-animi-games",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-pax-animi-games",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-pax-animi-games"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@paxanimigames.com",
+    "rounds": [
+      {
+        "date": "2025-10-08",
+        "stage": "",
+        "amountEur": 215017,
+        "investors": [
+          "Alesta Yatırım",
+          "Entertech GSYF",
+          "Erkin Fındık",
+          "Korun Teknoloji Investments",
+          "Sertaç Özinal"
+        ],
+        "url": "https://funding.tech.eu/deals/FF70B209-7349-4585-BB68-4858EBCAE067"
+      },
+      {
+        "date": "2022-01-03",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Alesta Investment"
+        ],
+        "url": "https://funding.tech.eu/deals/03D2BB6A-6747-4303-AF69-1C499DBE6C4D"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Good Job Games",
+    "description": "Mobile game startup.",
+    "logo": "",
+    "website": "https://goodjobgames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/9B17D770-DEEA-451C-A3E0-905F1EABC712",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/goodjobgames",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-good-job-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-07-31",
+        "stage": "Series A",
+        "amountEur": 52420059,
+        "investors": [
+          "Anthos Capital",
+          "Bessemer Venture Partners",
+          "Menlo Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/9B17D770-DEEA-451C-A3E0-905F1EABC712"
+      },
+      {
+        "date": "2025-02-20",
+        "stage": "",
+        "amountEur": 22024323,
+        "investors": [
+          "Menlo Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/D2E3BEAE-58BF-43FB-9A6B-3E9892C796CA"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Tark Games",
+    "description": "TARK funds and publishes indie games for PC and console, built by small teams with big ideas. We back developers creating systems-driven, replayable, and visually striking experiences.",
+    "logo": "",
+    "website": "https://tarkgames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/5D99C68B-2873-4744-AA41-1AA24148EB5C",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "İbrahim Yıldırım",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/tarkgames",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-tark-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "hello@tarkgames.com",
+    "rounds": [
+      {
+        "date": "2025-07-09",
+        "stage": "",
+        "amountEur": 2137117,
+        "investors": [
+          "APY Ventures",
+          "Ludus Ventures",
+          "Maxis Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/5D99C68B-2873-4744-AA41-1AA24148EB5C"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Mavis Games",
+    "description": "The company operates primarily in the field of casual games. The company blends player psychology with fun and intuitive game dynamics to create games that offer long-lasting player loyalty, high visual quality, and…",
+    "logo": "",
+    "website": "https://www.mavisgames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/53A5A718-50D6-4ABF-868E-411F38159E99",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/mavis-games",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-mavis-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "hello@mavisgames.com",
+    "rounds": [
+      {
+        "date": "2025-06-19",
+        "stage": "",
+        "amountEur": 1742464,
+        "investors": [
+          "Habby"
+        ],
+        "url": "https://funding.tech.eu/deals/53A5A718-50D6-4ABF-868E-411F38159E99"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Bigger Games",
+    "description": "Bigger Games is a mobile gaming company.",
+    "logo": "",
+    "website": "https://biggergames.net",
+    "sourceUrl": "https://funding.tech.eu/deals/A8732D00-CE97-4B6E-A6F5-446EDD2A2A27",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2020,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2019,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Erkan Gürel",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Hakan Ulvan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/biggergames",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-bigger-games",
+    "country": "Turkey",
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-bigger-games"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "websiteMovedTo": "biggergames.com",
+    "contactEmail": "info@biggergames.com",
+    "rounds": [
+      {
+        "date": "2025-06-16",
+        "stage": "Series A",
+        "amountEur": 21600138,
+        "investors": [
+          "Goodwater Capital",
+          "Index Ventures",
+          "Arcadia Gaming Partners",
+          "Play Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/A8732D00-CE97-4B6E-A6F5-446EDD2A2A27"
+      },
+      {
+        "date": "2020-12-02",
+        "stage": "Seed",
+        "amountEur": 5013369,
+        "investors": [
+          "Index Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/619BF5E9-EDFE-4811-F2E8-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Alpaka Games",
+    "description": "Alpaka Games is a mobile game company based in Istanbul, Turkiye.",
+    "logo": "",
+    "website": "https://alpakagames.co",
+    "sourceUrl": "https://funding.tech.eu/deals/955217FF-8460-4E32-A5B8-400BDC6D3869",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Can Aksoy",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Levent Alp",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Özgün Levent Kaya",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://linkedin.com/company/104652080",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-alpaka-games",
+    "country": "Turkey",
+    "alsoIn": [
+      "speedrun"
+    ],
+    "sameAs": [
+      "speedrun-alpaka-games"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-05-09",
+        "stage": "Seed",
+        "amountEur": 1999645,
+        "investors": [
+          "a16z Speedrun",
+          "Ludus Ventures",
+          "Revo Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/955217FF-8460-4E32-A5B8-400BDC6D3869"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Fuse Games",
+    "description": "Mobile game startup.",
+    "logo": "",
+    "website": "https://www.fusegam.es",
+    "sourceUrl": "https://funding.tech.eu/deals/D84A8ED2-0E94-4A9D-A3A8-94C4CEF6EF51",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Akın Semih Şahan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/fusegamestr",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-fuse-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-05-08",
+        "stage": "",
+        "amountEur": 6196335,
+        "investors": [
+          "Actera Group",
+          "Griffin Gaming Partners",
+          "Lakestar",
+          "NFX Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/D84A8ED2-0E94-4A9D-A3A8-94C4CEF6EF51"
+      },
+      {
+        "date": "2023-06-19",
+        "stage": "Pre-Seed",
+        "amountEur": 1831166,
+        "investors": [
+          "Lakestar",
+          "NFX"
+        ],
+        "url": "https://funding.tech.eu/deals/F6F14BB4-7F7E-4464-BE6C-8DA0AE18FB8A"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Ancyra Studio / KurOba",
+    "description": "Ancyra Studio is an innovative technology and design studio that offers digital solutions such as game development, website design and graphic design.",
+    "logo": "",
+    "website": "https://ancyrastudio.com",
+    "sourceUrl": "https://funding.tech.eu/deals/5D3A2C27-7BB9-4ACB-88A6-089A686FBA28",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/ancyrastudio",
+      "twitter": "https://x.com/ancyrastudio",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-ancyra-studio-kuroba",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-05-02",
+        "stage": "Crowdfunding",
+        "amountEur": 75289,
+        "investors": [
+          "Fonbulucu"
+        ],
+        "url": "https://funding.tech.eu/deals/5D3A2C27-7BB9-4ACB-88A6-089A686FBA28"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Dream Games",
+    "description": "Dream Games is a mobile gaming company based in Istanbul.",
+    "logo": "",
+    "website": "https://dreamgames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/DAE0660E-2BF2-4A5D-8AED-A0A6120EC847",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2019,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2019,
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Soner Aydemir",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "İkbal Namlı",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Hakan Sağlam",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Eren Şengül",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Serdar Yılmaz",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/dreamgames",
+      "twitter": "https://x.com/dreamgames",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/dream-games"
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-dream-games",
+    "country": "Turkey",
+    "alsoIn": [
+      "indexventures"
+    ],
+    "sameAs": [
+      "indexventures-dream-games"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-05-02",
+        "stage": "Growth/Late",
+        "amountEur": null,
+        "investors": [
+          "CVC"
+        ],
+        "url": "https://funding.tech.eu/deals/DAE0660E-2BF2-4A5D-8AED-A0A6120EC847"
+      },
+      {
+        "date": "2022-01-18",
+        "stage": "Series C",
+        "amountEur": 197941409,
+        "investors": [
+          "Balderton Capital",
+          "BlackRock",
+          "Index Ventures",
+          "IVP",
+          "Kora",
+          "Makers Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/C68946C5-4863-4817-B833-D21DEA1CD88D"
+      },
+      {
+        "date": "2021-06-30",
+        "stage": "Series B",
+        "amountEur": 130427465,
+        "investors": [
+          "Index Ventures",
+          "Makers Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/3C96E43B-F06A-4777-8AB1-9598F164A299"
+      },
+      {
+        "date": "2021-03-01",
+        "stage": "Series A",
+        "amountEur": 41250722,
+        "investors": [
+          "Index Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/21B520A8-A8CF-4991-F7ED-08D91092C887"
+      },
+      {
+        "date": "2019-11-20",
+        "stage": "Seed",
+        "amountEur": 6697500,
+        "investors": [
+          "Makers Fund",
+          "Balderton Capital"
+        ],
+        "url": "https://www.balderton.com/news/dream-games-raises-7-5m-seed-round-to-create-high-quality-puzzle-games/",
+        "by": "balderton.com"
+      }
+    ],
+    "wikidata": "Q112131968"
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Surpass Games",
+    "description": "Surpass Games aims to bring many games in its business plan to life in a short time with the support of the investment it has received.",
+    "logo": "",
+    "website": "https://surpassgames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/E3BA0CAD-8FCC-45C0-AFD6-90713787706F",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Ensar Kelez",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/surpassgames",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-surpass-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-02-26",
+        "stage": "Pre-Seed",
+        "amountEur": 1430342,
+        "investors": [
+          "Laton Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/E3BA0CAD-8FCC-45C0-AFD6-90713787706F"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Mega Fortuna",
+    "description": "Mega Fortuna is a developer and publisher of chart-leading apps and games. To achieve this goal, we combine customer.",
+    "logo": "",
+    "website": "https://megafortuna.co",
+    "sourceUrl": "https://funding.tech.eu/deals/6FAD515C-0949-48E7-8D9B-74D5BF8E8F2F",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Şeyhmus Ölker",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Burak Göncü",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/megafortunaco",
+      "twitter": "https://x.com/megafortunaco",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-mega-fortuna",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-mega-fortuna"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "contactEmail": "info@megafortuna.co",
+    "rounds": [
+      {
+        "date": "2025-01-15",
+        "stage": "",
+        "amountEur": 9708738,
+        "investors": [
+          "Aonic"
+        ],
+        "url": "https://funding.tech.eu/deals/6FAD515C-0949-48E7-8D9B-74D5BF8E8F2F"
+      },
+      {
+        "date": "2023-08-21",
+        "stage": "Seed",
+        "amountEur": 2108544,
+        "investors": [
+          "APY Ventures",
+          "Tacirler Portfolio Future Impact Fund",
+          "Vestel Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/E6663252-5F0F-49B8-BE53-2A56B9F6969C"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "E-Moli Interactive",
+    "description": "Interactive games developer.",
+    "logo": "",
+    "website": "https://www.e-moli.com",
+    "sourceUrl": "https://funding.tech.eu/deals/58636EC4-E33A-4464-B242-8A8C4B6A0178",
+    "location": "Kütahya, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/e-moli",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-e-moli-interactive",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@e-moli.com",
+    "rounds": [
+      {
+        "date": "2025-01-03",
+        "stage": "Pre-Seed",
+        "amountEur": 24954,
+        "investors": [
+          "TÜBİTAK BIGG Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/58636EC4-E33A-4464-B242-8A8C4B6A0178"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Agave Games",
+    "description": "A new Istanbul-based puzzle game studio.",
+    "logo": "",
+    "website": "https://www.agavegames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/62BF777B-D72B-4D17-8BB7-61BABE6C706D",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Oğuzhan Merdivenli",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Burak Kar",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ali Baran Terzioğlu",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/agavegames",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-agave-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "contact@agavegames.com",
+    "rounds": [
+      {
+        "date": "2024-12-17",
+        "stage": "Series A",
+        "amountEur": 17147757,
+        "investors": [
+          "Balderton Capital",
+          "e2vc",
+          "Felix Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/62BF777B-D72B-4D17-8BB7-61BABE6C706D"
+      },
+      {
+        "date": "2022-08-10",
+        "stage": "",
+        "amountEur": 6827936,
+        "investors": [
+          "Balderton Capital",
+          "Felix Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/B215B8FA-E718-489C-AF0A-A721542FD903"
+      },
+      {
+        "date": "2021-09-20",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "500 Istanbul",
+          "Akın Babayiğit",
+          "Orkun Kılıç"
+        ],
+        "url": "https://webrazzi.com/2021/09/20/agave-games-cekirdek-oncesi-yatirim-turunu-tamamladi",
+        "by": "webrazzi.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Fiber Games",
+    "description": "Game studio of people with 20+ years in the industry.",
+    "logo": "",
+    "website": "http://www.fibergames.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/A81916C5-D09F-436B-8D5F-47170CBBF16B",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/fibergames",
+      "twitter": "https://x.com/fibergamestr",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-fiber-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-10-15",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Arz Portföy"
+        ],
+        "url": "https://funding.tech.eu/deals/A81916C5-D09F-436B-8D5F-47170CBBF16B"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Spyke Games",
+    "description": "Spyke Games is a mobile gaming company that develops and creates puzzle games.",
+    "logo": "",
+    "website": "https://spykegames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/012E14AF-1D35-404F-BD99-A4662D9D057B",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Rina Onur Şirinoğlu",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Remi Onur",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Fuat Coşkun",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Barkın Başaran",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/spyke-games",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-spyke-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-05-02",
+        "stage": "",
+        "amountEur": 46737708,
+        "investors": [
+          "Moon Active"
+        ],
+        "url": "https://funding.tech.eu/deals/012E14AF-1D35-404F-BD99-A4662D9D057B"
+      },
+      {
+        "date": "2022-01-17",
+        "stage": "Seed",
+        "amountEur": 48232921,
+        "investors": [
+          "Griffin Gaming Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/04091F22-7F4D-4F80-AC46-469F72DE85A6"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Mage Games",
+    "description": "Game company.",
+    "logo": "",
+    "website": "https://www.magegames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/635E1764-D284-4721-91D4-D4F229096E4B",
+    "location": "Izmir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2022,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/magegames",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-mage-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-04-17",
+        "stage": "",
+        "amountEur": 3290092,
+        "investors": [
+          "Actera Group",
+          "Ludus Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/635E1764-D284-4721-91D4-D4F229096E4B"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Mixer Games",
+    "description": "Gaming studio.",
+    "logo": "",
+    "website": "https://www.mixer.games",
+    "sourceUrl": "https://funding.tech.eu/deals/D3CBFBE0-4F99-484D-83C9-22BE1F65F485",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-mixer-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-04-05",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Diffusion Capital Partners",
+          "WePlay Ventures"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/D3CBFBE0-4F99-484D-83C9-22BE1F65F485"
+      },
+      {
+        "date": "2022-04-04",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "Diffusion Capital Partners",
+          "WePlay Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/53E1728F-1AAA-4E7A-84F7-372E42FC54F8"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Midas Games",
+    "description": "Midas Games develops skill-based and competitive games.",
+    "logo": "",
+    "website": "https://midas.gs",
+    "sourceUrl": "https://funding.tech.eu/deals/4CBC7410-E3D9-4568-804F-A16F8CC6444B",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Selçuk Korateş",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-midas-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "contactEmail": "hi@midas.gs",
+    "rounds": [
+      {
+        "date": "2024-03-29",
+        "stage": "Pre-Seed",
+        "amountEur": 924984,
+        "investors": [
+          "Ludus Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/4CBC7410-E3D9-4568-804F-A16F8CC6444B"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Gamer Arena",
+    "description": "E-sports tournaments, competitive mobile games and artificial intelligence products.",
+    "logo": "",
+    "website": "https://gamerarena.com",
+    "sourceUrl": "https://funding.tech.eu/deals/EE691844-6FAC-452D-91FB-999C6E650E7A",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-gamer-arena",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-gamer-arena"
+    ],
+    "rounds": [
+      {
+        "date": "2024-03-05",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "DOMiNO Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/EE691844-6FAC-452D-91FB-999C6E650E7A"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Byterise",
+    "description": "Mobile game and application publisher.",
+    "logo": "",
+    "website": "https://byterise.co",
+    "sourceUrl": "https://funding.tech.eu/deals/51204AC9-747D-487B-8BD3-24C0DBECE6CF",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/byteriseco",
+      "twitter": "https://x.com/byte_rise",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-byterise",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-01-29",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "VL Media Yazılım Tanıtım Bilişim Danışmanlık İç ve Dış Ticaret",
+          "Moris Alhale"
+        ],
+        "url": "https://funding.tech.eu/deals/51204AC9-747D-487B-8BD3-24C0DBECE6CF"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Wide Game Studio",
+    "description": "Virtual reality games.",
+    "logo": "",
+    "website": "https://widegamestudio.com",
+    "sourceUrl": "https://funding.tech.eu/deals/986F7EF2-8C6F-452B-86FE-F295148BE8E7",
+    "location": "Kayseri, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/wide-game-studio",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-wide-game-studio",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-wide-game-studio"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2024-01-17",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "Fatih Şahin",
+          "Kültepe Investment",
+          "Vedat Çavuşoğlu"
+        ],
+        "url": "https://funding.tech.eu/deals/986F7EF2-8C6F-452B-86FE-F295148BE8E7"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Pine Games",
+    "description": "Mobile gaming.",
+    "logo": "",
+    "website": "https://pinegames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/B1486661-C4C0-43C3-8974-8AB6F9DE9AFC",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Yankı Yağız Akpek",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Yasin Yıldırım",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-pine-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2024-01-16",
+        "stage": "Pre-Seed",
+        "amountEur": 2067635,
+        "investors": [
+          "500 Emerging Europe",
+          "Laton Ventures",
+          "Mert Gur"
+        ],
+        "url": "https://funding.tech.eu/deals/B1486661-C4C0-43C3-8974-8AB6F9DE9AFC"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Lokum Games",
+    "description": "Game initiative known especially for its Zula and Zula Mobile games.",
+    "logo": "",
+    "website": "https://www.lokumgames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/C03DA9F2-C3BC-4004-B9C9-45D14DC0D055",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/lokum-games",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-lokum-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-01-09",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "APY Ventures",
+          "Boğaziçi Ventures",
+          "Kamer Dikran Alyanakyan",
+          "Mustafa Kamil Ağel",
+          "Soner Çaşur"
+        ],
+        "url": "https://funding.tech.eu/deals/C03DA9F2-C3BC-4004-B9C9-45D14DC0D055"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Last Bite Games",
+    "description": "Game studio.",
+    "logo": "",
+    "website": "https://www.lastbite.games",
+    "sourceUrl": "https://funding.tech.eu/deals/0DD5F3A1-521D-412D-BEC8-6C1986874386",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-last-bite-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "contact@lastbite.games",
+    "rounds": [
+      {
+        "date": "2023-12-14",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Boğaziçi Ventures",
+          "BV Growth Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/0DD5F3A1-521D-412D-BEC8-6C1986874386"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Tiamo",
+    "description": "Mobile game and application initiative.",
+    "logo": "",
+    "website": "https://tiamogames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/64E9DDA2-9A84-4C0B-8ADC-064C65F47646",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-tiamo",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-11-30",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Alesta Yatırım"
+        ],
+        "url": "https://funding.tech.eu/deals/64E9DDA2-9A84-4C0B-8ADC-064C65F47646"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Tunga Games",
+    "description": "A local game studio that produces educational and social games.",
+    "logo": "",
+    "website": "https://tungagames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/A162B6EB-AEEE-441E-A698-7DF2513B4001",
+    "location": "Eskişehir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-tunga-games",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-tunga-games"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "hello@tungagames.com",
+    "rounds": [
+      {
+        "date": "2023-11-13",
+        "stage": "",
+        "amountEur": 32782,
+        "investors": [
+          "Founder One"
+        ],
+        "url": "https://funding.tech.eu/deals/A162B6EB-AEEE-441E-A698-7DF2513B4001"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "YAMY Studio",
+    "description": "Yamy Studio is a game design and development company based in Istanbul.",
+    "logo": "",
+    "website": "https://yamystudio.com",
+    "sourceUrl": "https://funding.tech.eu/deals/4E1DE16A-E31D-4854-A5C8-7FD5E20861EC",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-yamy-studio",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "websiteMovedTo": "yamy.games",
+    "rounds": [
+      {
+        "date": "2023-11-13",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Mübin Karpuzcu",
+          "İz Yatırım Holding",
+          "UP Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/4E1DE16A-E31D-4854-A5C8-7FD5E20861EC"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Gamester Kids",
+    "description": "Educational and entertainment application focusing on the development of preschool children.",
+    "logo": "",
+    "website": "https://kids.gamester.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/84C0975F-64A4-4466-A461-5E6DA6717BAD",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-gamester-kids",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-gamester"
+    ],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-24",
+    "websiteMovedTo": "tinyminies.com",
+    "rounds": [
+      {
+        "date": "2023-10-16",
+        "stage": "",
+        "amountEur": 806605,
+        "investors": [
+          "Ali Karakuş",
+          "N.Mert Kalkavan",
+          "APY Ventures",
+          "Semih Hakyemez"
+        ],
+        "url": "https://funding.tech.eu/deals/84C0975F-64A4-4466-A461-5E6DA6717BAD"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Scoutli",
+    "description": "Discover new players, build a career in esports, manage your team. Now all and more on one platform!",
+    "logo": "",
+    "website": "http://scoutli.co",
+    "sourceUrl": "https://funding.tech.eu/deals/7812540B-3948-4A1B-8F8B-D0F01BAE2E49",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-scoutli",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-09-18",
+        "stage": "",
+        "amountEur": 27767,
+        "investors": [
+          "Cem Büyükkaya",
+          "Mustafa Emre Gündüz",
+          "Sertaç Özinal",
+          "Gizem Nilay Tuna",
+          "Fethi Ahmet Özbulut",
+          "Sercan Akkaş",
+          "İrfan Ündevli",
+          "Kaan Karapınar",
+          "Can Hızbezmez",
+          "Alesta Elektronik Teknoloji Yatırım",
+          "Ali İlçi"
+        ],
+        "url": "https://funding.tech.eu/deals/7812540B-3948-4A1B-8F8B-D0F01BAE2E49"
+      },
+      {
+        "date": "2022-11-09",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Alesta Investment"
+        ],
+        "url": "https://funding.tech.eu/deals/E9F54AD5-640A-4843-A627-0B6FBCD7A537"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "One Percent",
+    "description": "High-quality games with advanced technologies.",
+    "logo": "",
+    "website": "https://onepercent.game",
+    "sourceUrl": "https://funding.tech.eu/deals/98BCEF01-E7E4-4D1C-850E-489279DE886F",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-one-percent",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2023-08-31",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "WePlay Ventures",
+          "Startgate"
+        ],
+        "url": "https://funding.tech.eu/deals/98BCEF01-E7E4-4D1C-850E-489279DE886F"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Hungri Games",
+    "description": "Hungri Games has developed a portfolio of developing and publishing innovative mid-core and core games in the industry.",
+    "logo": "",
+    "website": "https://www.hungrigames.co.uk",
+    "sourceUrl": "https://funding.tech.eu/deals/4C37A8F3-C279-4E5A-AE26-77CD17EC03E8",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-hungri-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-27",
+    "rounds": [
+      {
+        "date": "2023-08-14",
+        "stage": "",
+        "amountEur": 457457,
+        "investors": [
+          "Boğaziçi Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/4C37A8F3-C279-4E5A-AE26-77CD17EC03E8"
+      },
+      {
+        "date": "2021-06-09",
+        "stage": "",
+        "amountEur": 902009,
+        "investors": [
+          "Triple Dragon"
+        ],
+        "url": "https://funding.tech.eu/deals/2EBAC3A9-2370-40C8-8DD4-8033C7D59BC6"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Veloxia",
+    "description": "Mobile gaming company.",
+    "logo": "",
+    "website": "https://veloxia.co",
+    "sourceUrl": "https://funding.tech.eu/deals/46058D52-80EF-4F1A-A453-509A2AE1A03E",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/veloxiatech",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-veloxia",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-08-07",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Turkey Development Fund",
+          "Collective Spark",
+          "APY Ventures",
+          "ODTÜ Teknokent",
+          "Boğaziçi Ventures",
+          "NVEST 101 fund"
+        ],
+        "url": "https://funding.tech.eu/deals/46058D52-80EF-4F1A-A453-509A2AE1A03E"
+      },
+      {
+        "date": "2021-06-09",
+        "stage": "",
+        "amountEur": 2460025,
+        "investors": [
+          "Collective Spark"
+        ],
+        "url": "https://funding.tech.eu/deals/B1E09504-0082-4A6E-B080-E25EBCF1E15E"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Arvis Games",
+    "description": "Games with high added value in the categories of board games , mobile and PC games.",
+    "logo": "",
+    "website": "https://arvisgames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/0B568D06-6837-4DBA-8F23-32575A7CE5CF",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/arvis-games",
+      "twitter": "https://x.com/ArvisOfficial",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-arvis-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@arvisgames.com",
+    "rounds": [
+      {
+        "date": "2023-08-02",
+        "stage": "Seed",
+        "amountEur": 455166,
+        "investors": [
+          "Re-Pie",
+          "Boğaziçi Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/0B568D06-6837-4DBA-8F23-32575A7CE5CF"
+      },
+      {
+        "date": "2021-09-03",
+        "stage": "",
+        "amountEur": 426076,
+        "investors": [
+          "First Mixed Technology Venture Capital Investment Fund",
+          "Re Pie Portfolio"
+        ],
+        "url": "https://funding.tech.eu/deals/219F0E81-7FA7-4A5E-8703-E39503DFCE8A"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Lumier Games",
+    "description": "Mobile game startup.",
+    "logo": "",
+    "website": "https://www.lumiergames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/F0418396-B1DE-4B42-B7C1-81DBAEF3E165",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-lumier-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2023-05-22",
+        "stage": "",
+        "amountEur": 46592,
+        "investors": [
+          "Hakkı Alkan"
+        ],
+        "url": "https://funding.tech.eu/deals/F0418396-B1DE-4B42-B7C1-81DBAEF3E165"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Frantic Games",
+    "description": "Ankara-based mobile game startup.",
+    "logo": "",
+    "website": "https://www.franticgames.net",
+    "sourceUrl": "https://funding.tech.eu/deals/386287BB-2A2D-4C80-8523-3466DE54FE0F",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Kürşad Can Mutlu",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Ali Dal",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Anıl Duyal Baydır",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Alican Sayan",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-frantic-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2023-05-04",
+        "stage": "Pre-Seed",
+        "amountEur": 2167239,
+        "investors": [
+          "Akın Babayiğit",
+          "500 Emerging Europe",
+          "Vgames"
+        ],
+        "url": "https://funding.tech.eu/deals/386287BB-2A2D-4C80-8523-3466DE54FE0F"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Paxie Games",
+    "description": "Mobile game startup.",
+    "logo": "",
+    "website": "https://www.paxiegames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/0CE45705-2D61-49F7-BB9B-B912161A465D",
+    "location": "Izmir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/paxiegames",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "DoubleU Games",
+    "id": "turkeyraised-paxie-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "hey@paxiegames.com",
+    "rounds": [
+      {
+        "date": "2023-04-06",
+        "stage": "",
+        "amountEur": 2748511,
+        "investors": [
+          "Ludus Ventures",
+          "Alfa Games & Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/0CE45705-2D61-49F7-BB9B-B912161A465D"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Gleam Games",
+    "description": "Mobile game initiative.",
+    "logo": "",
+    "website": "https://www.gleamgames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/E9556816-F888-4AC7-A075-F0C945805C3F",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Eser Yoğurtçu",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/gleamgames",
+      "twitter": "https://x.com/gleam_games",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Game District",
+    "id": "turkeyraised-gleam-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2023-04-05",
+        "stage": "",
+        "amountEur": 914077,
+        "investors": [
+          "Ludus Ventures",
+          "Istcapital",
+          "Tera Portfolio"
+        ],
+        "url": "https://funding.tech.eu/deals/E9556816-F888-4AC7-A075-F0C945805C3F"
+      },
+      {
+        "date": "2022-04-14",
+        "stage": "",
+        "amountEur": 919287,
+        "investors": [
+          "Fatih İşbecer",
+          "Fırat İşbecer",
+          "Ludus Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/FD93B03D-A3BC-4DAB-867F-D1AD2F5C5C40"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Pink Games",
+    "description": "The hyper casual game studio.",
+    "logo": "",
+    "website": "https://pinkgames.net",
+    "sourceUrl": "https://funding.tech.eu/deals/64CAC945-71F6-463F-83B9-B498E671335B",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-pink-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-04-04",
+        "stage": "",
+        "amountEur": 21007247,
+        "investors": [
+          "Geometry Venture Development",
+          "Alesta Investment"
+        ],
+        "url": "https://funding.tech.eu/deals/64CAC945-71F6-463F-83B9-B498E671335B"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Gulliver's Games",
+    "description": "Mobile game developer.",
+    "logo": "",
+    "website": "https://gullivers.games",
+    "sourceUrl": "https://funding.tech.eu/deals/48AC28E7-D42C-46CC-B794-F913EB1F30FA",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Doğan Akdağ",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/gullivers-games",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-gulliver-s-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-03-30",
+        "stage": "Seed",
+        "amountEur": 1377917,
+        "investors": [
+          "Boğaziçi Ventures",
+          "March Capital Partners"
+        ],
+        "url": "https://funding.tech.eu/deals/48AC28E7-D42C-46CC-B794-F913EB1F30FA"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Passion Punch",
+    "description": "Startup focused on mobile games.",
+    "logo": "",
+    "website": "https://passionpunch.co",
+    "sourceUrl": "https://funding.tech.eu/deals/7485D294-9FE6-40D5-AD99-5FE04DF70AFF",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/passionpunch",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-passion-punch",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-03-20",
+        "stage": "Seed",
+        "amountEur": 3732388,
+        "investors": [
+          "Re-Pie Portfolio",
+          "Turkcell Yeni Teknolojiler GSYF",
+          "Colendi"
+        ],
+        "url": "https://funding.tech.eu/deals/7485D294-9FE6-40D5-AD99-5FE04DF70AFF"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Funverse Games",
+    "description": "Startup that develops mid-core PC, mobile and console game.",
+    "logo": "",
+    "website": "https://www.funversegames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/AB1D1574-B54B-4AA5-8D24-4FAA2F23F171",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-funverse-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2023-01-20",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Burak Aşçı",
+          "Orhan Ayanlar",
+          "Alfin VC",
+          "WePlay Ventures",
+          "Yıldız Tekno GSYO"
+        ],
+        "url": "https://funding.tech.eu/deals/AB1D1574-B54B-4AA5-8D24-4FAA2F23F171"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Apphic Games",
+    "description": "Professional Game Studio for Mobile and Steam Platform.",
+    "logo": "",
+    "website": "https://apphicgames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/90C77473-EF8A-4FC5-972A-34FE440CFEAB",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-apphic-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2023-01-10",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Lima Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/90C77473-EF8A-4FC5-972A-34FE440CFEAB"
+      },
+      {
+        "date": "2021-08-27",
+        "stage": "",
+        "amountEur": 141687,
+        "investors": [
+          "WePlay Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/CA9FD977-3997-4D01-9AEE-A9132CE74326"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "BlockGate",
+    "description": "BlockGate is a tech company that develops blockchain integrated online mid-core mobile games and additionally produces ready to use infrastructure for blockchain based games.",
+    "logo": "",
+    "website": "https://block-gate.com",
+    "sourceUrl": "https://funding.tech.eu/deals/197019D9-E221-459F-95AA-0DABFC2DAD82",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2023,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-blockgate",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2023-01-09",
+        "stage": "Pre-Seed",
+        "amountEur": 4674645,
+        "investors": [
+          "Yıldız Tekno GSYO"
+        ],
+        "url": "https://funding.tech.eu/deals/197019D9-E221-459F-95AA-0DABFC2DAD82"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Ace Games",
+    "description": "Ace Games is a mobile gaming company whose vision is to make games that are played by everyone around the world.",
+    "logo": "",
+    "website": "https://www.ace.games",
+    "sourceUrl": "https://funding.tech.eu/deals/404D91B0-0583-413F-9921-8FD84842E752",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2020,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Hakan Baş",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/acegames",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-ace-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-12-27",
+        "stage": "",
+        "amountEur": 7530120,
+        "investors": [
+          "Re-Pie Portfolio"
+        ],
+        "url": "https://funding.tech.eu/deals/404D91B0-0583-413F-9921-8FD84842E752"
+      },
+      {
+        "date": "2021-05-06",
+        "stage": "Seed",
+        "amountEur": 5804312,
+        "investors": [
+          "Actera Group",
+          "Kristian Segerstrale",
+          "Alexis Bonte",
+          "Kaan Gunay",
+          "NFX"
+        ],
+        "url": "https://funding.tech.eu/deals/4362FDF6-EC5E-46A1-8DEF-EECE6AA21BEA"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Magic Games",
+    "description": "Magic Games is a mobile gaming company based in İstanbul.",
+    "logo": "",
+    "website": "https://magic.gs",
+    "sourceUrl": "https://funding.tech.eu/deals/293EB100-131E-4933-B169-6696BA054D31",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Çağrı Öztürk",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Rüya Çelikcan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Mert Kasar",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-magic-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-10-19",
+        "stage": "Seed",
+        "amountEur": 5113520,
+        "investors": [
+          "Fırat Ileri",
+          "Makers Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/293EB100-131E-4933-B169-6696BA054D31"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Umuro Game",
+    "description": "A mobile-first digital game company that can develop games for all platforms simultaneously.",
+    "logo": "",
+    "website": "https://umuro.net",
+    "sourceUrl": "https://funding.tech.eu/deals/F1EAD5AF-25FF-4F0B-8869-B536FC185AF7",
+    "location": "Balıkesir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/UmuroGame",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-umuro-game",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-10-14",
+        "stage": "",
+        "amountEur": 1771734,
+        "investors": [
+          "Keiretsu Forum Turkey"
+        ],
+        "url": "https://funding.tech.eu/deals/F1EAD5AF-25FF-4F0B-8869-B536FC185AF7"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "njoyKidz",
+    "description": "Initiative that develops skill-based games for children and allows parents to regularly monitor their children's progress.",
+    "logo": "",
+    "website": "https://njoykidz.com",
+    "sourceUrl": "https://funding.tech.eu/deals/CACBCBE0-B32F-4545-A208-AA701CC9002C",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-njoykidz",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-08-25",
+        "stage": "",
+        "amountEur": 526580,
+        "investors": [
+          "Aegean Ventures",
+          "Angel Effect",
+          "Anibera",
+          "DOMiNO Ventures",
+          "Mustafa Serdar Arıkan"
+        ],
+        "url": "https://funding.tech.eu/deals/CACBCBE0-B32F-4545-A208-AA701CC9002C"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Yin Yang Games",
+    "description": "Yin Yang Games is a game studio that produces experience-based games for corporate brands.",
+    "logo": "",
+    "website": "https://yinyang.games",
+    "sourceUrl": "https://funding.tech.eu/deals/F7BC1527-DE8E-45C7-95D5-FB28F4357F04",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-yin-yang-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2022-08-10",
+        "stage": "",
+        "amountEur": 975419,
+        "investors": [
+          "Development Group"
+        ],
+        "url": "https://funding.tech.eu/deals/F7BC1527-DE8E-45C7-95D5-FB28F4357F04"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "L8 Studios",
+    "description": "Developing games for mobile platforms.",
+    "logo": "",
+    "website": "https://l8studios.com",
+    "sourceUrl": "https://funding.tech.eu/deals/8B3B262D-2DFB-4651-B3D8-A2EF40F7A5F9",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-l8-studios",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-24",
+    "websiteMovedTo": "play-chase.com",
+    "rounds": [
+      {
+        "date": "2022-07-22",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "Lima Ventures",
+          "WePlay Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/8B3B262D-2DFB-4651-B3D8-A2EF40F7A5F9"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Hyperlab",
+    "description": "Hyperlab is an Istanbul based mobile gaming company that develops hyper-casual games.",
+    "logo": "",
+    "website": "https://www.hyperlab.games",
+    "sourceUrl": "https://funding.tech.eu/deals/B1579F10-E911-4B62-BEAC-434C9550FA05",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Abdurrahman Kurt",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Berat Can",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Halit Altuntaş",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Utku Bayat",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/hyperlabgames",
+      "twitter": "https://x.com/hyperlabgames",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-hyperlab",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@hyperlab.games",
+    "rounds": [
+      {
+        "date": "2022-05-30",
+        "stage": "",
+        "amountEur": 6967670,
+        "investors": [
+          "Avni Yerli",
+          "Ali Can Temel"
+        ],
+        "url": "https://funding.tech.eu/deals/B1579F10-E911-4B62-BEAC-434C9550FA05"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "The Unfettered",
+    "description": "Blockchain-based game project.",
+    "logo": "",
+    "website": "https://www.theunfettered.io",
+    "sourceUrl": "https://funding.tech.eu/deals/0580E82A-05D2-4371-B4BB-457CCA45B513",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-the-unfettered",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-05-11",
+        "stage": "",
+        "amountEur": 2368995,
+        "investors": [
+          "Morningstar Ventures",
+          "PolkaCity",
+          "Bridge Mutual",
+          "Paribu Ventures",
+          "Tehmoonwalker",
+          "Animoca Brands",
+          "ZBS Capital",
+          "RBL Labs",
+          "Momentum6",
+          "FomoCraft",
+          "Good Games Labs",
+          "BreederDAO",
+          "Yuen Wong",
+          "Vendetta Capital",
+          "Cryowar"
+        ],
+        "url": "https://funding.tech.eu/deals/0580E82A-05D2-4371-B4BB-457CCA45B513"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Revel Games",
+    "description": "Mobile game company.",
+    "logo": "",
+    "website": "http://www.revel.gs",
+    "sourceUrl": "https://funding.tech.eu/deals/E2E03198-DE9D-4DAB-A750-A9563A60467A",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Ayşe İnal",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Aycan Aracı",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Emre Pehlevan",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Alican Hasırcı",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/revelgames",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-revel-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@revel.gs",
+    "rounds": [
+      {
+        "date": "2022-03-15",
+        "stage": "",
+        "amountEur": 4094259,
+        "investors": [
+          "Tolga Esin",
+          "Uğur Şeker",
+          "Ümit Boncukçu",
+          "Scott Wood",
+          "Melih Ödemiş",
+          "Akın Babayiğit",
+          "Kenan Yılmaz",
+          "Tolga Şen",
+          "Fırat Kalsın",
+          "Kenny Carvalho",
+          "Sebastien Borget",
+          "Erinç Özada",
+          "Tom Hammond",
+          "Murat Coşkun",
+          "Arthur Madrid"
+        ],
+        "url": "https://funding.tech.eu/deals/E2E03198-DE9D-4DAB-A750-A9563A60467A"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Fomo Games",
+    "description": "Mobile game developer.",
+    "logo": "",
+    "website": "https://fomo.gs",
+    "sourceUrl": "https://funding.tech.eu/deals/5B869FE4-A3F8-4838-B1FD-A931472AF254",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/fomogames",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-fomo-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "hello@fomo.gs",
+    "rounds": [
+      {
+        "date": "2022-01-26",
+        "stage": "",
+        "amountEur": 4433803,
+        "investors": [
+          "Libertus Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/5B869FE4-A3F8-4838-B1FD-A931472AF254"
+      },
+      {
+        "date": "2021-03-12",
+        "stage": "",
+        "amountEur": 1616700,
+        "investors": [],
+        "url": "https://webrazzi.com/2021/03/12/yerli-oyun-girisimi-fomo-games-yatirim",
+        "by": "webrazzi.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Libra Softworks",
+    "description": "Mobile gaming studio.",
+    "logo": "",
+    "website": "https://www.librasoftworks.com",
+    "sourceUrl": "https://funding.tech.eu/deals/F138148F-6F9C-4D05-97DB-DD95A1B7A42B",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/libra-softworks",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-libra-softworks",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2021-12-14",
+        "stage": "",
+        "amountEur": 26527544,
+        "investors": [
+          "Esas Holding",
+          "Actera Group"
+        ],
+        "url": "https://funding.tech.eu/deals/F138148F-6F9C-4D05-97DB-DD95A1B7A42B"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "tiplay studio",
+    "description": "Tiplay studio is a high-growth hypercasual game startup.",
+    "logo": "",
+    "website": "https://www.tiplaystudio.com",
+    "sourceUrl": "https://funding.tech.eu/deals/54B4D56C-C151-4DD0-9BCE-967D4A3B44F8",
+    "location": "Denizli, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-tiplay-studio",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-tiplay"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2021-12-06",
+        "stage": "Series A",
+        "amountEur": 442988,
+        "investors": [
+          "Saruhan Tan",
+          "Kerim Kotan",
+          "Re-Pie Portfolio"
+        ],
+        "url": "https://funding.tech.eu/deals/54B4D56C-C151-4DD0-9BCE-967D4A3B44F8"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "UDO Games",
+    "description": "UDO Games operates as a mobile gaming startup.",
+    "logo": "",
+    "website": "https://www.udogames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/814AB7DB-6E64-45FA-A9F9-0F3D0FD83A5D",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-udo-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2021-07-29",
+        "stage": "",
+        "amountEur": 353744,
+        "investors": [
+          "WePlay Ventures",
+          "Lima Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/814AB7DB-6E64-45FA-A9F9-0F3D0FD83A5D"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Funrika",
+    "description": "Mobile games.",
+    "logo": "",
+    "website": "https://www.funrika.com",
+    "sourceUrl": "https://webrazzi.com/2021/07/13/bogazici-ventures-funrika-ya-2-milyon-750-bin-tl-yatirim-yapti/",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/Funrika_CO",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-funrika",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-funrika"
+    ],
+    "websiteFrom": "workup-funrika",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "contactEmail": "info@funrika.com",
+    "rounds": [
+      {
+        "date": "2021-07-13",
+        "stage": "",
+        "amountEur": 261525,
+        "investors": [
+          "Boğaziçi Ventures"
+        ],
+        "url": "https://webrazzi.com/2021/07/13/bogazici-ventures-funrika-ya-2-milyon-750-bin-tl-yatirim-yapti/",
+        "by": "webrazzi.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Panteon",
+    "description": "Mobile game developer.",
+    "logo": "",
+    "website": "https://www.panteon.games",
+    "sourceUrl": "https://funding.tech.eu/deals/07CBB24F-7AD9-4AD9-928C-69022A8FB876",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2012,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/panteon",
+      "twitter": "https://x.com/wearepanteon",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-panteon",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@panteon.games",
+    "rounds": [
+      {
+        "date": "2021-05-17",
+        "stage": "",
+        "amountEur": 8235197,
+        "investors": [
+          "Burak Sağlık",
+          "Mustafa Vardalı",
+          "Mustafa Sevinç"
+        ],
+        "url": "https://funding.tech.eu/deals/07CBB24F-7AD9-4AD9-928C-69022A8FB876"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Enucuzoyun",
+    "description": "Compares prices of PC and console games.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/2021/05/12/yerli-oyun-karsilastirma-platformu-enucuzoyuncom-23-studiostan-1-milyon-euro-degerleme-uzerinden-300-bin-euro-yatirim-aldi",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming",
+      "E-commerce"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-enucuzoyun",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2021-05-12",
+        "stage": "",
+        "amountEur": 300000,
+        "investors": [
+          "23 Studios"
+        ],
+        "url": "https://webrazzi.com/2021/05/12/yerli-oyun-karsilastirma-platformu-enucuzoyuncom-23-studiostan-1-milyon-euro-degerleme-uzerinden-300-bin-euro-yatirim-aldi",
+        "by": "webrazzi.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Champy Games",
+    "description": "Mobile games.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/2021/03/31/yerli-mobil-oyun-girisimi-champy-games-tohum-yatirim-aldi",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-champy-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2021-03-31",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://webrazzi.com/2021/03/31/yerli-mobil-oyun-girisimi-champy-games-tohum-yatirim-aldi",
+        "by": "webrazzi.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Fabrika Games",
+    "description": "Fabrika Games design and develop hyper-casual/casual games.",
+    "logo": "",
+    "website": "http://fabrikagames.com",
+    "sourceUrl": "https://funding.tech.eu/deals/202EC0E3-F0D4-43BF-EF22-08D91092C887",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2020,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2019,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-fabrika-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2020-09-04",
+        "stage": "Growth/Late",
+        "amountEur": null,
+        "investors": [
+          "Voodoo"
+        ],
+        "url": "https://funding.tech.eu/deals/202EC0E3-F0D4-43BF-EF22-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Recontact",
+    "description": "Mobile games studio.",
+    "logo": "",
+    "website": "https://recontactgame.com",
+    "sourceUrl": "https://funding.tech.eu/deals/ABAE5AC4-83FA-4E57-D346-08D91092C887",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2018,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2015,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-recontact",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@recontactgame.com",
+    "rounds": [
+      {
+        "date": "2018-09-26",
+        "stage": "",
+        "amountEur": 3200000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/ABAE5AC4-83FA-4E57-D346-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Gram Games",
+    "description": "Develops high quality social mobile games.",
+    "logo": "",
+    "website": "http://gram.gs",
+    "sourceUrl": "https://funding.tech.eu/deals/F2DF1E6A-6382-47E6-A8FC-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2013,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2012,
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/gram-games",
+      "twitter": "https://x.com/gramgs",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Zynga",
+    "id": "turkeyraised-gram-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2015-01-01",
+        "stage": "Seed",
+        "amountEur": 411828,
+        "investors": [
+          "Hummingbird Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/F2DF1E6A-6382-47E6-A8FC-08D91092C887"
+      },
+      {
+        "date": "2014-01-01",
+        "stage": "Seed",
+        "amountEur": 435066,
+        "investors": [
+          "Hummingbird Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/AFA900B3-58D9-46F9-A8FB-08D91092C887"
+      },
+      {
+        "date": "2013-02-01",
+        "stage": "Seed",
+        "amountEur": 73801,
+        "investors": [
+          "Hummingbird Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/740842D7-5E53-42E1-A8FA-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Peak Games",
+    "description": "Social gaming company focused on emerging markets of Turkey, Middle East and North Africa.",
+    "logo": "",
+    "website": "http://www.peakgames.net",
+    "sourceUrl": "https://funding.tech.eu/deals/37001EF1-CD13-44B6-90BE-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2010,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2010,
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Zynga",
+    "id": "turkeyraised-peak-games",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2011-09-01",
+        "stage": "Series B",
+        "amountEur": 7958478,
+        "investors": [
+          "Hummingbird Ventures",
+          "Earlybird Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/37001EF1-CD13-44B6-90BE-08D91092C887"
+      },
+      {
+        "date": "2011-05-01",
+        "stage": "Series A",
+        "amountEur": 3364738,
+        "investors": [
+          "Earlybird Venture Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/33742661-6FF2-426B-90BD-08D91092C887"
+      },
+      {
+        "date": "2010-12-01",
+        "stage": "Seed",
+        "amountEur": 1154024,
+        "investors": [
+          "Hummingbird Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/A102F52E-1AFE-400A-90BC-08D91092C887"
+      }
+    ]
+  },
+  {
+    "id": "turkeyraised-loom-games",
+    "source": "turkeyraised",
+    "name": "Loom Games",
+    "description": "Mobile puzzle games, Pixel Flow among them; valued above $1 billion when Scopely took a majority in 2026.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.scopely.com/en/news/scopely-to-acquire-majority-stake-in-breakout-mobile-game-pixel-flow-and-the-development-team-behind-it",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Scopely",
+    "acquiredYear": 2026,
+    "acquiredSource": "https://www.scopely.com/en/news/scopely-to-acquire-majority-stake-in-breakout-mobile-game-pixel-flow-and-the-development-team-behind-it",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "id": "turkeyraised-alictus",
+    "source": "turkeyraised",
+    "name": "Alictus",
+    "description": "Casual mobile games.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.businesswire.com/news/home/20220301006162/en/SciPlay-Continues-Expansion-into-Fast-Growing-Casual-Market-with-Acquisition-of-Alictus-A-Leading-Turkey-Based-Developer-of-Hit-Mobile-Games",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "SciPlay",
+    "acquiredYear": 2022,
+    "acquiredSource": "https://www.businesswire.com/news/home/20220301006162/en/SciPlay-Continues-Expansion-into-Fast-Growing-Casual-Market-with-Acquisition-of-Alictus-A-Leading-Turkey-Based-Developer-of-Hit-Mobile-Games",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "id": "turkeyraised-bytetyper",
+    "source": "turkeyraised",
+    "name": "ByteTyper",
+    "description": "ByteTyper is a Turkish game company which focuses on Android and ios games.",
+    "logo": "",
+    "website": "http://bytetyper.com",
+    "sourceUrl": "https://funding.tech.eu/companies/bytetyper-50d2d4ec",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Rollic Games",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://funding.tech.eu/companies/bytetyper-50d2d4ec",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-26"
+  },
+  {
+    "id": "turkeyraised-creasaur-entertainment",
+    "source": "turkeyraised",
+    "name": "Creasaur Entertainment",
+    "description": "We are developing eye-catching mobile games.",
+    "logo": "",
+    "website": "https://creasaur.net",
+    "sourceUrl": "https://funding.tech.eu/companies/creasaur-entertainment-d9abd982",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Rollic Games",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://funding.tech.eu/companies/creasaur-entertainment-d9abd982",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "id": "turkeyraised-zerosum-games",
+    "source": "turkeyraised",
+    "name": "Zerosum Games",
+    "description": "Mobile gaming company building amazing games with the smartest team.",
+    "logo": "",
+    "website": "https://zerosum.co",
+    "sourceUrl": "https://funding.tech.eu/companies/zerosum-games-0c480105",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Rollic Games",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://funding.tech.eu/companies/zerosum-games-0c480105",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "turkeyraised-ruby-games",
+    "source": "turkeyraised",
+    "name": "Ruby Games",
+    "description": "Ruby Games is a mobile game publisher and studio based in İzmir, Turkey.",
+    "logo": "",
+    "website": "https://www.rubygamestudio.com",
+    "sourceUrl": "https://funding.tech.eu/companies/ruby-games-7819b399",
+    "location": "Izmir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/rubygamestudio",
+      "twitter": "https://x.com/rubygamestudio",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Rovio Entertainment",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://funding.tech.eu/companies/ruby-games-7819b399",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24"
+  },
+  {
+    "id": "turkeyraised-uncosoft",
+    "source": "turkeyraised",
+    "name": "Uncosoft",
+    "description": "Mobile games, High Heels among them.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/2021/04/29/rollic-partner-studyosu-uncosoft-u-satin-aldigini-duyurdu/",
+    "location": "Izmir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Rollic",
+    "acquiredYear": 2021,
+    "acquiredSource": "https://webrazzi.com/2021/04/29/rollic-partner-studyosu-uncosoft-u-satin-aldigini-duyurdu/",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "id": "turkeyraised-rollic",
+    "source": "turkeyraised",
+    "name": "Rollic",
+    "description": "Hyper-casual mobile games.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://www.businesswire.com/news/home/20200805005030/en",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Zynga",
+    "acquiredYear": 2020,
+    "acquiredSource": "https://www.businesswire.com/news/home/20200805005030/en",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": []
+  },
+  {
+    "id": "turkeyraised-masomo",
+    "source": "turkeyraised",
+    "name": "Masomo",
+    "description": "Mobile games, Head Ball 2 among them.",
+    "logo": "",
+    "website": "https://masomo.com",
+    "sourceUrl": "https://www.pocketgamer.biz/miniclip-acquires-head-ball-2-dev-masomo",
+    "location": "Izmir, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": "",
+    "program": "Sold",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Miniclip",
+    "acquiredYear": 2019,
+    "acquiredSource": "https://www.pocketgamer.biz/miniclip-acquires-head-ball-2-dev-masomo",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": []
   }
 ]

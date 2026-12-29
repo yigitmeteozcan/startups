@@ -34,7 +34,8 @@ function markNew(companies) {
   for (const c of companies) {
     const before = (c.sameAs || []).map((id) => byId.get(id)).filter((o) => o && o.source === c.source).map((o) => o.firstSeen || '');
     const since = [c.firstSeen || '', ...before].sort()[0];
-    if (isNewcomer({ ...c, firstSeen: since })) c.newSince = since;
+    // A startup we know by its rounds joined nobody's programme.
+    if (c.source !== 'turkeyraised' && isNewcomer({ ...c, firstSeen: since })) c.newSince = since;
     else delete c.newSince;
   }
   return companies;

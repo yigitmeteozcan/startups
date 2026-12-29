@@ -34,6 +34,7 @@ const { CHINA } = require('./china');
 const { BACKERS } = require('./backers');
 const { fetchEic } = require('./eic');
 const { TURKEY_PROGRAMS } = require('./turkey-programs');
+const { TURKEY_RAISED } = require('./turkey-raised');
 const { isPlausibleCompany, collapseSpaces } = require('../normalize');
 const { withTimeout } = require('../http');
 const { domainOf } = require('../data/unicorns');
@@ -85,9 +86,10 @@ const SOURCES = {
   ...BACKERS,
   eic: fetchEic,
   ...TURKEY_PROGRAMS,
+  ...TURKEY_RAISED,
 };
 
-const DEFAULT_SOURCES = ['techstars', 'yc', 'antler', '500', 'ef', 'alchemist', 'plugandplay', 'sosv', 'speedrun', 'itucekirdek', 'sparklabs', 'founderinstitute', ...Object.keys(WORLDWIDE), ...Object.keys(CHINA), ...Object.keys(BACKERS), 'eic', ...Object.keys(TURKEY_PROGRAMS)];
+const DEFAULT_SOURCES = ['techstars', 'yc', 'antler', '500', 'ef', 'alchemist', 'plugandplay', 'sosv', 'speedrun', 'itucekirdek', 'sparklabs', 'founderinstitute', ...Object.keys(WORLDWIDE), ...Object.keys(CHINA), ...Object.keys(BACKERS), 'eic', ...Object.keys(TURKEY_PROGRAMS), ...Object.keys(TURKEY_RAISED)];
 // How many sources are read at the same time. Each is a different website.
 const PARALLEL = 5;
 

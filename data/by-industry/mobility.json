@@ -25374,13 +25374,44 @@
     "id": "turkeyprograms-hergele",
     "country": "Turkey",
     "alsoIn": [
-      "itucekirdek"
+      "itucekirdek",
+      "turkeyraised"
     ],
     "sameAs": [
-      "itucekirdek-hergele"
+      "itucekirdek-hergele",
+      "turkeyraised-hergele-mobility"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-01-24",
+        "stage": "Crowdfunding",
+        "amountEur": 252296,
+        "investors": [
+          "Fonbulucu"
+        ],
+        "url": "https://funding.tech.eu/deals/73D603DA-84EB-4A55-86C5-A7BCC7D26F3F"
+      },
+      {
+        "date": "2024-12-23",
+        "stage": "",
+        "amountEur": 144328,
+        "investors": [
+          "Migros"
+        ],
+        "url": "https://funding.tech.eu/deals/A6BFFE0D-615A-4355-A4BD-9F9B94A1A724"
+      },
+      {
+        "date": "2023-01-03",
+        "stage": "",
+        "amountEur": 116417,
+        "investors": [
+          "Migros"
+        ],
+        "url": "https://funding.tech.eu/deals/726A154F-26DF-4CE4-803B-CD4A23801618"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -25595,7 +25626,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Oğuz Alper Öktem",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/marti-technologies",
       "twitter": "https://x.com/martiteknoloji",
@@ -25607,8 +25644,35 @@
     },
     "id": "vc212-marti",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-mart"
+    ],
+    "foundersFrom": "turkeyraised-mart",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2021-06-28",
+        "stage": "Series B",
+        "amountEur": null,
+        "investors": [
+          "Actera",
+          "European Bank for Reconstruction and Development (EBRD)"
+        ],
+        "url": "https://webrazzi.com/2021/06/28/ebrd-actera-marti-yatirim",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2020-07-21",
+        "stage": "",
+        "amountEur": 21900000,
+        "investors": [],
+        "url": "https://webrazzi.com/2020/07/21/elektrikli-scooter-kiralama-girisimi-marti-25-milyon-dolar-yatirim-aldi/",
+        "by": "webrazzi.com"
+      }
+    ]
   }
 ]

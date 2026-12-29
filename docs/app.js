@@ -19,7 +19,7 @@
     baobab: "Baobab Network", startupchile: "Start-Up Chile", villageglobal: "Village Global", foundersfactory: "Founders Factory",
     catalonia: "Barcelona & Catalonia Startup Hub", sbir: "US SBIR awards", kima: "Kima Ventures", a16z: "Andreessen Horowitz", indexventures: "Index Ventures",
     northzone: "Northzone", svangel: "SV Angel", pointnine: "Point Nine", khosla: "Khosla Ventures", imec: "imec.istart",
-    workup: "Workup (İş Bankası)", kworks: "KWORKS", lonca: "Lonca (Kuveyt Türk)", pilot: "PİLOT (Türk Telekom)", qnbeyond: "QNBEYOND", turkeyprograms: "More Turkish programs", vc212: "212 and Simya VC",
+    workup: "Workup (İş Bankası)", kworks: "KWORKS", lonca: "Lonca (Kuveyt Türk)", pilot: "PİLOT (Türk Telekom)", qnbeyond: "QNBEYOND", turkeyprograms: "More Turkish programs", vc212: "212 and Simya VC", turkeyraised: "Turkish startups with a round or exit",
     aef: "Alibaba Entrepreneurs Fund (HK)", zhenfund: "ZhenFund", miracleplus: "MiraclePlus", eic: "EIC Accelerator (EU)",
   };
   const SOURCE_SHORT = {
@@ -32,7 +32,7 @@
     baobab: "Baobab", startupchile: "Chile", villageglobal: "Village", foundersfactory: "F. Factory",
     catalonia: "Catalonia Hub", sbir: "US SBIR", kima: "Kima", a16z: "a16z", indexventures: "Index",
     northzone: "Northzone", svangel: "SV Angel", pointnine: "Point Nine", khosla: "Khosla", imec: "imec.istart",
-    workup: "Workup", kworks: "KWORKS", lonca: "Lonca", pilot: "PİLOT", qnbeyond: "QNBEYOND", turkeyprograms: "Turkish programs", vc212: "212 VC",
+    workup: "Workup", kworks: "KWORKS", lonca: "Lonca", pilot: "PİLOT", qnbeyond: "QNBEYOND", turkeyprograms: "Turkish programs", vc212: "212 VC", turkeyraised: "Raised in Turkey",
     aef: "Alibaba HK", zhenfund: "ZhenFund", miracleplus: "MiraclePlus", eic: "EIC",
   };
   // 1500000 -> "$1.5M"
@@ -236,7 +236,7 @@
       if (growth) { counter.grow(growth); growth = null; }
       await buildFilters();
       await breathe();
-      boxCounts = Object.fromEntries([["isNew", isNew], ["isFunded", isFunded], ["isHiring", (c) => c.isHiring], ["isUnicorn", (c) => c.isUnicorn], ["isExit", (c) => c.isExit], ["", () => true]].map(([k, f]) => [k, StartupFind.once(companies.filter(f)).length]));
+      boxCounts = Object.fromEntries([...NOW, ["", () => true]].map(([k, f]) => [k, StartupFind.once(companies.filter(f)).length]));
       if (!early) readUrl(); // or what somebody chose in the meantime would be lost
       ready = true;
       arrived();
@@ -265,7 +265,7 @@
     if (counter) counter.total(startups); else counter = window.StartupCount.make(h, startups);
     if (s?.founders) $("what-f").textContent = `${s.founders.toLocaleString("en")} founder profiles`;
     $("how-many").replaceChildren(amount(startups));
-    $("what-n").textContent = s?.accelerators || Object.keys(s?.bySource || {}).length || 42;
+    $("what-n").textContent = s?.accelerators || Object.keys(s?.bySource || {}).filter((x) => x !== "turkeyraised").length || 42;
     if (s?.generatedAt) $("updated").textContent = `Updated ${s.generatedAt.slice(0, 10)} · `;
     const asOf = Date.parse(s?.generatedAt || "") || Date.now();
     newCutoff = new Date(asOf - NEW_DAYS * 86400000).toISOString().slice(0, 10);
@@ -274,9 +274,14 @@
 
   // ── Filters ──────────────────────────────────────────────────────────────────
   function counts(fn) {
+    // A startup in two portfolios counts once, as it does on the Export button.
     const m = new Map();
-    for (const c of companies) for (const v of [].concat(fn(c)).filter((x) => x !== "" && x != null)) m.set(v, (m.get(v) || 0) + 1);
-    return m;
+    for (const c of companies) {
+      if (c.notStartup) continue;
+      const one = (c.sameAs || []).reduce((a, b) => (b < a ? b : a), c.id);
+      for (const v of [].concat(fn(c)).filter((x) => x !== "" && x != null)) (m.get(v) || m.set(v, new Set()).get(v)).add(one);
+    }
+    return new Map([...m].map(([v, ids]) => [v, ids.size]));
   }
 
   function fillSelect(id, entries, label = (v) => v) {
@@ -297,10 +302,6 @@
     const statuses = counts((c) => c.status);
     fillSelect("status", ["active", "acquired", "public", "inactive"].filter((v) => statuses.has(v)).map((v) => [v, statuses.get(v)]), (v) => STATUS_LABELS[v] || v);
     $("status-field").hidden = statuses.size === 0;
-    // Toggles for data a source may not have yet stay hidden until it does.
-    document.querySelector('.toggle[data-flag="isHiring"]').hidden = !companies.some((c) => c.isHiring);
-    document.querySelector('.toggle[data-flag="isNew"]').hidden = !companies.some(isNew);
-    document.querySelector('.toggle[data-flag="isFunded"]').hidden = !companies.some(isFunded);
     const years = [...counts((c) => c.year).keys()].filter((y) => /^\d{4}$/.test(String(y))).map(Number).sort((a, b) => a - b);
     fillSelect("yearFrom", years.map((y) => [String(y)]));
     fillSelect("yearTo", years.map((y) => [String(y)]));
@@ -345,14 +346,8 @@
         if (!Number.isNaN(from) && y < from) return false;
         if (!Number.isNaN(to) && y > to) return false;
       }
-      if (flags.isUnicorn && !c.isUnicorn) return false;
-      if (flags.isExit && !c.isExit) return false;
       if (flags.isBCorp && !c.isBCorp) return false;
       if (flags.hasFounders && !(c.founders || []).length) return false;
-      if (flags.isHiring && !c.isHiring) return false;
-      if (flags.isNew && !isNew(c)) return false;
-      if (flags.isFunded && !isFunded(c)) return false;
-      if (flags.isRaising && !c.raiseSoon) return false;
       if (place && idToPoint) {
         const pt = idToPoint.get(c.id);
         if (!pt || pt.key !== place) return false;
@@ -363,9 +358,13 @@
         fits.set(c, r);
       }
       // Passed on: out of every list but its own (and lists shared by link).
-      if (!mine && !ids && [c.id, ...(c.sameAs || [])].some((id) => UI.marks.has("passed", id))) { hidden++; return false; }
+      if (!mine && !ids && [c.id, ...(c.sameAs || [])].some((id) => UI.marks.has("passed", id))) { if (NOW.every(([f, has]) => !flags[f] || has(c))) hidden++; return false; }
       return true;
     });
+    if (!onlyTicked) {
+      drawNow(filtered, partial && !otherThanFlags() ? boxCounts : null);
+      if (NOW.some(([f]) => flags[f])) filtered = filtered.filter((c) => NOW.every(([f, has]) => !flags[f] || has(c)));
+    }
     if (!mine && !ids && !onlyTicked) filtered = StartupFind.once(filtered);
     passedHidden = hidden;
     if (partial && !asked() && !onlyTicked) filtered = filtered.slice(0, PER_PAGE); // the others are there for the buttons
@@ -376,6 +375,8 @@
     $("mine-saved").setAttribute("aria-pressed", String(mine === "saved"));
     $("mine-saved").textContent = `Saved (${UI.marks.count("saved").toLocaleString("en")})`;
     if (fit && !s.sort && !onlyTicked) filtered.sort((a, b) => fits.get(b).score - fits.get(a).score);
+    else if (flags.isFunded && !s.sort) filtered.sort((a, b) => (lastRound(a).date < lastRound(b).date ? 1 : lastRound(a).date > lastRound(b).date ? -1 : 0));
+    else if (flags.isRaising && !s.sort) filtered.sort((a, b) => b.raiseSoon.chance - a.raiseSoon.chance);
     else if (flags.isNew && !s.sort) filtered.sort((a, b) => (a.newSince < b.newSince ? 1 : a.newSince > b.newSince ? -1 : 0));
     if (terms.length && !s.sort) filtered = StartupFind.namedFirst(filtered, s.q);
     $("sort").options[0].textContent = terms.length ? "Sort: best match" : "Sort: fresh first";
@@ -557,6 +558,22 @@
 
   $("thesis-clear").addEventListener("click", () => { thesis = ""; apply(); writeUrl(true); });
 
+  // "In Turkey: Just raised 144 · Hiring 60": how many each button leaves of what the
+  // other filters show. One that leaves none is out of the way.
+  const NOW = [["isFunded", isFunded], ["isRaising", (c) => c.raiseSoon], ["isHiring", (c) => c.isHiring], ["isNew", isNew], ["isUnicorn", (c) => c.isUnicorn], ["isExit", (c) => c.isExit]];
+  let here = {};
+  function drawNow(list, counts) {
+    const where = $("country").value || $("region").value;
+    $("now-ask").textContent = where ? `In ${where}` : asked() ? "Of these" : "Right now";
+    here = {};
+    for (const [f, has] of NOW) {
+      const b = document.querySelector(`.now [data-flag="${f}"]`), n = here[f] = counts ? counts[f] || 0 : StartupFind.once(list.filter(has)).length;
+      if (!b) continue; // in the side menu
+      b.replaceChildren(b.firstChild, h("b", {}, n.toLocaleString("en")));
+      b.hidden = !n && !flags[f];
+    }
+  }
+
   function setFlag(f, on) {
     flags[f] = on;
     const btn = document.querySelector(`.toggle[data-flag="${f}"]`);
@@ -614,15 +631,17 @@
 
   // ── Inbox ───────────────────────────────────────────────────────────────────
   let pushed = false; // on a phone, "Back" closes the open startup
-  const BOXES = [["", "All startups"], ["isNew", "New this month"], ["isFunded", "Raised past year"], ["isHiring", "Hiring now"], ["isUnicorn", "Unicorns"], ["isExit", "Exits"]];
+  // Who raised, may raise or hires is in the row under the search, for every view.
+  const BOXES = [["", "All startups"], ["isUnicorn", "Unicorns"], ["isExit", "Exits"]];
   // The visitor's own country, as a folder of its own.
   let nearCount = 0;
   if (UI.here) UI.near().then((n) => { nearCount = n ? n.startups : 0; if (nearCount && inbox && view === "inbox") inbox.boxes(); });
   const atHome = () => !!UI.here && $("country").value === UI.here;
   function setBox(id) {
     if (id === "near") { UI.visit(`./?${new URLSearchParams({ country: UI.here })}`); return; }
-    if (atHome()) $("country").value = "";
-    for (const f of FLAGS) setFlag(f, f === id);
+    if (!id && otherThanFlags()) { $("reset").click(); return; } // "All startups" means all of them
+    if ((id === "saved" || id === "passed") && atHome()) $("country").value = "";
+    for (const f of FLAGS) setFlag(f, f === id && !(flags[f] && !mine));
     mine = id === "saved" || id === "passed" ? id : "";
     ids = null;
     apply();
@@ -634,7 +653,7 @@
       boxes: () => {
         const on = FLAGS.filter((f) => flags[f]), home = atHome();
         return [
-          ...BOXES.filter(([id]) => !id || boxCounts[id]).map(([id, label]) => ({ id, label, count: id ? boxCounts[id] : partial ? partial.startups : boxCounts[""], on: !mine && !ids && !home && (id ? on.length === 1 && on[0] === id : !on.length) })),
+          ...BOXES.filter(([id]) => !id || here[id] || flags[id]).map(([id, label]) => ({ id, label, count: id ? here[id] : partial ? partial.startups : boxCounts[""], on: !mine && (id ? flags[id] : !ids && !on.length && !otherThanFlags()) })),
           ...(nearCount > 9 ? [{ id: "near", label: UI.here, count: nearCount, on: home && !mine && !ids && !on.length, group: "Near you" }] : []),
           { id: "saved", label: "Saved", count: UI.marks.count("saved"), on: mine === "saved", group: "Yours" },
           { id: "passed", label: "Passed", count: UI.marks.count("passed"), on: mine === "passed", group: "Yours" },
@@ -674,9 +693,9 @@
   // YC lists open roles at <company page>/jobs.
   function hiringBadge(c) {
     const page = safeUrl(c.sourceUrl);
-    const jobs = page && /^https:\/\/www\.ycombinator\.com\/companies\/[^/?#]+$/.test(page) ? `${page}/jobs` : "";
+    const jobs = page && /^https:\/\/www\.ycombinator\.com\/companies\/[^/?#]+$/.test(page) ? `${page}/jobs` : safeUrl(c.jobsUrl);
     return jobs
-      ? h("a", { class: "badge b-hiring", href: jobs, target: "_blank", rel: "noopener noreferrer", title: `Open roles at ${c.name}` }, "Hiring →")
+      ? h("a", { class: "badge b-hiring", href: jobs, target: "_blank", rel: "noopener noreferrer", title: `Open roles at ${c.name}` }, c.openRoles ? `Hiring · ${c.openRoles} →` : "Hiring →")
       : h("span", { class: "badge b-hiring" }, "Hiring");
   }
 
@@ -758,9 +777,10 @@
         : c.teamSizeRange && h("span", { class: "chip", title: "Team size" }, `${c.teamSizeRange} people`),
       c.stage && !/^(exit|exited)$/i.test(c.stage) && !(c.source === "yc" && c.stage === "Early") && h("span", { class: "chip", title: "Stage" }, c.stage),
       lastRound(c) && roundChip(c),
+      flags.isRaising && c.raiseSoon && h("span", { class: "chip", title: `Our estimate from the rounds before: a new round within ${c.raiseSoon.months} months. ${c.raiseSoon.times}× the usual chance. Not advice.` }, `${c.raiseSoon.chance}% in ${c.raiseSoon.months} months, ${c.raiseSoon.times}× the usual`),
       money(c.totalRaised) && h("span", { class: "chip", title: "Total raised, as reported by the source" }, `${money(c.totalRaised)} raised`),
-      c.year && h("span", { class: "chip" }, UI.joined(c)),
-      c.program && c.program !== `YC ${UI.joined(c)}` && c.program !== sourceLabel(c.source) && c.program !== SOURCE_SHORT[c.source] && h("span", { class: "chip wide" }, c.program),
+      c.year && c.source !== "turkeyraised" && h("span", { class: "chip" }, UI.joined(c)),
+      c.program && c.source !== "turkeyraised" && c.program !== `YC ${UI.joined(c)}` && c.program !== sourceLabel(c.source) && c.program !== SOURCE_SHORT[c.source] && h("span", { class: "chip wide" }, c.program),
       (c.tags || []).slice(0, 3).map((t, i) => h("span", { class: i ? "chip wide" : "chip" }, t)),
       socialLinks.length > 0 && h("span", { class: "social" }, socialLinks),
     );
@@ -845,6 +865,7 @@
   const onlyPicks = (t) => t.themes.length > 0 && t.themes.every((id) => PICK_IDS.has(id)) && ThesisMatch.toParam(t) === ThesisMatch.toParam({ themes: t.themes });
   const otherThanThesis = () => Boolean(state().q) || activeFilterCount() > 0 || Boolean(ids);
   const asked = () => Boolean(thesis) || otherThanThesis();
+  const otherThanFlags = () => { const s = state(); return Boolean(thesis || ids || mine || place || s.q) || SELECTS.some((id) => id !== "sort" && s[id]) || FLAGS.some((f) => flags[f] && !NOW.some(([k]) => k === f)); };
   $("picks").append(...PICKS.map(([id, label]) => {
     const b = h("button", { type: "button", class: "toggle", "aria-pressed": "false", dataset: { pick: id } }, label);
     b.addEventListener("click", () => {

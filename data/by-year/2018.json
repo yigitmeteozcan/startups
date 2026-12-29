@@ -2322,7 +2322,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "websiteMovedTo": "deep.stream"
+    "websiteMovedTo": "deep.stream",
+    "contactEmail": "info@deepstreamtech.com"
   },
   {
     "source": "techstars",
@@ -6312,7 +6313,12 @@
     },
     "id": "techstars-albert-health",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-albert-health"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@albert.health",
@@ -33060,8 +33066,13 @@
     "extra": {},
     "id": "yc-kunduz",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
     "founded": 2016,
+    "sameAs": [
+      "turkeyraised-kunduz"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "rounds": [
@@ -34832,7 +34843,12 @@
     },
     "id": "500-finedine",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-finedine"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@finedinemenu.com",
@@ -54007,7 +54023,7 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-28",
+    "websiteCheckedAt": "2026-12-29",
     "nameOriginal": "Pliant Power Devices Inc."
   },
   {
@@ -79525,13 +79541,29 @@
     "id": "workup-userguiding",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-userguiding"
+      "turkeyprograms-userguiding",
+      "turkeyraised-userguiding"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2020-08-24",
+        "stage": "Seed",
+        "amountEur": 963600,
+        "investors": [
+          "Collective Spark",
+          "Galata Business Angels",
+          "Angel Effect"
+        ],
+        "url": "https://userguiding.com/blog/seed-funding-2020",
+        "by": "userguiding.com"
+      }
+    ]
   },
   {
     "source": "pilot",
@@ -79753,13 +79785,27 @@
     "id": "pilot-octovan",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-octovan"
+      "workup-octovan",
+      "turkeyraised-octovan"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-09-19",
+        "stage": "",
+        "amountEur": 629316,
+        "investors": [
+          "Arz Portfolio",
+          "Vinci Investment"
+        ],
+        "url": "https://funding.tech.eu/deals/A1B736F1-EECD-4272-B56D-038B12BEB43E"
+      }
+    ]
   },
   {
     "source": "pilot",
@@ -80034,10 +80080,12 @@
     "id": "turkeyprograms-blok-z",
     "country": "Turkey",
     "alsoIn": [
-      "pilot"
+      "pilot",
+      "turkeyraised"
     ],
     "sameAs": [
-      "pilot-blok-z"
+      "pilot-blok-z",
+      "turkeyraised-blok-z"
     ],
     "rounds": [
       {
@@ -80122,9 +80170,23 @@
     },
     "id": "turkeyprograms-digime3d",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-digime"
+    ],
     "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-26"
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2022-04-27",
+        "stage": "",
+        "amountEur": 708684,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/25CA83D9-E9D4-411A-A604-4F57963F5346"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -80428,7 +80490,12 @@
     },
     "id": "turkeyprograms-milvus-robotics",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-milvus-robotics"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -80550,15 +80617,43 @@
     "alsoIn": [
       "itucekirdek",
       "plugandplay",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
       "plugandplay-nanomik-biotechnology-co",
       "itucekirdek-nanomik",
-      "workup-nanomik"
+      "workup-nanomik",
+      "turkeyraised-nanomik-biyoteknoloji"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-07-17",
+        "stage": "Seed",
+        "amountEur": 1000000,
+        "investors": [
+          "T3 Venture Capital Investment Fund (T3 GSYF)",
+          "APY Ventures",
+          "Arya VC",
+          "İTÜ ARI Teknokent",
+          "Derin Teknoloji GSYF",
+          "Technology and Innovation Fund",
+          "Turkish Development Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/6B84E904-C815-4DAA-A185-9ECAA7720EE8"
+      },
+      {
+        "date": "2024-12-24",
+        "stage": "",
+        "amountEur": 240500,
+        "investors": [
+          "The Take Off Startup Summit"
+        ],
+        "url": "https://funding.tech.eu/deals/B419BB23-AC44-4CF6-937E-D851AA2F8776"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -81101,5 +81196,714 @@
     "alsoIn": [],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-27"
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Colendi",
+    "description": "A multifunctional banking as a service platform that democratizes banking services.",
+    "logo": "",
+    "website": "https://www.colendi.com",
+    "sourceUrl": "https://funding.tech.eu/deals/91B8C5AB-B91A-48DD-A5ED-64C6A9E90B75",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2018,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2016,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Bülent Tekmen",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-colendi",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2024-05-22",
+        "stage": "",
+        "amountEur": 60018467,
+        "investors": [
+          "Citi Ventures",
+          "Finberg",
+          "Hedef Holding",
+          "Migros Ticaret AS",
+          "Re-Pie",
+          "Sepil Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/91B8C5AB-B91A-48DD-A5ED-64C6A9E90B75"
+      },
+      {
+        "date": "2021-09-15",
+        "stage": "Series A",
+        "amountEur": 25372124,
+        "investors": [
+          "Re Pie Portfolio"
+        ],
+        "url": "https://funding.tech.eu/deals/034D0B22-41C4-4303-A2B1-A79C56FC2D89"
+      },
+      {
+        "date": "2021-09-15",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/795BF087-AFB5-4A40-A119-DA68D6DC8BC8"
+      },
+      {
+        "date": "2018-08-28",
+        "stage": "",
+        "amountEur": 2149059,
+        "investors": [
+          "Aslanoba Capital",
+          "Bogazici Ventures",
+          "Next Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/56EA2286-4962-4DF1-D247-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "TatildeKirala.com",
+    "description": "Homes and boats rental marketplace.",
+    "logo": "",
+    "website": "https://tatildekirala.com",
+    "sourceUrl": "https://funding.tech.eu/deals/B76AC99B-D13E-43CA-A15C-C8A3476512B1",
+    "location": "Ankara, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketing"
+    ],
+    "year": 2018,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/tatildekirala",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-tatildekirala-com",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-tatildekirala"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2022-12-01",
+        "stage": "",
+        "amountEur": 12835125,
+        "investors": [
+          "Mehmet Fatih Trabzon",
+          "Re-Pie Portfolio",
+          "APY Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/B76AC99B-D13E-43CA-A15C-C8A3476512B1"
+      },
+      {
+        "date": "2018-03-01",
+        "stage": "",
+        "amountEur": 654986,
+        "investors": [
+          "Onur Atakay"
+        ],
+        "url": "https://funding.tech.eu/deals/C268CBDE-5653-455E-D123-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Tarfin",
+    "description": "Farmers buy seed and fertiliser now and pay after the harvest.",
+    "logo": "",
+    "website": "https://www.tarfin.com",
+    "sourceUrl": "https://www.yara.com/news-and-media/news/archive/2021/yara-growth-ventures-invests-in-leading-turkish-agriculture-fintech-tarfin-as-part-of-usd-8m-financing/",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Agritech",
+      "Fintech"
+    ],
+    "year": 2018,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-tarfin",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2021-12-09",
+        "stage": "",
+        "amountEur": 6768000,
+        "investors": [
+          "Yara Growth Ventures",
+          "Quona Capital",
+          "Elevator Ventures",
+          "Syngenta Group Ventures",
+          "Collective Spark",
+          "Wamda Capital"
+        ],
+        "url": "https://www.yara.com/news-and-media/news/archive/2021/yara-growth-ventures-invests-in-leading-turkish-agriculture-fintech-tarfin-as-part-of-usd-8m-financing/",
+        "by": "yara.com"
+      },
+      {
+        "date": "2020-09-01",
+        "month": true,
+        "stage": "Series A",
+        "amountEur": 4380000,
+        "investors": [
+          "Quona Capital",
+          "Elevator Ventures",
+          "Syngenta Ventures",
+          "Collective Spark",
+          "Wamda Capital"
+        ],
+        "url": "https://www.wamda.com/en/2020/09/tarfin-closes-series-round-participation-wamda",
+        "by": "wamda.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Fazla Gida",
+    "description": "IT solutions.",
+    "logo": "",
+    "website": "https://www.fazlagida.com",
+    "sourceUrl": "https://funding.tech.eu/deals/927B10D3-E950-4F56-971E-D526E82EEC63",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2018,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Olcay Silahlı",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Arda Eren",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/fazlagida",
+      "twitter": "https://x.com/fazla_tr",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-fazla-gida",
+    "country": "Turkey",
+    "alsoIn": [
+      "500",
+      "plugandplay",
+      "turkeyprograms",
+      "vc212"
+    ],
+    "sameAs": [
+      "500-fazla-gida",
+      "plugandplay-fazla-g-da"
+    ],
+    "foundersFrom": "500-fazla-gida",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "websiteMovedTo": "fazla.com",
+    "rounds": [
+      {
+        "date": "2025-03-12",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Deniz Portföy",
+          "Oxtech Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/CDA76749-F15E-4265-9210-D33E973123D1"
+      },
+      {
+        "date": "2023-06-07",
+        "stage": "",
+        "amountEur": 5598582,
+        "investors": [
+          "Esor Investments"
+        ],
+        "url": "https://funding.tech.eu/deals/A516FD99-FBF1-44CE-AA77-45B132C48139"
+      },
+      {
+        "date": "2021-07-14",
+        "stage": "",
+        "amountEur": 2500000,
+        "investors": [
+          "500 Istanbul",
+          "Atlantic Food Labs",
+          "MAP"
+        ],
+        "url": "https://funding.tech.eu/deals/927B10D3-E950-4F56-971E-D526E82EEC63"
+      },
+      {
+        "date": "2018-03-01",
+        "stage": "",
+        "amountEur": 400000,
+        "investors": [
+          "Ahmet Şevki Altın",
+          "Ahu Serter",
+          "EGİAD",
+          "Ercan Solmaz",
+          "Haluk Can Hür",
+          "Meltem Kirişçi",
+          "Nuri Cem Erbak",
+          "Ömer Faruk Akarca",
+          "Özgür Trakya",
+          "Tarık Bayar",
+          "Uğur Şeker",
+          "Yılmaz Yıldız"
+        ],
+        "url": "https://funding.tech.eu/deals/3481A864-674C-44A1-D143-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Mutlubiev",
+    "description": "Home cleaners booked online; Cleanzy abroad.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/en/2019/07/11/cleanzy-raises-2-1-million-to-expand-globally/",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Marketplace"
+    ],
+    "year": 2018,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-mutlubiev",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2019-07-11",
+        "stage": "",
+        "amountEur": 1875300,
+        "investors": [
+          "Maxis",
+          "Collective Spark"
+        ],
+        "url": "https://webrazzi.com/en/2019/07/11/cleanzy-raises-2-1-million-to-expand-globally/",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2018-10-08",
+        "stage": "Series A",
+        "amountEur": 1177330,
+        "investors": [
+          "Collective Spark"
+        ],
+        "url": "https://webrazzi.com/2018/10/08/collective-sparktan-mutlubiev-ve-tarfine-toplam-3-milyon-dolar-yatirim-geldi",
+        "by": "webrazzi.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Volt Lines",
+    "description": "Shuttle buses that take staff to work.",
+    "logo": "",
+    "website": "https://www.voltlines.com",
+    "sourceUrl": "https://www.wamda.com/en/2018/11/volt-lines-raises-12",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Transportation"
+    ],
+    "year": 2018,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Ali Halabi",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/voltlines",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-volt-lines",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@voltlines.com",
+    "rounds": [
+      {
+        "date": "2018-11-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 1084160,
+        "investors": [],
+        "url": "https://www.wamda.com/en/2018/11/volt-lines-raises-12",
+        "by": "wamda.com"
+      },
+      {
+        "date": "2018-08-16",
+        "stage": "",
+        "amountEur": 350000,
+        "investors": [
+          "Hedef Filo",
+          "MEVP Middle East Venture Partners"
+        ],
+        "url": "https://webrazzi.com/2018/08/16/volt-lines-hedef-filo-ve-dubai-menseili-vc-meptten-2-milyon-tl-yatirim-aldi/",
+        "by": "webrazzi.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Lisa",
+    "description": "Photo analysis for Instragram pics.",
+    "logo": "",
+    "website": "https://www.asklisa.ai",
+    "sourceUrl": "https://funding.tech.eu/deals/A040DF4D-767B-47C6-D394-08D91092C887",
+    "location": "Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2018,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-lisa",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2018-10-01",
+        "stage": "",
+        "amountEur": 43000,
+        "investors": [
+          "Hande Enes"
+        ],
+        "url": "https://funding.tech.eu/deals/A040DF4D-767B-47C6-D394-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Recontact",
+    "description": "Mobile games studio.",
+    "logo": "",
+    "website": "https://recontactgame.com",
+    "sourceUrl": "https://funding.tech.eu/deals/ABAE5AC4-83FA-4E57-D346-08D91092C887",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Gaming"
+    ],
+    "year": 2018,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2015,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-recontact",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@recontactgame.com",
+    "rounds": [
+      {
+        "date": "2018-09-26",
+        "stage": "",
+        "amountEur": 3200000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/ABAE5AC4-83FA-4E57-D346-08D91092C887"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Scotty",
+    "description": "Motorbike rides and food delivery by app.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/2018/05/28/yemek-dagitimina-baslayan-scotty-adventurestan-yatirim-aldi/",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Transportation"
+    ],
+    "year": 2018,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-scotty",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2018-05-28",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "ADVentures"
+        ],
+        "url": "https://webrazzi.com/2018/05/28/yemek-dagitimina-baslayan-scotty-adventurestan-yatirim-aldi/",
+        "by": "webrazzi.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Foriba",
+    "description": "E-invoices and other electronic tax documents.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/2018/02/12/foriba-b-serisi-yatirim-turunda-5-milyon-dolarlik-yatirim-aldi/",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Software"
+    ],
+    "year": 2018,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "isExit": true,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "acquirer": "Sovos",
+    "id": "turkeyraised-foriba",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2018-02-12",
+        "stage": "Series B",
+        "amountEur": 4235000,
+        "investors": [
+          "International Finance Corporation",
+          "Revo Capital",
+          "Endeavor Catalyst"
+        ],
+        "url": "https://webrazzi.com/2018/02/12/foriba-b-serisi-yatirim-turunda-5-milyon-dolarlik-yatirim-aldi/",
+        "by": "webrazzi.com"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Expertera",
+    "description": "Independent experts for companies, by the project.",
+    "logo": "",
+    "website": "",
+    "sourceUrl": "https://webrazzi.com/2018/01/17/expertera-etiya/",
+    "location": "Istanbul, Turkey",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "HRtech"
+    ],
+    "year": 2018,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-expertera",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2018-01-17",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Etiya"
+        ],
+        "url": "https://webrazzi.com/2018/01/17/expertera-etiya/",
+        "by": "webrazzi.com"
+      }
+    ]
   }
 ]

@@ -452,14 +452,37 @@
     "id": "kworks-bridgesoft",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-bridgesoft"
+      "workup-bridgesoft",
+      "turkeyraised-bridgesoft"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
-    "websiteMovedTo": "bridgesoft.com.tr"
+    "websiteMovedTo": "bridgesoft.com.tr",
+    "rounds": [
+      {
+        "date": "2022-10-14",
+        "stage": "",
+        "amountEur": 459200,
+        "investors": [
+          "Letven Capital"
+        ],
+        "url": "https://letvencapital.com/medya-yansimalari/tars-gsyf-den-bridgesoft-a-8-milyon-tl-yatirim",
+        "by": "letvencapital.com"
+      },
+      {
+        "date": "2021-12-30",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Actonn"
+        ],
+        "url": "https://funding.tech.eu/deals/F41CCA88-C2BC-4692-904B-592FCD900FC5"
+      }
+    ]
   },
   {
     "source": "kworks",
@@ -594,12 +617,14 @@
     "alsoIn": [
       "pilot",
       "turkeyprograms",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
       "workup-co-one",
       "pilot-co-one",
-      "turkeyprograms-co-one"
+      "turkeyprograms-co-one",
+      "turkeyraised-co-one"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -743,9 +768,23 @@
     },
     "id": "kworks-cross4cloud",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-cross4cloud"
+    ],
     "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25"
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2022-11-25",
+        "stage": "Pre-Seed",
+        "amountEur": 289157,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/CB5E5979-A59B-4C22-A59C-F6CFCC52BFF8"
+      }
+    ]
   },
   {
     "source": "kworks",
@@ -1435,7 +1474,12 @@
     },
     "id": "kworks-geeklyzer",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-geeklyzer"
+    ],
     "rounds": [
       {
         "date": "2024-01-05",
@@ -1489,7 +1533,7 @@
     "name": "Grower",
     "description": "Digital marketing run by chatting: the AI reads the data and acts.",
     "logo": "",
-    "website": "",
+    "website": "https://withgrower.com",
     "sourceUrl": "https://egirisim.com/2026/04/15/kurum-ile-girisim-is-birliklerini-guclendiren-kworks-connect-programina-secilen-21-girisim/",
     "location": "",
     "region": "",
@@ -1509,8 +1553,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/withgrower",
+      "twitter": "https://x.com/withgrower",
       "facebook": "",
       "crunchbase": ""
     },
@@ -1520,10 +1564,26 @@
     "id": "kworks-grower",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-grower"
+      "workup-grower",
+      "turkeyraised-grower"
+    ],
+    "websiteFrom": "turkeyraised-grower",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-01-23",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "H2O Investment"
+        ],
+        "url": "https://funding.tech.eu/deals/87446369-6F7A-4006-9B57-BF76C28C82C7"
+      }
     ]
   },
   {
@@ -1939,13 +1999,36 @@
     "id": "kworks-jetlexa",
     "country": "Turkey",
     "alsoIn": [
-      "lonca"
+      "lonca",
+      "turkeyraised"
     ],
     "sameAs": [
-      "lonca-jetlexa"
+      "lonca-jetlexa",
+      "turkeyraised-jetlexa"
     ],
     "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-03-28",
+        "stage": "Seed",
+        "amountEur": 182382,
+        "investors": [
+          "APY Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/5D481742-4AFD-4BF1-A2D9-4B40F117F849"
+      },
+      {
+        "date": "2021-05-17",
+        "stage": "",
+        "amountEur": 366022,
+        "investors": [
+          "Bensu Aydın",
+          "İrem Aydın"
+        ],
+        "url": "https://funding.tech.eu/deals/4D352E03-A735-4FB9-953D-3A74FA2A9BA8"
+      }
+    ]
   },
   {
     "source": "kworks",
@@ -2247,7 +2330,12 @@
     },
     "id": "kworks-materix",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-materix"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "contactEmail": "info@materix.tech",
@@ -2335,10 +2423,12 @@
     "id": "kworks-meetgate",
     "country": "Turkey",
     "alsoIn": [
-      "itucekirdek"
+      "itucekirdek",
+      "turkeyraised"
     ],
     "sameAs": [
-      "itucekirdek-meetgate"
+      "itucekirdek-meetgate",
+      "turkeyraised-meetgate"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -2992,9 +3082,25 @@
     },
     "id": "kworks-pdmechanics",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-pdmechanics"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2023-10-17",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Karacasu Tekstil"
+        ],
+        "url": "https://funding.tech.eu/deals/83B5FBC6-2F1C-470A-B688-93F8F4F5E7AA"
+      }
+    ]
   },
   {
     "source": "kworks",
@@ -3142,9 +3248,40 @@
     },
     "id": "kworks-pulpoar",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-pulpo"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-07-13",
+        "stage": "",
+        "amountEur": 2363445,
+        "investors": [
+          "ENA Venture Capital",
+          "Alix Avien",
+          "Decacorn Angels",
+          "Fintegral Holding",
+          "Helo Angel Network",
+          "LEAP Investment",
+          "Nev Cap",
+          "Nurol Portfolio - İdacapital Acceleration GSYF",
+          "OBSS Ventures",
+          "Pastel Cosmetics",
+          "Q Angels",
+          "RePie Portfolio",
+          "Sharks&Partners",
+          "StartersHub",
+          "Teknasyon",
+          "Yahya Ülker"
+        ],
+        "url": "https://funding.tech.eu/deals/1A7CF4CD-7BF9-48C3-9E15-F177BAB8B240"
+      }
+    ]
   },
   {
     "source": "kworks",
@@ -3180,11 +3317,13 @@
     "country": "Turkey",
     "alsoIn": [
       "turkeyprograms",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
       "workup-raresum",
-      "turkeyprograms-raresum"
+      "turkeyprograms-raresum",
+      "turkeyraised-raresum"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -3512,10 +3651,12 @@
     "id": "kworks-rownd-precision",
     "country": "Turkey",
     "alsoIn": [
-      "itucekirdek"
+      "itucekirdek",
+      "turkeyraised"
     ],
     "sameAs": [
-      "itucekirdek-rownd-precision"
+      "itucekirdek-rownd-precision",
+      "turkeyraised-rownd-precision"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",

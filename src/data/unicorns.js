@@ -59,6 +59,8 @@ const DOMAINS = new Set(
     'afterquery.com', 'emergent.sh', 'goradar.com', 'exa.ai', 'slash.com', 'eightsleep.com',
     'onebrief.com', 'hightouch.com', 'speak.com', 'apollo.io', 'vendr.com', 'captivateiq.com',
     'papa.com', 'truepill.com', 'outschool.com', 'prometheusfuels.com',
+    // Turkey's: valued at $1B+ in a round, a sale or on the stock exchange (Papara 2023, Loom Games and HubX 2026)
+    'trendyol.com', 'hepsiburada.com', 'dreamgames.com', 'useinsider.com', 'peakgames.net', 'papara.com', 'hubx.co',
     // Other notable
     'rappi.com', 'truebill.com', 'mux.com',
   ].map((d) => d.toLowerCase())

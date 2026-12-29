@@ -8140,7 +8140,16 @@
     },
     "id": "startupwiseguys-agrovisio",
     "country": "Estonia",
-    "alsoIn": []
+    "alsoIn": [
+      "pilot",
+      "turkeyraised",
+      "workup"
+    ],
+    "sameAs": [
+      "workup-agrovisio",
+      "pilot-agrovisio",
+      "turkeyraised-agrovisio"
+    ]
   },
   {
     "source": "startupwiseguys",
@@ -8525,7 +8534,12 @@
     },
     "id": "startupwiseguys-beynex",
     "country": "Estonia",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-beynex"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@beynex.com"

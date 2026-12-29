@@ -441,11 +441,13 @@
     "country": "United States",
     "alsoIn": [
       "500",
+      "turkeyraised",
       "vc212"
     ],
     "sameAs": [
       "500-appsamurai",
-      "vc212-appsamurai"
+      "vc212-appsamurai",
+      "turkeyraised-app-samurai"
     ],
     "foundersFrom": "500-appsamurai",
     "websiteStatus": "ok",
@@ -5521,7 +5523,12 @@
     },
     "id": "techstars-pardon",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-pardon"
+    ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -9287,9 +9294,25 @@
     },
     "id": "itucekirdek-glanceai",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-get-twin"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@glanceai.app"
+    "contactEmail": "hello@glanceai.app",
+    "rounds": [
+      {
+        "date": "2024-12-20",
+        "stage": "",
+        "amountEur": 115496,
+        "investors": [
+          "Grifon Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/8EFFE16D-2FB1-4C05-9392-E1C2FE424282"
+      }
+    ]
   }
 ]

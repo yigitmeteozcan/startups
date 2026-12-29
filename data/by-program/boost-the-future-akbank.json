@@ -69,9 +69,26 @@
     },
     "id": "turkeyprograms-anda-burada",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-anda-burada"
+    ],
     "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2022-03-09",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Canan Ergüder",
+          "Adnan Akdemir"
+        ],
+        "url": "https://funding.tech.eu/deals/8F84C342-5873-4BF0-B54C-87B076FE7077"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -185,8 +202,13 @@
     },
     "id": "turkeyprograms-bottomup",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
     "websiteVia": "Tech.eu",
+    "sameAs": [
+      "turkeyraised-bottomup"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -320,12 +342,14 @@
     "alsoIn": [
       "kworks",
       "pilot",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
       "workup-co-one",
       "kworks-co-one",
-      "pilot-co-one"
+      "pilot-co-one",
+      "turkeyraised-co-one"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -378,7 +402,7 @@
     "programSlugs": [
       "turkeyprograms"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -394,7 +418,16 @@
     },
     "id": "turkeyprograms-conectohub",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "acquirer": "idenfit",
+    "acquiredYear": 2025,
+    "acquiredSource": "https://funding.tech.eu/companies/conectohub-e2b20487",
+    "sameAs": [
+      "turkeyraised-conectohub"
+    ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-26"
   },
@@ -553,11 +586,13 @@
     "country": "Turkey",
     "alsoIn": [
       "pilot",
-      "startupwiseguys"
+      "startupwiseguys",
+      "turkeyraised"
     ],
     "sameAs": [
       "startupwiseguys-hardal",
-      "pilot-hardal"
+      "pilot-hardal",
+      "turkeyraised-hardal"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -648,7 +683,12 @@
     },
     "id": "turkeyprograms-hrpanda",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-hrpanda"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -779,10 +819,12 @@
     "id": "turkeyprograms-kidolog",
     "country": "Turkey",
     "alsoIn": [
-      "itucekirdek"
+      "itucekirdek",
+      "turkeyraised"
     ],
     "sameAs": [
-      "itucekirdek-kidolog"
+      "itucekirdek-kidolog",
+      "turkeyraised-kidolog"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
@@ -865,7 +907,7 @@
     "name": "Marqby",
     "description": "Trademark and legal work from start to end with AI.",
     "logo": "",
-    "website": "",
+    "website": "https://app.marqby.us",
     "sourceUrl": "https://webrazzi.com/2026/01/15/boost-the-future-in-7-donem-demo-day-inde-sunum-yapan-8-girisim/",
     "location": "",
     "region": "",
@@ -896,10 +938,27 @@
     "id": "turkeyprograms-marqby",
     "country": "Turkey",
     "alsoIn": [
-      "lonca"
+      "lonca",
+      "turkeyraised"
     ],
     "sameAs": [
-      "lonca-marqby"
+      "lonca-marqby",
+      "turkeyraised-marqby"
+    ],
+    "websiteFrom": "turkeyraised-marqby",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "websiteMovedTo": "marqby.com",
+    "rounds": [
+      {
+        "date": "2025-10-01",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Sistem Global"
+        ],
+        "url": "https://funding.tech.eu/deals/2FA8D6DD-1430-4035-BB6F-9DEB37FB2A46"
+      }
     ]
   },
   {
@@ -936,11 +995,13 @@
     "country": "Turkey",
     "alsoIn": [
       "qnbeyond",
-      "startupwiseguys"
+      "startupwiseguys",
+      "turkeyraised"
     ],
     "sameAs": [
       "startupwiseguys-novus",
-      "qnbeyond-novus"
+      "qnbeyond-novus",
+      "turkeyraised-novus"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
@@ -1015,9 +1076,25 @@
     },
     "id": "turkeyprograms-omnicourse",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-omnicourse"
+    ],
     "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-26"
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2021-11-08",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Angel Effect"
+        ],
+        "url": "https://funding.tech.eu/deals/4FE09C9D-F154-4F56-B1F7-77EC2D52121D"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -1053,10 +1130,26 @@
     },
     "id": "turkeyprograms-oppzone",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-oppzone"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-24",
-    "websiteMovedTo": "blogbettingtop.com"
+    "websiteMovedTo": "blogbettingtop.com",
+    "rounds": [
+      {
+        "date": "2021-11-04",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Koray Gültekin Bahar"
+        ],
+        "url": "https://funding.tech.eu/deals/173348C7-BFFB-48A2-B41C-B657305362A1"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -1138,15 +1231,28 @@
     "country": "Turkey",
     "alsoIn": [
       "startupwiseguys",
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
       "startupwiseguys-pivony",
-      "workup-pivony"
+      "workup-pivony",
+      "turkeyraised-pivony"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@pivony.com"
+    "contactEmail": "hello@pivony.com",
+    "rounds": [
+      {
+        "date": "2021-05-04",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "Startup Wise Guys"
+        ],
+        "url": "https://funding.tech.eu/deals/A8CBBB90-FD70-4CD7-9A78-355968B32EFA"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -1182,11 +1288,13 @@
     "country": "Turkey",
     "alsoIn": [
       "pilot",
-      "qnbeyond"
+      "qnbeyond",
+      "turkeyraised"
     ],
     "sameAs": [
       "pilot-venuex",
-      "qnbeyond-venuex"
+      "qnbeyond-venuex",
+      "turkeyraised-venuex"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -1239,10 +1347,12 @@
     "id": "turkeyprograms-viseur-ai",
     "country": "Turkey",
     "alsoIn": [
-      "itucekirdek"
+      "itucekirdek",
+      "turkeyraised"
     ],
     "sameAs": [
-      "itucekirdek-viseur-ai"
+      "itucekirdek-viseur-ai",
+      "turkeyraised-viseur-ai"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -1351,12 +1461,27 @@
     "id": "turkeyprograms-yancep",
     "country": "Turkey",
     "alsoIn": [
-      "lonca"
+      "lonca",
+      "turkeyraised"
     ],
     "sameAs": [
-      "lonca-yancep"
+      "lonca-yancep",
+      "turkeyraised-yancep"
     ],
     "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-26"
+    "websiteCheckedAt": "2026-12-26",
+    "rounds": [
+      {
+        "date": "2022-04-05",
+        "stage": "",
+        "amountEur": 319081,
+        "investors": [
+          "hiBoost",
+          "Gedik Yatirim",
+          "Appcent"
+        ],
+        "url": "https://funding.tech.eu/deals/AF2271F7-E1EF-4F43-9100-309E39CDED12"
+      }
+    ]
   }
 ]

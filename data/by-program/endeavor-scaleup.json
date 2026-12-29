@@ -210,7 +210,23 @@
       "vc212-b2metric"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-25"
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2024-01-04",
+        "stage": "",
+        "amountEur": 1080000,
+        "investors": [
+          "Simya VC",
+          "Maxis",
+          "Inveo Ventures",
+          "TT Ventures",
+          "Mindvest"
+        ],
+        "url": "https://212.vc/simya-vc-led-b2metrics-1-25m-fundraising-round/",
+        "by": "212.vc"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -294,7 +310,12 @@
     },
     "id": "turkeyprograms-comodif",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-comodif"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -341,10 +362,29 @@
     },
     "id": "turkeyprograms-ekmob",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-ekmob"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "iletisim@ekmob.com"
+    "contactEmail": "iletisim@ekmob.com",
+    "rounds": [
+      {
+        "date": "2023-07-26",
+        "stage": "Seed",
+        "amountEur": null,
+        "investors": [
+          "Koray Gültekin Bahar",
+          "Finberg",
+          "TechOne VC",
+          "Yıldız Tekno GSYO"
+        ],
+        "url": "https://funding.tech.eu/deals/2F229313-42C6-4C1F-8FC1-1E6685231872"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -378,7 +418,35 @@
     },
     "id": "turkeyprograms-entekno",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-entekno"
+    ],
+    "rounds": [
+      {
+        "date": "2020-08-28",
+        "stage": "",
+        "amountEur": 1687500,
+        "investors": [
+          "Croda"
+        ],
+        "url": "https://www.capital.com.tr/haberler/tum-haberler/enteknoya-ingiliz-ortak",
+        "by": "capital.com.tr"
+      },
+      {
+        "date": "2017-09-01",
+        "month": true,
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Diffusion Capital Partners"
+        ],
+        "url": "https://webrazzi.com/2020/09/08/160-milyon-tl-degerlemesi-ile-dikkatleri-uzerine-ceken-teknoloji-sirketi-entekno/",
+        "by": "webrazzi.com"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -444,10 +512,12 @@
     "id": "turkeyprograms-evreka",
     "country": "Turkey",
     "alsoIn": [
-      "500"
+      "500",
+      "turkeyraised"
     ],
     "sameAs": [
-      "500-evreka"
+      "500-evreka",
+      "turkeyraised-evreka"
     ],
     "foundersFrom": "500-evreka",
     "rounds": [
@@ -507,12 +577,14 @@
     "id": "turkeyprograms-getmobil",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "vc212",
       "workup"
     ],
     "sameAs": [
       "workup-getmobil",
-      "vc212-getmobil"
+      "vc212-getmobil",
+      "turkeyraised-getmobil"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -596,7 +668,12 @@
     },
     "id": "turkeyprograms-hiwell",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-hiwell"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -612,6 +689,28 @@
           "Ünlü Portföy Ar-Ge GSYF"
         ],
         "url": "https://funding.tech.eu/deals/9415A842-958D-4807-A8EA-BEAEF6667B26"
+      },
+      {
+        "date": "2022-11-02",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Boğaziçi Ventures",
+          "Eksim Ventures",
+          "Sankonline"
+        ],
+        "url": "https://webrazzi.com/2022/11/02/online-psikolojik-terapi-girisimi-hiwell-11-milyon-dolar-degerleme-uzerinden-yatirim-aldi/",
+        "by": "webrazzi.com"
+      },
+      {
+        "date": "2021-04-20",
+        "stage": "",
+        "amountEur": 380400,
+        "investors": [
+          "Boğaziçi Ventures"
+        ],
+        "url": "https://webrazzi.com/2021/04/20/hiwell-online-psikolojik-danismanlik-bogazici-ventures-tan-4-milyon-tl-yatirim-aldi",
+        "by": "webrazzi.com"
       }
     ]
   },
@@ -857,7 +956,18 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Şeyhmus Ölker",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Burak Göncü",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/megafortunaco",
       "twitter": "https://x.com/megafortunaco",
@@ -869,7 +979,13 @@
     },
     "id": "turkeyprograms-mega-fortuna",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-mega-fortuna"
+    ],
+    "foundersFrom": "turkeyraised-mega-fortuna",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
     "contactEmail": "info@megafortuna.co",
@@ -979,11 +1095,13 @@
     "country": "Turkey",
     "alsoIn": [
       "plugandplay",
-      "qnbeyond"
+      "qnbeyond",
+      "turkeyraised"
     ],
     "sameAs": [
       "plugandplay-navlungo",
-      "qnbeyond-navlungo"
+      "qnbeyond-navlungo",
+      "turkeyraised-navlungo"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -1002,6 +1120,14 @@
           "OBSS Ventures"
         ],
         "url": "https://funding.tech.eu/deals/19E58F7F-ECCC-4C1D-A5CB-B5BB0366A853"
+      },
+      {
+        "date": "2020-09-29",
+        "stage": "",
+        "amountEur": 219000,
+        "investors": [],
+        "url": "https://webrazzi.com/2020/09/29/yerli-lojistik-girisimi-navlungo-250-bin-dolar-yatirim-aldi",
+        "by": "webrazzi.com"
       }
     ]
   },
@@ -1203,10 +1329,12 @@
     "id": "turkeyprograms-shippn",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-shippn"
+      "workup-shippn",
+      "turkeyraised-shippn"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
@@ -1338,9 +1466,36 @@
     },
     "id": "turkeyprograms-tatildekirala",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-tatildekirala-com"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-25"
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2022-12-01",
+        "stage": "",
+        "amountEur": 12835125,
+        "investors": [
+          "Mehmet Fatih Trabzon",
+          "Re-Pie Portfolio",
+          "APY Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/B76AC99B-D13E-43CA-A15C-C8A3476512B1"
+      },
+      {
+        "date": "2018-03-01",
+        "stage": "",
+        "amountEur": 654986,
+        "investors": [
+          "Onur Atakay"
+        ],
+        "url": "https://funding.tech.eu/deals/C268CBDE-5653-455E-D123-08D91092C887"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -1410,18 +1565,43 @@
     },
     "id": "turkeyprograms-techsign",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-techsign"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "websiteMovedTo": "techsign.ai",
-    "contactEmail": "info@techsign.com.tr"
+    "contactEmail": "info@techsign.com.tr",
+    "rounds": [
+      {
+        "date": "2023-05-03",
+        "stage": "",
+        "amountEur": 27166531,
+        "investors": [
+          "Papara"
+        ],
+        "url": "https://funding.tech.eu/deals/6F76F1C8-ACAF-415F-86BF-125D4116A3D4"
+      },
+      {
+        "date": "2021-09-20",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Techmine"
+        ],
+        "url": "https://funding.tech.eu/deals/349C0F79-4527-493D-B728-6FCD962EDB8A"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
     "name": "Tiplay",
     "description": "Mobile game company.",
     "logo": "",
-    "website": "",
+    "website": "https://www.tiplaystudio.com",
     "sourceUrl": "https://egirisim.com/2022/12/16/scaleup-girisimci-hizlandirma-programinin-dorduncu-donemine-secilen-12-girisim/",
     "location": "",
     "region": "",
@@ -1450,7 +1630,28 @@
     },
     "id": "turkeyprograms-tiplay",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-tiplay-studio"
+    ],
+    "websiteFrom": "turkeyraised-tiplay-studio",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2021-12-06",
+        "stage": "Series A",
+        "amountEur": 442988,
+        "investors": [
+          "Saruhan Tan",
+          "Kerim Kotan",
+          "Re-Pie Portfolio"
+        ],
+        "url": "https://funding.tech.eu/deals/54B4D56C-C151-4DD0-9BCE-967D4A3B44F8"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -1604,7 +1805,19 @@
       "plugandplay-twiser"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2022-09-23",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Plug and Play"
+        ],
+        "url": "https://webrazzi.com/2022/09/23/twiser-20-milyon-dolar-degerleme-uzerinden-yatirim-aldi/",
+        "by": "webrazzi.com"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -1753,13 +1966,29 @@
     "id": "turkeyprograms-userguiding",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "sameAs": [
-      "workup-userguiding"
+      "workup-userguiding",
+      "turkeyraised-userguiding"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2020-08-24",
+        "stage": "Seed",
+        "amountEur": 963600,
+        "investors": [
+          "Collective Spark",
+          "Galata Business Angels",
+          "Angel Effect"
+        ],
+        "url": "https://userguiding.com/blog/seed-funding-2020",
+        "by": "userguiding.com"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -1803,10 +2032,37 @@
     },
     "id": "turkeyprograms-usersdot",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-usersdot"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "usersdot.ai"
+    "websiteMovedTo": "usersdot.ai",
+    "rounds": [
+      {
+        "date": "2023-11-02",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Fırat İşbecer",
+          "Emre Erciyas",
+          "Tolga Ulutaş",
+          "Mehmet Kurtuluş Eker",
+          "Arya GSYF",
+          "Alper Akcan",
+          "Nevzat Aydın",
+          "Varol Civil",
+          "Onur Erbay",
+          "Nuwa Capital",
+          "Emre Hayretçi",
+          "ÜNLÜ & Co"
+        ],
+        "url": "https://funding.tech.eu/deals/99296CE6-5792-4F32-881C-864132239A82"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",

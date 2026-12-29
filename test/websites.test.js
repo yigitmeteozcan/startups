@@ -267,7 +267,7 @@ test('the same answer again keeps the published day for four weeks', () => {
   assert.equal(remember(again, { s: 'ok' }, d('2027-01-05')).at, '2027-01-05');
   assert.equal(remember(again, { s: 'ok' }, d('2027-01-05')).n, undefined);
   const list = [company({ id: 'a', website: 'https://acme.io', country: 'Turkey', description: 'Text' })];
-  assert.equal(pickSites(list, { 'acme.io': { ...again, c: 'Turkey', pk: '', pv: 2 } }, { now: d('2026-12-20'), refreshDays: 14 }).length, 0, 'counted from the last look');
+  assert.equal(pickSites(list, { 'acme.io': { ...again, c: 'Turkey', pk: '', pv: 2, ja: '2026-12-15' } }, { now: d('2026-12-20'), refreshDays: 14 }).length, 0, 'counted from the last look');
   assert.equal(pickSites(list, { 'acme.io': { ...again, c: 'Turkey' } }, { now: d('2026-12-20'), refreshDays: 14 }).length, 1, 'its address was not read for a technopark yet');
 });
 
@@ -325,7 +325,7 @@ test('where the home page names no place, the page with the address is opened: o
 test('websites without a country are looked at once more, with the address page', () => {
   const c = (d, o) => company({ id: d, name: d, website: `https://${d}`, description: 'Makes things for people', ...o });
   const at = '2026-12-20';
-  const state = { 'a.io': { at, s: 'ok', c: '' }, 'b.io': { at, s: 'ok', c: '', q: 1 }, 'c.io': { at, s: 'ok' }, 'd.io': { at, s: 'moved', c: '', to: 'x.com' } };
+  const state = { 'a.io': { at, s: 'ok', c: '' }, 'b.io': { at, s: 'ok', c: '', q: 1 }, 'c.io': { at, ja: at, s: 'ok' }, 'd.io': { at, s: 'moved', c: '', to: 'x.com' } };
   const picked = pickSites([c('a.io'), c('b.io'), c('c.io', { country: 'Turkey' }), c('d.io')], state, { batch: 100, now: NOW });
   assert.deepEqual(picked.map((s) => [s.domain, s.want.place]), [['c.io', true], ['a.io', true]], 'c.io: country known, a test of what we read');
 });
@@ -370,7 +370,7 @@ test('a technopark company without a line: its about and product pages are read 
   assert.equal((await checkEither('https://mikro.org/', { ...opts, want: deep })).s, 'ok');
   assert.equal((await checkEither('https://mikro.org/', { ...opts, want: {} })).s, 'down');
   const list = [company({ id: 'm', name: 'm', website: 'https://m.io', description: '', atPark: true, noLine: true, country: 'Turkey' })];
-  const at = (more) => ({ 'm.io': { at: '2026-12-20', c: 'Turkey', h: '', f: 0, ...more } });
+  const at = (more) => ({ 'm.io': { at: '2026-12-20', ja: '2026-12-20', c: 'Turkey', h: '', f: 0, ...more } });
   const next = (more) => pickSites(list, at(more), { now: Date.parse('2026-12-23') }).length;
   assert.deepEqual([next({ s: 'ok' }), next({ s: 'ok', a: '', av: 2 }), next({ s: 'unknown', why: 'timeout' }), next({ s: 'unknown', why: 'timeout', tried: 1 })], [1, 0, 1, 0], 'read in depth once');
 });
@@ -393,7 +393,7 @@ test('the technopark in the address of a Turkish company is read from its home p
 
 test('a company asked about its technopark in an earlier way is asked again, once', () => {
   const list = [company({ id: 'm', name: 'm', website: 'https://m.io', atPark: true, newToParks: true, country: 'Turkey', description: 'We make robots.' })];
-  const asked = (r) => pickSites(list, { 'm.io': { at: '2026-12-20', c: 'Turkey', f: 0, nm: '', ...r } }, { now: Date.parse('2026-12-23') }).length;
+  const asked = (r) => pickSites(list, { 'm.io': { at: '2026-12-20', ja: '2026-12-20', c: 'Turkey', f: 0, nm: '', ...r } }, { now: Date.parse('2026-12-23') }).length;
   assert.deepEqual([asked({ s: 'ok', pk: '' }), asked({ s: 'ok', pk: '', pv: 2 }), asked({ s: 'ok', pk: 'ytu' }), asked({ s: 'unknown', why: 'timeout' }), asked({ s: 'unknown', why: 'timeout', pt: 2 }), asked({ s: 'ok', pk: '', pt: 2 })], [1, 0, 0, 1, 0, 0]);
 });
 
@@ -407,6 +407,6 @@ test('a technopark company whose page is all boxes, or has no menu to follow, is
   const silent = await look({ 'https://acme.io/': html('<div id="root"></div>') }, 'https://acme.io/', want);
   assert.deepEqual([silent.a, silent.av], ['', 2]);
   const list = [{ id: '1', name: 'Acme', website: 'https://acme.io', country: 'Turkey', atPark: true, noLine: true, description: '' }];
-  const was = (r) => pickSites(list, { 'acme.io': { at: '2026-12-20', s: 'ok', h: '', f: 0, pk: '', ...r } }, { now: Date.parse('2026-12-24') }).length;
+  const was = (r) => pickSites(list, { 'acme.io': { at: '2026-12-20', ja: '2026-12-20', s: 'ok', h: '', f: 0, pk: '', ...r } }, { now: Date.parse('2026-12-24') }).length;
   assert.deepEqual([was({ a: '' }), was({ a: '', av: 2 }), was({ a: 'Text.' })], [1, 0, 0]);
 });

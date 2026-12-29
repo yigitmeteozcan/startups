@@ -7617,12 +7617,12 @@
     "alsoIn": [
       "500",
       "turkeyprograms",
+      "turkeyraised",
       "vc212"
     ],
     "sameAs": [
       "500-fazla-gida",
-      "turkeyprograms-fazla",
-      "vc212-fazla"
+      "turkeyraised-fazla-gida"
     ],
     "foundersFrom": "500-fazla-gida",
     "websiteStatus": "ok",
@@ -8338,7 +8338,7 @@
     "programSlugs": [
       "plugandplay"
     ],
-    "isExit": false,
+    "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
@@ -8356,7 +8356,14 @@
     },
     "id": "plugandplay-kalder",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "status": "acquired",
+    "acquirer": "Luumis",
+    "sameAs": [
+      "turkeyraised-kalder"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "getkalder.com"
