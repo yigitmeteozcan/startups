@@ -21,7 +21,7 @@ test('jobs: each with its own page, place, way of working and date', () => {
 });
 
 test('jobs: a form for anybody is no job, an internship with a field is', () => {
-  for (const t of ['Staj Başvurusu', 'İş ve Staj İmkanları', 'General Application Engineer', 'Yönetici Görüşmesi', 'Internship Program', 'Lead with expertise', 'STAJ BAŞVURU FORMU', 'Uzman Ekip', 'İş/Staj Başvuru Formu', 'DevOps Üzerine Staj Deneyimi']) assert.ok(!isTitle(t), t);
+  for (const t of ['Staj Başvurusu', 'İş ve Staj İmkanları', 'General Application Engineer', 'Yönetici Görüşmesi', 'Internship Program', 'Lead with expertise', 'STAJ BAŞVURU FORMU', 'Uzman Ekip', 'İş/Staj Başvuru Formu', 'DevOps Üzerine Staj Deneyimi', 'Intern Announcements', 'Career Journey: From Internship to Expert', 'Okul, bölüm, staj türü ve tarihler']) assert.ok(!isTitle(t), t);
   for (const t of ['Stajyer Yazılım Mühendisi', 'Elektronik Donanım Stajyeri', 'Software Development Intern', 'Application Engineer', 'Solutions Architect', 'Senior Cloud Platform Engineer']) assert.ok(isTitle(t), t);
   assert.ok(isIntern('Grafik Tasarım Stajyeri') && !isIntern('Internal Auditor'));
   assert.equal(tidy('KRİTİK SİSTEMLER SİSTEM MÜHENDİSİ'), 'Kritik Sistemler Sistem Mühendisi');
@@ -87,4 +87,10 @@ test('jobs: the published file holds only what the page promises', () => {
   for (const [, id] of js.matchAll(/\$\("([\w-]+)"\)/g)) assert.ok(html.includes(`id="${id}"`), id);
   const only = [...html.matchAll(/data-only="(\w+)"/g)].map((m) => m[1]);
   for (const k of only) assert.match(js, new RegExp(`\\b${k}: \\(x`), k);
+});
+
+test('a button "Apply for X" is the job X, not one more, and a list number is no part of a title', () => {
+  const { ownJobs } = require('../src/open-jobs');
+  assert.deepEqual(ownJobs(['Apply for Production Engineer', '1. Muhasebe Asistanı'], 'https://x.example/careers', ''), ['Production Engineer', 'Muhasebe Asistanı']);
+  assert.equal(placeOf('Full-Stack Software Engineer (Tashkent R&D Hub)'), 'Uzbekistan');
 });
