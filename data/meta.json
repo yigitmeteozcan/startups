@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T18:21:50.509Z",
+  "generatedAt": "2026-12-29T19:04:08.465Z",
   "sources": [
     {
       "name": "500",
@@ -495,6 +495,12 @@
       "count": 25615,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/founders.json"
     },
+    "turkeyJobs": {
+      "count": 442,
+      "companies": 153,
+      "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/turkey-jobs.json",
+      "note": "Open jobs at startups and technopark companies in Turkey, read on their own careers pages in the last 30 days, with what shows that the company is real"
+    },
     "jobs": {
       "count": 6386,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/jobs.json"
@@ -627,10 +633,10 @@
       "note": "Our estimate of who raises next, with how earlier ones did. Not investment advice"
     },
     "alumni": {
-      "count": 2861,
+      "count": 2862,
       "places": 232,
       "turkey": {
-        "count": 193,
+        "count": 194,
         "places": 45
       },
       "read": 9734,

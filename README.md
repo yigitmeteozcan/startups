@@ -24,7 +24,8 @@
   <a href="https://yigitmeteozcan.github.io/startups/today.html"><b>📬 What’s new for you</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/thesis.html"><b>🎯 Match your thesis</b></a> ·
   <a href="https://yigitmeteozcan.github.io/startups/funding.html"><b>💶 Funding rounds</b></a> ·
-  <a href="https://yigitmeteozcan.github.io/startups/alumni.html"><b>🕴️ Founder mafias</b></a><br>
+  <a href="https://yigitmeteozcan.github.io/startups/alumni.html"><b>🕴️ Founder mafias</b></a> ·
+  <a href="https://yigitmeteozcan.github.io/startups/jobs.html"><b>💼 Startup jobs in Turkey</b></a><br>
   <a href="#-quick-start">Quick start</a> ·
   <a href="#-apis">All endpoints</a> ·
   <a href="#-schema">Schema</a> ·
@@ -78,7 +79,7 @@ Raising instead? [Investors](https://yigitmeteozcan.github.io/startups/investors
 
 ### 🕴️ Find founders by where they worked before
 
-[Turkey's startup mafias](https://yigitmeteozcan.github.io/startups/alumni.html): 193 founders who left one of 45 Turkish companies, like [Peak](https://yigitmeteozcan.github.io/startups/alumni.html?from=peak), [Dream Games](https://yigitmeteozcan.github.io/startups/alumni.html?from=dream-games), [Akbank](https://yigitmeteozcan.github.io/startups/alumni.html?from=akbank) and [Getir](https://yigitmeteozcan.github.io/startups/alumni.html?from=getir). Each comes with the startup, its last known round and the proof: the news article that says so, or what founders write about themselves. The job has to come before the startup, and only proven ones are counted, so the real numbers are higher. The [family tree](https://yigitmeteozcan.github.io/startups/alumni.html?tree=Turkey) shows who came out of which company. The file holds founders from companies elsewhere too (2,861 in all, for example [Palantir](https://yigitmeteozcan.github.io/startups/alumni.html?from=palantir) and [Stripe](https://yigitmeteozcan.github.io/startups/alumni.html?from=stripe)). Data: [`alumni.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/alumni.json).
+[Turkey's startup mafias](https://yigitmeteozcan.github.io/startups/alumni.html): 194 founders who left one of 45 Turkish companies, like [Peak](https://yigitmeteozcan.github.io/startups/alumni.html?from=peak), [Dream Games](https://yigitmeteozcan.github.io/startups/alumni.html?from=dream-games), [Akbank](https://yigitmeteozcan.github.io/startups/alumni.html?from=akbank) and [Getir](https://yigitmeteozcan.github.io/startups/alumni.html?from=getir). Each comes with the startup, its last known round and the proof: the news article that says so, or what founders write about themselves. The job has to come before the startup, and only proven ones are counted, so the real numbers are higher. The [family tree](https://yigitmeteozcan.github.io/startups/alumni.html?tree=Turkey) shows who came out of which company. The file holds founders from companies elsewhere too (2,862 in all, for example [Palantir](https://yigitmeteozcan.github.io/startups/alumni.html?from=palantir) and [Stripe](https://yigitmeteozcan.github.io/startups/alumni.html?from=stripe)). Data: [`alumni.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/alumni.json).
 
 ### 📡 See who may raise next
 
@@ -429,6 +430,7 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Open jobs at YC companies: title, place, salary, link | [`jobs.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/jobs.json) |
 | Press coverage of YC companies, newest first | [`news.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/news.json) |
 | Everything new in the last 30 days in one list: startups, rounds, press, calls, each with the time it was added, and the big names its founders left (`left`) | [`feed.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/feed.json) |
+| Open jobs at startups and technopark companies in Turkey, read on their own careers pages | [`turkey-jobs.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/turkey-jobs.json) |
 | Companies in technoparks in Turkey and the US | [`technoparks.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/technoparks.json) |
 | Digest of the last 7 and 30 days, with a text ready to post | [`weekly.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/weekly.json) |
 | What changed in the last 7 days, as shown in the live bar | [`live.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/live.json) |

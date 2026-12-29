@@ -182,6 +182,7 @@
     "funding.html": ["Who just raised money, in one list.", "Pick a country or a sector."],
     "investors.html": ["Who invests in what, in one list.", "Pick a sector or a country."],
     "alumni.html": ["Who left to start their own company.", "Pick the company they left."],
+    "jobs.html": ["Startup jobs in Turkey, from the startups themselves.", "Pick a team or a city."],
     "raise.html": ["Who may raise money next, in one list.", "Pick a country or a sector."],
     "index.html": ["Thousands of startups, in one list.", "Pick a country or a sector."],
   };

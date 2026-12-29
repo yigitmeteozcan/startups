@@ -37,6 +37,7 @@
     "scout.html": ["Scout", "scout", icon("M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17z", "m15.8 8.2-2.3 5.3-5.3 2.3 2.3-5.3z"), "Turn your own ChatGPT or Claude into a scout"],
     "thesis.html": ["Thesis", "thesis", icon("M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17z", "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z", "M12 12h.01"), "Describe your fund, see the startups that fit"],
     "alumni.html": ["Mafias", "alumni", icon("M9 11.5a3.2 3.2 0 1 0 0-6.4 3.2 3.2 0 0 0 0 6.4z", "M3 19.5c.4-3.4 2.6-5.2 6-5.2s5.6 1.8 6 5.2", "M15.5 5.4a3 3 0 0 1 0 5.8", "M17.6 14.6c2 .7 3.2 2.3 3.4 4.9"), "Founders who left Peak, Getir, Akbank and other Turkish companies"],
+    "jobs.html": ["Jobs", "jobs", icon("M4 8.5h16v10.5H4z", "M9 8.5V6.2c0-.7.5-1.2 1.2-1.2h3.6c.7 0 1.2.5 1.2 1.2v2.3", "M4 13h16"), "Open jobs at startups in Turkey, from their own careers pages"],
     "investors.html": ["Investors", "investors", icon("M3.5 9.5 12 4l8.5 5.5z", "M6 10v7M10 10v7M14 10v7M18 10v7", "M3.5 20h17"), "What each investor backs, how often and at what size"],
     "funding.html": ["Rounds", "funding", icon("M17 6.8a7 7 0 1 0 0 10.4", "M4 10.5h9.5M4 13.5h8.5"), "Who just raised, how much and from whom"],
     "events.html": ["Events", "events", icon("M6 21V4", "M6 5h11.5l-2.6 4 2.6 4H6"), "Dates and deadlines, one click to your calendar"],
@@ -47,10 +48,10 @@
 
   // ── Dock ────────────────────────────────────────────────────────────────────
   const links = [...bar.querySelectorAll(".mb-nav a")];
-  // Four sections, each the best of its kind, all of them in view: no "More" to
+  // Five sections, each the best of its kind, all of them in view: no "More" to
   // look behind. Every other page is in no menu and opens from a link, a startup or
   // a search; its own icon stands here only while somebody is on it.
-  const CORE = ["./", "parks.html", "funding.html", "alumni.html"];
+  const CORE = ["./", "parks.html", "funding.html", "alumni.html", "jobs.html"];
   const inDock = (a) => CORE.includes(a.getAttribute("href")) || a.hasAttribute("aria-current");
   const dock = h("nav", { class: "dock", "aria-label": "Sections, as icons" }, links.map((a) => {
     const [label, cls, pic, what] = APPS[a.getAttribute("href")] || [a.textContent, "week", icon(), ""];
@@ -124,6 +125,8 @@
     ["Turkey’s startup family tree: who came out of Peak, Getir, Akbank…", "alumni.html?tree=Turkey", "family tree map turkey turkish türkiye mafia mafya alumni soy ağacı peak getir akbank opsgenie yemeksepeti"],
     ["Founders who worked at Peak", "alumni.html?from=peak", "ex peak games mafia founders alumni turkey turkish istanbul gaming oyun"],
     ["Founders who worked at Dream Games", "alumni.html?from=dream-games", "ex dream games royal match mafia founders alumni turkey turkish istanbul"],
+    ["Startup jobs in Turkey", "jobs.html", "jobs job hiring careers work roles open positions startup is ilani iş ilanı ilanları kariyer çalışmak turkey turkish türkiye istanbul ankara izmir"],
+    ["Internships at startups in Turkey", "jobs.html?intern=1", "internship intern staj stajyer student öğrenci new grad turkey türkiye"],
     ["Investors and what they back", "investors.html", "investors funds vc backers"],
     ["Funding rounds in Europe", "funding.html", "funding rounds deals raised europe"],
     ["US startups with a new grant", "funding.html?in=us", "us usa america grants sbir sttr nsf seed fund deep tech raised"],

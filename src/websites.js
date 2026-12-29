@@ -37,7 +37,7 @@ const { SHARED_HOSTS } = require('./shared-hosts');
 const { profile } = require('./sources/yc-pages');
 const { placeOf, textOf } = require('./place');
 const { parksIn } = require('./park-address');
-const { jobsPage, openJobs, ownJobs, ownPage } = require('./open-jobs');
+const { jobsPage, readJobs, sayNone, ownJobs, ownPage } = require('./open-jobs');
 
 const FILE = path.join('data', '_state', 'websites.json');
 const UA = 'open-dataset-sync/1.0';
@@ -46,6 +46,7 @@ const MAX_BYTES = 600 * 1024;
 const REFRESH_DAYS = 14;
 const KEEP_DAYS = 28; // the same answer again: the published day of the check moves on after this
 const JOBS_DAYS = 7;
+const JOB_LOOK = 1; // careers pages read in an earlier way are asked again
 const HIRING_DAYS = 30; // what a careers page said longer ago is not shown
 const RETRY_DAYS = 2; // a failing site is looked at again after this
 const day = (d) => new Date(d).toISOString().slice(0, 10);
@@ -405,6 +406,19 @@ function seatOf(html) {
   return told.length ? parksIn(told.join(', ')) : [];
 }
 
+// What a careers page says, null when it did not open on the site itself.
+async function readCareers(careers, { open = visit, host, ...opts }) {
+  try {
+    const there = await open(careers, opts);
+    if (!there.res.ok || baseDomain(new URL(there.url).hostname) !== baseDomain(host) || !/html|^$/i.test(there.res.headers.get('content-type') || '')) {
+      if (there.res.body) there.res.body.cancel().catch(() => {});
+      return null;
+    }
+    const text = await readText(there.res), jobs = readJobs(text, there.url), board = jobsPage(text, there.url, () => false).board;
+    return { j: jobs.length, ju: there.url, js: day(Date.now()), ...(jobs.length ? { jt: jobs.slice(0, 6).map((x) => x.t), jl: jobs.slice(0, 40) } : sayNone(text) ? { jn: 1 } : {}), ...(board ? { jb: board } : {}) };
+  } catch (_) { return null; }
+}
+
 // Looks at one website. `want.description`: also keep the page's description.
 // `visit`: another way to open its pages (src/browser-read.js).
 async function checkSite(start, { want = {}, visit: open = visit, ...opts } = {}) {
@@ -507,19 +521,11 @@ async function checkSite(start, { want = {}, visit: open = visit, ...opts } = {}
     }
     if (want.jobs && out.s === 'ok') {
       const { page: careers, board } = jobsPage(html, url, (h) => baseDomain(h) === baseDomain(host));
-      out.ja = day(Date.now());
+      Object.assign(out, { ja: day(Date.now()), jv: JOB_LOOK });
       if (board) out.jb = board;
       if (careers && careers !== url && robotsAllow(rules, new URL(careers).pathname)) {
-        try {
-          const there = await open(careers, opts);
-          if (there.res.ok && baseDomain(new URL(there.url).hostname) === baseDomain(host) && /html|^$/i.test(there.res.headers.get('content-type') || '')) {
-            const text = await readText(there.res), jobs = openJobs(text, there.url);
-            Object.assign(out, { j: jobs.length, ju: there.url });
-            if (jobs.length) out.jt = jobs.slice(0, 6);
-            const uses = !board && jobsPage(text, there.url, () => false).board;
-            if (uses) out.jb = uses;
-          } else if (there.res.body) there.res.body.cancel().catch(() => {});
-        } catch (_) { /* then we don't know */ }
+        const said = await readCareers(careers, { ...opts, open, host });
+        if (said) { if (board) delete said.jb; Object.assign(out, said); } else out.jx = 1; // linked, and did not open today
       }
     }
     // Kept for a site that moved too: it may be the same startup under a new name.
@@ -611,9 +617,13 @@ const spread = (s) => [...s].reduce((n, ch) => (n * 31 + ch.charCodeAt(0)) % 100
 function pickSites(companies, state, { batch = 1700, now = Date.now(), refreshDays = REFRESH_DAYS } = {}) {
   const age = (d) => (now - Date.parse(state[d].n || state[d].at)) / 86400000;
   const sites = sitesOf(companies);
-  // Who hires changes by the week: the Turkish startups are asked every seven days, and
-  // a technopark company once, the rest when their turn comes.
-  const jobless = (s) => { const r = state[s.domain]; return r && r.s === 'ok' && (r.ja === undefined ? s.want.often || s.want.founded : s.want.often && now - Date.parse(r.ja) >= JOBS_DAYS * 86400000); };
+  // Who hires changes by the week: the Turkish startups are asked every seven days, and so
+  // are the technopark companies that have a careers page; the others there once.
+const jobless = (s) => {
+    const r = state[s.domain], days = r && (now - Date.parse(r.ja)) / 86400000;
+    if (!r || r.s !== 'ok' || !(s.want.often || s.want.founded)) return false;
+    return r.ja === undefined || (Boolean(r.ju) && r.jv !== JOB_LOOK) || (days >= JOBS_DAYS && Boolean(s.want.often || r.ju));
+  };
   const hires = sites.filter(jobless).sort((a, b) => Number(Boolean(b.want.often)) - Number(Boolean(a.want.often)));
   // Startups we know next to nothing about first: their page describes them.
   const never = sites.filter((s) => !state[s.domain]).sort((a, b) => Number(b.want.description) - Number(a.want.description));
@@ -632,7 +642,13 @@ function pickSites(companies, state, { batch = 1700, now = Date.now(), refreshDa
     .map((s) => ({ ...s, want: { ...s.want, place: true } }));
   const proving = new Set(proof.map((s) => s.domain)); // the fuller look at a site is the one to keep
   const fuller = new Map(proof.map((s) => [s.domain, s]));
-  return [...new Set([...hires.filter((s) => s.want.often), ...failing, ...never, ...again.filter((s) => !proving.has(s.domain)), ...proof, ...placeless, ...half, ...hires, ...old].map((s) => fuller.get(s.domain) || s))].slice(0, batch);
+  return [...new Set([...hires.filter((s) => s.want.often || state[s.domain].ju), ...failing, ...never, ...again.filter((s) => !proving.has(s.domain)), ...proof, ...placeless, ...half, ...hires, ...old].map((s) => fuller.get(s.domain) || s))].slice(0, batch);
+}
+
+// The day a job was first seen on the page stays with it.
+function firstSeen(jobs, prev, at) {
+  const known = new Map(((prev && prev.jl) || []).map((x) => [x.t.toLowerCase(), x.f]));
+  return jobs.map((x) => ({ ...x, f: known.get(x.t.toLowerCase()) || x.f || at }));
 }
 
 // One failed visit can be bad luck. A site is down after failing twice, at
@@ -650,6 +666,14 @@ function remember(prev, result, now = Date.now()) {
   if (result.s === 'ok' && prev) for (const k of ['li', 'x', 'mail', 'd', 'h', 'p', 'nm', 'a', 'pr', 'pk', 'b']) if (!next[k] && prev[k]) next[k] = prev[k];
   if (result.s === 'ok' && prev && prev.f && prev.fs && !next.f) Object.assign(next, { f: prev.f, fs: prev.fs });
   if (result.s === 'ok' && prev && prev.c && !next.c) Object.assign(next, { c: prev.c, cf: prev.cf, ...(prev.q ? { q: 1 } : {}) });
+  if (result.s === 'ok' && prev && prev.ju) {
+    // The careers page did not open today, or is empty until its script runs (then
+    // src/browser-read.js reads it, `jr`): what it said last stays, with its day.
+    if (next.jx || (next.j === 0 && !next.jn && prev.jr && prev.j > 0)) for (const k of ['j', 'ju', 'js', 'jt', 'jl', 'jn', 'jr']) { delete next[k]; if (prev[k] !== undefined) next[k] = prev[k]; }
+    else if (next.j === 0 && !next.jn && prev.jr) next.jr = prev.jr;
+    if (next.jx && !next.js && prev.ja) next.js = prev.ja;
+  }
+  if (next.jl) next.jl = firstSeen(next.jl, prev, at);
   // Seen again with the same answer: noted here (`n`), without a new day in
   // every file the startup is in. That day is then at most four weeks old.
   if (prev && !prev.bad && prev.s === next.s && prev.to === next.to && now - Date.parse(prev.at) < KEEP_DAYS * 86400000 && prev.at !== at) Object.assign(next, { at: prev.at, n: at });
@@ -748,7 +772,7 @@ function applyWebsites(companies, state, now = Date.now()) {
     if (r.mail) { c.contactEmail = r.mail; count.contact++; }
     // Y Combinator lists the open jobs of its startups itself.
     const open = r.j > 0 && ownPage(r.ju, c.website) && (c.status !== 'acquired' || letters(r.ju).includes(letters(c.name))) ? ownJobs(r.jt, r.ju, `${c.description || ''} ${r.d || ''}`) : [];
-    if (open.length && c.source !== 'yc' && c.status !== 'inactive' && c.listed !== false && now - Date.parse(r.ja) < HIRING_DAYS * 86400000) { Object.assign(c, { isHiring: true, openRoles: r.j - r.jt.length + open.length, openJobs: open, jobsUrl: r.ju, hiringVia: 'website' }); count.hiring = (count.hiring || 0) + 1; }
+    if (open.length && c.source !== 'yc' && c.status !== 'inactive' && c.listed !== false && now - Date.parse(r.js || r.ja) < HIRING_DAYS * 86400000) { Object.assign(c, { isHiring: true, openRoles: r.j - r.jt.length + open.length, openJobs: open, jobsUrl: r.ju, hiringVia: 'website' }); count.hiring = (count.hiring || 0) + 1; }
     if (r.d && letters(r.d) !== letters(c.name) && wantsText(c) && !UNSURE_SITES.has(own.get(c)) && !EMPTY_TEXT.test(r.d.trim()) && !NEWS_PAGE.test(c.website)) {
       const start = letters(String(c.description).replace(/(\.\.\.|…)$/, '')).slice(0, 25);
       // A cut-off text is only completed by the same text in full.
@@ -769,4 +793,4 @@ function saveWebsites(rootDir, state) {
 
 const isTaken = (text) => PARKED.test(text) || TAKEN_PAGE.test(text) || CLOSED.test(text.slice(0, 400)) || BLANK.test(text);
 
-module.exports = { UA, sitesOf, whatItDoes, menuOf, otherWays, ownName, seatPages, seatOf, visit, readText, isTaken, foundedIn, withoutNames, MAILBOX, opensAt, addressPage, checkSite, checkEither, headline, firstWords, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };
+module.exports = { UA, readCareers, firstSeen, HIRING_DAYS, sitesOf, whatItDoes, menuOf, otherWays, ownName, seatPages, seatOf, visit, readText, isTaken, foundedIn, withoutNames, MAILBOX, opensAt, addressPage, checkSite, checkEither, headline, firstWords, checkWebsites, applyWebsites, pickSites, remember, robotsAllow, baseDomain, privateIp, publicUrl, metaDescription, mailbox, onlyProfile, belongs, sameStartup, loadWebsites, saveWebsites };

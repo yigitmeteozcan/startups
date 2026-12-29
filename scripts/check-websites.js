@@ -18,7 +18,7 @@
 const fs = require('fs');
 const path = require('path');
 const { checkWebsites, loadWebsites, saveWebsites, sitesOf } = require('../src/websites');
-const { readSilent } = require('../src/browser-read');
+const { readSilent, readEmptyCareers } = require('../src/browser-read');
 const { asSites, withFound } = require('../src/technoparks');
 const { waiting, candidates, askAll } = require('../src/park-found');
 const { loadRaisers } = require('../src/turkey');
@@ -76,6 +76,15 @@ async function main() {
   if (read.asked) {
     saveWebsites(rootDir, state);
     const line = `Silent sites read in a browser: ${read.asked.toLocaleString()} asked, ${read.told.toLocaleString()} say what they do, ${read.left.toLocaleString()} left.`;
+    console.log(`✅ ${line}`);
+    if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${line}\n\n`);
+  }
+  // Careers pages that only a visitor's browser can see (CAREERS_BATCH, 0: don't look).
+  const pages = Number(process.env.CAREERS_BATCH ?? 700);
+  const hiring = pages ? await readEmptyCareers(sitesOf(companies), state, { batch: pages }) : { asked: 0 };
+  if (hiring.asked) {
+    saveWebsites(rootDir, state);
+    const line = `Careers pages read in a browser: ${hiring.asked.toLocaleString()} asked, ${hiring.hiring.toLocaleString()} name ${hiring.jobs.toLocaleString()} open jobs, ${hiring.left.toLocaleString()} left.`;
     console.log(`✅ ${line}`);
     if (process.env.GITHUB_STEP_SUMMARY) fs.appendFileSync(process.env.GITHUB_STEP_SUMMARY, `${line}\n\n`);
   }

@@ -36,6 +36,7 @@ const { writeLean, writeRounds, writeForms } = require('./lean');
 const { writeRaise } = require('./raise');
 const { risesOf } = require('./rising');
 const { applyNews, writeAlumni } = require('./alumni');
+const { writeJobs } = require('./turkey-jobs');
 const { writeCalendars } = require('./calendar');
 const { updateBriefs } = require('./brief');
 const { xmlEscape } = require('./xml');
@@ -588,13 +589,14 @@ function writeDataset(
   writeTrends(base, { companies, rounds: funding });
   writeBenchmarks(base, { rounds: funding, past: readPast(path.dirname(base)) });
   writeLeads(base);
-  let turkey = { length: 0, exits: 0 };
+  let turkey = { length: 0, exits: 0 }, turkeyJobs = { jobs: 0, companies: 0 };
   // Only for the dataset the site reads, not for one written elsewhere.
   if (base === path.resolve(rootDir, 'data')) {
     writeFirstScreen(path.resolve(rootDir), companies, stats.generatedAt, raise, lastly, rises);
     writeNear(path.resolve(rootDir), companies, funding);
     completeTechnoparks(path.resolve(rootDir), companies, loadWebsites(rootDir), [...funding, ...readJson(path.join(base, 'raises.json'), []).filter((r) => r.source === CHECKED)], loadParkSites(rootDir), turkish);
     turkey = writeTurkey(base, { rounds: tied(funding, companies), raises: readJson(path.join(base, 'raises.json'), []), companies, parks: readJson(path.join(base, 'technoparks.json'), {}).companies });
+    turkeyJobs = writeJobs(base, { companies, websites: loadWebsites(rootDir), labels: SOURCE_LABELS });
     writeCalendars(path.resolve(rootDir), events, stats.generatedAt);
     updateBriefs(path.resolve(rootDir), { companies, labels: SOURCE_LABELS });
   }
@@ -625,6 +627,7 @@ function writeDataset(
     raises: told.length,
     turkeyRounds: turkey.length,
     turkeyExits: turkey.exits,
+    turkeyJobs,
     filings: readJson(path.join(base, 'filings.json'), []).length,
     movers: Object.values(readJson(path.join(base, 'movers.json'), {})).filter(Array.isArray).reduce((n, l) => n + l.length, 0),
     milestones: readJson(path.join(base, 'milestones.json'), []).length,
@@ -824,6 +827,7 @@ function buildMeta({ counts, groupIndexes, generatedAt, bySource = {}, status = 
       hiring: { count: counts.hiring || 0, api: url('hiring.json'), csv: url('hiring.csv') },
       new: { count: counts.recent || 0, days: NEW_DAYS, api: url('new.json'), csv: url('new.csv'), atom: url('new.xml') },
       founders: { count: counts.founders || 0, api: url('founders.json') },
+      ...(counts.turkeyJobs && counts.turkeyJobs.jobs ? { turkeyJobs: { count: counts.turkeyJobs.jobs, companies: counts.turkeyJobs.companies, api: url('turkey-jobs.json'), note: 'Open jobs at startups and technopark companies in Turkey, read on their own careers pages in the last 30 days, with what shows that the company is real' } } : {}),
       ...(counts.jobs ? { jobs: { count: counts.jobs, api: url('jobs.json') } } : {}),
       ...(counts.news ? { news: { count: counts.news, api: url('news.json') } } : {}),
       ...(counts.funding ? { funding: { count: counts.funding, api: url('funding.json'), csv: url('funding.csv'), atom: url('funding.xml'), credit: 'Tech.eu Funding Explorer (CC BY 4.0), https://funding.tech.eu' } } : {}),

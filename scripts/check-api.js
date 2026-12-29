@@ -55,6 +55,7 @@ async function main() {
     ...(meta.endpoints.raises ? [['raises.json', meta.endpoints.raises.api]] : []),
     ...(meta.endpoints.filings ? [['filings.json', meta.endpoints.filings.api]] : []),
     ...(meta.endpoints.indie ? [['indie.json', meta.endpoints.indie.api]] : []),
+    ...(meta.endpoints.turkeyJobs ? [['turkey-jobs.json', meta.endpoints.turkeyJobs.api]] : []),
     ...(meta.endpoints.technoparks ? [['technoparks.json', meta.endpoints.technoparks.api]] : []),
     ...(meta.endpoints.movers ? [['movers.json', meta.endpoints.movers.api]] : []),
     ...(meta.endpoints.euProjects ? [['eu-projects.json', meta.endpoints.euProjects.api]] : []),

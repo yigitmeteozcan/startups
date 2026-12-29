@@ -150,6 +150,7 @@ kbd { font: 500 11px/1.5 var(--mono); color: var(--text2); background: rgba(255,
 .tile-scout { background: linear-gradient(#b79bff, #6a45e8); color: #fff; }
 .tile-events { background: linear-gradient(#ffcb5c, #f0a40a); }
 .tile-trends { color: var(--accent-ink); }
+.tile-jobs { background: linear-gradient(#ffc46b, #d9791a); color: #fff; }
 .tile-alumni { background: linear-gradient(#5b6070, #23262f); color: #fff; }
 .tile-movers { background: linear-gradient(#5cc9f5, #1583c7); color: #fff; }
 .tile-check { background: linear-gradient(#8fd18a, #2f8a3c); color: #fff; }
@@ -1363,7 +1364,7 @@ body:has(.found:not([hidden])) { --strip: 56px; }
 @media (max-width: 1240px) { .mb-find span { display: none; } .mb-side { gap: 10px; } }
 @media (max-width: 1290px) { .menubar .mb-nav { gap: 0; } .menubar .mb-nav a { padding: 5px 4px; font-size: 13px; } }
 /* All of them are in the dock below, and under "What’s inside" with a sentence each: twice the same names is a lot to read for somebody new. */
-.has-dock .mb-nav a:not([href="./"], [href="parks.html"], [href="alumni.html"], [href="funding.html"], [href="check.html"], [aria-current]) { display: none; }
+.has-dock .mb-nav a:not([href="./"], [href="parks.html"], [href="alumni.html"], [href="funding.html"], [href="jobs.html"], [href="check.html"], [aria-current]) { display: none; }
 /* No room for all: the last ones wrap out of sight, never the open page. */
 .has-dock .mb-nav { flex-wrap: wrap; height: 32px; overflow: hidden; align-content: flex-start; }
 .has-dock .mb-nav a[aria-current] { order: -1; }
@@ -2140,3 +2141,25 @@ footer > .stats { display: flex; flex-wrap: wrap; gap: 12px 0; margin: 0 0 22px;
   .gt-slide .gt-msg:nth-child(4), .gt-slide .is-full > i:nth-of-type(n + 9) { animation-delay: .45s; }
 }
 @media (max-width: 480px) { .gt-big { font-size: 60px; } .gt-grid { font-size: 12px; } .gt-grid > * { padding: 9px 6px; } .gt-msg, .gt-row { font-size: 13.5px; } .gt-hello .gt-slide { padding: 22px 18px 0; } .gt-hello .gt-foot, .gt-by { padding-left: 18px; padding-right: 18px; } }
+
+/* Jobs: the company on the left, what is open there on the right. */
+.jb .rr-main { display: grid; gap: 12px 32px; }
+@media (min-width: 860px) { .jb .rr-main { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
+.jb .name small { margin-left: 8px; font-size: 13px; font-weight: 400; color: var(--quiet); }
+.jb-what { margin: 3px 0 0; font-size: 14px; color: var(--text2); overflow-wrap: anywhere; }
+.jb-proofs { display: flex; flex-wrap: wrap; gap: 5px 6px; margin: 9px 0 0; font-size: 12.5px; color: var(--text2); }
+.jb-proof { padding: 2px 8px; border: 1px solid var(--line2); border-radius: 999px; }
+.jb-proof a { color: inherit; text-underline-offset: 3px; }
+.jb-seen { margin: 9px 0 0; font-size: 12.5px; color: var(--quiet); }
+.jb-seen a { color: inherit; text-underline-offset: 3px; }
+.jb-jobs { margin: 0; padding: 0; list-style: none; }
+.jb-jobs li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 9px; padding: 7px 0; border-bottom: 1px solid var(--line); }
+.jb-jobs li:last-child { border-bottom: 0; }
+.jb-title { font-weight: 500; color: var(--ink); text-underline-offset: 3px; overflow-wrap: anywhere; }
+.jb-facts { font-size: 13px; color: var(--text2); }
+.jb-team { margin-left: auto; font-size: 12.5px; color: var(--quiet); }
+.jb-else { margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--line2); font-size: 14px; color: var(--text2); }
+.jb-else h2 { margin-bottom: 4px; font-size: 20px; font-weight: 500; letter-spacing: -0.03em; color: var(--ink); }
+.jb-boards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 12px 24px; margin: 14px 0 0; padding: 0; list-style: none; }
+.jb-boards a { font-weight: 500; color: var(--ink); }
+.jb-boards span { display: block; font-size: 13px; }
