@@ -1,17 +1,17 @@
 [
   {
     "source": "platanus",
-    "name": "eSponsor",
-    "description": "Lets content creators and talents start their own online store.",
+    "name": "Crecy",
+    "description": "Lends regular money at a preferential rate to people who leave their crypto as collateral.",
     "logo": "",
-    "website": "https://esponsor.com",
-    "sourceUrl": "https://platan.us/startups/esponsor",
+    "website": "https://www.crecy.io",
+    "sourceUrl": "https://platan.us/startups/crecy",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Media",
-      "E-commerce"
+      "Blockchain",
+      "Fintech"
     ],
     "year": 2021,
     "program": "Platanus 2021-2",
@@ -30,19 +30,14 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Chile"
+      "country": "Mexico"
     },
-    "id": "platanus-esponsor",
-    "country": "Chile",
-    "descriptionOriginal": "Permite a creadores de contenido y talentos comenzar su ecommerce.",
-    "alsoIn": [
-      "parallel18"
-    ],
+    "id": "platanus-crecy",
+    "country": "Mexico",
+    "descriptionOriginal": "Otorgan créditos en fiat (con un interés preferencial) a usuarios dejando como garantía sus crypto.",
     "tagsVia": "description",
-    "sameAs": [
-      "parallel18-esponsor"
-    ],
-    "websiteStatus": "ok",
+    "alsoIn": [],
+    "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
   {
@@ -80,25 +75,25 @@
     "id": "platanus-unifyr",
     "country": "Argentina",
     "descriptionOriginal": "Unifyr es una plataforma de centralización de datos. Conecta todas tus herramientas para construir dashboards en simples clicks con AI. Indicadores, benchmarks para comparar la información interna con el mercado, y mucho más.",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "unifyr.com"
   },
   {
     "source": "platanus",
-    "name": "Crecy",
-    "description": "Lends regular money at a preferential rate to people who leave their crypto as collateral.",
+    "name": "eSponsor",
+    "description": "Lets content creators and talents start their own online store.",
     "logo": "",
-    "website": "https://www.crecy.io",
-    "sourceUrl": "https://platan.us/startups/crecy",
+    "website": "https://esponsor.com",
+    "sourceUrl": "https://platan.us/startups/esponsor",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Blockchain",
-      "Fintech"
+      "Media",
+      "E-commerce"
     ],
     "year": 2021,
     "program": "Platanus 2021-2",
@@ -117,14 +112,81 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Mexico"
+      "country": "Chile"
     },
-    "id": "platanus-crecy",
-    "country": "Mexico",
-    "descriptionOriginal": "Otorgan créditos en fiat (con un interés preferencial) a usuarios dejando como garantía sus crypto.",
-    "alsoIn": [],
+    "id": "platanus-esponsor",
+    "country": "Chile",
+    "descriptionOriginal": "Permite a creadores de contenido y talentos comenzar su ecommerce.",
     "tagsVia": "description",
-    "websiteStatus": "parked",
+    "alsoIn": [
+      "parallel18"
+    ],
+    "sameAs": [
+      "parallel18-esponsor"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Salduu",
+    "description": "profe.social is a social network for teachers: they share resources and experiences, get feedback on their own work and learn best practices from teachers around the world.",
+    "logo": "",
+    "website": "https://salduu.com/",
+    "sourceUrl": "https://platan.us/startups/salduu",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Education"
+    ],
+    "year": 2021,
+    "program": "Platanus 2021-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Angelo López Espíndola",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Benjamín Silva",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Angelo López",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/profe-social/",
+      "twitter": "https://x.com/salduu_com",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-salduu",
+    "country": "Chile",
+    "descriptionOriginal": "profe.social es una red social para profesores que buscan enriquecer su experiencia educativa a través de la colaboración con otros profesores. Comparte recursos y experiencias educativas para inspirar y ayudar a otros profesores de la comunidad, pero también para poder recibir feedback sobre tu propio trabajo. Conecta con profesores de todo el mundo para conocer mejores prácticas y llevarlas a tu sala de clases.",
+    "tagsVia": "description",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-salduu-profe-social"
+    ],
+    "foundersFrom": "500-salduu-profe-social",
+    "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
@@ -186,10 +248,10 @@
     "id": "platanus-plutto",
     "country": "Chile",
     "descriptionOriginal": "Plutto es una fintech que permite a instituciones realizar proceos de debida diligencia sobre clientes y proveedores, automatizar sus procesos de onboarding y mantenerse en cumplimiento con regulaciones locales",
+    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "yc-plutto"
     ],
@@ -197,67 +259,5 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q142342156"
-  },
-  {
-    "source": "platanus",
-    "name": "Salduu",
-    "description": "profe.social is a social network for teachers: they share resources and experiences, get feedback on their own work and learn best practices from teachers around the world.",
-    "logo": "",
-    "website": "https://salduu.com/",
-    "sourceUrl": "https://platan.us/startups/salduu",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Education"
-    ],
-    "year": 2021,
-    "program": "Platanus 2021-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Angelo López Espíndola",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Benjamín Silva",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Angelo López",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/profe-social/",
-      "twitter": "https://x.com/salduu_com",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-salduu",
-    "country": "Chile",
-    "descriptionOriginal": "profe.social es una red social para profesores que buscan enriquecer su experiencia educativa a través de la colaboración con otros profesores. Comparte recursos y experiencias educativas para inspirar y ayudar a otros profesores de la comunidad, pero también para poder recibir feedback sobre tu propio trabajo. Conecta con profesores de todo el mundo para conocer mejores prácticas y llevarlas a tu sala de clases.",
-    "alsoIn": [
-      "500"
-    ],
-    "tagsVia": "description",
-    "sameAs": [
-      "500-salduu-profe-social"
-    ],
-    "foundersFrom": "500-salduu-profe-social",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
   }
 ]
