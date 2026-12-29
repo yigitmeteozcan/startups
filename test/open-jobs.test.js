@@ -1,6 +1,6 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
-const { jobsPage, openJobs, isTitle } = require('../src/open-jobs');
+const { jobsPage, openJobs, isTitle, ownJobs, ownPage } = require('../src/open-jobs');
 const { checkSite, applyWebsites, pickSites, remember } = require('../src/websites');
 
 const own = (h) => /(^|\.)acme\.com$/.test(h);
@@ -24,6 +24,19 @@ test('open jobs: only a named job counts', () => {
   assert.deepEqual(openJobs('<p>There are no open positions at the moment</p><a href="/careers/x">Software Engineer</a>', at), []);
   for (const t of ['Solutions for developers', 'Meet our engineers', 'Content management', 'Yönetim Kurulu', 'How our designers work']) assert.ok(!isTitle(t), t);
   for (const t of ['Senior iOS Engineer', 'Stajyer', 'Satış Temsilcisi', 'Head of Sales', 'Elektronik Mühendisi']) assert.ok(isTitle(t), t);
+});
+
+test('open jobs: a job site lists the jobs of others, and a slogan is no job', () => {
+  assert.deepEqual(ownJobs(['Internship'], 'https://youth.example/en/jobs/', 'Career platform for students'), []);
+  assert.deepEqual(ownJobs(['Data Engineer'], 'https://hr.example/careers', 'Career platform for students'), ['Data Engineer']);
+  assert.deepEqual(ownJobs([': Head of Finance', 'Geliştirici DNA’sı', 'Uzman olarak çalışmak', 'Asistan Arıyoruz'], 'https://a.example/kariyer', 'Robots'), ['Head of Finance', 'Asistan']);
+});
+
+test('open jobs: a page of the firm that bought the startup is not its own', () => {
+  assert.ok(ownPage('https://jobs.kolay.com/', 'http://kolay.com'));
+  assert.ok(ownPage('https://skym.ai/careers', 'https://www.skym.tech'));
+  assert.ok(!ownPage('https://www.buyer.com/careers/', 'https://startup.com'));
+  assert.ok(!ownPage('https://buyer.com.tr/kariyer', 'https://startup.com.tr'));
 });
 
 test('open jobs: read with the website, put on the startup, and gone when it gets old', async () => {

@@ -37,7 +37,7 @@ const { SHARED_HOSTS } = require('./shared-hosts');
 const { profile } = require('./sources/yc-pages');
 const { placeOf, textOf } = require('./place');
 const { parksIn } = require('./park-address');
-const { jobsPage, openJobs } = require('./open-jobs');
+const { jobsPage, openJobs, ownJobs, ownPage } = require('./open-jobs');
 
 const FILE = path.join('data', '_state', 'websites.json');
 const UA = 'open-dataset-sync/1.0';
@@ -747,7 +747,8 @@ function applyWebsites(companies, state, now = Date.now()) {
     if (r.x && !c.social.twitter && belongs(r.x, c)) { c.social.twitter = r.x; count.twitter++; }
     if (r.mail) { c.contactEmail = r.mail; count.contact++; }
     // Y Combinator lists the open jobs of its startups itself.
-    if (r.j > 0 && c.source !== 'yc' && c.status !== 'inactive' && c.listed !== false && now - Date.parse(r.ja) < HIRING_DAYS * 86400000) { Object.assign(c, { isHiring: true, openRoles: r.j, openJobs: r.jt, jobsUrl: r.ju, hiringVia: 'website' }); count.hiring = (count.hiring || 0) + 1; }
+    const open = r.j > 0 && ownPage(r.ju, c.website) && (c.status !== 'acquired' || letters(r.ju).includes(letters(c.name))) ? ownJobs(r.jt, r.ju, `${c.description || ''} ${r.d || ''}`) : [];
+    if (open.length && c.source !== 'yc' && c.status !== 'inactive' && c.listed !== false && now - Date.parse(r.ja) < HIRING_DAYS * 86400000) { Object.assign(c, { isHiring: true, openRoles: r.j - r.jt.length + open.length, openJobs: open, jobsUrl: r.ju, hiringVia: 'website' }); count.hiring = (count.hiring || 0) + 1; }
     if (r.d && letters(r.d) !== letters(c.name) && wantsText(c) && !UNSURE_SITES.has(own.get(c)) && !EMPTY_TEXT.test(r.d.trim()) && !NEWS_PAGE.test(c.website)) {
       const start = letters(String(c.description).replace(/(\.\.\.|…)$/, '')).slice(0, 25);
       // A cut-off text is only completed by the same text in full.

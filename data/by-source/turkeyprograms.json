@@ -807,7 +807,8 @@
     "country": "Turkey",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "contactEmail": "info@alacamaker.com"
   },
   {
     "source": "turkeyprograms",
@@ -2219,7 +2220,17 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
-    "contactEmail": "info@blueforgetech.com"
+    "contactEmail": "info@blueforgetech.com",
+    "isHiring": true,
+    "openRoles": 4,
+    "openJobs": [
+      "Robotics Software Developer",
+      "Hardware Design Engineer",
+      "CFD Engineer",
+      "Internship Program"
+    ],
+    "jobsUrl": "https://www.blueforgetech.com/tr/kariyer/",
+    "hiringVia": "website"
   },
   {
     "source": "turkeyprograms",
@@ -3603,13 +3614,13 @@
     "alsoIn": [
       "turkeyraised"
     ],
-    "sameAs": [
-      "turkeyraised-conectohub"
-    ],
     "status": "acquired",
     "acquirer": "idenfit",
     "acquiredYear": 2025,
     "acquiredSource": "https://funding.tech.eu/companies/conectohub-e2b20487",
+    "sameAs": [
+      "turkeyraised-conectohub"
+    ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-26"
   },
@@ -5825,7 +5836,12 @@
     "founders": [
       {
         "name": "Olcay Silahlı",
-        "role": "Founder",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Arda Eren",
+        "role": "",
         "linkedin": ""
       }
     ],
@@ -5847,10 +5863,13 @@
       "vc212"
     ],
     "sameAs": [
+      "500-fazla-gida",
+      "plugandplay-fazla-g-da",
       "vc212-fazla",
-      "turkeyraised-fazla"
+      "turkeyraised-fazla",
+      "turkeyraised-fazla-gida"
     ],
-    "foundersFrom": "turkeyraised-fazla",
+    "foundersFrom": "500-fazla-gida",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "fazla.com",
@@ -6465,7 +6484,17 @@
     ],
     "foundersFrom": "yc-freya",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "isHiring": true,
+    "openRoles": 4,
+    "openJobs": [
+      "EVERYTHING Engineer",
+      "Forward Deployed Engineer",
+      "DevOps Engineer",
+      "AI Researcher, Voice & Self-Improving Agents"
+    ],
+    "jobsUrl": "https://www.freyavoice.ai/careers",
+    "hiringVia": "website"
   },
   {
     "source": "turkeyprograms",
@@ -8041,7 +8070,15 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
-    "contactEmail": "info@invosan.com"
+    "contactEmail": "info@invosan.com",
+    "isHiring": true,
+    "openRoles": 2,
+    "openJobs": [
+      "Kurumsal Satış Yöneticisi",
+      "Uygulama ve Müşteri Destek Uzmanı"
+    ],
+    "jobsUrl": "https://invosan.com/kariyer",
+    "hiringVia": "website"
   },
   {
     "source": "turkeyprograms",
@@ -8722,7 +8759,14 @@
       "pilot-klart-ai"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "isHiring": true,
+    "openRoles": 1,
+    "openJobs": [
+      "Account Executive — Enterprise"
+    ],
+    "jobsUrl": "https://www.klartai.com/careers",
+    "hiringVia": "website"
   },
   {
     "source": "turkeyprograms",
@@ -8884,7 +8928,7 @@
     "country": "Turkey",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "turkeyprograms",
@@ -9555,9 +9599,9 @@
     ],
     "websiteFrom": "500-mall-iq",
     "foundersFrom": "500-mall-iq",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@malliq.com"
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-29",
+    "websiteMovedTo": "locatiq.com"
   },
   {
     "source": "turkeyprograms",
@@ -13103,6 +13147,13 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hello@pivony.com",
+    "isHiring": true,
+    "openRoles": 1,
+    "openJobs": [
+      "Sonic Marketing & Sales Intern (Part-time)"
+    ],
+    "jobsUrl": "https://pivony.com/careers",
+    "hiringVia": "website",
     "rounds": [
       {
         "date": "2021-05-04",
@@ -14954,7 +15005,7 @@
     "country": "Turkey",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "turkeyprograms",
@@ -15467,6 +15518,17 @@
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "skymod.ai",
     "contactEmail": "hello@skymod.ai",
+    "isHiring": true,
+    "openRoles": 5,
+    "openJobs": [
+      "DevOps & Cloud Security Engineer",
+      "Project Manager",
+      "Business Operations Specialist | BizOps & CEO Office",
+      "Long-Term Test Engineer Intern",
+      "Account Executive"
+    ],
+    "jobsUrl": "https://skymod.ai/careers",
+    "hiringVia": "website",
     "rounds": [
       {
         "date": "2025-11-28",
@@ -16099,7 +16161,7 @@
       "lonca-sweephy"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "turkeyprograms",
@@ -18451,7 +18513,14 @@
     "country": "Turkey",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "isHiring": true,
+    "openRoles": 1,
+    "openJobs": [
+      "Ege Bölgesi Saha Yöneticisi"
+    ],
+    "jobsUrl": "https://vigovigo.com/kariyer/",
+    "hiringVia": "website"
   },
   {
     "source": "turkeyprograms",
@@ -19217,7 +19286,7 @@
       "pilot-xena-vision"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-25"
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "turkeyprograms",

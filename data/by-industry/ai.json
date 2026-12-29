@@ -101383,7 +101383,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Tyler Bosmeny"
+    "partner": "Tyler Bosmeny",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "yc",
@@ -125778,7 +125780,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Brad Flora"
+    "partner": "Brad Flora",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "yc",
@@ -133243,7 +133247,9 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Raphael Schaad",
-    "newSince": "2026-12-29"
+    "newSince": "2026-12-29",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "yc",
@@ -142309,9 +142315,9 @@
       "vc212-mall-iq"
     ],
     "websiteFrom": "500-mall-iq",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@malliq.com"
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-29",
+    "websiteMovedTo": "locatiq.com"
   },
   {
     "id": "alchemist-particle-one",
@@ -142583,6 +142589,15 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@werover.com",
+    "isHiring": true,
+    "openRoles": 3,
+    "openJobs": [
+      "QA Intern",
+      "Machine Learning & Data Intern",
+      "Software Development Intern"
+    ],
+    "jobsUrl": "https://www.werover.com/careers",
+    "hiringVia": "website",
     "rounds": [
       {
         "date": "2025-05-28",
@@ -279508,7 +279523,7 @@
       "turkeyprograms-xena-vision"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-25"
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "qnbeyond",
@@ -279628,11 +279643,11 @@
     "alsoIn": [
       "turkeyraised"
     ],
+    "status": "acquired",
+    "acquirer": "iMerit",
     "sameAs": [
       "turkeyraised-ango-ai"
     ],
-    "status": "acquired",
-    "acquirer": "iMerit",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -280149,13 +280164,13 @@
     "alsoIn": [
       "turkeyraised"
     ],
-    "sameAs": [
-      "turkeyraised-mindbehind"
-    ],
     "status": "acquired",
     "acquirer": "Insider",
     "acquiredYear": 2023,
     "acquiredSource": "https://funding.tech.eu/companies/mindbehind-060ffa18",
+    "sameAs": [
+      "turkeyraised-mindbehind"
+    ],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-24",
     "websiteMovedTo": "insiderone.com"
@@ -282137,9 +282152,9 @@
     ],
     "websiteFrom": "500-mall-iq",
     "foundersFrom": "500-mall-iq",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@malliq.com"
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-29",
+    "websiteMovedTo": "locatiq.com"
   },
   {
     "source": "turkeyprograms",
@@ -283587,7 +283602,7 @@
       "pilot-xena-vision"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-25"
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "vc212",
@@ -284156,9 +284171,9 @@
       "turkeyprograms-mall-iq"
     ],
     "foundersFrom": "500-mall-iq",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@malliq.com"
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-29",
+    "websiteMovedTo": "locatiq.com"
   },
   {
     "source": "vc212",
@@ -284779,6 +284794,15 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@werover.com",
+    "isHiring": true,
+    "openRoles": 3,
+    "openJobs": [
+      "QA Intern",
+      "Machine Learning & Data Intern",
+      "Software Development Intern"
+    ],
+    "jobsUrl": "https://www.werover.com/careers",
+    "hiringVia": "website",
     "rounds": [
       {
         "date": "2025-05-28",
@@ -285741,6 +285765,13 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-24",
+    "isHiring": true,
+    "openRoles": 1,
+    "openJobs": [
+      "Weather Research and Forecasting (WRF) Specialist"
+    ],
+    "jobsUrl": "https://www.buluttan.com/company/careers",
+    "hiringVia": "website",
     "rounds": [
       {
         "date": "2025-12-24",
@@ -285803,6 +285834,17 @@
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "skymod.ai",
     "contactEmail": "hello@skymod.ai",
+    "isHiring": true,
+    "openRoles": 5,
+    "openJobs": [
+      "DevOps & Cloud Security Engineer",
+      "Project Manager",
+      "Business Operations Specialist | BizOps & CEO Office",
+      "Long-Term Test Engineer Intern",
+      "Account Executive"
+    ],
+    "jobsUrl": "https://skymod.ai/careers",
+    "hiringVia": "website",
     "rounds": [
       {
         "date": "2025-11-28",

@@ -23,7 +23,7 @@ const NOT_A_BOARD = /^(www|app|api|assets|embed|static|cdn|help|support|j|widget
 
 // The words a job title is made of, in English and Turkish.
 const ROLE = /\b(engineers?|developers?|designers?|managers?|analysts?|scientists?|specialists?|architects?|consultants?|interns?|internship|representatives?|assistants?|directors?|officers?|recruiters?|accountants?|marketers?|strategists?|producers?|artists?|animators?|testers?|administrators?|coordinators?|researchers?|technicians?|operators?|editors?|writers?|head of|lead|devops|sdet|sre|product owner|scrum master|account executives?|muhendis(i|leri)?|gelistirici(si)?|yazilimci|tasarimci(si)?|uzman(i|lari)?|yonetici(si)?|mudur(u)?|analist(i)?|stajyer(i)?|staj|danisman(i)?|temsilci(si)?|sorumlu(su)?|teknisyen(i)?|tekniker(i)?|operator(u)?|asistan(i)?|direktor(u)?|koordinator(u)?|arastirmaci|muhasebeci|entwickler(in)?|ingenieur(in)?|werkstudent(in)?|praktikant(in)?)\b/;
-const NOT_A_JOB = /\?|!|\b(our|your|we|you|us|how|why|what|meet|read|learn|see|all|view|browse|become|find|blog|news|solutions?|platform|software for|for (developers|engineers|designers|managers|marketers)|bizim|nasil|neden|tum|hakkinda|cozum(ler|leri)?|yonetim (kurulu|sistemi))\b/;
+const NOT_A_JOB = /\?|!|\b(our|your|we|you|us|how|why|what|meet|read|learn|see|all|view|browse|become|find|blog|news|solutions?|platform|software for|for (developers|engineers|designers|managers|marketers)|bizim|nasil|neden|tum|hakkinda|cozum(ler|leri)?|yonetim (kurulu|sistemi)|dna|olarak|calismak)\b/;
 const NONE = /(no (current |open )?(open )?(positions?|jobs?|roles?|vacanc(y|ies)|openings?)( are)?( currently| available| open| at the| right)|(currently|right now),? (we )?(have|there are) no|not (currently )?hiring|acik (bir )?pozisyon(umuz)? (bulunmamak|yok)|acik (is )?ilan(imiz)? (bulunmamak|yok)|keine offenen stellen)/;
 const APPLY = /\b(apply|basvur|hemen basvur|bewerben|postuler|candidatar)/;
 
@@ -32,6 +32,18 @@ const inner = (html) => cleanText(String(html).replace(/<(script|style|svg)\b[\s
 const links = (html, base) => [...html.matchAll(/<a\b([^>]*?\s)?href\s*=\s*["']([^"']+)["'][^>]*>([\s\S]{0,3000}?)<\/a>/gi)].flatMap(([, , href, body]) => {
   try { const u = new URL(href.replace(/&amp;/g, '&'), base); return /^https?:$/.test(u.protocol) ? [{ u, body }] : []; } catch (_) { return []; }
 });
+
+// What a startup's site said, as it is shown: its own jobs, not those a job site lists for others.
+const JOB_SITE = /\b(job|jobs|career|careers|internships?|talents?|recruit\w*|hiring|freelanc\w*|kariyer|is ilan\w*)\b/;
+const ownJobs = (titles, page, about) => (JOB_SITE.test(plain(about)) && /^\/(\w\w\/)?(jobs|is-?ilanlari)\b/.test(plain(new URL(page).pathname)) ? []
+  : (titles || []).map((t) => t.replace(/^[\s:–-]+/, '').replace(/\s+arıyoruz$/i, '').trim()).filter((t) => t && !NOT_A_JOB.test(plain(t))));
+
+// The page is on the startup's own address (jobs.a.com, a.ai for a.com), not on that of the firm that bought it.
+const brand = (url) => { try { return new URL(url).hostname.replace(/^www\./, '').split('.').slice(-3); } catch { return []; } };
+const ownPage = (page, site) => {
+  const [a, b] = [brand(page), brand(site)];
+  return b.slice(0, -1).some((x) => x.length > 3 && a.slice(0, -1).includes(x)) || (b.length > 1 && `.${a.join('.')}`.endsWith(`.${b.join('.')}`));
+};
 
 function boardOf(text) {
   for (const [name, re] of BOARDS) { const m = re.exec(text); if (m && !NOT_A_BOARD.test(m[1])) return `${name}:${m[1]}`; }
@@ -77,4 +89,4 @@ function openJobs(html, url) {
   return [...found.values()];
 }
 
-module.exports = { jobsPage, openJobs, boardOf, isTitle };
+module.exports = { ownPage, ownJobs, jobsPage, openJobs, boardOf, isTitle };

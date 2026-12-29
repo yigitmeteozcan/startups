@@ -4,7 +4,7 @@ _Auto-generated from the dataset on 2026-12-29._
 
 | Metric | Count |
 |---|---|
-| Startups | **37,748** |
+| Startups | **37,747** |
 | Portfolio entries (a startup in two accelerators has two) | **41,166** |
 | 🦄 Unicorns ($1B+) | **427** |
 | 💰 Exits | **3945** |
