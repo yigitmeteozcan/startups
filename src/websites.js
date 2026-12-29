@@ -351,7 +351,7 @@ function onlyProfile(html, kind) {
 }
 
 // How we look for a technopark on a site. Sites looked at in an earlier way are asked again.
-const SEAT_LOOK = 2;
+const SEAT_LOOK = 3; // 3: a park's own street and number count too
 // The same for what a company does: a site that said nothing to an earlier way of reading.
 const DEEP_LOOK = 2;
 

@@ -267,7 +267,7 @@ test('the same answer again keeps the published day for four weeks', () => {
   assert.equal(remember(again, { s: 'ok' }, d('2027-01-05')).at, '2027-01-05');
   assert.equal(remember(again, { s: 'ok' }, d('2027-01-05')).n, undefined);
   const list = [company({ id: 'a', website: 'https://acme.io', country: 'Turkey', description: 'Text' })];
-  assert.equal(pickSites(list, { 'acme.io': { ...again, c: 'Turkey', pk: '', pv: 2, ja: '2026-12-15' } }, { now: d('2026-12-20'), refreshDays: 14 }).length, 0, 'counted from the last look');
+  assert.equal(pickSites(list, { 'acme.io': { ...again, c: 'Turkey', pk: '', pv: 3, ja: '2026-12-15' } }, { now: d('2026-12-20'), refreshDays: 14 }).length, 0, 'counted from the last look');
   assert.equal(pickSites(list, { 'acme.io': { ...again, c: 'Turkey' } }, { now: d('2026-12-20'), refreshDays: 14 }).length, 1, 'its address was not read for a technopark yet');
 });
 
@@ -394,7 +394,7 @@ test('the technopark in the address of a Turkish company is read from its home p
 test('a company asked about its technopark in an earlier way is asked again, once', () => {
   const list = [company({ id: 'm', name: 'm', website: 'https://m.io', atPark: true, newToParks: true, country: 'Turkey', description: 'We make robots.' })];
   const asked = (r) => pickSites(list, { 'm.io': { at: '2026-12-20', ja: '2026-12-20', c: 'Turkey', f: 0, nm: '', ...r } }, { now: Date.parse('2026-12-23') }).length;
-  assert.deepEqual([asked({ s: 'ok', pk: '' }), asked({ s: 'ok', pk: '', pv: 2 }), asked({ s: 'ok', pk: 'ytu' }), asked({ s: 'unknown', why: 'timeout' }), asked({ s: 'unknown', why: 'timeout', pt: 2 }), asked({ s: 'ok', pk: '', pt: 2 })], [1, 0, 0, 1, 0, 0]);
+  assert.deepEqual([asked({ s: 'ok', pk: '' }), asked({ s: 'ok', pk: '', pv: 3 }), asked({ s: 'ok', pk: 'ytu' }), asked({ s: 'unknown', why: 'timeout' }), asked({ s: 'unknown', why: 'timeout', pt: 3 }), asked({ s: 'ok', pk: '', pt: 3 })], [1, 0, 0, 1, 0, 0]);
 });
 
 test('a technopark company whose page is all boxes, or has no menu to follow, is still read', async () => {

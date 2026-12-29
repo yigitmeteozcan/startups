@@ -110,6 +110,19 @@ const PARKS = [
   ['aybu', /yildirim beyazit univ|\baybu tekno/],
 ];
 
+// The street and number of a park's own buildings, for a page that leaves the word
+// "teknopark" out: "Akademi Mah. Gürbulut Sk. No:67". Only streets where the number
+// belongs to the park alone.
+const STREETS = [
+  ['ankara', /cevdet kara\b.{0,40}\b35(?!\d)/],
+  ['konya', /gurbulut\b.{0,30}\b67(?!\d)/],
+  ['ege', /\b172 ?\/ ?(?:67|14)\b.{0,80}bornova|bornova.{0,80}\b172 ?\/ ?(?:67|14)\b/],
+  ['bogazici', /rasathane.{0,70}\b104 ?\/ ?1[23](?!\d)|bebek yolu.{0,25}\b2 ?\/ ?5(?!\d)/],
+  ['ytu', /(?:cifte ?havuzlar|eski londra asf).{0,60}\b151(?!\d)/],
+  ['pamukkale', /huseyin yilmaz c.{0,25}\b67(?!\d)/],
+  ['budotek', /\bdes ?-? ?2\.? ?c(?:ad|d).{0,20}\b8(?!\d)/],
+];
+
 // A list of parks (partners, references) is no address: more than two say nothing.
 function parksIn(text, { before = 120, after = 110 } = {}) {
   const t = plainLetters(text), out = new Set();
@@ -119,6 +132,7 @@ function parksIn(text, { before = 120, after = 110 } = {}) {
     const hit = PARKS.find(([, re]) => re.test(near));
     if (hit) out.add(hit[0]);
   }
+  for (const [id, re] of STREETS) if (re.test(t)) out.add(id);
   return out.size > 2 ? [] : [...out];
 }
 
