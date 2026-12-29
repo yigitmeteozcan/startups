@@ -126497,7 +126497,12 @@
     },
     "id": "workup-cognitiwe",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-cognitiwe"
+    ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-27",
     "rounds": [
@@ -129469,7 +129474,23 @@
     },
     "id": "turkeyprograms-bounce-watch",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-06-27",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "Aylin Kosova Bilgin",
+          "Gülin Yücel",
+          "Dora Güçsav",
+          "Deniz Güven",
+          "Süha Güçsav",
+          "Can Üzel"
+        ],
+        "url": "https://funding.tech.eu/deals/5F4432D0-09C5-418A-8A70-ED4249E0FC2D"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -130045,6 +130066,41 @@
     "id": "turkeyprograms-eachlabs",
     "country": "Turkey",
     "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-11-18",
+        "stage": "Seed",
+        "amountEur": 6382203,
+        "investors": [
+          "Revo Capital",
+          "European Bank for Reconstruction and Development (EBRD)"
+        ],
+        "url": "https://funding.tech.eu/deals/857E7D41-4DEE-40C2-ACAA-B06DED5F3CFC"
+      },
+      {
+        "date": "2025-02-20",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "Nevzat Aydın",
+          "Korhan Erçin",
+          "Cihat İmamoğlu",
+          "Gökben Demir",
+          "Dara Hızveren",
+          "Gertjan Ndoja",
+          "Kristian Serani",
+          "ENA Venture Capital",
+          "Right Side Capital Management",
+          "Orçun Şimşek",
+          "Treeo VC",
+          "Begim Başlıgil",
+          "Serra Küçükoğlu",
+          "Silva Ndoja",
+          "Galip Selçuk"
+        ],
+        "url": "https://funding.tech.eu/deals/124BBEFB-81F9-4140-843D-C4AB810C23D4"
+      }
+    ],
     "foundersVia": "news"
   },
   {
@@ -131038,7 +131094,22 @@
     },
     "id": "turkeyprograms-minted-connect",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-01-07",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Insha Ventures",
+          "Forinvest",
+          "APY Ventures",
+          "Tmob",
+          "Kayacan Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/C3EECC31-3DD2-40E0-B7DC-FC51A59A064B"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -131866,13 +131937,24 @@
     "id": "turkeyprograms-transferchain",
     "country": "Turkey",
     "alsoIn": [
-      "qnbeyond"
+      "qnbeyond",
+      "turkeyraised"
     ],
     "sameAs": [
-      "qnbeyond-transferchain"
+      "qnbeyond-transferchain",
+      "turkeyraised-transferchain"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-25"
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2021-12-13",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/128BAA30-FC5E-4E85-95BB-5E17DD8BC5AF"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -132539,6 +132621,77 @@
     }
   },
   {
+    "id": "turkeyraised-lumnion",
+    "source": "turkeyraised",
+    "name": "Lumnion",
+    "description": "Domestic risk pricing platform focusing on the insurance industry.",
+    "logo": "",
+    "website": "http://www.lumnion.com",
+    "sourceUrl": "https://funding.tech.eu/deals/D73D51C6-E05B-4B18-8BD1-4C3959F9ED37",
+    "location": "Munich, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/lumnion",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [
+      "itucekirdek",
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "itucekirdek-lumnion",
+      "turkeyprograms-lumnion"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-04-22",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Re-Pie",
+          "Sharks & Partners"
+        ],
+        "unnamedInvestors": [
+          "Existing investors"
+        ],
+        "url": "https://funding.tech.eu/deals/D73D51C6-E05B-4B18-8BD1-4C3959F9ED37"
+      },
+      {
+        "date": "2024-03-08",
+        "stage": "",
+        "amountEur": 914746,
+        "investors": [
+          "Innovative Venture Capital Investment Fund",
+          "Maxis Girişim Girişim Portföy Yönetimi A.Ş."
+        ],
+        "url": "https://funding.tech.eu/deals/AC962887-B848-497B-BB57-AA75B6AEDF5D"
+      }
+    ]
+  },
+  {
     "source": "turkeyraised",
     "name": "Qubitrium",
     "description": "Startup that provides services in the fields of quantum cryptography, communication, and quantum sensing.",
@@ -132685,6 +132838,86 @@
           "APY Ventures"
         ],
         "url": "https://funding.tech.eu/deals/F05E010B-735C-4DB9-BB1C-DA9632E76495"
+      }
+    ]
+  },
+  {
+    "id": "turkeyraised-mindsite",
+    "source": "turkeyraised",
+    "name": "Mindsite",
+    "description": "eCommerce Fundamentals Analytics Platform.",
+    "logo": "",
+    "website": "https://www.themindsite.com",
+    "sourceUrl": "https://funding.tech.eu/deals/FEF778F0-6B20-4BA2-AD9B-ACD68BCCA118",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/themindsite",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-mindsite"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "contactEmail": "info@themindsite.com",
+    "rounds": [
+      {
+        "date": "2026-01-14",
+        "stage": "",
+        "amountEur": 1716591,
+        "investors": [
+          "Finberg",
+          "Future Impact Fund",
+          "LEAP Investment",
+          "Ömer Hayrı Erkmen",
+          "Sharks & Partners",
+          "Teknoloji Yatırım",
+          "Technology and Innovation Fund",
+          "TT Ventures GSYF",
+          "Vestel Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/FEF778F0-6B20-4BA2-AD9B-ACD68BCCA118"
+      },
+      {
+        "date": "2024-07-01",
+        "stage": "",
+        "amountEur": 1395998,
+        "investors": [
+          "Finberg",
+          "Future Impact GSYF",
+          "Ömer Hayri Erkmen",
+          "Tacirler Portfolio Management",
+          "Technology Investment TTGV1 Fund",
+          "TT Ventures",
+          "Utku Öz",
+          "Vestel Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/75AE63F8-1BDF-4D58-812B-B07067E1DE0B"
       }
     ]
   },
@@ -134063,6 +134296,63 @@
     ]
   },
   {
+    "id": "turkeyraised-vinter",
+    "source": "turkeyraised",
+    "name": "Vinter",
+    "description": "Recruitment platform.",
+    "logo": "",
+    "website": "https://vinter.me",
+    "sourceUrl": "https://funding.tech.eu/deals/01C3B1F8-98BD-4375-9B68-709C3D91A080",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "HRtech"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/vinter-me",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [
+      "turkeyprograms"
+    ],
+    "sameAs": [
+      "turkeyprograms-vinter"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "websiteMovedTo": "vinter.pro",
+    "contactEmail": "info@vinter.me",
+    "rounds": [
+      {
+        "date": "2024-11-27",
+        "stage": "Seed",
+        "amountEur": 1400000,
+        "investors": [
+          "ALCORA"
+        ],
+        "url": "https://funding.tech.eu/deals/01C3B1F8-98BD-4375-9B68-709C3D91A080"
+      }
+    ]
+  },
+  {
     "source": "turkeyraised",
     "name": "Kalder",
     "description": "Kalder is a platform that enables brands to launch automated partner rewards programs.",
@@ -135391,6 +135681,59 @@
           "Nevzat Aydın"
         ],
         "url": "https://funding.tech.eu/deals/631718A1-3299-44C4-A4EA-BA048C1D3753"
+      }
+    ]
+  },
+  {
+    "id": "turkeyraised-bounce-watch",
+    "source": "turkeyraised",
+    "name": "Bounce Watch",
+    "description": "Bounce Watch aims to transform the venture capital landscape with its real-time alternative data and actionable insights. The platform simplifies investor access to crucial insights for data-driven investment decisions.",
+    "logo": "",
+    "website": "https://www.bouncewatch.com",
+    "sourceUrl": "https://funding.tech.eu/deals/5F4432D0-09C5-418A-8A70-ED4249E0FC2D",
+    "location": "Amsterdam, Netherlands",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-06-27",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "Aylin Kosova Bilgin",
+          "Can Üzel",
+          "Deniz Güven",
+          "Dora Güçsav",
+          "Gülin Yücel",
+          "Süha Güçsav"
+        ],
+        "url": "https://funding.tech.eu/deals/5F4432D0-09C5-418A-8A70-ED4249E0FC2D"
       }
     ]
   },
@@ -136858,6 +137201,68 @@
           "friends & family"
         ],
         "url": "https://funding.tech.eu/deals/EE46E1E7-8FC4-4CDB-BFB1-108CECB32469"
+      }
+    ]
+  },
+  {
+    "id": "turkeyraised-cognitiwe",
+    "source": "turkeyraised",
+    "name": "Cognitiwe",
+    "description": "Cognitiwe offers artificial intelligence solutions in the field of visual data processing and analysis.",
+    "logo": "",
+    "website": "https://cognitiwe.ai",
+    "sourceUrl": "https://funding.tech.eu/deals/F21B806F-414E-4727-A7C6-22DE54B7DF3A",
+    "location": "Tallinn, Estonia",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2024,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-cognitiwe"
+    ],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-27",
+    "rounds": [
+      {
+        "date": "2024-02-21",
+        "stage": "",
+        "amountEur": 971413,
+        "investors": [
+          "Caucasus Ventures",
+          "DOMiNO Ventures",
+          "Eleven Ventures",
+          "Flat6Labs",
+          "TechOne VC"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/F21B806F-414E-4727-A7C6-22DE54B7DF3A"
       }
     ]
   },

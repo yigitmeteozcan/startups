@@ -104006,11 +104006,13 @@
     "country": "Turkey",
     "alsoIn": [
       "era",
-      "itucekirdek"
+      "itucekirdek",
+      "turkeyraised"
     ],
     "sameAs": [
       "itucekirdek-intenseye",
-      "era-intenseye"
+      "era-intenseye",
+      "turkeyraised-intenseye"
     ],
     "foundersFrom": "era-intenseye",
     "websiteStatus": "ok",
@@ -122754,7 +122756,12 @@
     },
     "id": "workup-mindsite",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-mindsite"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
     "contactEmail": "info@themindsite.com",
@@ -123467,14 +123474,25 @@
     "id": "kworks-bugbounter",
     "country": "Turkey",
     "alsoIn": [
-      "alchemist"
+      "alchemist",
+      "turkeyraised"
     ],
     "sameAs": [
-      "alchemist-bugbounter"
+      "alchemist-bugbounter",
+      "turkeyraised-bugbounter"
     ],
     "foundersFrom": "alchemist-bugbounter",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-25"
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2021-12-22",
+        "stage": "",
+        "amountEur": 340000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/10ECFD22-9755-4048-B8EC-0D9A6830AF6E"
+      }
+    ]
   },
   {
     "source": "kworks",
@@ -127386,6 +127404,99 @@
         ],
         "url": "https://webrazzi.com/2020/01/15/getir-seri-a-temmuz/",
         "by": "webrazzi.com"
+      }
+    ]
+  },
+  {
+    "id": "turkeyraised-wewalk",
+    "source": "turkeyraised",
+    "name": "WeWALK",
+    "description": "WeWALK is a startup developing a smart cane for the visually-impaired.",
+    "logo": "",
+    "website": "https://www.wewalk.io",
+    "sourceUrl": "https://funding.tech.eu/deals/BFC49ADE-62FA-4A6D-B124-0D247B17756D",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech"
+    ],
+    "year": 2020,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "founded": 2017,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2024-02-28",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "NEC X"
+        ],
+        "url": "https://funding.tech.eu/deals/BFC49ADE-62FA-4A6D-B124-0D247B17756D"
+      },
+      {
+        "date": "2022-12-08",
+        "stage": "",
+        "amountEur": 2318626,
+        "investors": [
+          "APY Ventures",
+          "İlkay Gündoğan",
+          "KHP Ventures",
+          "Nesta Impact Investments"
+        ],
+        "url": "https://funding.tech.eu/deals/59E39A34-CA0B-4B02-8DBA-0C003ADC7085"
+      },
+      {
+        "date": "2022-11-29",
+        "stage": "",
+        "amountEur": 2411731,
+        "investors": [
+          "APY Ventures",
+          "Ilkay Gundogan",
+          "IT Valley Fund",
+          "King's Health Partners",
+          "Nesta Impact Ventures",
+          "Vestel Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/F8E82E52-5A09-4358-B0C7-3389F924B163"
+      },
+      {
+        "date": "2022-07-04",
+        "stage": "",
+        "amountEur": 1977664,
+        "investors": [
+          "UK Research and Innovation (UKRI)"
+        ],
+        "url": "https://funding.tech.eu/deals/65F05F0D-C8E5-4E8F-B900-CD8DFD52415F"
+      },
+      {
+        "date": "2020-09-06",
+        "stage": "Seed",
+        "amountEur": 671704,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/A98A0E35-A5A7-4EBB-EB7B-08D91092C887"
       }
     ]
   },

@@ -152906,11 +152906,13 @@
     "id": "founderinstitute-quin-ai",
     "country": "Turkey",
     "alsoIn": [
+      "turkeyraised",
       "workup"
     ],
     "tagsVia": "description",
     "sameAs": [
-      "workup-quin-ai"
+      "workup-quin-ai",
+      "turkeyraised-quin-ai"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
@@ -275451,7 +275453,12 @@
     },
     "id": "workup-cognitiwe",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-cognitiwe"
+    ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-27",
     "rounds": [
@@ -281458,6 +281465,41 @@
     "id": "turkeyprograms-eachlabs",
     "country": "Turkey",
     "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-11-18",
+        "stage": "Seed",
+        "amountEur": 6382203,
+        "investors": [
+          "Revo Capital",
+          "European Bank for Reconstruction and Development (EBRD)"
+        ],
+        "url": "https://funding.tech.eu/deals/857E7D41-4DEE-40C2-ACAA-B06DED5F3CFC"
+      },
+      {
+        "date": "2025-02-20",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "Nevzat Aydın",
+          "Korhan Erçin",
+          "Cihat İmamoğlu",
+          "Gökben Demir",
+          "Dara Hızveren",
+          "Gertjan Ndoja",
+          "Kristian Serani",
+          "ENA Venture Capital",
+          "Right Side Capital Management",
+          "Orçun Şimşek",
+          "Treeo VC",
+          "Begim Başlıgil",
+          "Serra Küçükoğlu",
+          "Silva Ndoja",
+          "Galip Selçuk"
+        ],
+        "url": "https://funding.tech.eu/deals/124BBEFB-81F9-4140-843D-C4AB810C23D4"
+      }
+    ],
     "foundersVia": "news"
   },
   {
@@ -283430,7 +283472,12 @@
     },
     "id": "turkeyprograms-vinter",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-vinter"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
     "websiteMovedTo": "vinter.pro",
@@ -286618,6 +286665,105 @@
         "url": "https://funding.tech.eu/deals/07D5B3D8-518C-4B4F-A5BA-372DCFD0F0DC"
       }
     ]
+  },
+  {
+    "id": "turkeyraised-intenseye",
+    "source": "turkeyraised",
+    "name": "Intenseye",
+    "description": "Intenseye is a workplace safety platform that uses computer vision AI and hardware devices to detect hazards and prevent injuries in industrial environments.",
+    "logo": "",
+    "website": "https://intenseye.com",
+    "sourceUrl": "https://funding.tech.eu/deals/5EAD51D2-CDFF-4C41-B126-D23F2E42BD6C",
+    "location": "New York, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Serhat Cillidag",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sercan Esen",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/intenseye/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [
+      "era",
+      "itucekirdek",
+      "pointnine"
+    ],
+    "sameAs": [
+      "itucekirdek-intenseye",
+      "era-intenseye",
+      "pointnine-intenseye"
+    ],
+    "foundersFrom": "era-intenseye",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "isHiring": true,
+    "openRoles": 2,
+    "openJobs": [
+      "Forward Deployed Engineer",
+      "Senior Software Engineer"
+    ],
+    "jobsUrl": "https://www.intenseye.com/careers",
+    "hiringVia": "website",
+    "rounds": [
+      {
+        "date": "2024-02-27",
+        "stage": "Series B",
+        "amountEur": 58953574,
+        "investors": [
+          "Air Street Capital",
+          "Insight Partners",
+          "Lightspeed Venture Partners",
+          "Point Nine"
+        ],
+        "url": "https://funding.tech.eu/deals/5EAD51D2-CDFF-4C41-B126-D23F2E42BD6C"
+      },
+      {
+        "date": "2021-09-21",
+        "stage": "Series A",
+        "amountEur": 21298347,
+        "investors": [
+          "Air Street Capital",
+          "Insight Partners",
+          "Point Nine"
+        ],
+        "url": "https://funding.tech.eu/deals/32BB252C-8A0E-4640-95FB-362FA4826915"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 11,
+      "times": 2,
+      "phase": "later"
+    }
   },
   {
     "source": "turkeyraised",

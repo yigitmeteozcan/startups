@@ -2599,7 +2599,23 @@
     },
     "id": "turkeyprograms-bounce-watch",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2024-06-27",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "Aylin Kosova Bilgin",
+          "Gülin Yücel",
+          "Dora Güçsav",
+          "Deniz Güven",
+          "Süha Güçsav",
+          "Can Üzel"
+        ],
+        "url": "https://funding.tech.eu/deals/5F4432D0-09C5-418A-8A70-ED4249E0FC2D"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -4730,6 +4746,41 @@
     "id": "turkeyprograms-eachlabs",
     "country": "Turkey",
     "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-11-18",
+        "stage": "Seed",
+        "amountEur": 6382203,
+        "investors": [
+          "Revo Capital",
+          "European Bank for Reconstruction and Development (EBRD)"
+        ],
+        "url": "https://funding.tech.eu/deals/857E7D41-4DEE-40C2-ACAA-B06DED5F3CFC"
+      },
+      {
+        "date": "2025-02-20",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "Nevzat Aydın",
+          "Korhan Erçin",
+          "Cihat İmamoğlu",
+          "Gökben Demir",
+          "Dara Hızveren",
+          "Gertjan Ndoja",
+          "Kristian Serani",
+          "ENA Venture Capital",
+          "Right Side Capital Management",
+          "Orçun Şimşek",
+          "Treeo VC",
+          "Begim Başlıgil",
+          "Serra Küçükoğlu",
+          "Silva Ndoja",
+          "Galip Selçuk"
+        ],
+        "url": "https://funding.tech.eu/deals/124BBEFB-81F9-4140-843D-C4AB810C23D4"
+      }
+    ],
     "foundersVia": "news"
   },
   {
@@ -9324,10 +9375,12 @@
     "id": "turkeyprograms-lumnion",
     "country": "Turkey",
     "alsoIn": [
-      "itucekirdek"
+      "itucekirdek",
+      "turkeyraised"
     ],
     "sameAs": [
-      "itucekirdek-lumnion"
+      "itucekirdek-lumnion",
+      "turkeyraised-lumnion"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -10248,7 +10301,22 @@
     },
     "id": "turkeyprograms-minted-connect",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2025-01-07",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Insha Ventures",
+          "Forinvest",
+          "APY Ventures",
+          "Tmob",
+          "Kayacan Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/C3EECC31-3DD2-40E0-B7DC-FC51A59A064B"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -17352,13 +17420,24 @@
     "id": "turkeyprograms-transferchain",
     "country": "Turkey",
     "alsoIn": [
-      "qnbeyond"
+      "qnbeyond",
+      "turkeyraised"
     ],
     "sameAs": [
-      "qnbeyond-transferchain"
+      "qnbeyond-transferchain",
+      "turkeyraised-transferchain"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-25"
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2021-12-13",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/128BAA30-FC5E-4E85-95BB-5E17DD8BC5AF"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -18596,7 +18675,12 @@
     },
     "id": "turkeyprograms-vinter",
     "country": "Turkey",
-    "alsoIn": [],
+    "alsoIn": [
+      "turkeyraised"
+    ],
+    "sameAs": [
+      "turkeyraised-vinter"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
     "websiteMovedTo": "vinter.pro",

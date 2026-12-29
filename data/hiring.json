@@ -102807,11 +102807,13 @@
     "country": "United States",
     "alsoIn": [
       "era",
-      "pointnine"
+      "pointnine",
+      "turkeyraised"
     ],
     "sameAs": [
       "era-intenseye",
-      "pointnine-intenseye"
+      "pointnine-intenseye",
+      "turkeyraised-intenseye"
     ],
     "foundersFrom": "era-intenseye",
     "websiteStatus": "ok",
@@ -103132,11 +103134,13 @@
     "country": "United States",
     "alsoIn": [
       "itucekirdek",
-      "pointnine"
+      "pointnine",
+      "turkeyraised"
     ],
     "sameAs": [
       "itucekirdek-intenseye",
-      "pointnine-intenseye"
+      "pointnine-intenseye",
+      "turkeyraised-intenseye"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -103342,11 +103346,13 @@
     "country": "Turkey",
     "alsoIn": [
       "era",
-      "itucekirdek"
+      "itucekirdek",
+      "turkeyraised"
     ],
     "sameAs": [
       "itucekirdek-intenseye",
-      "era-intenseye"
+      "era-intenseye",
+      "turkeyraised-intenseye"
     ],
     "foundersFrom": "era-intenseye",
     "websiteStatus": "ok",
@@ -105822,6 +105828,105 @@
         "url": "https://funding.tech.eu/deals/E60A849E-498D-4012-92AA-36E3E8BC51C1"
       }
     ]
+  },
+  {
+    "id": "turkeyraised-intenseye",
+    "source": "turkeyraised",
+    "name": "Intenseye",
+    "description": "Intenseye is a workplace safety platform that uses computer vision AI and hardware devices to detect hazards and prevent injuries in industrial environments.",
+    "logo": "",
+    "website": "https://intenseye.com",
+    "sourceUrl": "https://funding.tech.eu/deals/5EAD51D2-CDFF-4C41-B126-D23F2E42BD6C",
+    "location": "New York, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Serhat Cillidag",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Sercan Esen",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/intenseye/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [
+      "era",
+      "itucekirdek",
+      "pointnine"
+    ],
+    "sameAs": [
+      "itucekirdek-intenseye",
+      "era-intenseye",
+      "pointnine-intenseye"
+    ],
+    "foundersFrom": "era-intenseye",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "isHiring": true,
+    "openRoles": 2,
+    "openJobs": [
+      "Forward Deployed Engineer",
+      "Senior Software Engineer"
+    ],
+    "jobsUrl": "https://www.intenseye.com/careers",
+    "hiringVia": "website",
+    "rounds": [
+      {
+        "date": "2024-02-27",
+        "stage": "Series B",
+        "amountEur": 58953574,
+        "investors": [
+          "Air Street Capital",
+          "Insight Partners",
+          "Lightspeed Venture Partners",
+          "Point Nine"
+        ],
+        "url": "https://funding.tech.eu/deals/5EAD51D2-CDFF-4C41-B126-D23F2E42BD6C"
+      },
+      {
+        "date": "2021-09-21",
+        "stage": "Series A",
+        "amountEur": 21298347,
+        "investors": [
+          "Air Street Capital",
+          "Insight Partners",
+          "Point Nine"
+        ],
+        "url": "https://funding.tech.eu/deals/32BB252C-8A0E-4640-95FB-362FA4826915"
+      }
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 11,
+      "times": 2,
+      "phase": "later"
+    }
   },
   {
     "source": "turkeyraised",

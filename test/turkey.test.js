@@ -50,6 +50,12 @@ test('one round under two names of the company is one round, and a company has o
   assert.deepEqual(list.map((r) => [r.date, r.company, r.was, r.investors.join()]), [['2026-12-18', 'Acme Teknoloji', undefined, 'ABC,XYZ'], ['2026-12-18', 'Other', undefined, ''], ['2025-01-01', 'Acme Teknoloji', 'Oldname', '']]);
 });
 
+test('a Turkish startup with its office abroad is on the list, with the place of the office', () => {
+  const row = (company, companyId) => ({ company, companyId, date: '2026-01-27', country: 'United Kingdom', city: 'London', sectors: [], investors: [], url: `https://funding.tech.eu/deals/${company}` });
+  const list = turkishRounds({ rounds: [row('Flowla', 'CA1AB003-12B8-4DA9-A368-5F8D1C0C6E63'), row('Somebody', 'X')] });
+  assert.deepEqual(list.map((r) => [r.company, r.country, r.seat]), [['Flowla', 'Turkey', 'London, United Kingdom']]);
+});
+
 test('Turkish companies that raised are asked for a park address too, each website once', () => {
   assert.deepEqual(askAll({ A: { name: 'Acme', site: 'https://acme.com' }, B: { name: 'Bolt', site: 'https://bolt.com' }, C: { name: 'No site' } }, [['Acme AŞ', 'https://www.acme.com']]), [['Acme AŞ', 'https://www.acme.com'], ['Bolt', 'https://bolt.com']]);
 });

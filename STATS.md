@@ -4,12 +4,12 @@ _Auto-generated from the dataset on 2026-12-29._
 
 | Metric | Count |
 |---|---|
-| Startups | **37,748** |
-| Portfolio entries (a startup in two accelerators has two) | **41,167** |
+| Startups | **37,755** |
+| Portfolio entries (a startup in two accelerators has two) | **41,186** |
 | 🦄 Unicorns ($1B+) | **427** |
 | 💰 Exits | **3945** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **25,575** |
+| 👤 Founder profiles | **25,577** |
 | Current session | **0** |
 
 ## By source
@@ -27,7 +27,7 @@ _Auto-generated from the dataset on 2026-12-29._
 | antler | 1,119 |
 | kima | 1,015 |
 | a16z | 900 |
-| turkeyraised | 881 |
+| turkeyraised | 900 |
 | startx | 876 |
 | sosv | 793 |
 | ef | 546 |
@@ -93,13 +93,13 @@ _Auto-generated from the dataset on 2026-12-29._
 2017  ████████████░░░░░░░░░░░░░░░░ 1357
 2018  ██████████████░░░░░░░░░░░░░░ 1562
 2019  ██████████████████████░░░░░░ 2364
-2020  ███████████████████████░░░░░ 2470
-2021  ████████████████████████░░░░ 2660
-2022  ███████████████████████████░ 2933
-2023  ████████████████████████████ 3042
-2024  █████████████████████████░░░ 2679
-2025  █████████████████████░░░░░░░ 2234
-2026  ████████████████░░░░░░░░░░░░ 1740
+2020  ███████████████████████░░░░░ 2471
+2021  █████████████████████████░░░ 2664
+2022  ███████████████████████████░ 2937
+2023  ████████████████████████████ 3043
+2024  █████████████████████████░░░ 2684
+2025  █████████████████████░░░░░░░ 2237
+2026  ████████████████░░░░░░░░░░░░ 1742
 2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 44
 ```
 
@@ -107,7 +107,7 @@ _Auto-generated from the dataset on 2026-12-29._
 1. **United States** — 16605
 2. **Japan** — 3135
 3. **Spain** — 2941
-4. **Turkey** — 2148
+4. **Turkey** — 2167
 5. **United Kingdom** — 1797
 6. **France** — 1342
 7. **Canada** — 1243
@@ -147,7 +147,7 @@ _Auto-generated from the dataset on 2026-12-29._
 7. **Kima Ventures** — 1015
 8. **Andreessen Horowitz portfolio** — 900
 9. **StartX** — 876
-10. **Raised a round in Turkey** — 801
+10. **Raised a round in Turkey** — 821
 11. **EIC Accelerator** — 778
 12. **Entrepreneur First** — 546
 13. **Creative Destruction Lab Toronto** — 496
@@ -155,16 +155,16 @@ _Auto-generated from the dataset on 2026-12-29._
 15. **YC Winter 2022** — 401
 
 ## Top industries
-1. **AI** — 4859
-2. **Fintech** — 3681
+1. **AI** — 4860
+2. **Fintech** — 3683
 3. **SaaS** — 2511
 4. **Healthcare** — 1972
 5. **Artificial intelligence and machine learning** — 1686
 6. **Consumer** — 1460
 7. **Data** — 1303
 8. **Mobile** — 1249
-9. **Healthtech** — 1240
-10. **E-commerce** — 1192
+9. **Healthtech** — 1242
+10. **E-commerce** — 1193
 11. **Climate** — 1072
 12. **Health** — 962
 13. **Developer Tools** — 961
@@ -173,7 +173,7 @@ _Auto-generated from the dataset on 2026-12-29._
 16. **Manufacturing** — 839
 17. **Energy** — 833
 18. **Infrastructure** — 801
-19. **Gaming** — 792
+19. **Gaming** — 793
 20. **Robotics** — 710
 
 ## By region

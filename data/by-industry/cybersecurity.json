@@ -13010,15 +13010,26 @@
     },
     "country": "Turkey",
     "alsoIn": [
-      "kworks"
+      "kworks",
+      "turkeyraised"
     ],
     "tagsVia": "description",
     "sameAs": [
-      "kworks-bugbounter"
+      "kworks-bugbounter",
+      "turkeyraised-bugbounter"
     ],
     "websiteFrom": "kworks-bugbounter",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-25"
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2021-12-22",
+        "stage": "",
+        "amountEur": 340000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/10ECFD22-9755-4048-B8EC-0D9A6830AF6E"
+      }
+    ]
   },
   {
     "id": "alchemist-seccuri",
@@ -27493,13 +27504,24 @@
     "id": "qnbeyond-transferchain",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-transferchain"
+      "turkeyprograms-transferchain",
+      "turkeyraised-transferchain"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-25"
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2021-12-13",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/128BAA30-FC5E-4E85-95BB-5E17DD8BC5AF"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -27795,13 +27817,24 @@
     "id": "turkeyprograms-transferchain",
     "country": "Turkey",
     "alsoIn": [
-      "qnbeyond"
+      "qnbeyond",
+      "turkeyraised"
     ],
     "sameAs": [
-      "qnbeyond-transferchain"
+      "qnbeyond-transferchain",
+      "turkeyraised-transferchain"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-25"
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2021-12-13",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/128BAA30-FC5E-4E85-95BB-5E17DD8BC5AF"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -28802,6 +28835,78 @@
           "Fonbulucu"
         ],
         "url": "https://funding.tech.eu/deals/0D865750-1388-422B-85F1-6BED2E2FCF6E"
+      }
+    ]
+  },
+  {
+    "id": "turkeyraised-bugbounter",
+    "source": "turkeyraised",
+    "name": "BugBounter",
+    "description": "PaaS - crowdsourced testing that discovers your most critical cyber security vulnerabilities.",
+    "logo": "",
+    "website": "https://bugbounter.com",
+    "sourceUrl": "https://funding.tech.eu/deals/10ECFD22-9755-4048-B8EC-0D9A6830AF6E",
+    "location": "Tallinn, Estonia",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Cybersecurity"
+    ],
+    "year": 2021,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Arif Gurdenli",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Ozan Vakar",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Murat Lostar",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bugbounter",
+      "twitter": "https://x.com/bugbounterr",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [
+      "alchemist",
+      "kworks"
+    ],
+    "sameAs": [
+      "alchemist-bugbounter",
+      "kworks-bugbounter"
+    ],
+    "foundersFrom": "alchemist-bugbounter",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2021-12-22",
+        "stage": "",
+        "amountEur": 340000,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/10ECFD22-9755-4048-B8EC-0D9A6830AF6E"
       }
     ]
   },

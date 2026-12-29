@@ -102191,7 +102191,35 @@
     },
     "id": "workup-breathment",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-12-14",
+        "stage": "Seed",
+        "amountEur": 1200000,
+        "investors": [
+          "ZOHO VC",
+          "Diffusion Capital Partners",
+          "APY Ventures",
+          "İTÜ ARI Teknokent GSYF"
+        ],
+        "url": "https://funding.tech.eu/deals/5ADB4BBD-0EB3-4E4A-90C0-9E3218CCADF1"
+      },
+      {
+        "date": "2025-08-29",
+        "stage": "Pre-Seed",
+        "amountEur": 800000,
+        "investors": [
+          "Alihan Özbayrak",
+          "Meerkat Holding",
+          "Michael Friebe",
+          "Claudia Fell",
+          "Ipp Investment",
+          "SCE Freiraum Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/45AB161E-8183-4EED-80D9-7B5201C9150A"
+      }
+    ]
   },
   {
     "source": "workup",
@@ -102548,10 +102576,12 @@
     "id": "workup-neptune",
     "country": "Turkey",
     "alsoIn": [
-      "itucekirdek"
+      "itucekirdek",
+      "turkeyraised"
     ],
     "sameAs": [
-      "itucekirdek-neptune"
+      "itucekirdek-neptune",
+      "turkeyraised-neptune"
     ],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-25",
@@ -109608,6 +109638,74 @@
     ]
   },
   {
+    "id": "turkeyraised-breathment",
+    "source": "turkeyraised",
+    "name": "Breathment",
+    "description": "Offers digital home treatment solutions for chronic respiratory diseases such as COPD and asthma.",
+    "logo": "",
+    "website": "https://breathment.com",
+    "sourceUrl": "https://funding.tech.eu/deals/5ADB4BBD-0EB3-4E4A-90C0-9E3218CCADF1",
+    "location": "Munich, Germany",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-12-14",
+        "stage": "Seed",
+        "amountEur": 1200000,
+        "investors": [
+          "APY Ventures",
+          "Diffusion Capital Partners",
+          "İTÜ ARI Teknokent GSYF",
+          "ZOHO VC"
+        ],
+        "unnamedInvestors": [
+          "Angel Investors"
+        ],
+        "url": "https://funding.tech.eu/deals/5ADB4BBD-0EB3-4E4A-90C0-9E3218CCADF1"
+      },
+      {
+        "date": "2025-08-29",
+        "stage": "Pre-Seed",
+        "amountEur": 800000,
+        "investors": [
+          "Alihan Özbayrak",
+          "Claudia Fell",
+          "Ipp Investment",
+          "Meerkat Holding",
+          "Michael Friebe",
+          "SCE Freiraum Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/45AB161E-8183-4EED-80D9-7B5201C9150A"
+      }
+    ]
+  },
+  {
     "source": "turkeyraised",
     "name": "Müthiş Psikoloji",
     "description": "Awesome Psychology is an online platform that makes therapy more accessible and flexible. You can have one-on-one sessions with our expert psychologists and access content that strengthens your mental health.",
@@ -109663,6 +109761,86 @@
           "Undisclosed Investor"
         ],
         "url": "https://funding.tech.eu/deals/A7DCEEB7-6FFE-4D81-A823-4E41D9192783"
+      }
+    ]
+  },
+  {
+    "source": "turkeyraised",
+    "name": "Eachlabs",
+    "description": "AI model marketplace solution for developers.",
+    "logo": "",
+    "website": "https://www.eachlabs.ai",
+    "sourceUrl": "https://funding.tech.eu/deals/857E7D41-4DEE-40C2-ACAA-B06DED5F3CFC",
+    "location": "San Francisco, United States",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Eftal Yurtseven",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "id": "turkeyraised-eachlabs",
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [],
+    "rounds": [
+      {
+        "date": "2026-11-18",
+        "stage": "Seed",
+        "amountEur": 6382203,
+        "investors": [
+          "European Bank for Reconstruction and Development (EBRD)",
+          "Revo Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/857E7D41-4DEE-40C2-ACAA-B06DED5F3CFC"
+      },
+      {
+        "date": "2025-02-20",
+        "stage": "Pre-Seed",
+        "amountEur": null,
+        "investors": [
+          "ENA Venture Capital",
+          "Alper Güler",
+          "Andaç Türkmen",
+          "Begim Başlıgil",
+          "Cihat İmamoğlu",
+          "Dara Hızveren",
+          "Galip Selçuk",
+          "Gertjan Ndoja",
+          "Gökben Demir",
+          "Korhan Erçin",
+          "Kristian Serani",
+          "Nevzat Aydın",
+          "Orçun Şimşek",
+          "Right Side Capital Management",
+          "Serra Küçükoğlu",
+          "Silva Ndoja",
+          "Treeo VC"
+        ],
+        "url": "https://funding.tech.eu/deals/124BBEFB-81F9-4140-843D-C4AB810C23D4"
       }
     ]
   },
@@ -116458,6 +116636,60 @@
           "Undisclosed Investor"
         ],
         "url": "https://funding.tech.eu/deals/8E7FD740-C71C-458E-99A7-F2CB5B237BBB"
+      }
+    ]
+  },
+  {
+    "id": "turkeyraised-minted-connect",
+    "source": "turkeyraised",
+    "name": "Minted Connect",
+    "description": "Embedded finance platform.",
+    "logo": "",
+    "website": "https://minted.com.tr",
+    "sourceUrl": "https://funding.tech.eu/deals/C3EECC31-3DD2-40E0-B7DC-FC51A59A064B",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2025,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/mintedturkiye",
+      "twitter": "https://x.com/Mintedturkiye",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2025-01-07",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "APY Ventures",
+          "Forinvest",
+          "Insha Ventures",
+          "Kayacan Ventures",
+          "Tmob"
+        ],
+        "url": "https://funding.tech.eu/deals/C3EECC31-3DD2-40E0-B7DC-FC51A59A064B"
       }
     ]
   },

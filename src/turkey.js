@@ -82,7 +82,7 @@ function saveRaisers(root, companies) {
 async function syncRaisers(root, rounds, { client = createClient({ maxRequests: 40 }) } = {}) {
   const companies = loadRaisers(root);
   let added = 0;
-  for (const id of new Set([...rounds, ...readExits(root)].filter((r) => r.country === COUNTRY && r.companyId).map((r) => r.companyId))) {
+  for (const id of new Set([...rounds, ...readExits(root)].filter((r) => turkish(r) && r.companyId).map((r) => r.companyId))) {
     if (companies[id]) continue;
     try { companies[id] = toRaiser(await client.company(id)); added++; } catch (err) {
       if (err instanceof LimitReached) break;
@@ -110,6 +110,12 @@ function byHand({ rounds, exits, rates } = HAND) {
     exits: exits.map((x) => ({ ...row(x), type: 'acquisition', valueEur: euros(x, rates) })),
   };
 }
+// Flowla and WeWALK have an office in London and stand there under the United Kingdom; Turkey's list
+// has them too, and says where the office is.
+const ABROAD = new Set(Object.keys(HAND.abroad.companies));
+const turkish = (r) => r.country === COUNTRY || ABROAD.has(r.companyId);
+const atHome = (r) => (r.country === COUNTRY ? r : { ...r, country: COUNTRY, seat: [r.city, r.country].filter(Boolean).join(', ') });
+
 // Every round before data/funding.json begins, without the ones a line by hand replaces.
 const replaced = new Set(HAND.insteadOf.deals.map((id) => `https://funding.tech.eu/deals/${id}`));
 const turkishPast = (root) => [...readPast(root).filter((r) => r.country !== COUNTRY || !replaced.has(r.url)), ...byHand().rounds];
@@ -149,13 +155,13 @@ function turkishRounds({ rounds = [], raises = [], past = [], raisers = {}, comp
   const said = new Map([...past].reverse().filter((r) => r.about || r.site).map((r) => [sameName(r.company), r])); // on one of its lines by hand
   // What this dataset itself says about the company: a startup in a portfolio, or a technopark firm with that round.
   const byId = new Map(companies.map((c) => [c.id, c])), byRound = new Map(parks.filter((c) => c.raised && c.raised.url).map((c) => [c.raised.url + c.name.toLowerCase(), c]));
-  const all = [...rounds, ...raises, ...past].filter((r) => !replaced.has(r.url) && r.country === COUNTRY && r.company && r.date && !NOT_OURS.has(r.company.toLowerCase()));
+  const all = [...rounds, ...raises, ...past].filter((r) => !replaced.has(r.url) && turkish(r) && r.company && r.date && !NOT_OURS.has(r.company.toLowerCase())).map(atHome);
   return joined(once(all.map((r) => ({ ...r, investors: r.investors || [], sectors: r.sectors || [] })))
     .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.company < b.company ? -1 : 1))
     .map((r) => {
       const who = raisers[r.companyId] || named.get(sameName(r.company)) || {}, line = said.get(sameName(r.company)) || {}, own = byId.get((r.portfolio || [])[0]) || byRound.get(r.url + r.company.toLowerCase()) || {};
       return {
-        date: r.month ? r.date.slice(0, 7) : r.date, company: repaired(r.company), country: COUNTRY, city: town(r.city) || who.city || '', sectors: sectorsOf(r.sectors), stage: r.stage || '',
+        date: r.month ? r.date.slice(0, 7) : r.date, company: repaired(r.company), country: COUNTRY, city: town(r.city) || who.city || '', ...(r.seat ? { seat: r.seat } : {}), sectors: sectorsOf(r.sectors), stage: r.stage || '',
         amountEur: r.amountEur || null, investors: r.investors.map((x) => repaired(x).trim()), ...(r.unnamedInvestors ? { unnamedInvestors: r.unnamedInvestors } : {}),
         about: who.about || line.about || lineOf(own.description), website: who.site || siteOf(r.site || line.site) || siteOf(own.website), founded: r.founded || who.founded || own.founded || null,
         ...(((x) => x && x.date >= r.date.slice(0, 7) ? { exit: { date: x.date, by: x.by } } : {})(sold.get(sameName(r.company)))),

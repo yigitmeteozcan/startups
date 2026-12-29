@@ -68557,10 +68557,12 @@
     "id": "antler-flowla",
     "country": "United Kingdom",
     "alsoIn": [
-      "qnbeyond"
+      "qnbeyond",
+      "turkeyraised"
     ],
     "sameAs": [
-      "qnbeyond-flowla"
+      "qnbeyond-flowla",
+      "turkeyraised-flowla"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -145673,13 +145675,24 @@
     "id": "qnbeyond-transferchain",
     "country": "Turkey",
     "alsoIn": [
-      "turkeyprograms"
+      "turkeyprograms",
+      "turkeyraised"
     ],
     "sameAs": [
-      "turkeyprograms-transferchain"
+      "turkeyprograms-transferchain",
+      "turkeyraised-transferchain"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-25"
+    "websiteCheckedAt": "2026-12-25",
+    "rounds": [
+      {
+        "date": "2021-12-13",
+        "stage": "",
+        "amountEur": null,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/128BAA30-FC5E-4E85-95BB-5E17DD8BC5AF"
+      }
+    ]
   },
   {
     "source": "qnbeyond",
@@ -146814,10 +146827,12 @@
     "id": "turkeyprograms-lumnion",
     "country": "Turkey",
     "alsoIn": [
-      "itucekirdek"
+      "itucekirdek",
+      "turkeyraised"
     ],
     "sameAs": [
-      "itucekirdek-lumnion"
+      "itucekirdek-lumnion",
+      "turkeyraised-lumnion"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -148397,6 +148412,90 @@
     ]
   },
   {
+    "id": "turkeyraised-co-print",
+    "source": "turkeyraised",
+    "name": "Co Print",
+    "description": "Co Print is a technology initiative established to develop the 3D Printer industry. Our equipment, which provides the use of 4 different materials with a single tip, is our first product.",
+    "logo": "",
+    "website": "https://coprint3d.com",
+    "sourceUrl": "https://funding.tech.eu/deals/DD6F10C5-3875-4EA2-9802-D7F7BFF8B453",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Hardware"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/CoPrint3d",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-04-15",
+        "stage": "",
+        "amountEur": 18986,
+        "investors": [
+          "MetaTechTR"
+        ],
+        "url": "https://funding.tech.eu/deals/DD6F10C5-3875-4EA2-9802-D7F7BFF8B453"
+      },
+      {
+        "date": "2024-12-25",
+        "stage": "",
+        "amountEur": 192400,
+        "investors": [
+          "T3 Venture Capital Investment Fund (T3 GSYF)"
+        ],
+        "url": "https://funding.tech.eu/deals/FA814189-D8E1-44B8-858E-426A93C6C317"
+      },
+      {
+        "date": "2023-01-16",
+        "stage": "",
+        "amountEur": 590624,
+        "investors": [
+          "crowfunding",
+          "GDP",
+          "Güvenç Koçkaya",
+          "Hakan Yıldız",
+          "Haluk Bayraktar",
+          "Mehmet Akyüz",
+          "Mehmet Sacit Sungu",
+          "Mustafa Öner",
+          "Şenol Çakır",
+          "SUSU LTD"
+        ],
+        "url": "https://funding.tech.eu/deals/FF1B7CA2-1864-445B-A7C4-7A14AE533CB9"
+      },
+      {
+        "date": "2022-02-04",
+        "stage": "Crowdfunding",
+        "amountEur": 193459,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/3AEF2D4C-029F-465A-9636-A0450E96D1B1"
+      }
+    ]
+  },
+  {
     "source": "turkeyraised",
     "name": "Paket Mutfak",
     "description": "Paket Mutfak is a well funded food-tech startup.",
@@ -149631,6 +149730,82 @@
     ]
   },
   {
+    "id": "turkeyraised-quin-ai",
+    "source": "turkeyraised",
+    "name": "Quin AI",
+    "description": "Predict user behavior in privacy safe mode and drive growth.",
+    "logo": "",
+    "website": "https://www.thequin.ai",
+    "sourceUrl": "https://funding.tech.eu/deals/405D6847-196D-4C95-9318-EAFF6D10A648",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Gonca Gulser",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/quin-audience-engine",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [
+      "founderinstitute",
+      "workup"
+    ],
+    "sameAs": [
+      "founderinstitute-quin-ai",
+      "workup-quin-ai"
+    ],
+    "foundersFrom": "founderinstitute-quin-ai",
+    "rounds": [
+      {
+        "date": "2024-09-27",
+        "stage": "Seed",
+        "amountEur": 1799899,
+        "investors": [
+          "Finberg",
+          "SFC Capital",
+          "Logo Ventures"
+        ],
+        "url": "https://funding.tech.eu/deals/405D6847-196D-4C95-9318-EAFF6D10A648"
+      },
+      {
+        "date": "2022-05-04",
+        "stage": "",
+        "amountEur": 691261,
+        "investors": [
+          "NCA",
+          "Logo VC",
+          "StartersHub",
+          "SFC Capital"
+        ],
+        "url": "https://funding.tech.eu/deals/DFAFFB89-A3E8-40DA-9A4B-642528EE8E2E"
+      }
+    ]
+  },
+  {
     "source": "turkeyraised",
     "name": "Viravira",
     "description": "Boat rental platform.",
@@ -149691,6 +149866,77 @@
           "Volkan Onat"
         ],
         "url": "https://funding.tech.eu/deals/C4FD3AD7-2A4F-4F51-AE36-1C334DBE57CF"
+      }
+    ]
+  },
+  {
+    "id": "turkeyraised-delivers-ai",
+    "source": "turkeyraised",
+    "name": "Delivers.ai",
+    "description": "Autonomous delivery robots,.",
+    "logo": "",
+    "website": "https://delivers.ai",
+    "sourceUrl": "https://funding.tech.eu/deals/175BB061-A648-4406-B799-176729C5B96B",
+    "location": "London, United Kingdom",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Transportation"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/delivers-ai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-delivers-ai"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@delivers.ai",
+    "rounds": [
+      {
+        "date": "2024-08-02",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Impetus Capital",
+          "Istanbul Technical University",
+          "Post Capital",
+          "Turkey Development Fund"
+        ],
+        "url": "https://funding.tech.eu/deals/175BB061-A648-4406-B799-176729C5B96B"
+      },
+      {
+        "date": "2022-01-15",
+        "stage": "",
+        "amountEur": null,
+        "investors": [
+          "Emre Tok",
+          "ITK Ventures",
+          "Kalyon Venture Capital",
+          "Startupfon"
+        ],
+        "url": "https://funding.tech.eu/deals/C1818BAC-5862-48E0-AF28-130D75AA23D4"
       }
     ]
   },
@@ -149974,6 +150220,81 @@
           "Griffin Gaming Partners"
         ],
         "url": "https://funding.tech.eu/deals/04091F22-7F4D-4F80-AC46-469F72DE85A6"
+      }
+    ]
+  },
+  {
+    "id": "turkeyraised-heybooster",
+    "source": "turkeyraised",
+    "name": "Heybooster",
+    "description": "Heybooster analyzes hundreds of metrics (Google Analytics, Facebook ads, Google ads, Search Console) after connecting to the marketing channels with the AI-powered eCommerce Analytics Platform it has developed, and…",
+    "logo": "",
+    "website": "https://www.heybooster.ai",
+    "sourceUrl": "https://funding.tech.eu/deals/C23300DE-E71D-435A-B037-6F22BB102B42",
+    "location": "Tallinn, Estonia",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Software"
+    ],
+    "year": 2022,
+    "program": "Raised a round in Turkey",
+    "programSlugs": [
+      "turkeyraised"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/heybooster",
+      "twitter": "https://x.com/heybooster",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Turkey"
+    },
+    "firstSeen": "2026-12-29",
+    "country": "Turkey",
+    "alsoIn": [
+      "workup"
+    ],
+    "sameAs": [
+      "workup-heybooster"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-25",
+    "contactEmail": "hey@heybooster.ai",
+    "rounds": [
+      {
+        "date": "2024-04-30",
+        "stage": "",
+        "amountEur": 770000,
+        "investors": [
+          "Ak Portföy",
+          "Lima Ventures",
+          "LEAP Investment",
+          "Arz Portföy",
+          "StartersHub"
+        ],
+        "url": "https://funding.tech.eu/deals/C23300DE-E71D-435A-B037-6F22BB102B42"
+      },
+      {
+        "date": "2022-09-16",
+        "stage": "",
+        "amountEur": 2000000,
+        "investors": [
+          "Burak Dayıoğlu",
+          "Lima Ventures",
+          "Aegean Ventures",
+          "Kaan Bingöl",
+          "Serdar Arıkan",
+          "LEAP Investment",
+          "Murat Tora"
+        ],
+        "url": "https://funding.tech.eu/deals/DF2890DA-E1F4-4044-991C-5A1741E9E686"
       }
     ]
   },
