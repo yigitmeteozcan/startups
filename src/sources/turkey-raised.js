@@ -12,6 +12,7 @@ const fs = require('fs');
 const path = require('path');
 const { record } = require('./worldwide');
 const { domainOf } = require('../data/unicorns');
+const { nameOf } = require('./techeu');
 
 const ID = 'turkeyraised';
 const DATA = path.join(__dirname, '..', '..', 'data');
@@ -43,7 +44,7 @@ const LINES = {
 // "Occo (formerly Tekbaş Teknoloji)" -> the name and what it was called before.
 function named(raw) {
   const m = /^(.*?)\s*\(\s*formerly\s+([^)]+)\)$/i.exec(raw);
-  const name = m ? m[1] : raw;
+  const name = nameOf(m ? m[1] : raw);
   return { name: NAMES[name] || name, was: m ? m[2].trim() : '' };
 }
 

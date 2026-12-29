@@ -4,7 +4,7 @@ const fs = require('fs');
 const os = require('os');
 const path = require('path');
 const { syncFunding, applyFunding, saveFunding, loadFunding, toFundingCsv, indexPortfolio, confirm, nameKey } = require('../src/funding');
-const { createClient, toRound, LimitReached } = require('../src/sources/techeu');
+const { createClient, toRound, nameOf, LimitReached } = require('../src/sources/techeu');
 const { parseHackClub, parseEuCall, parseCommunity, mergeEvents, toEventsCsv } = require('../src/events');
 const { buildLive, toFundingFeed, euros } = require('../src/live');
 
@@ -340,4 +340,11 @@ test('dates of organisers: complete, in order, with a page to check, and first o
   assert.deepEqual([mine[0].id, mine[0].end, mine[0].mode], ['official-acme-summit-2027-2027-05', '2027-05-04', '']);
   assert.ok(isOfficial({ name: 'Acme Summit', start: '2027-05-05' }, mine));
   assert.ok(!isOfficial({ name: 'Acme Summit', start: '2028-05-05' }, mine), 'the year after is another event');
+});
+
+test('a web address standing where a company name belongs becomes a name', () => {
+  assert.equal(nameOf('http://www.mynet.com'), 'Mynet');
+  assert.equal(nameOf('https://acme-labs.io/'), 'Acme-labs');
+  for (const same of ['Booking.com', 'Getir', 'web.ai']) assert.equal(nameOf(same), same);
+  assert.equal(nameOf(null), '');
 });

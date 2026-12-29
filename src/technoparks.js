@@ -681,7 +681,9 @@ const SAME_FIRM = { threatmonit: 'threatmon', malwationthreatzone: 'malwation', 
   // Biruni writes the app's name, the others the company's.
   midasfinansalteknolojiler: 'midas',
   // Ledd’s own site is the one Kütahya gives for its company.
-  metanodyazilimbilisim: 'ledd' };
+  metanodyazilimbilisim: 'ledd',
+  // One park, one website or one rare name, found twice (29 December 2026).
+  feyneweb: 'feyneyazilim', tragen: 'trakyagenetik', rastteknoloji: 'rastargeyazilimmuhendislikdanismanlik', httpwwwmynetcom: 'mynetinternetteknoloji' };
 const longKey = (c) => { const k = bare(withoutForm(c.legalName)); return SAME_FIRM[k] || (/^softtechyazilimteknolojileri/.test(k) ? 'softtechyazilimteknolojileri' : k); };
 const firstWord = (c) => bare(c.name.split(' ')[0]);
 function finder(list) {

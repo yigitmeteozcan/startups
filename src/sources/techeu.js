@@ -77,13 +77,19 @@ const country = (c) => (c ? COUNTRY[c] || c : '');
 
 const httpUrl = (u) => (/^https?:\/\//i.test(String(u || '')) ? String(u) : '');
 
+// Now and then a web address stands where the name belongs: "http://www.mynet.com" is Mynet.
+const nameOf = (raw) => {
+  const s = String(raw || '').trim(), m = /^(?:https?:\/\/(?:www\.)?|www\.)([a-z0-9-]+)\.[^\s]+$/i.exec(s);
+  return m ? m[1][0].toUpperCase() + m[1].slice(1) : s;
+};
+
 // API round -> one row of data/funding.json.
 function toRound(r) {
   const c = r.company || {};
   return {
     id: String(r.id),
     date: String(r.date || '').slice(0, 10),
-    company: String(c.name || '').trim(),
+    company: nameOf(c.name),
     country: country(c.country),
     city: c.city || '',
     sectors: (c.sectors || []).filter(Boolean),
@@ -101,4 +107,4 @@ function toRound(r) {
   };
 }
 
-module.exports = { createClient, toRound, country, LimitReached, API, CREDIT, LICENSE };
+module.exports = { createClient, toRound, nameOf, country, LimitReached, API, CREDIT, LICENSE };

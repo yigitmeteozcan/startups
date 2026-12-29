@@ -109644,7 +109644,6 @@
     ]
   },
   {
-    "id": "turkeyraised-breathment",
     "source": "turkeyraised",
     "name": "Breathment",
     "description": "Offers digital home treatment solutions for chronic respiratory diseases such as COPD and asthma.",
@@ -109676,6 +109675,7 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "turkeyraised-breathment",
     "firstSeen": "2026-12-29",
     "country": "Turkey",
     "alsoIn": [],
@@ -114826,7 +114826,13 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [],
+    "founders": [
+      {
+        "name": "Uğur Coşkun",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/quadrobotics",
       "twitter": "https://x.com/quadrobotics_ai",
@@ -116650,7 +116656,6 @@
     ]
   },
   {
-    "id": "turkeyraised-minted-connect",
     "source": "turkeyraised",
     "name": "Minted Connect",
     "description": "Embedded finance platform.",
@@ -116682,6 +116687,7 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "turkeyraised-minted-connect",
     "firstSeen": "2026-12-29",
     "country": "Turkey",
     "alsoIn": [],
