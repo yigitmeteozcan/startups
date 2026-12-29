@@ -459,11 +459,11 @@
     "alsoIn": [
       "speedrun"
     ],
-    "founded": 2024,
-    "partner": "Garry Tan",
     "sameAs": [
       "speedrun-sunflower"
     ],
+    "founded": 2024,
+    "partner": "Garry Tan",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -687,7 +687,8 @@
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
-      "HouseAI"
+      "HouseAI",
+      "Prescience"
     ],
     "founders": [
       {
@@ -909,11 +910,11 @@
     "firstSeen": "2026-12-08",
     "country": "United States",
     "alsoIn": [],
-    "founded": 2026,
-    "partner": "Ankit Gupta",
     "sameAs": [
       "yc-archal"
     ],
+    "founded": 2026,
+    "partner": "Ankit Gupta",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@sensor.dev"
@@ -1429,7 +1430,9 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jared Friedman",
-    "openRoles": 1
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "yc",
@@ -3429,6 +3432,7 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
+      "Orikata Bio",
       "Meguri Labs",
       "Meguru Labs",
       "Megure Labs"
@@ -5177,7 +5181,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -5207,17 +5211,18 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jared Friedman",
+    "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@verdantapp.com"
   },
   {
     "source": "yc",
-    "name": "General Context Labs",
+    "name": "General Context",
     "description": "Building Products and Datasets for Frontier Models",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0321fc7ea5809962e3910e985c4d9d2acbbed27a.png",
     "website": "https://generalcontextlabs.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/general-context-labs",
+    "sourceUrl": "https://www.ycombinator.com/companies/general-context",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
@@ -5236,10 +5241,11 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 4,
+    "teamSize": 3,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
+      "General Context Labs",
       "Instaplay"
     ],
     "founders": [
@@ -5349,11 +5355,11 @@
     "alsoIn": [
       "plugandplay"
     ],
-    "founded": 2024,
-    "partner": "Jared Friedman",
     "sameAs": [
       "plugandplay-rise-reforming"
     ],
+    "founded": 2024,
+    "partner": "Jared Friedman",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5869,11 +5875,11 @@
     "alsoIn": [
       "startmate"
     ],
-    "founded": 2026,
-    "partner": "Gustaf Alstromer",
     "sameAs": [
       "startmate-alloovium"
     ],
+    "founded": 2026,
+    "partner": "Gustaf Alstromer",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5970,7 +5976,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 6,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -6001,6 +6007,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Brad Flora",
+    "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@deepreach.ai",
@@ -6074,11 +6081,11 @@
     "alsoIn": [
       "kima"
     ],
-    "founded": 2025,
-    "partner": "Jon Xu",
     "sameAs": [
       "kima-coach"
     ],
+    "founded": 2025,
+    "partner": "Jon Xu",
     "openRoles": 5,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -6656,10 +6663,10 @@
     "alsoIn": [
       "kima"
     ],
-    "partner": "Brad Flora",
     "sameAs": [
       "kima-touchmark"
     ],
+    "partner": "Brad Flora",
     "latestNews": {
       "title": "Touchmark raises $3M to solve the AI economy",
       "url": "https://touchmark.ai/blog/touchmark-raises-3m-to-solve-the-ai-economy/",
@@ -7678,7 +7685,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Jared Friedman"
+    "partner": "Jared Friedman",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-29"
   },
   {
     "source": "yc",
@@ -8935,7 +8944,7 @@
   {
     "source": "yc",
     "name": "Fabraix",
-    "description": "The world's frontier hacker of AI agents.",
+    "description": "Offensive AI infra to continuously test, fix, and monitor software.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d3d83aa2013bbe6b22b37f316b294d0c717eea35.png",
     "website": "https://fabraix.com",
     "sourceUrl": "https://www.ycombinator.com/companies/fabraix",
@@ -8958,7 +8967,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 6,
+    "teamSize": 8,
     "isHiring": false,
     "stage": "Early",
     "founders": [
@@ -11011,11 +11020,11 @@
     "alsoIn": [
       "ef"
     ],
-    "founded": 2025,
-    "partner": "Tyler Bosmeny",
     "sameAs": [
       "ef-agnost-ai"
     ],
+    "founded": 2025,
+    "partner": "Tyler Bosmeny",
     "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
@@ -11219,9 +11228,9 @@
   {
     "source": "yc",
     "name": "Axelrod",
-    "description": "Hotels that run themselves",
+    "description": "Luxury hotels that run themselves",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7fbd96bca4da9de9db65dd46c8e36b9fdaa3e168.png",
-    "website": "https://axelrodlabs.com/",
+    "website": "https://axelrod.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/axelrod",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
@@ -11276,9 +11285,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Brad Flora",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "partner": "Brad Flora"
   },
   {
     "source": "yc",
@@ -11399,11 +11406,11 @@
     "alsoIn": [
       "ef"
     ],
-    "founded": 2026,
-    "partner": "Brad Flora",
     "sameAs": [
       "ef-decawork"
     ],
+    "founded": 2026,
+    "partner": "Brad Flora",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "founders@decawork.ai"
@@ -12338,7 +12345,7 @@
   {
     "source": "yc",
     "name": "Verdict Machine",
-    "description": "AI cybersecurity for financial institutions' digital assets",
+    "description": "The risk platform for digital assets, built around your organization.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/efc3c74e529cc296ebd75ff470655d005300ddf0.png",
     "website": "https://verdictmachine.com",
     "sourceUrl": "https://www.ycombinator.com/companies/verdict-machine",

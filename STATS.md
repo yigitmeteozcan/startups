@@ -4,19 +4,19 @@ _Auto-generated from the dataset on 2026-12-29._
 
 | Metric | Count |
 |---|---|
-| Startups | **37,088** |
-| Portfolio entries (a startup in two accelerators has two) | **40,283** |
+| Startups | **37,091** |
+| Portfolio entries (a startup in two accelerators has two) | **40,286** |
 | 🦄 Unicorns ($1B+) | **415** |
 | 💰 Exits | **3835** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **25,423** |
+| 👤 Founder profiles | **25,427** |
 | Current session | **0** |
 
 ## By source
 
 | Source | Companies |
 |---|---|
-| yc | 6,471 |
+| yc | 6,474 |
 | plugandplay | 5,668 |
 | techstars | 5,208 |
 | catalonia | 2,465 |
@@ -99,11 +99,11 @@ _Auto-generated from the dataset on 2026-12-29._
 2024  █████████████████████████░░░ 2587
 2025  ████████████████████░░░░░░░░ 2103
 2026  ████████████████░░░░░░░░░░░░ 1631
-2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 41
+2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 44
 ```
 
 ## Top countries
-1. **United States** — 16602
+1. **United States** — 16606
 2. **Japan** — 3135
 3. **Spain** — 2941
 4. **United Kingdom** — 1797
@@ -154,10 +154,10 @@ _Auto-generated from the dataset on 2026-12-29._
 15. **imec.istart** — 396
 
 ## Top industries
-1. **AI** — 4817
+1. **AI** — 4818
 2. **Fintech** — 3589
 3. **SaaS** — 2511
-4. **Healthcare** — 1971
+4. **Healthcare** — 1972
 5. **Artificial intelligence and machine learning** — 1686
 6. **Consumer** — 1445
 7. **Data** — 1303
@@ -166,18 +166,18 @@ _Auto-generated from the dataset on 2026-12-29._
 10. **E-commerce** — 1141
 11. **Climate** — 1072
 12. **Health** — 962
-13. **Developer Tools** — 959
-14. **Industrials** — 874
+13. **Developer Tools** — 960
+14. **Industrials** — 875
 15. **B2B Software** — 843
-16. **Manufacturing** — 837
+16. **Manufacturing** — 838
 17. **Energy** — 816
-18. **Infrastructure** — 800
+18. **Infrastructure** — 801
 19. **Robotics** — 695
 20. **Gaming** — 693
 
 ## By region
 1. **Americas** — 5698
-2. **United States of America** — 4834
+2. **United States of America** — 4837
 3. **Asia** — 3112
 4. **Europe** — 1026
 5. **North America** — 902

@@ -105,10 +105,10 @@
     "alsoIn": [
       "500"
     ],
-    "founded": 2011,
     "sameAs": [
       "500-42-floors"
-    ]
+    ],
+    "founded": 2011
   },
   {
     "source": "yc",
@@ -675,10 +675,10 @@
     "alsoIn": [
       "cdl"
     ],
-    "founded": 2013,
     "sameAs": [
       "cdl-piinpoint"
     ],
+    "founded": 2013,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@piinpoint.com"
@@ -2420,11 +2420,11 @@
     "alsoIn": [
       "a16z"
     ],
-    "founded": 2021,
-    "partner": "Jared Friedman",
     "sameAs": [
       "a16z-topkey"
     ],
+    "founded": 2021,
+    "partner": "Jared Friedman",
     "openRoles": 7,
     "latestNews": {
       "title": "Hospitality expense management startup raises $5.2M",
@@ -3623,11 +3623,11 @@
     "alsoIn": [
       "plugandplay"
     ],
-    "founded": 2022,
-    "partner": "Jared Friedman",
     "sameAs": [
       "plugandplay-homli"
     ],
+    "founded": 2022,
+    "partner": "Jared Friedman",
     "openRoles": 1
   },
   {
@@ -3893,11 +3893,11 @@
     "alsoIn": [
       "catalonia"
     ],
-    "founded": 2022,
-    "partner": "Gustaf Alstromer",
     "sameAs": [
       "catalonia-aldara"
     ],
+    "founded": 2022,
+    "partner": "Gustaf Alstromer",
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24",
     "rounds": [
@@ -5129,10 +5129,10 @@
     "extra": {},
     "id": "yc-valuemate",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [],
     "founded": 2025,
     "partner": "Andrew Miklas",
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -5312,10 +5312,10 @@
     "extra": {},
     "id": "yc-avoice",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [],
     "founded": 2025,
     "partner": "Jared Friedman",
-    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -13300,8 +13300,8 @@
     },
     "id": "startx-alice-technologies",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -13340,8 +13340,8 @@
     },
     "id": "startx-hemlane",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -13380,8 +13380,8 @@
     },
     "id": "startx-insidemaps",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -13420,8 +13420,8 @@
     },
     "id": "startx-luxury-presence",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -13461,8 +13461,8 @@
     },
     "id": "startx-rhumbix",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -15581,46 +15581,6 @@
   },
   {
     "source": "platanus",
-    "name": "Flair",
-    "description": "Real-time control and optimization of ventilation and climate systems for old real estate (Retrofit)",
-    "logo": "",
-    "website": "https://www.goflair.cl",
-    "sourceUrl": "https://platan.us/startups/flair",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Climate",
-      "Real Estate"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/goflair",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-flair",
-    "country": "Chile",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
     "name": "Fraccional",
     "description": "Lets people enter the property market from US$150 by helping any developer sell by the square centimetre. A plug-and-play way to split properties, using legal structures people already know.",
     "logo": "",
@@ -15655,8 +15615,48 @@
     "id": "platanus-fraccional",
     "country": "Chile",
     "descriptionOriginal": "Fraccional permite entrar al mercado inmobiliario por solo US$ 150, al facilitar que cualquier desarrollador inmobiliario venda por centímetros cuadrados. Creamos una solución Plug-and-play que fracciona propiedades con estructuras legales que la gente conoce, de la forma más simple posible.",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Flair",
+    "description": "Real-time control and optimization of ventilation and climate systems for old real estate (Retrofit)",
+    "logo": "",
+    "website": "https://www.goflair.cl",
+    "sourceUrl": "https://platan.us/startups/flair",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Climate",
+      "Real Estate"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/goflair",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-flair",
+    "country": "Chile",
+    "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -15695,8 +15695,8 @@
     "id": "platanus-vivvidero",
     "country": "Colombia",
     "descriptionOriginal": "Ofrecemos una solución end to end que conecta productos y servicios para remodelar la vivienda en un plazo fijo y con un precio inamovible",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -15736,8 +15736,8 @@
     "id": "platanus-divisso",
     "country": "Chile",
     "descriptionOriginal": "Plataforma de inversión que facilita la compra de propiedades conectando personas con inmobiliarias y entidades financieras.",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "platanus",
@@ -15775,8 +15775,8 @@
     "id": "platanus-wallstate",
     "country": "Chile",
     "descriptionOriginal": "WallState es una plataforma de inversión fácil en un portafolio de propiedades tokenizadas de todo el mundo. Gana por el arriendo y la plusvalía de todas las propiedades. Sin mínimos, sin letra chica y retira cuando quieras.",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "aef",
