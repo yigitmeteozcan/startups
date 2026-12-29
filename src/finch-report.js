@@ -88,9 +88,9 @@ function numbers() {
 const money = (n) => (n >= 100 ? `$${Math.round(n).toLocaleString('en-US')}` : `$${n.toFixed(2)}`);
 const FIN = `$${FINCH.toFixed(3)}`;
 const times = (n) => `${n.toFixed(1)}×`;
-const PAGES = 8;
+const PAGES = 10;
 
-const page = (n, label, body, cls = '') => `<section>
+const page = (n, label, body, cls = '', look = '') => `<section class="${look}">
 <header><b class="logo"><svg viewBox="0 0 12 14"><path d="M0 0h8l4 4v10H0z"/></svg>Paperfinch</b><span class="v">Finch 1.5</span><span class="m r">${label}</span></header>
 <main class="${cls}">${body}</main>
 <footer class="m"><a href="https://paperfinch.io/">paperfinch.io</a><span>Cost simulation &nbsp;/&nbsp; Dec 2026</span><span>${n} / ${PAGES}</span></footer></section>`;
@@ -108,49 +108,59 @@ function html(fonts = {}) {
   // What one action costs with each model.
   const three = (id) => table('num bill plainlast', ['The whole list, built with n8n', 'Cost'], MODELS.map((m) => [m.name, money(run(m, job(id)).usd + share(n8n))]));
 
-  const p1 = page(1, 'The result', `${head('Cost benchmark &nbsp;/&nbsp; Venture funds', `The average action costs<br><span class="blue">${FIN} with Finch 1.5</span>`, 'An action is one piece of work that a fund hands over: push an Excel list to the pipeline, save a WhatsApp voice note as a deal, read a deck, scout for a startup. Most of them need 35 web searches or more.')}
-<div class="big"><div><b class="blue">${times(low.times)}</b><strong>the smallest gap</strong><p>${low.name}, the cheapest workflow we priced: ${money(low.usd)} for the average action.</p></div>
+  // The words of the manifesto on paperfinch.io, and what they have to do with this report.
+  const p1 = page(1, 'Why we do this', `<p class="m k">Manifesto</p>
+<h1>Investment teams should spend their time making decisions.</h1><p class="sub1">Not moving information between tools.</p>
+<div class="some"><p><b>A company appears.</b></p>${['researches it.', 'writes the notes.', 'updates the CRM.', 'finds the founders.', 'follows up.', 'prepares the meeting.', 'does it again.'].map((x) => `<p><i>Someone</i> ${x}</p>`).join('')}</div>
+<p class="big1">We think most of this work should disappear.</p>
+<div class="cols"><div><h3>Where the time should go</h3><p>To founders. Meeting them early, when there is a first product and an open question, not a crowded round. No tool can have that conversation, and good investments start there.</p></div>
+<div><h3>Why a report about cost</h3><p>Work only disappears if it can be handed over every time: for each forwarded deck, each voice note, each name on a list. That has to be cheap enough to do for all of them, not only for the favourites. So we calculated it.</p></div></div>
+<p class="end1">The analyst should think.<br>The system should do the rest.</p>`, '', 'navy');
+
+  // One action: how it is done by hand, what happens once it is handed over, what is left for the team.
+  const act = (id, name, from, hand, done, gets) => { const j = job(id), k = j.searches * (j.rows || 1); return `<div class="job"><div><h3>${name}</h3><p class="small">${from}</p><p class="m">${k ? `${k} web searches` : 'No web search'}</p></div><p>${hand}</p><p>${done}</p><p><b>${gets}</b></p></div>`; };
+  const cols = '<div class="job top"><p>The work</p><p>By hand today</p><p>Once it is handed over</p><p>What the team gets</p></div>';
+  const p2 = page(2, 'The work, 1 of 2', `${head('Ten pieces of work', 'Filling the pipeline', 'New companies reach a fund in every shape: a file, a photo, a voice note, a link, a deck. Each one has to become a deal that the whole team can find.')}
+${cols}${[
+    act('excel', 'Excel list', '100 startups from an accelerator, an event or another fund', 'Someone looks up each name in the CRM, searches for the missing websites and copies the rows over. What takes too long stays empty.', 'Each company is looked up on the web. Doubles become one record. Website, sector and founders are filled in. What cannot be found is marked, not guessed.', '100 rows in the fund’s own fields, ready to sort and shortlist.'),
+    act('image', 'WhatsApp photo', 'A slide, a business card or a chat, sent by a partner', 'The picture sinks in the chat. Weeks later someone asks what that company was called.', 'The name is read from the picture and the right company is found among those with the same name. Then it is researched: product, founders, funding, rivals.', 'A deal with the photo attached and the name of the partner who sent it.'),
+    act('voice', 'WhatsApp voice note', 'Three minutes, recorded on the way home', 'An analyst listens, often twice, types it up and starts to search.', 'The talk becomes text. Company, round and next step are taken out of it, and the company is researched. What was not said clearly stays a question.', 'A deal with a next step, a date and the open questions.'),
+    act('link', 'LinkedIn post', '“We are raising”, shared by a colleague', 'Someone likes it, saves it and forgets it.', 'The copied text is read and the company is researched. If the fund already knows it, the news goes to the deal that is there.', 'A new deal, or fresh news on an old one.'),
+    act('deck', 'Pitch deck', '50 pages, forwarded by email', 'An analyst reads it slide by slide, or skims it between two meetings. Few numbers get checked.', 'Every page is read. Revenue, customers and round are taken out with the slide they stand on, and the claims are checked on the web.', 'A record in which each number names its source, and a list of what to ask the founder.'),
+  ].join('')}`, 'jobs');
+  const p3 = page(3, 'The work, 2 of 2', `${head('Ten pieces of work', 'Finding, preparing,<br>keeping up', 'The other half of the week: finding companies before they come to you, being ready for the meeting, and knowing how the portfolio is doing.')}
+${cols}${[
+    act('scout', 'Scouting', 'A company that nobody has sent yet', 'Lists, launches and newsletters, read in spare time. Good names turn up late.', 'Companies that fit the fund’s thesis are searched for, compared with the pipeline and researched.', 'A new name and the reason why it fits, early enough to meet the founder first.'),
+    act('lp', 'LP lead', 'A possible investor in the fund itself', 'The same research as for a startup, in another spreadsheet.', 'What they invest in, how much they usually put in, and who on the team knows them.', 'A line on the fundraising board, with a way in.'),
+    act('brief', 'Meeting brief', 'One page before the partner meeting', 'Someone collects emails, notes and news the evening before.', 'What the fund already knows is put together with recent news and rivals.', 'One page, with the questions to ask first.'),
+    act('call', 'Recorded call', '45 minutes with a founder', 'Notes are written from memory. Promises get lost.', 'The call becomes text. Numbers, promises and next steps are taken out of it.', 'Notes on the deal, and who does what by when.'),
+    act('update', 'Founder’s update', 'The monthly email from a portfolio company', 'Read, starred, never entered anywhere.', 'The new numbers are put next to last month’s, so a change stands out.', 'A record that is up to date, and a reason to call when it matters.'),
+  ].join('')}
+<div class="box blueb gap"><h3>What stays with the team</h3><p>Meeting the founder, judging the people, deciding to invest. None of the ten touches that.</p></div>`, 'jobs');
+
+  const p4 = page(4, 'The result', `${head('What it costs', `The average piece of work costs<br><span class="blue">${FIN} with Finch 1.5</span>`, 'We priced all ten, added them up and divided by ten. Then we did the same for six workflows that a fund could build itself.')}
+<div class="big"><div><b class="blue">${times(low.times)}</b><strong>the smallest gap</strong><p>${low.name}, the cheapest workflow we priced: ${money(low.usd)} on average.</p></div>
 <div><b>${times(top.times)}</b><strong>the largest gap</strong><p>${top.name}, the most expensive one: ${money(top.usd)}.</p></div>
 <div><b>${N.wins} of ${N.rows.length}</b><strong>workflows cost more than Finch</strong><p>Two automation tools, three leading AI models.</p></div></div>
-<h2>Cost of the average action</h2><p class="sub">Ten everyday actions, each counted once. The last column compares with Finch.</p>
+<h2>Cost of the average piece of work</h2><p class="sub">Each of the ten counted once. The last column compares with Finch.</p>
 <div class="bars">${[['Finch 1.5', FINCH, '', true], ...N.rows.map((r) => [r.name, r.usd, times(r.times)])].map(bar).join('')}</div>
-<div class="cols"><div class="box"><h3>What we measured</h3><p>What it costs to get the work done and saved: reading what came in, searching the web when needed, writing the record and pushing it to the pipeline.</p></div>
-<div class="box"><h3>Why the gap is so wide</h3><p>Most actions need the web. Each search costs extra, and at each step a general AI model reads again all that it has found so far.</p></div></div>
+<div class="cols"><div class="box"><h3>Why the gap is so wide</h3><p>Eight of the ten need the web, most of them 35 searches or more. Each search costs extra, and at each step a general AI model reads again all that it has found so far.</p></div>
+<div class="box"><h3>Your week is different</h3><p>A fund that searches more pays more than this average. A fund that only saves messages, without research, pays less.</p></div></div>
 <p class="small"><b>What the numbers are.</b> Running costs, not subscription prices. Finch: Paperfinch’s own estimate. The others: calculated from list prices. Quality was not compared.</p>`);
 
-  const act = (id, what, does) => { const j = job(id); return [`<b>${what}</b>`, does, j.searches ? `${j.searches * (j.rows || 1)}` : 'None']; };
-  const p2 = page(2, 'What we measured', `${head('Ten actions', 'What a fund hands over<br>in a normal week', 'Five actions bring new names into the pipeline. The other five find, prepare and update.')}
-<h2>Fill the pipeline</h2>
-${table('acts', ['Action', 'What happens', 'Searches'], [
-    act('excel', 'Excel list of 100 startups', 'Look up each company, fill the gaps, skip the ones the fund has, push the rest.'),
-    act('image', 'WhatsApp screenshot', 'Read the picture, find and research the company, save the deal.'),
-    act('voice', 'WhatsApp voice note', 'Turn three minutes of talk into text, research the company, save the deal.'),
-    act('link', 'Shared LinkedIn post', 'Read the copied post, find and research the company, save the deal.'),
-    act('deck', 'Email with a 50-page deck', 'Read every page, check the claims, save the deal with sources.'),
-  ])}
-<h2>Find, prepare, update</h2>
-${table('acts', ['Action', 'What happens', 'Searches'], [
-    act('scout', 'Scouting', 'Find a company that fits the thesis and research it.'),
-    act('lp', 'LP lead', 'Find out what they invest in and who knows them, add them to the board.'),
-    act('brief', 'Brief for a partner meeting', 'Collect what is known, look for news and rivals, write one page.'),
-    act('call', 'Recorded call, 45 minutes', 'Turn it into text, write the notes and the next steps.'),
-    act('update', 'Founder’s monthly update', 'Read the email, change the numbers in the record.'),
-  ])}
-<div class="box gap"><h3>How we get to one number</h3><p>We price each action, add the ten and divide by ten. A fund that searches more pays more than this average. A fund that only saves messages, without research, pays less.</p></div>`);
-
-  const p3 = page(3, 'All prices', `${head('Ten actions, three AI models', 'Without research, cents.<br>With research, dollars.', 'Each number is one action in a workflow built with n8n. Zapier adds 11 cents to each.')}
+  const p5 = page(5, 'All prices', `${head('Ten pieces of work, three AI models', 'Without research, cents.<br>With research, dollars.', 'Each number is one piece of work in a workflow built with n8n. Zapier adds 11 cents to each.')}
 <table class="grid"><thead><tr><th></th>${MODELS.map((m) => `<th>${m.name}</th>`).join('')}</tr></thead><tbody>
 ${[...JOBS].sort((a, b) => run(sol, a).usd - run(sol, b).usd).map((j) => `<tr><td>${j.name}</td>${MODELS.map((m) => `<td>${money(run(m, j).usd + share(n8n))}</td>`).join('')}</tr>`).join('')}
-<tr class="sumrow"><td>Average action</td>${MODELS.map((m) => `<td><b>${money(average(n8n, m))}</b></td>`).join('')}</tr>
-<tr class="me"><td>Finch 1.5, average action</td><td colspan="3"><b>${FIN}</b></td></tr></tbody></table>
-<div class="big two"><div><b>${Math.round(N.searching * 100)}%</b><strong>of the bill is work with web search</strong><p>With ${low.name}, the eight actions that search the web make up ${Math.round(N.searching * 100)}% of the cost.</p></div>
+<tr class="sumrow"><td>Average</td>${MODELS.map((m) => `<td><b>${money(average(n8n, m))}</b></td>`).join('')}</tr>
+<tr class="me"><td>Finch 1.5, average</td><td colspan="3"><b>${FIN}</b></td></tr></tbody></table>
+<div class="big two"><div><b>${Math.round(N.searching * 100)}%</b><strong>of the bill is work with web search</strong><p>With ${low.name}, the eight that search the web make up ${Math.round(N.searching * 100)}% of the cost.</p></div>
 <div><b>${money(35 * FEE)}</b><strong>for 35 searches alone</strong><p>OpenAI and Anthropic charge $10 for 1,000 web searches. The text that comes back is charged on top.</p></div></div>
 <h2>What this shows</h2>
-<ul class="plain"><li><b>The model matters more than the tool.</b> Moving from Zapier to n8n saves ${Math.round(((zapier.plan - n8n.plan) / ACTIONS) * 100)} cents an action. Moving from Astra to Sol saves ${money(average(n8n, astra) - average(n8n, sol))}.</li>
+<ul class="plain"><li><b>The model matters more than the tool.</b> Moving from Zapier to n8n saves ${Math.round(((zapier.plan - n8n.plan) / ACTIONS) * 100)} cents each time. Moving from Astra to Sol saves ${money(average(n8n, astra) - average(n8n, sol))}.</li>
 <li><b>Lists and long decks are the most expensive things to send.</b> A list needs a search for each startup. A deck is carried through every search that follows.</li></ul>
 <p class="small"><b>The names.</b> n8n and Zapier connect apps to each other. Sol and Astra are AI models from OpenAI, Opus is one from Anthropic.</p>`);
 
-  const p4 = page(4, 'Scenario 1', `${head('Scenario 1 &nbsp;/&nbsp; Excel, made-up list', '100 startups in one file', 'An accelerator sends its new class as an Excel file on Friday evening. The fund wants all of it in the pipeline, without doubles.')}
+  const p6 = page(6, 'Scenario 1', `${head('Scenario 1 &nbsp;/&nbsp; Excel, made-up list', '100 startups in one file', 'An accelerator sends its new class as an Excel file on Friday evening. The fund wants all of it in the pipeline, without doubles.')}
 <div class="steps">${step('100', 'rows in the file')}${step('3', 'are in the file twice')}${step('12', 'are already in the pipeline, their records get the new facts')}${step('85', 'new startups are pushed')}</div>
 <h2>What a good result looks like</h2>
 ${table('t2 wide2', ['In the file', 'In the pipeline', 'Why'], [
@@ -165,7 +175,7 @@ ${three('excel')}
 <div class="cols"><div class="box"><h3>${Math.round(run(sol, job('excel')).usd)} cents a startup, at best</h3><p>With GPT-6.2 Sol the searches alone cost ${money(run(sol, job('excel')).search)}. The rest is reading what they bring back and filling the fields.</p></div>
 <div class="box"><h3>Then somebody asks: which ones are good?</h3><p>Researching the 85 new startups with 40 searches each costs another ${money(85 * run(sol, job('scout')).usd)} with Sol.</p></div></div>`);
 
-  const p5 = page(5, 'Scenario 2', `${head('Scenario 2 &nbsp;/&nbsp; WhatsApp, made-up company', 'A picture and a voice note', 'A partner leaves a dinner at 11 at night, sends a photo of a slide and talks into the phone on the way home.')}
+  const p7 = page(7, 'Scenario 2', `${head('Scenario 2 &nbsp;/&nbsp; WhatsApp, made-up company', 'A picture and a voice note', 'A partner leaves a dinner at 11 at night, sends a photo of a slide and talks into the phone on the way home.')}
 <div class="quote"><p class="m">Voice note</p><blockquote>“Met the founder of Kelvio tonight. Heat pumps for bakeries, they reuse the oven heat. Two bakery chains are testing it. Raising one and a half, wants a lead. Look at them before Thursday.”</blockquote></div>
 <div class="quote amber"><p class="m">Photo of a slide</p><blockquote>Kelvio. 2 pilots, 14 bakeries. Seed round: €1.5m.</blockquote></div>
 <h2>What goes into the pipeline</h2>
@@ -176,11 +186,11 @@ ${table('t2 wide2', ['Question', 'In the record', 'Where it comes from'], [
     ['Next step', '<b>Look before Thursday</b>', 'The voice note.'],
   ])}
 <h2>What it costs</h2>
-${table('num t6', ['One action, built with n8n', ...MODELS.map((m) => m.name)], ['voice', 'image'].map((id) => [job(id).name, ...MODELS.map((m) => money(run(m, job(id)).usd + share(n8n)))]))}
+${table('num t6', ['Each one, built with n8n', ...MODELS.map((m) => m.name)], ['voice', 'image'].map((id) => [job(id).name, ...MODELS.map((m) => money(run(m, job(id)).usd + share(n8n)))]))}
 <div class="box gap"><h3>One deal, not two</h3><p>Each message sets off its own 35 searches. The photo and the voice note arrive as two messages. A simple workflow makes two deals out of them. The record should be one, with both files attached.</p></div>`);
 
   const d = run(sol, job('deck'));
-  const p6 = page(6, 'Scenario 3', `${head('Scenario 3 &nbsp;/&nbsp; Email, made-up company', 'A 50-page deck by email', 'DocketBay helps factories buy spare parts. A scout forwards the deck on Monday morning. By the partner meeting, somebody has to know what is true in it.')}
+  const p8 = page(8, 'Scenario 3', `${head('Scenario 3 &nbsp;/&nbsp; Email, made-up company', 'A 50-page deck by email', 'DocketBay helps factories buy spare parts. A scout forwards the deck on Monday morning. By the partner meeting, somebody has to know what is true in it.')}
 <h2>What goes into the pipeline</h2>
 ${table('t2 wide2', ['Question', 'In the record', 'Where it comes from'], [
     ['How much do buyers spend?', '<b>$120,000 a month</b>', 'Slide 8.'],
@@ -201,10 +211,10 @@ ${table('num bill', ['', 'Cost'], [
 <div class="box blueb gap"><h3>The most expensive single company</h3><p>With Claude Opus 5.6 the same deck costs ${money(run(opus, job('deck')).usd + share(n8n))}, with GPT-6.3 Astra ${money(run(astra, job('deck')).usd + share(n8n))}. A third of the Sol bill is for text that the model has already read.</p></div>`);
 
   const bill = (r, k) => k * (r.usd - share(r.tool)) + r.tool.plan;
-  const p7 = page(7, 'What changes the result', `${head('A month, and ways to save', 'What does a fund pay<br>in a month?', 'The table uses the average action, so all ten kinds appear equally often.')}
-${table('num t6', ['Actions a month', 'Finch 1.5', low.name, top.name], [100, 300, 500, 1000].map((k) => [k.toLocaleString('en-US'), `<b class="blue">${money(k * FINCH)}</b>`, money(bill(low, k)), money(bill(top, k))]))}
+  const p9 = page(9, 'What changes the result', `${head('A month, and ways to save', 'What does a fund pay<br>in a month?', 'The table uses the average, so all ten kinds of work appear equally often.')}
+${table('num t6', ['Pieces of work a month', 'Finch 1.5', low.name, top.name], [100, 300, 500, 1000].map((k) => [k.toLocaleString('en-US'), `<b class="blue">${money(k * FINCH)}</b>`, money(bill(low, k)), money(bill(top, k))]))}
 <h2>Can your own workflow get cheaper?</h2><p class="sub">Yes. We took ${low.name} and tried the usual ways to save.</p>
-${table('num t7', ['What we changed', 'Average action', 'vs. Finch'], [
+${table('num t7', ['What we changed', 'Average cost', 'vs. Finch'], [
     ['<b>As in this report</b>', money(low.usd), times(low.times)],
     ['<b>Five searches at a time</b><br>Fewer steps, so less text is read again', money(tuned.together.usd), times(tuned.together.times)],
     ['<b>A cheaper search service</b><br>Firecrawl in place of the built-in search', money(tuned.cheap.usd), times(tuned.cheap.times)],
@@ -217,23 +227,23 @@ ${table('num t7', ['What we changed', 'Average action', 'vs. Finch'], [
 <p class="small">Not in these numbers: the hours to build a workflow and repair it, and the subscription to Paperfinch.</p>`, 'mid');
 
   const u = run(sol, job('scout'));
-  const p8 = page(8, 'How we calculated', `${head('Check it yourself', 'How we calculated', 'The cost of an action is what the model reads and writes, plus the searches, plus a share of the monthly plan.')}
+  const p10 = page(10, 'How we calculated', `${head('Check it yourself', 'How we calculated', 'The cost of a piece of work is what the model reads and writes, plus the searches, plus a share of the monthly plan.')}
 <div class="cols"><div><h2>1. Size of the work</h2>
 ${table('num bill', ['', 'Tokens'], [['Instructions and the fund’s rules', '10,000'], ['50-page deck', '100,000'], ['One row of the Excel list', '350'], ['45-minute call', '9,000'], ['One search result', '3,000'], ['Written for each search', '750'], ['One finished record', '1,000 to 3,000']])}</div>
 <div><h2>2. Prices for a million tokens</h2>
 ${table('num t8', ['', 'New', 'Again', 'Written'], MODELS.map((x) => [link(x.by === 'OpenAI' ? 'https://developers.openai.com/api/docs/pricing' : 'https://platform.claude.com/docs/en/about-claude/pricing', x.name), `$${x.first.toFixed(2)}`, `$${x.again.toFixed(2)}`, `$${x.out}`]))}
 <p class="small">“New” is text read for the first time. “Again” is the lower price for text the model has read before. A token is about three quarters of an English word.</p></div></div>
 <h2>3. Searches and plans</h2>
-<p>Web search $10 for 1,000 (${link('https://developers.openai.com/api/docs/pricing', 'OpenAI')}, ${link('https://platform.claude.com/docs/en/about-claude/pricing', 'Anthropic')}). Voice $0.006 a minute. ${link('https://n8n.io/pricing/', 'n8n Starter')} $22 and ${link('https://zapier.com/pricing', 'Zapier Pro')} $129 a month, shared by 1,000 actions. ${link('https://www.firecrawl.dev/pricing', 'Firecrawl')} on page 7: $99 for 100,000 credits, 3 a search.</p>
+<p>Web search $10 for 1,000 (${link('https://developers.openai.com/api/docs/pricing', 'OpenAI')}, ${link('https://platform.claude.com/docs/en/about-claude/pricing', 'Anthropic')}). Voice $0.006 a minute. ${link('https://n8n.io/pricing/', 'n8n Starter')} $22 and ${link('https://zapier.com/pricing', 'Zapier Pro')} $129 a month, shared by 1,000 pieces of work. ${link('https://www.firecrawl.dev/pricing', 'Firecrawl')} on page 9: $99 for 100,000 credits, 3 a search.</p>
 <div class="box dark"><p class="m">Example: scouting with GPT-6.2 Sol, before the monthly plan</p>
-<div class="sum"><span><b>${money(u.first)}</b>new text</span><em>+</em><span><b>${money(u.again)}</b>read again</span><em>+</em><span><b>${money(u.written)}</b>written</span><em>+</em><span><b>${money(u.search)}</b>${job('scout').searches} searches</span><em>=</em><span><b>${money(u.usd)}</b>one action</span></div></div>
+<div class="sum"><span><b>${money(u.first)}</b>new text</span><em>+</em><span><b>${money(u.again)}</b>read again</span><em>+</em><span><b>${money(u.written)}</b>written</span><em>+</em><span><b>${money(u.search)}</b>${job('scout').searches} searches</span><em>=</em><span><b>${money(u.usd)}</b>in all</span></div></div>
 <h2>4. What to keep in mind</h2>
-<ul><li><b>Finch.</b> ${FIN} is Paperfinch’s own estimate of what an average action costs to run. It is not the price of a subscription.</li>
-<li><b>The other six.</b> We calculated them, we did not run them. Searches and the rows of a list run inside the action, so they use no extra n8n runs or Zapier tasks.</li>
-<li><b>The mix.</b> We chose the ten actions and their size. Another mix gives another average.</li></ul>
+<ul><li><b>Finch.</b> ${FIN} is Paperfinch’s own estimate of what the average piece of work costs to run. It is not the price of a subscription.</li>
+<li><b>The other six.</b> We calculated them, we did not run them. Searches and the rows of a list run inside one piece of work, so they use no extra n8n runs or Zapier tasks.</li>
+<li><b>The mix.</b> We chose the ten and their size. Another mix gives another average.</li><li><b>The hand-over.</b> Pages 2 and 3 describe the work as we priced it, for all seven alike.</li></ul>
 <div class="box blueb gap"><h3>Test it on your own work</h3><p>Cost is half of the question. For the other half, give Finch and your own workflow the same 100 messages and files, and let two analysts judge the records without knowing who wrote them.</p></div>`, 'tight');
 
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Finch 1.5 | What the average action costs</title><style>
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Finch 1.5 | What the average piece of work costs</title><style>
 @font-face{font-family:G;src:url(${fonts.sans});font-weight:400 700}@font-face{font-family:M;src:url(${fonts.mono});font-weight:400 700}
 @page{size:890px 1258px;margin:0}*{margin:0;box-sizing:border-box}body{font:400 16px/1.5 G,sans-serif;color:#111318;letter-spacing:-.008em;-webkit-print-color-adjust:exact}
 section{position:relative;width:890px;height:1258px;padding:40px 56px 0 64px;background:#f8f7f3;border-left:10px solid #1a24a8;break-after:page;overflow:hidden}section:last-child{break-after:auto}
@@ -268,7 +278,10 @@ ul{padding-left:18px;font-size:14.5px;line-height:1.45}li{margin-bottom:4px}
 .tight ul{margin-bottom:0}.depth b{position:relative;z-index:1;background:#f8f7f3;padding:0 6px}.tight .bill tr:nth-last-child(2) td{border-top:0}.tight .bill td{padding:6px 0}.tight .bill td:last-child{width:80px}.wide2 td{padding-top:9px;padding-bottom:9px}.wide2 td:nth-child(2){width:215px}
 .acts td:nth-child(1){width:225px}.acts td:nth-child(3),.acts th:nth-child(3){text-align:right;width:80px;padding-right:0}.acts td{padding:8px 10px 8px 0;font-size:15px}
 .grid .sumrow td{border-top:1px solid #111318;background:#eeece4;padding-top:9px;padding-bottom:9px}.quote.amber{background:#fff0cc;border-top-color:#ffc24d;margin-top:12px}.quote.amber blockquote{font-size:18px}.plainlast tr:nth-last-child(2) td{border-top:0!important}.plainlast td{padding:7px 0}
-</style></head><body>${p1}${p2}${p3}${p4}${p5}${p6}${p7}${p8}</body></html>`;
+.navy{background:#1827aa;border-left-color:#101a7a;color:#fff}.navy header,.navy footer{border-color:#4a57c8}.navy .logo svg{fill:#fff}.navy .v{color:#c3c9ff;border-color:#4a57c8}.navy .m{color:#c3c9ff}.navy h1{font-size:58px;line-height:1.03;margin:14px 0 16px;letter-spacing:-.05em}.navy .sub1{font-size:27px;letter-spacing:-.03em;color:#c3c9ff}
+.some{margin:38px 0 34px;border-top:1px solid #4a57c8}.some p{font-size:20px;letter-spacing:-.02em;padding:7px 0;border-bottom:1px solid #3341bd}.some i{font-style:normal;color:#a9b2ff}.some b{font-weight:600}.big1{font-size:34px;line-height:1.15;letter-spacing:-.04em;font-weight:600}.navy .cols{gap:36px;margin-top:26px}.navy .cols p{font-size:16px;line-height:1.5;color:#e2e5ff}.end1{font-size:27px;line-height:1.2;letter-spacing:-.035em;font-weight:600;margin-top:34px;color:#ffd27d}
+.jobs .lead{margin-bottom:24px}.jobs .job{grid-template-columns:150px 1fr 1.3fr 1.1fr;gap:18px;border-top:1px solid #d5d2c9;padding:15px 0 17px;font-size:15.5px;line-height:1.45}.jobs .job h3{font-size:19px}.jobs .job .small{font-size:13.5px;line-height:1.35;margin:3px 0 6px}.jobs .job b{font-weight:600}.jobs .job .m{margin:0;color:#3a47e0}.jobs .top{border:0;border-bottom:1px solid #111318;padding:0 0 7px;font-size:14px;color:#4b4a46}.jobs .top+.job{border-top:0}
+</style></head><body>${[p1, p2, p3, p4, p5, p6, p7, p8, p9, p10].join('')}</body></html>`;
 }
 
 module.exports = { FINCH, MODELS, TOOLS, JOBS, run, average, numbers, html };

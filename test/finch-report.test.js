@@ -29,6 +29,8 @@ test('what it claims is what the numbers say, and it says where the gap closes',
   assert.ok(n.light5 < FINCH);
   const page = html({ sans: 'a.woff2', mono: 'b.woff2' });
   assert.match(page, /6 of 6/);
+  assert.equal((page.match(/<section/g) || []).length, 10);
+  assert.ok(page.indexOf('Investment teams should spend their time making decisions') < page.indexOf('$0.235'));
   assert.match(page, /Where there is no gap/);
   assert.match(page, /It is not the price of a subscription/);
   assert.match(page, /Quality was not compared/);
@@ -38,6 +40,6 @@ test('what it claims is what the numbers say, and it says where the gap closes',
 
 test('the demo quotes the same numbers', () => {
   const demo = require('fs').readFileSync(require('path').join(__dirname, '..', 'docs', 'demo.js'), 'utf8');
-  assert.ok(demo.includes(`The average action costs $${FINCH.toFixed(3)} with Finch`));
+  assert.ok(demo.includes(`The average one costs $${FINCH.toFixed(3)} with Finch`));
   assert.ok(demo.includes(`${n.low.times.toFixed(1)} to ${n.top.times.toFixed(1)} times as much`));
 });
