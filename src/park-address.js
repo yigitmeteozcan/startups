@@ -107,6 +107,7 @@ const PARKS = [
   ['batman', /batman (?:univ|tekno)|tekno.{0,60}\bbatman\b/],
   ['hatay', /hatay (?:tekno|mustafa)|mustafa kemal univ|antakya/],
   ['igdir', /igdir/],
+  ['aybu', /yildirim beyazit univ|\baybu tekno/],
 ];
 
 // A list of parks (partners, references) is no address: more than two say nothing.

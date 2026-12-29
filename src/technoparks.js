@@ -582,6 +582,7 @@ const PARKS = [
   { id: 'batman', name: 'Batman Teknokent', city: 'Batman', url: '', partial: true },
   { id: 'hatay', name: 'Hatay Teknokent', city: 'Antakya', url: '', partial: true },
   { id: 'igdir', name: 'Serhat Teknopark', city: 'Iğdır', url: 'https://serhatteknopark.com', partial: true },
+  { id: 'aybu', name: 'AYBÜ Teknokent', city: 'Ankara', url: 'https://aybuteknokent.com.tr', partial: true },
   ...PARKS_ABROAD,
 ];
 
