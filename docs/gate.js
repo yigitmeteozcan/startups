@@ -48,9 +48,9 @@
   // Words a tired partner reads in two seconds. chapter: where the demo shows it.
   const SETS = [
     { id: "pitch", chapter: 1, slides: [
-      ["A startup writes to you.", "By email, on WhatsApp, or in a long voice message. You forward it to Paperfinch.", "in"],
-      ["Paperfinch does the homework.", "All of it. You type nothing.", "do"],
-      ["You just say yes or no.", "The note follows your fund’s own rules. That’s it. That’s Paperfinch.", "say"]] },
+      ["The deal you’ll regret is in your inbox.", "Unread since Tuesday. Another fund has already called them.", "miss"],
+      ["Forward it. Go to lunch.", "A chatbot sums up the deck. Paperfinch does the work after it.", "do"],
+      ["Come back. Say yes or no.", "Judged by your fund’s own rules, before the other fund calls.", "say"]] },
     { id: "chats", chapter: 5, slides: [
       ["80 unread messages.", "One of them is a great startup. Which one?", "chat"],
       ["Paperfinch reads them all.", "It finds the startups. It skips the rest.", "found"],
@@ -61,7 +61,7 @@
       ["Excel, Airtable, Notion, monday.", "Keep the one you use. Just stop typing.", "tools"]] },
     { id: "call", chapter: 4, slides: [
       ["Your call is in 10 minutes.", "You haven’t opened their deck.", "clock"],
-      ["Paperfinch has read it.", "The team, the competitors, what looks wrong, what to ask.", "sheet"],
+      ["Paperfinch did your homework.", "It checked the team, found the competitors and what doesn’t add up.", "sheet"],
       ["You walk in ready.", "And the founder notices.", "talk"]] },
     { id: "early", chapter: 3, slides: [
       ["You read about a startup in the news.", "Too late. Somebody else invested.", "late"],
@@ -78,8 +78,8 @@
     const bars = (n) => Array.from({ length: n }, () => h("u", {}));
     const grid = (cells, cls) => h("span", { class: `gt-grid ${cls}` }, ["Name", "Website", "Founder", "City"].map((x) => h("b", {}, x)), cells.map((x) => h("i", {}, x)));
     const PIC = {
-      in: () => [row("✉", "Pitch deck.pdf"), row("✆", "“Look at this startup”"), row("▶", "Voice message, 3:12"), h("b", { class: "gt-go" }, "Forward →")],
-      do: () => [row("✓", "Reads the deck"), row("✓", "Checks the founders"), row("✓", "Writes the note"), row("✓", "Fills your table")],
+      miss: () => [h("span", { class: "gt-msg" }, "Tuesday: Hi! We’re raising. Can we talk?"), h("span", { class: "gt-msg" }, "Thursday: Did you see my email?"), h("span", { class: "gt-msg is-hit" }, "Friday: We signed with another fund.")],
+      do: () => [row("✓", "Founders checked"), row("✓", "Competitors found"), row("✓", "Note written, reply drafted"), row("✓", "Pipeline filled in")],
       say: () => [h("span", { class: "gt-note" }, h("b", {}, "Your one-page note"), bars(3)), h("span", { class: "gt-two" }, h("b", { class: "is-yes" }, "Meet"), h("b", {}, "Pass"))],
       chat: () => [h("span", { class: "gt-msg" }, "Happy Friday all 🎉"), h("span", { class: "gt-msg" }, "Who has the Wi-Fi password?"), h("span", { class: "gt-msg" }, "My cousin started a robot company"), h("span", { class: "gt-msg" }, "Lunch?"), h("b", { class: "gt-count" }, "80")],
       found: () => [h("span", { class: "gt-msg is-off" }, "Happy Friday all 🎉"), h("span", { class: "gt-msg is-off" }, "Who has the Wi-Fi password?"), h("span", { class: "gt-msg is-hit" }, "My cousin started a robot company"), h("span", { class: "gt-msg is-off" }, "Lunch?")],
@@ -200,7 +200,7 @@
       h("div", { class: "gt-slide" }, h("h2", { id: "gt-hi" }, title), h("p", {}, "Free. No account."),
         h("ol", { class: "gt-how" }, line("1", "Search", first), line("2", "Tick the ones you like", "Or take them all."), line("3", "Export", "You get an Excel file. We ask your work email once."))),
       h("div", { class: "gt-foot" }, start),
-      h("p", { class: "gt-by" }, h("span", { class: "pf-mark", "aria-hidden": "true" }), h("span", {}, "Made by ", h("b", {}, "Paperfinch"), ". It reads your pitches, so you don’t have to. "), root.Full && h("a", { href: root.Full.demo() }, "See how →")));
+      h("p", { class: "gt-by" }, h("span", { class: "pf-mark", "aria-hidden": "true" }), h("span", {}, h("b", { class: "gt-hook" }, "The deal you’ll regret is in your inbox."), "Forward it to Paperfinch, who made this list. It checks the founders, writes the note and fills your pipeline. You say yes or no. ", root.Full && h("a", { href: root.Full.demo() }, "Watch it work →"))));
     write({ hello: 1 });
     for (const b of [start, close]) b.addEventListener("click", () => dialog.close());
     dialog.addEventListener("click", (e) => { if (e.target === dialog) dialog.close(); });

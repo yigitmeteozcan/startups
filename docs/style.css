@@ -2127,10 +2127,11 @@ footer > .stats { display: flex; flex-wrap: wrap; gap: 12px 0; margin: 0 0 22px;
 .gt-how span b { color: var(--ink); }
 .gt-hello .gt-foot { padding: 22px 26px 18px; }
 .gate.gt-hello .gt-next { width: 100%; margin: 0; justify-content: center; }
-.gt-by { display: flex; align-items: center; gap: 9px; margin: 0; padding: 14px 26px 16px; background: var(--tint2); font-size: 13.5px; line-height: 1.4; }
+.gt-by { display: flex; align-items: flex-start; gap: 9px; margin: 0; padding: 14px 26px 16px; background: var(--tint2); font-size: 13.5px; line-height: 1.4; }
 .gt-by .pf-mark { flex: none; }
 .gt-by b { font-weight: 600; }
-.gt-by a { margin-left: auto; white-space: nowrap; }
+.gt-by .gt-hook { display: block; margin-bottom: 3px; font-size: 15px; }
+.gt-by a { white-space: nowrap; }
 .gate h2 { text-wrap: balance; }
 @media (prefers-reduced-motion: no-preference) {
   .gt-slide:not([inert]) .gt-msg, .gt-slide:not([inert]) .is-full > i, .gt-slide:not([inert]) .gt-stamp { animation: gt-in .4s var(--ease) both; }
