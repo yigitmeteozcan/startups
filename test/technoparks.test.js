@@ -603,3 +603,25 @@ test('a founding year names who gives it: the site, an association, the park, or
   const { yearFrom } = require('../src/technoparks');
   assert.deepEqual(['', 'https://www.rekare.com.tr/a', 'https://www.yasad.org.tr/x', 'https://www.cyberpark.com.tr/b', 'https://www.ekonomist.com.tr/c'].map((u) => yearFrom(u, 'https://rekare.com.tr')), ['website', 'website', 'association', 'park', 'page']);
 });
+
+test('technoparks: a brand found on its own website is the firm the park lists with that website', () => {
+  const { joinSame, addFound } = require('../src/technoparks');
+  const at = { park: 'odtu', by: 'site', seen: '2026-12-29', url: 'https://www.brandy.com' };
+  const firm = (id, legalName, website, more = {}) => ({ id, name: legalName.split(' ')[0], legalName, parks: ['odtu'], sector: '', website, founded: null, team: null, incubator: false, ...more });
+  const data = () => ({ checkedAt: '2026-12-29', parks: [{ id: 'odtu', name: 'ODTÜ', country: 'Turkey' }], companies: [firm('tp-avezia', 'AVEZİA ELEKTRONİK A.Ş.', 'http://brandy.com')] });
+  // Not added a second time.
+  const found = addFound(data(), [{ park: 'odtu', legal: 'Brandy', site: 'https://www.brandy.com', proof: at }]);
+  assert.deepEqual(found.companies.map((c) => c.id), ['tp-avezia']);
+  // Added twice before: joined, the id stays, the registered name too.
+  const twice = data();
+  twice.companies.push(firm('tp-brandy', 'Brandy', 'https://www.brandy.com', { foundAt: [at] }));
+  joinSame(twice);
+  assert.equal(twice.companies[1].mergedInto, 'tp-avezia');
+  assert.equal(twice.companies[0].legalName, 'AVEZİA ELEKTRONİK A.Ş.');
+  assert.equal(twice.parks[0].companies, 1);
+  // Another registered firm on the same website stays a firm of its own.
+  const two = data();
+  two.companies.push(firm('tp-other', 'DIŞTİCA YAZILIM LTD. ŞTİ.', 'https://www.brandy.com', { foundAt: [at] }));
+  joinSame(two);
+  assert.equal(two.companies[1].mergedInto, undefined);
+});

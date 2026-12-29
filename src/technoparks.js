@@ -137,7 +137,7 @@ kamil kazim kemal kerem koray kubra kursat levent lutfiye mahmut mehmet melih me
 nihat nilay nur nuri oguz oguzhan okan omer onur orhan osman ozan ozge ozgur ozlem ramazan recep saffet salih samet sedat seda selcuk selediye selim selin sema semih sena serdar serhat serkan sevgi sevil sibel sinan suat
 suleyman sukru sumeyra sumeyye tamer taner tarik tayfun tolga tugay tugba tugce tuncay turgay turgut ubeyd ufuk ugur umit umut utku veysel volkan ozkan soner tulay kenan yakup yasemin yasin yavuz yigit yilmaz yunus yusuf zafer zehra zeki zeynep
 hayri sadi bengisu cahit ensar suheda memis nurullah rabia safa serhatcan bilgehan cenk selahattin tahir talih adnan nagihan aytug rojhat arzuhan abdulkerim abdulkadir cemil eyyup ersen melek sertac havva aslihan hilal mevlut nurettin bahaeddin fethi atilla bunyamin hidayet tuncer fahri kerim aykan bagdagul necip cihangir gulsum hulya nazli nesrin pinar oya sevda neslihan nermin mucahit musab oktay okay ridvan rifat semra serap sevim songul tevfik ulas vedat vahap yahya yaren zuhal
-alaaddin berfin beytullah cansel gulseren isa sadik talha zeynel filiz canan firket hamdi nalan bayram berat ocal serafettin esranur hayrullah maria muzaffer nesimi refik rustem semi sonuc yuce hamit yalcin simge pelin ersoy ekrem berrin ayla burakhan meryem mete cagdas`.split(/\s+/));
+alaaddin berfin beytullah cansel gulseren isa sadik talha zeynel filiz canan firket hamdi nalan bayram berat ocal serafettin esranur hayrullah maria muzaffer nesimi refik rustem semi sonuc yuce hamit yalcin simge pelin ersoy ekrem berrin ayla burakhan meryem mete cagdas berkut emir`.split(/\s+/));
 const NO_FIRM = /^t\.?c\.? |eczanesi$|^kamu |^(bekir|haci|celal|erzurum|abdi kurt|ela cicak|sefer|logo|mucit|onur|muzaffer|firat uzun|(\p{L}+ ){0,3}serbest muhasebeci mali musavir|danismanlik sanayi veticaret.*|sonuc erbas .*)$/u; // a ministry's office, the campus pharmacy
 const OWNERS = /kolekti?f|kollekti?f|adi ortakli|ve ortag/;
 function withoutPeople(legal) {
@@ -647,7 +647,7 @@ function entry(parkId, raw, seenAt) {
   return { name, legalName, sector: sector || sectorFromName(legalName), sectorFrom: sector ? 'park' : 'name', website, founded: raw.founded || null, team: raw.team || null, incubator: Boolean(raw.incubator), parks: [parkId], addedAt: seenAt };
 }
 // One firm, written in ways no rule would join.
-const SAME_FIRM = { threatmonit: 'threatmon', malwationthreatzone: 'malwation', timereactoryapayzekasistemleri: 'timereactor', artificaxtechnologies: 'artificaxbilisim', gisoft: 'baldembilisim', snibilisimteknolojileri: 'snibilisimteknoloji', archtechnology: 'archteknoloji', prientesoftwareyazilim: 'priente', kftbilisim: 'kftbilisimsistemleri', i2ibilisimdanismanlikteknolojihizmetlerivepazarlama: 'i2i', tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', turkhavacilikveuzay: 'tusasturkhavacilikveuzay', tai: 'tusasturkhavacilikveuzay', obssbilisimbilgisayarhizmetleridan: 'obss', intertechbilgiislemvepazarlama: 'intertech', asartechrddesignengineering: 'asartechargetasarimmuhendislik', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon', bilgeadamyazilimveteknoloji: 'bgtsteknolojiveyazilim',
+const SAME_FIRM = { onediobilisimmedyatekn: 'onediobilisimyazilimmedyateknoloji', threatmonit: 'threatmon', malwationthreatzone: 'malwation', timereactoryapayzekasistemleri: 'timereactor', artificaxtechnologies: 'artificaxbilisim', gisoft: 'baldembilisim', snibilisimteknolojileri: 'snibilisimteknoloji', archtechnology: 'archteknoloji', prientesoftwareyazilim: 'priente', kftbilisim: 'kftbilisimsistemleri', i2ibilisimdanismanlikteknolojihizmetlerivepazarlama: 'i2i', tusas: 'tusasturkhavacilikveuzay', tusasturkhavacilikuzay: 'tusasturkhavacilikveuzay', turkhavacilikveuzay: 'tusasturkhavacilikveuzay', tai: 'tusasturkhavacilikveuzay', obssbilisimbilgisayarhizmetleridan: 'obss', intertechbilgiislemvepazarlama: 'intertech', asartechrddesignengineering: 'asartechargetasarimmuhendislik', sahaistanbuldefenceaviationandspacecluster: 'sahaistanbul', sisordteknoloji: 'sisord', zylicontech: 'zylicon', bilgeadamyazilimveteknoloji: 'bgtsteknolojiveyazilim',
   zenithfpv: 'zenithteknikenerji', tei: 'tusasmotorsanayiiastubitakmamteknolojiserbestbolgesi', krontech: 'kron', kronteknoloji: 'kron',
   // One firm under its brand and under its legal name, on one website.
   startupfonkitlefonlama: 'startupfonkitlefonlamaplatformu', istanbulcekirdek: 'istanbulcekirdekarastirmagelistirmeveyazilimdanismanlik', smartalpha: 'smartalfateknoloji', tdkteknoloji: 'tasitdinamigikontrolteknolojileri', inofatechnology: 'inofateknoloji', maroteknoloji: 'marouluslararasibilgiteknolojileridanismanlikgelistirmedestekhizmetleri', drampaai: 'drampagorseliletisim', resimlifilimanimasyonstudyosu: 'resimlifilimproduksiyon', gmteknoloji: 'gmargebilisimdanismanlikreklamcilik', anova: 'anovaargeteknolojileri',
@@ -903,6 +903,8 @@ function withFound(data, found) {
 
 // Two lines that a rule now knows to be one firm: joined at once, not at the next
 // park read. The old id stays and says where the company is now.
+const onlyBrand = (c) => withoutForm(c.legalName) === clean(c.legalName);
+const listedWith = (x, website, park) => { const d = domainOf(website); return Boolean(d) && !SHARED_HOSTS.has(d) && !x.leftAt && !abroad(x) && x.parks.includes(park) && !(x.foundAt || []).some((f) => f.park === park) && domainOf(x.website) === d; };
 function joinSame(data) {
   const active = data.companies.filter((c) => !c.mergedInto && !c.leftAt);
   const same = new Map();
@@ -916,6 +918,16 @@ function joinSame(data) {
       c.mergedInto = main.id;
       for (const old of data.companies) if (old.mergedInto === c.id) old.mergedInto = main.id;
     }
+  }
+  // "Enocta" from its own website, and the park's "AVEZ ELEKTRONİK ... A.Ş." with that website.
+  for (const c of active) {
+    if (c.mergedInto || !c.foundAt || !onlyBrand(c) || !c.foundAt.every((x) => x.by === 'site') || !c.parks.every((p) => c.foundAt.some((x) => x.park === p))) continue;
+    const main = active.find((x) => !x.mergedInto && listedWith(x, c.website, c.parks[0]));
+    if (!main) continue;
+    const { legalName } = main;
+    Object.assign(merge(main, c), { legalName }); // the park has the registered name
+    c.mergedInto = main.id;
+    for (const old of data.companies) if (old.mergedInto === c.id) old.mergedInto = main.id;
   }
   for (const p of data.parks) p.companies = data.companies.filter((c) => !c.mergedInto && !c.leftAt && c.parks.includes(p.id)).length;
   return data;
@@ -940,7 +952,8 @@ function addFound(data, firms) {
     const brand = bare(e.name.split(' ')[0]);
     const core = tradeless(e.name);
     const here = (test) => home.find((x) => !x.leftAt && x.parks.includes(f.park) && test(x.name));
-    let c = active.find(e) || (brand.length > 4 && here((n) => bare(n) === brand)) || (core.length > 2 && here((n) => tradeless(n) === core));
+    let c = active.find(e) || (brand.length > 4 && here((n) => bare(n) === brand)) || (core.length > 2 && here((n) => tradeless(n) === core))
+      || (f.proof.by === 'site' && onlyBrand(e) && home.find((x) => listedWith(x, e.website, f.park)));
     if (!c) {
       const left = gone.find(e);
       const moved = left && !left.parks.includes(f.park) && f.proof.seen === left.leftAt; // left one park, found in another the same day

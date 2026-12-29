@@ -133189,7 +133189,6 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
-    "id": "yc-hexera",
     "source": "yc",
     "name": "Hexera",
     "description": "Automating your simulation preprocessing workflow",
@@ -133236,6 +133235,7 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-hexera",
     "firstSeen": "2026-12-29",
     "country": "United States",
     "alsoIn": [],
@@ -151260,15 +151260,18 @@
     "teamSize": 10,
     "founders": [
       {
+        "name": "Sophia He",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/wanrong-he",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/10379b83-efe1-4764-bf8a-ddae0d0381ba/images/ec6999e86o779398dc72e537527fd84e_2_0nHLmYw.jpeg",
+        "otherNames": [
+          "Wanrong He"
+        ]
+      },
+      {
         "name": "Srijon Sheikh",
         "role": "Founder & CPO",
         "linkedin": "https://linkedin.com/in/sheikhsrijon"
-      },
-      {
-        "name": "Wanrong He",
-        "role": "Founder",
-        "linkedin": "https://linkedin.com/in/wanrong-he",
-        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/10379b83-efe1-4764-bf8a-ddae0d0381ba/images/ec6999e86o779398dc72e537527fd84e_2_0nHLmYw.jpeg"
       },
       {
         "name": "Zhizhuo Zhou",
@@ -161429,15 +161432,14 @@
     "extra": {
       "country": ""
     },
+    "founded": 2011,
     "id": "cdl-optina-diagnostic",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q30267298",
-    "countryVia": "Wikidata",
-    "founded": 2011,
-    "foundedVia": "Wikidata"
+    "countryVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -162130,15 +162132,14 @@
     "extra": {
       "country": ""
     },
+    "founded": 2017,
     "id": "cdl-prime-discoveries",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
-    "wikidata": "Q61933104",
-    "founded": 2017,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q61933104"
   },
   {
     "source": "cdl",
@@ -163618,8 +163619,8 @@
     "extra": {
       "country": ""
     },
-    "status": "acquired",
     "id": "cdl-squad",
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "yc"
@@ -182675,6 +182676,88 @@
   },
   {
     "source": "platanus",
+    "name": "Horizon",
+    "description": "Horizon helps companies detect inefficiencies, repetitive and automatable tasks 10x faster than traditional consulting.—showing exactly where to implement AI Our AI Business Analyst interviews every employee at once, uncovering hidden challenges in just 25 minutes—insights companies usually miss. In just 18 weeks, hit $16k MRR, grew 66% MoM, 118% NRR. Second-time founders located in SF, with 10+ years in consulting and 8+ years in ML, supported by AWS on Global Gen AI Accelerator, Nvidia Inception, and uniquely positioned to tackle this $39B opportunity growing at 45% CAGR",
+    "logo": "",
+    "website": "https://www.usehorizon.ai/",
+    "sourceUrl": "https://platan.us/startups/horizon",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "SaaS"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/horizonaiprocess",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Uruguay"
+    },
+    "id": "platanus-horizon",
+    "country": "Uruguay",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@usehorizon.ai"
+  },
+  {
+    "source": "platanus",
+    "name": "Blar",
+    "description": "Blar is a 24/7 AI senior developer that continuously monitors, optimizes, and self-heals your codebase for unmatched scalability, maintainability, and security.",
+    "logo": "",
+    "website": "https://blar.io/",
+    "sourceUrl": "https://platan.us/startups/blar",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Developer Tools"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-blar",
+    "country": "Chile",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@blar.io"
+  },
+  {
+    "source": "platanus",
     "name": "comOS",
     "description": "A communications operating system that connects a human team with AI employees, around the clock, on one omnichannel platform. They make calls, chat on WhatsApp, qualify leads, fill in the CRM and answer questions in seconds.",
     "logo": "",
@@ -182715,17 +182798,96 @@
   },
   {
     "source": "platanus",
-    "name": "Sendmage",
-    "description": "A CRM for outbound sales that works on its own: it contacts potential customers, follows up and aims to double meeting rates, using public data, predictive models and generated text.",
+    "name": "Winston",
+    "description": "Executive coaching as software: AI and human coaches train all of a company’s managers in leadership, in sessions of 20 minutes.",
     "logo": "",
-    "website": "https://sendmage.com",
-    "sourceUrl": "https://platan.us/startups/sendmage",
+    "website": "https://www.elwinston.io",
+    "sourceUrl": "https://platan.us/startups/winston",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
       "AI",
-      "Sales"
+      "HRtech"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-winston",
+    "country": "Chile",
+    "descriptionOriginal": "En Winston potenciamos el coaching con IA para cambiar la lógica en que las empresas desarrollan a sus managers. Creamos una plataforma de coaching ejecutivo en modelo SaaS, que combina la eficiencia de la tecnología con la cercanía de nuestros coaches, para que las empresas puedan entrenar a todos sus managers en competencias de liderazgo, con sesiones de sólo 20 minutos.",
+    "alsoIn": [],
+    "tagsVia": "description"
+  },
+  {
+    "source": "platanus",
+    "name": "Wayak",
+    "description": "Wayak´s AI OS helps companies consolidate their fragmented data by building a semantic layer that allows companies to interact with their data seamlessly.",
+    "logo": "",
+    "website": "https://wayak.io",
+    "sourceUrl": "https://platan.us/startups/wayak",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Analytics"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/wayak-ai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-wayak",
+    "country": "Mexico",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Manifest",
+    "description": "Manifest is a platform that allows anyone to create an app from a prompt. It generates genuine, developer-ready code but also has a friendly no code interface which allows everyone in the team to continue making changes to it, including database, backend and frontend.",
+    "logo": "",
+    "website": "https://manifest-hq.com",
+    "sourceUrl": "https://platan.us/startups/grandpa",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Developer Tools"
     ],
     "year": 2023,
     "program": "Platanus 2023-2",
@@ -182744,15 +182906,56 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Argentina"
+      "country": "United States"
     },
-    "id": "platanus-sendmage",
-    "country": "Argentina",
-    "descriptionOriginal": "SendMage es un CRM para ventas outbound que trabaja solo. Contacta en frío a potenciales clientes, les hace seguimiento y consigue duplicar tasas de reuniones de forma autónoma. Para lograrlo, combina análisis de datos públicos con modelos predictivos y generación de texto. De esta forma puede tomar decisiones: personaliza mensajes para cada contacto y decide cuándo es el mejor momento para contactar.",
+    "id": "platanus-manifest",
+    "country": "United States",
     "alsoIn": [],
     "tagsVia": "description",
-    "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25"
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "with-duo.com"
+  },
+  {
+    "source": "platanus",
+    "name": "Magnar",
+    "description": "Building the legal AI infrastructure for Latin America. It automates legal analysis, drafting and complex workflows for law firms, prosecutors and companies, trained on case law and official regulations.",
+    "logo": "",
+    "website": "https://www.magnar.ai/",
+    "sourceUrl": "https://www.magnar.ai/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Legal tech"
+    ],
+    "year": "",
+    "program": "Platanus",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/magnar-ai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-magnar",
+    "country": "Chile",
+    "descriptionOriginal": "Magnar está construyendo la infraestructura de IA legal para Latinoamérica. Automatiza el análisis jurídico, la redacción de escritos y la ejecución de flujos legales complejos, permitiendo a estudios, fiscalías y empresas enfocarse en lo estratégico. Entrenado con jurisprudencia y normativa oficial, entrega respuestas confiables y seguras.",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
@@ -182793,6 +182996,150 @@
     "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Altur",
+    "description": "Automates debt collection and payment reminders by phone and message at scale, with AI agents designed to feel as human as possible.",
+    "logo": "",
+    "website": "https://www.altur.io",
+    "sourceUrl": "https://platan.us/startups/altur",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Luis Olave",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/luis-olave",
+        "bio": "CEO @ Altur",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/96d9fdc77c40c16384bd470c71811e0fbc5dff80.jpg"
+      },
+      {
+        "name": "Pedro Fernández",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/pedrofdzl",
+        "bio": "CTO @ Altur",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f0f6f129820f56ac973565b6999961ee9c81bb19.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/alturio",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-altur",
+    "country": "Mexico",
+    "descriptionOriginal": "Altur automatiza procesos de cobranza y recordatorios de pago mediante llamadas y mensajería de forma escalable, utilizando agentes de inteligencia artificial diseñados para ofrecer una experiencia lo más humana posible.",
+    "alsoIn": [
+      "yc"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "yc-altur"
+    ],
+    "foundersFrom": "yc-altur",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "platanus",
+    "name": "Superposition Labs",
+    "description": "Medical superintelligence will surpass human doctors in diagnosis and treatment. Regulation will follow due to the shortage of health professionals. The bottleneck is the infrastructure and trust layer needed to deploy it safely, We're building it now.",
+    "logo": "",
+    "website": "https://superposition.company",
+    "sourceUrl": "https://platan.us/startups/signature-api",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Healthcare"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-superposition-labs",
+    "country": "Chile",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@superposition.company"
+  },
+  {
+    "source": "platanus",
+    "name": "Calypso",
+    "description": "Multimodal Retrieval-Augmented Generation, made easy. Launch a hosted Multimodal Search RAG layer that answers from your PDFs, docs, screenshots, charts, diagrams, help center, FAQs, and images with citations people can verify. Calypso gives your website, AI agents, workflows, and product UI one reusable knowledge layer for grounded answers across text and visual content.",
+    "logo": "",
+    "website": "https://www.calypso.so/",
+    "sourceUrl": "https://platan.us/startups/calypso",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Developer Tools"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/calypso1",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "id": "platanus-calypso",
+    "country": "United States",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@calypso.so"
   },
   {
     "source": "platanus",
@@ -182905,60 +183252,20 @@
   },
   {
     "source": "platanus",
-    "name": "Partsflow",
-    "description": "Partsflow.ai automates parts sales with AI agents for dealers and retailers, improving the speed of response, management of quotes and conversion, without hiring more staff.",
+    "name": "Wizybot",
+    "description": "Automates customer support with ChatGPT for Shopify sellers, small to mid-market.",
     "logo": "",
-    "website": "https://partsflow.ai",
-    "sourceUrl": "https://platan.us/startups/repartes",
+    "website": "https://wizybot.com",
+    "sourceUrl": "https://platan.us/startups/wizybot",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
       "AI",
-      "Mobility"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-partsflow",
-    "country": "Chile",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Winston",
-    "description": "Executive coaching as software: AI and human coaches train all of a company’s managers in leadership, in sessions of 20 minutes.",
-    "logo": "",
-    "website": "https://www.elwinston.io",
-    "sourceUrl": "https://platan.us/startups/winston",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "HRtech"
+      "Customer Support"
     ],
     "year": 2023,
-    "program": "Platanus 2023-1",
+    "program": "Platanus 2023-2",
     "programSlugs": [
       "platanus"
     ],
@@ -182974,320 +183281,13 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Chile"
+      "country": "Colombia"
     },
-    "id": "platanus-winston",
-    "country": "Chile",
-    "descriptionOriginal": "En Winston potenciamos el coaching con IA para cambiar la lógica en que las empresas desarrollan a sus managers. Creamos una plataforma de coaching ejecutivo en modelo SaaS, que combina la eficiencia de la tecnología con la cercanía de nuestros coaches, para que las empresas puedan entrenar a todos sus managers en competencias de liderazgo, con sesiones de sólo 20 minutos.",
+    "id": "platanus-wizybot",
+    "country": "Colombia",
+    "descriptionOriginal": "Automatizamos el customer support a partir de ChatGPT para los vendedores de Shopify (SMBEs & Mid Market).",
     "alsoIn": [],
     "tagsVia": "description"
-  },
-  {
-    "source": "platanus",
-    "name": "Calypso",
-    "description": "Multimodal Retrieval-Augmented Generation, made easy. Launch a hosted Multimodal Search RAG layer that answers from your PDFs, docs, screenshots, charts, diagrams, help center, FAQs, and images with citations people can verify. Calypso gives your website, AI agents, workflows, and product UI one reusable knowledge layer for grounded answers across text and visual content.",
-    "logo": "",
-    "website": "https://www.calypso.so/",
-    "sourceUrl": "https://platan.us/startups/calypso",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Developer Tools"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/calypso1",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "id": "platanus-calypso",
-    "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@calypso.so"
-  },
-  {
-    "source": "platanus",
-    "name": "Artu",
-    "description": "AI software that turns the manual work of monitoring laws and regulations in Mexico into an automated, efficient process.",
-    "logo": "",
-    "website": "https://artu.ai",
-    "sourceUrl": "https://platan.us/startups/artu",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Compliance"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/artuai",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-artu",
-    "country": "Mexico",
-    "descriptionOriginal": "Nuestro software impulsado por IA transforma el proceso manual y laborioso de monitoreo de leyes y regulaciones en México en una operación automatizada, eficiente y libre de errores. Tradicionalmente, un negocio que genera $5M en ingresos asigna al menos 2.6 empleados de tiempo completo para revisar continuamente sitios web gubernamentales complejos en busca de cambios legales que afecten las operaciones. Esto no solo incurre en costos laborales significativos, sino que también arriesga costosos errores debido a errores humanos.",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Altur",
-    "description": "Automates debt collection and payment reminders by phone and message at scale, with AI agents designed to feel as human as possible.",
-    "logo": "",
-    "website": "https://www.altur.io",
-    "sourceUrl": "https://platan.us/startups/altur",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Fintech"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Luis Olave",
-        "role": "Founder/CEO",
-        "linkedin": "https://linkedin.com/in/luis-olave",
-        "bio": "CEO @ Altur",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/96d9fdc77c40c16384bd470c71811e0fbc5dff80.jpg"
-      },
-      {
-        "name": "Pedro Fernández",
-        "role": "Founder/CTO",
-        "linkedin": "https://www.linkedin.com/in/pedrofdzl",
-        "bio": "CTO @ Altur",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f0f6f129820f56ac973565b6999961ee9c81bb19.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/alturio",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-altur",
-    "country": "Mexico",
-    "descriptionOriginal": "Altur automatiza procesos de cobranza y recordatorios de pago mediante llamadas y mensajería de forma escalable, utilizando agentes de inteligencia artificial diseñados para ofrecer una experiencia lo más humana posible.",
-    "alsoIn": [
-      "yc"
-    ],
-    "tagsVia": "description",
-    "sameAs": [
-      "yc-altur"
-    ],
-    "foundersFrom": "yc-altur",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "source": "platanus",
-    "name": "Horizon",
-    "description": "Horizon helps companies detect inefficiencies, repetitive and automatable tasks 10x faster than traditional consulting.—showing exactly where to implement AI Our AI Business Analyst interviews every employee at once, uncovering hidden challenges in just 25 minutes—insights companies usually miss. In just 18 weeks, hit $16k MRR, grew 66% MoM, 118% NRR. Second-time founders located in SF, with 10+ years in consulting and 8+ years in ML, supported by AWS on Global Gen AI Accelerator, Nvidia Inception, and uniquely positioned to tackle this $39B opportunity growing at 45% CAGR",
-    "logo": "",
-    "website": "https://www.usehorizon.ai/",
-    "sourceUrl": "https://platan.us/startups/horizon",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "SaaS"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/horizonaiprocess",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Uruguay"
-    },
-    "id": "platanus-horizon",
-    "country": "Uruguay",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@usehorizon.ai"
-  },
-  {
-    "source": "platanus",
-    "name": "Blar",
-    "description": "Blar is a 24/7 AI senior developer that continuously monitors, optimizes, and self-heals your codebase for unmatched scalability, maintainability, and security.",
-    "logo": "",
-    "website": "https://blar.io/",
-    "sourceUrl": "https://platan.us/startups/blar",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Developer Tools"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-blar",
-    "country": "Chile",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@blar.io"
-  },
-  {
-    "source": "platanus",
-    "name": "Magnar",
-    "description": "Building the legal AI infrastructure for Latin America. It automates legal analysis, drafting and complex workflows for law firms, prosecutors and companies, trained on case law and official regulations.",
-    "logo": "",
-    "website": "https://www.magnar.ai/",
-    "sourceUrl": "https://www.magnar.ai/",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Legal tech"
-    ],
-    "year": "",
-    "program": "Platanus",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/magnar-ai",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-magnar",
-    "country": "Chile",
-    "descriptionOriginal": "Magnar está construyendo la infraestructura de IA legal para Latinoamérica. Automatiza el análisis jurídico, la redacción de escritos y la ejecución de flujos legales complejos, permitiendo a estudios, fiscalías y empresas enfocarse en lo estratégico. Entrenado con jurisprudencia y normativa oficial, entrega respuestas confiables y seguras.",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Wayak",
-    "description": "Wayak´s AI OS helps companies consolidate their fragmented data by building a semantic layer that allows companies to interact with their data seamlessly.",
-    "logo": "",
-    "website": "https://wayak.io",
-    "sourceUrl": "https://platan.us/startups/wayak",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Analytics"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/wayak-ai",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-wayak",
-    "country": "Mexico",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
@@ -183333,17 +183333,17 @@
   },
   {
     "source": "platanus",
-    "name": "Wizybot",
-    "description": "Automates customer support with ChatGPT for Shopify sellers, small to mid-market.",
+    "name": "Sendmage",
+    "description": "A CRM for outbound sales that works on its own: it contacts potential customers, follows up and aims to double meeting rates, using public data, predictive models and generated text.",
     "logo": "",
-    "website": "https://wizybot.com",
-    "sourceUrl": "https://platan.us/startups/wizybot",
+    "website": "https://sendmage.com",
+    "sourceUrl": "https://platan.us/startups/sendmage",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
       "AI",
-      "Customer Support"
+      "Sales"
     ],
     "year": 2023,
     "program": "Platanus 2023-2",
@@ -183362,95 +183362,15 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Colombia"
+      "country": "Argentina"
     },
-    "id": "platanus-wizybot",
-    "country": "Colombia",
-    "descriptionOriginal": "Automatizamos el customer support a partir de ChatGPT para los vendedores de Shopify (SMBEs & Mid Market).",
-    "alsoIn": [],
-    "tagsVia": "description"
-  },
-  {
-    "source": "platanus",
-    "name": "Superposition Labs",
-    "description": "Medical superintelligence will surpass human doctors in diagnosis and treatment. Regulation will follow due to the shortage of health professionals. The bottleneck is the infrastructure and trust layer needed to deploy it safely, We're building it now.",
-    "logo": "",
-    "website": "https://superposition.company",
-    "sourceUrl": "https://platan.us/startups/signature-api",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Healthcare"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-superposition-labs",
-    "country": "Chile",
+    "id": "platanus-sendmage",
+    "country": "Argentina",
+    "descriptionOriginal": "SendMage es un CRM para ventas outbound que trabaja solo. Contacta en frío a potenciales clientes, les hace seguimiento y consigue duplicar tasas de reuniones de forma autónoma. Para lograrlo, combina análisis de datos públicos con modelos predictivos y generación de texto. De esta forma puede tomar decisiones: personaliza mensajes para cada contacto y decide cuándo es el mejor momento para contactar.",
     "alsoIn": [],
     "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "contact@superposition.company"
-  },
-  {
-    "source": "platanus",
-    "name": "Manifest",
-    "description": "Manifest is a platform that allows anyone to create an app from a prompt. It generates genuine, developer-ready code but also has a friendly no code interface which allows everyone in the team to continue making changes to it, including database, backend and frontend.",
-    "logo": "",
-    "website": "https://manifest-hq.com",
-    "sourceUrl": "https://platan.us/startups/grandpa",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Developer Tools"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "id": "platanus-manifest",
-    "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "moved",
-    "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "with-duo.com"
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25"
   },
   {
     "source": "platanus",
@@ -183490,6 +183410,87 @@
     "descriptionOriginal": "Sento es un software que permite que las empresas puedan auditar de forma automática todas sus llamadas, para detectar puntos de mejora, potenciales riesgos e insights del comportamiento de consumidor.",
     "alsoIn": [],
     "tagsVia": "description"
+  },
+  {
+    "source": "platanus",
+    "name": "Partsflow",
+    "description": "Partsflow.ai automates parts sales with AI agents for dealers and retailers, improving the speed of response, management of quotes and conversion, without hiring more staff.",
+    "logo": "",
+    "website": "https://partsflow.ai",
+    "sourceUrl": "https://platan.us/startups/repartes",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Mobility"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-partsflow",
+    "country": "Chile",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Artu",
+    "description": "AI software that turns the manual work of monitoring laws and regulations in Mexico into an automated, efficient process.",
+    "logo": "",
+    "website": "https://artu.ai",
+    "sourceUrl": "https://platan.us/startups/artu",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Compliance"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/artuai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-artu",
+    "country": "Mexico",
+    "descriptionOriginal": "Nuestro software impulsado por IA transforma el proceso manual y laborioso de monitoreo de leyes y regulaciones en México en una operación automatizada, eficiente y libre de errores. Tradicionalmente, un negocio que genera $5M en ingresos asigna al menos 2.6 empleados de tiempo completo para revisar continuamente sitios web gubernamentales complejos en busca de cambios legales que afecten las operaciones. Esto no solo incurre en costos laborales significativos, sino que también arriesga costosos errores debido a errores humanos.",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "baobab",
@@ -184451,7 +184452,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -184487,6 +184487,7 @@
     "extra": {
       "country": "China"
     },
+    "founded": 2021,
     "id": "aef-base-therapeutics",
     "country": "China",
     "alsoIn": [],
@@ -186942,7 +186943,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -186958,6 +186958,7 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2020,
     "id": "catalonia-abaq-digital-accounting",
     "country": "Spain",
     "alsoIn": [],
@@ -187036,6 +187037,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -187051,7 +187053,6 @@
       "country": "Spain"
     },
     "teamSize": 8,
-    "founded": 2016,
     "id": "catalonia-abitari",
     "country": "Spain",
     "alsoIn": [],
@@ -187693,6 +187694,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -187708,7 +187710,6 @@
       "country": "Spain"
     },
     "teamSize": 3,
-    "founded": 2025,
     "id": "catalonia-acute-xr",
     "country": "Spain",
     "alsoIn": [],
@@ -188310,6 +188311,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -188325,7 +188327,6 @@
       "country": "Spain"
     },
     "teamSize": 7,
-    "founded": 2024,
     "id": "catalonia-agencia-seo-orbitalia",
     "country": "Spain",
     "notStartup": "services",
@@ -188356,7 +188357,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -188372,6 +188372,7 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2017,
     "id": "catalonia-agile-logistics",
     "country": "Spain",
     "alsoIn": [],
@@ -189020,7 +189021,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -189035,6 +189035,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2019,
     "id": "catalonia-airtool",
     "country": "Spain",
     "alsoIn": [],
@@ -190034,7 +190035,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -190050,6 +190050,7 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2019,
     "id": "catalonia-altipla",
     "country": "Spain",
     "notStartup": "services",
@@ -190424,6 +190425,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -190439,7 +190441,6 @@
       "country": "Spain"
     },
     "teamSize": 8,
-    "founded": 2024,
     "id": "catalonia-amplify",
     "country": "Spain",
     "alsoIn": [],
@@ -190929,6 +190930,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -190944,7 +190946,6 @@
       "country": "Spain"
     },
     "teamSize": 4,
-    "founded": 2020,
     "id": "catalonia-apparattum",
     "country": "Spain",
     "notStartup": "services",
@@ -191682,6 +191683,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -191697,7 +191699,6 @@
       "country": "Spain"
     },
     "teamSize": 3,
-    "founded": 2023,
     "id": "catalonia-artista-tours",
     "country": "Spain",
     "alsoIn": [],
@@ -192220,6 +192221,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -192235,7 +192237,6 @@
       "country": "Spain"
     },
     "teamSize": 2,
-    "founded": 2022,
     "id": "catalonia-atticca-realities",
     "country": "Spain",
     "alsoIn": [],
@@ -192616,7 +192617,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -192632,6 +192632,7 @@
       "country": "Spain"
     },
     "teamSize": 9,
+    "founded": 2021,
     "id": "catalonia-autoresp-med",
     "country": "Spain",
     "alsoIn": [],
@@ -192665,7 +192666,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -192691,6 +192691,7 @@
       ]
     },
     "teamSize": 9,
+    "founded": 2018,
     "id": "catalonia-avatar-cognition",
     "country": "Spain",
     "alsoIn": [],
@@ -192896,7 +192897,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -192912,6 +192912,7 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2026,
     "id": "catalonia-axonodus",
     "country": "Spain",
     "alsoIn": [],
@@ -193044,7 +193045,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -193061,6 +193061,7 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2016,
     "id": "catalonia-b-resol",
     "country": "Spain",
     "alsoIn": [],
@@ -193130,7 +193131,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -193146,6 +193146,7 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2026,
     "id": "catalonia-bakoffice-ai",
     "country": "Spain",
     "alsoIn": [],
@@ -193974,7 +193975,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -194000,6 +194000,7 @@
       ]
     },
     "teamSize": 2,
+    "founded": 2022,
     "id": "catalonia-beamer",
     "country": "Spain",
     "alsoIn": [],
@@ -194394,7 +194395,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -194410,6 +194410,7 @@
       "country": "Spain"
     },
     "teamSize": 8,
+    "founded": 2023,
     "id": "catalonia-bein-mindset",
     "country": "Spain",
     "alsoIn": [],
@@ -194741,7 +194742,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -194757,6 +194757,7 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2016,
     "id": "catalonia-beta-robots",
     "country": "Spain",
     "alsoIn": []
@@ -195131,7 +195132,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -195147,6 +195147,7 @@
       "country": "Spain"
     },
     "teamSize": 19,
+    "founded": 2018,
     "id": "catalonia-bim-6d",
     "country": "Spain",
     "alsoIn": [],
@@ -195173,7 +195174,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -195188,6 +195188,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2024,
     "id": "catalonia-bimindi",
     "country": "Spain",
     "alsoIn": [],
@@ -196128,6 +196129,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -196154,7 +196156,6 @@
       ]
     },
     "teamSize": 5,
-    "founded": 2020,
     "id": "catalonia-bloock",
     "country": "Spain",
     "alsoIn": [],
@@ -196518,6 +196519,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -196533,7 +196535,6 @@
       "country": "Spain"
     },
     "teamSize": 4,
-    "founded": 2021,
     "id": "catalonia-bonusbank",
     "country": "Spain",
     "alsoIn": []
@@ -196650,6 +196651,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -196683,7 +196685,6 @@
       ]
     },
     "teamSize": 45,
-    "founded": 2019,
     "id": "catalonia-bookline",
     "country": "Spain",
     "alsoIn": [],
@@ -197289,7 +197290,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -197304,6 +197304,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2025,
     "id": "catalonia-brisa-tv",
     "country": "Spain",
     "alsoIn": []
@@ -197485,6 +197486,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -197520,7 +197522,6 @@
       ]
     },
     "teamSize": 40,
-    "founded": 2019,
     "id": "catalonia-build38",
     "country": "Spain",
     "alsoIn": [],
@@ -197576,6 +197577,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -197591,7 +197593,6 @@
       "country": "Spain"
     },
     "teamSize": 3,
-    "founded": 2026,
     "id": "catalonia-buildis",
     "country": "Spain",
     "alsoIn": [],
@@ -197774,6 +197775,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -197789,7 +197791,6 @@
       "country": "Spain"
     },
     "teamSize": 2,
-    "founded": 2025,
     "id": "catalonia-bybusiness-ai",
     "country": "Spain",
     "alsoIn": [],
@@ -197849,7 +197850,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -197865,6 +197865,7 @@
       "country": "Spain"
     },
     "teamSize": 11,
+    "founded": 2021,
     "id": "catalonia-cactus",
     "country": "Spain",
     "notStartup": "services",
@@ -198365,7 +198366,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -198405,6 +198405,7 @@
       ]
     },
     "teamSize": 16,
+    "founded": 2024,
     "id": "catalonia-careeros",
     "country": "Spain",
     "alsoIn": [],
@@ -199019,6 +199020,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -199034,7 +199036,6 @@
       "country": "Spain"
     },
     "teamSize": 3,
-    "founded": 2023,
     "id": "catalonia-cesi",
     "country": "Spain",
     "notStartup": "services",
@@ -199061,6 +199062,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -199076,7 +199078,6 @@
       "country": "Spain"
     },
     "teamSize": 2,
-    "founded": 2016,
     "id": "catalonia-change-dyslexia",
     "country": "Spain",
     "alsoIn": [],
@@ -199385,7 +199386,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -199402,6 +199402,7 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2025,
     "id": "catalonia-cirquel",
     "country": "Spain",
     "alsoIn": [],
@@ -200367,7 +200368,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -200383,6 +200383,7 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2020,
     "id": "catalonia-cofi",
     "country": "Spain",
     "alsoIn": [],
@@ -200411,6 +200412,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -200425,7 +200427,6 @@
     "extra": {
       "country": "Spain"
     },
-    "founded": 2023,
     "id": "catalonia-cofisolutions",
     "country": "Spain",
     "alsoIn": [],
@@ -200452,7 +200453,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -200468,6 +200468,7 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2025,
     "id": "catalonia-cognis-insights",
     "country": "Spain",
     "alsoIn": [],
@@ -200543,7 +200544,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -200559,6 +200559,7 @@
       "country": "Spain"
     },
     "teamSize": 7,
+    "founded": 2018,
     "id": "catalonia-colorsensing",
     "country": "Spain",
     "alsoIn": []
@@ -200927,6 +200928,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -200942,7 +200944,6 @@
       "country": "Spain"
     },
     "teamSize": 1,
-    "founded": 2025,
     "id": "catalonia-cooknest",
     "country": "Spain",
     "alsoIn": [],
@@ -201404,6 +201405,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -201418,7 +201420,6 @@
     "extra": {
       "country": "Spain"
     },
-    "founded": 2026,
     "id": "catalonia-criboos",
     "country": "Spain",
     "alsoIn": [],
@@ -201532,6 +201533,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -201547,7 +201549,6 @@
       "country": "Spain"
     },
     "teamSize": 1,
-    "founded": 2016,
     "id": "catalonia-dabadu-games",
     "country": "Spain",
     "alsoIn": []
@@ -202607,6 +202608,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -202621,7 +202623,6 @@
     "extra": {
       "country": "Spain"
     },
-    "founded": 2020,
     "id": "catalonia-dewocracy",
     "country": "Spain",
     "alsoIn": [],
@@ -203185,7 +203186,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -203201,6 +203201,7 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2019,
     "id": "catalonia-do-it",
     "country": "Spain",
     "alsoIn": [],
@@ -203231,6 +203232,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -203256,7 +203258,6 @@
       ]
     },
     "teamSize": 20,
-    "founded": 2018,
     "id": "catalonia-do-travel",
     "country": "Spain",
     "alsoIn": [],
@@ -203542,6 +203543,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -203597,7 +203599,6 @@
       ]
     },
     "teamSize": 10,
-    "founded": 2021,
     "id": "catalonia-dost",
     "country": "Spain",
     "alsoIn": [],
@@ -204556,6 +204557,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -204571,7 +204573,6 @@
       "country": "Spain"
     },
     "teamSize": 5,
-    "founded": 2025,
     "id": "catalonia-easedtalk",
     "country": "Spain",
     "alsoIn": [],
@@ -204598,6 +204599,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -204613,7 +204615,6 @@
       "country": "Spain"
     },
     "teamSize": 1,
-    "founded": 2022,
     "id": "catalonia-easeefy",
     "country": "Spain",
     "alsoIn": [],
@@ -204735,6 +204736,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -204750,7 +204752,6 @@
       "country": "Spain"
     },
     "teamSize": 71,
-    "founded": 2022,
     "id": "catalonia-ecityclic",
     "country": "Spain",
     "alsoIn": [],
@@ -204912,7 +204913,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -204928,6 +204928,7 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2023,
     "id": "catalonia-edoo",
     "country": "Spain",
     "alsoIn": [],
@@ -204999,6 +205000,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -205013,7 +205015,6 @@
     "extra": {
       "country": "Spain"
     },
-    "founded": 2020,
     "id": "catalonia-edunexis",
     "country": "Spain",
     "alsoIn": [],
@@ -205425,6 +205426,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -205449,7 +205451,6 @@
         }
       ]
     },
-    "founded": 2025,
     "id": "catalonia-eleva-ai-solutions",
     "country": "Spain",
     "alsoIn": [],
@@ -205623,7 +205624,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -205639,6 +205639,7 @@
       "country": "Spain"
     },
     "teamSize": 8,
+    "founded": 2020,
     "id": "catalonia-emc-barcelona",
     "country": "Spain",
     "alsoIn": [],
@@ -206260,6 +206261,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -206275,7 +206277,6 @@
       "country": "Spain"
     },
     "teamSize": 4,
-    "founded": 2016,
     "id": "catalonia-entretenemos",
     "country": "Spain",
     "alsoIn": []
@@ -206575,7 +206576,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -206615,6 +206615,7 @@
       ]
     },
     "teamSize": 39,
+    "founded": 2021,
     "id": "catalonia-equito",
     "country": "Spain",
     "alsoIn": [],
@@ -207418,7 +207419,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -207444,6 +207444,7 @@
       ]
     },
     "teamSize": 2,
+    "founded": 2023,
     "id": "catalonia-extraordinary",
     "country": "Spain",
     "alsoIn": [],
@@ -207589,7 +207590,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -207606,6 +207606,7 @@
       "country": "Spain"
     },
     "teamSize": 14,
+    "founded": 2017,
     "id": "catalonia-factic",
     "country": "Spain",
     "alsoIn": [],
@@ -207983,6 +207984,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -208013,7 +208015,6 @@
       ]
     },
     "teamSize": 7,
-    "founded": 2021,
     "id": "catalonia-fermat",
     "country": "Spain",
     "alsoIn": [],
@@ -209628,6 +209629,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -209643,7 +209645,6 @@
       "country": "Spain"
     },
     "teamSize": 14,
-    "founded": 2026,
     "id": "catalonia-foxter",
     "country": "Spain",
     "notStartup": "services",
@@ -210191,7 +210192,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -210230,6 +210230,7 @@
       ]
     },
     "teamSize": 7,
+    "founded": 2024,
     "id": "catalonia-galtea",
     "country": "Spain",
     "alsoIn": [],
@@ -211632,7 +211633,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -211647,6 +211647,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2024,
     "id": "catalonia-grim-works",
     "country": "Spain",
     "alsoIn": [],
@@ -212068,7 +212069,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -212110,6 +212110,7 @@
       ]
     },
     "teamSize": 40,
+    "founded": 2020,
     "id": "catalonia-haddock",
     "country": "Spain",
     "alsoIn": [
@@ -213300,6 +213301,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -213323,7 +213325,6 @@
       ]
     },
     "teamSize": 6,
-    "founded": 2021,
     "id": "catalonia-hollymontt",
     "country": "Spain",
     "alsoIn": [],
@@ -213364,7 +213365,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -213379,6 +213379,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2020,
     "id": "catalonia-home-fetch",
     "country": "Spain",
     "alsoIn": []
@@ -213689,6 +213690,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -213769,7 +213771,6 @@
       ]
     },
     "teamSize": 297,
-    "founded": 2017,
     "id": "catalonia-housfy",
     "country": "Spain",
     "alsoIn": [],
@@ -213880,6 +213881,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -213895,7 +213897,6 @@
       "country": "Spain"
     },
     "teamSize": 1,
-    "founded": 2022,
     "id": "catalonia-houzit",
     "country": "Spain",
     "alsoIn": [],
@@ -214053,7 +214054,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -214068,6 +214068,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2023,
     "id": "catalonia-hypergraph",
     "country": "Spain",
     "alsoIn": [],
@@ -214196,7 +214197,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -214222,6 +214222,7 @@
       ]
     },
     "teamSize": 8,
+    "founded": 2021,
     "id": "catalonia-identify-travel",
     "country": "Spain",
     "alsoIn": [],
@@ -214304,6 +214305,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -214319,7 +214321,6 @@
       "country": "Spain"
     },
     "teamSize": 2,
-    "founded": 2022,
     "id": "catalonia-ilike-education",
     "country": "Spain",
     "alsoIn": [],
@@ -215041,6 +215042,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -215056,7 +215058,6 @@
       "country": "Spain"
     },
     "teamSize": 4,
-    "founded": 2020,
     "id": "catalonia-ineew",
     "country": "Spain",
     "alsoIn": []
@@ -215081,7 +215082,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -215096,6 +215096,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2025,
     "id": "catalonia-inferx",
     "country": "Spain",
     "alsoIn": []
@@ -215258,7 +215259,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -215274,6 +215274,7 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2024,
     "id": "catalonia-innoanalytix",
     "country": "Spain",
     "alsoIn": [],
@@ -215302,6 +215303,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -215327,7 +215329,6 @@
       ]
     },
     "teamSize": 10,
-    "founded": 2022,
     "id": "catalonia-innporting",
     "country": "Spain",
     "alsoIn": [],
@@ -215690,6 +215691,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -215706,7 +215708,6 @@
       "country": "Spain"
     },
     "teamSize": 4,
-    "founded": 2022,
     "id": "catalonia-integron-universe",
     "country": "Spain",
     "alsoIn": []
@@ -216584,6 +216585,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -216607,7 +216609,6 @@
       ]
     },
     "teamSize": 8,
-    "founded": 2019,
     "id": "catalonia-joppy",
     "country": "Spain",
     "alsoIn": [],
@@ -216748,6 +216749,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -216762,7 +216764,6 @@
     "extra": {
       "country": "Spain"
     },
-    "founded": 2018,
     "id": "catalonia-juicelous-sl",
     "country": "Spain",
     "alsoIn": [],
@@ -216795,6 +216796,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -216810,7 +216812,6 @@
       "country": "Spain"
     },
     "teamSize": 5,
-    "founded": 2026,
     "id": "catalonia-jurtubey",
     "country": "Spain",
     "alsoIn": [],
@@ -217818,6 +217819,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -217833,7 +217835,6 @@
       "country": "Spain"
     },
     "teamSize": 2,
-    "founded": 2024,
     "id": "catalonia-kineticca",
     "country": "Spain",
     "alsoIn": [],
@@ -218015,6 +218016,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -218030,7 +218032,6 @@
       "country": "Spain"
     },
     "teamSize": 16,
-    "founded": 2024,
     "id": "catalonia-kloutit",
     "country": "Spain",
     "alsoIn": [],
@@ -218084,6 +218085,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -218111,7 +218113,6 @@
       ]
     },
     "teamSize": 11,
-    "founded": 2021,
     "id": "catalonia-koa-biotech",
     "country": "Spain",
     "alsoIn": [],
@@ -219167,7 +219168,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -219183,6 +219183,7 @@
       "country": "Spain"
     },
     "teamSize": 30,
+    "founded": 2017,
     "id": "catalonia-lambdaloopers",
     "country": "Spain",
     "alsoIn": []
@@ -219209,6 +219210,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -219224,7 +219226,6 @@
       "country": "Spain"
     },
     "teamSize": 2,
-    "founded": 2018,
     "id": "catalonia-lane-patrol-lanepatrol-com",
     "country": "Spain",
     "alsoIn": [],
@@ -219444,6 +219445,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -219459,7 +219461,6 @@
       "country": "Spain"
     },
     "teamSize": 2,
-    "founded": 2023,
     "id": "catalonia-laudefy",
     "country": "Spain",
     "alsoIn": [],
@@ -219702,7 +219703,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -219717,6 +219717,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2024,
     "id": "catalonia-learn-bridge-solutions",
     "country": "Spain",
     "alsoIn": [],
@@ -219877,7 +219878,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -219893,6 +219893,7 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2024,
     "id": "catalonia-lemondate",
     "country": "Spain",
     "alsoIn": [],
@@ -221174,7 +221175,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -221198,6 +221198,7 @@
       ]
     },
     "teamSize": 5,
+    "founded": 2018,
     "id": "catalonia-luna",
     "country": "Spain",
     "alsoIn": [],
@@ -221320,7 +221321,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -221336,6 +221336,7 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2023,
     "id": "catalonia-m-ia",
     "country": "Spain",
     "alsoIn": [],
@@ -221611,7 +221612,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -221636,6 +221636,7 @@
         }
       ]
     },
+    "founded": 2022,
     "id": "catalonia-magnettu",
     "country": "Spain",
     "alsoIn": [],
@@ -221676,6 +221677,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -221699,7 +221701,6 @@
       ]
     },
     "teamSize": 8,
-    "founded": 2023,
     "id": "catalonia-mainder",
     "country": "Spain",
     "alsoIn": [],
@@ -221741,7 +221742,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -221757,6 +221757,7 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2016,
     "id": "catalonia-manzaning",
     "country": "Spain",
     "alsoIn": [],
@@ -221784,7 +221785,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -221800,6 +221800,7 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2020,
     "id": "catalonia-marsupialis",
     "country": "Spain",
     "alsoIn": [],
@@ -222076,6 +222077,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -222091,7 +222093,6 @@
       "country": "Spain"
     },
     "teamSize": 11,
-    "founded": 2023,
     "id": "catalonia-medidedalia",
     "country": "Spain",
     "alsoIn": [],
@@ -222340,7 +222341,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -222355,6 +222355,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2023,
     "id": "catalonia-megaprofe",
     "country": "Spain",
     "alsoIn": [],
@@ -222382,7 +222383,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -222398,6 +222398,7 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2020,
     "id": "catalonia-melmacia",
     "country": "Spain",
     "alsoIn": [],
@@ -222429,7 +222430,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -222445,6 +222445,7 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2023,
     "id": "catalonia-membersfy",
     "country": "Spain",
     "alsoIn": [],
@@ -222926,6 +222927,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -222942,7 +222944,6 @@
       "country": "Spain"
     },
     "teamSize": 24,
-    "founded": 2022,
     "id": "catalonia-metrickal",
     "country": "Spain",
     "alsoIn": [],
@@ -223557,7 +223558,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -223572,6 +223572,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2024,
     "id": "catalonia-mobilitydatanets",
     "country": "Spain",
     "alsoIn": [],
@@ -223949,7 +223950,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -223965,6 +223965,7 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2022,
     "id": "catalonia-mrplay",
     "country": "Spain",
     "alsoIn": [],
@@ -223991,7 +223992,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -224018,6 +224018,7 @@
         }
       ]
     },
+    "founded": 2024,
     "id": "catalonia-murphy-ai",
     "country": "Spain",
     "alsoIn": [
@@ -224734,7 +224735,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -224749,6 +224749,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2020,
     "id": "catalonia-n81-sl-pro1x",
     "country": "Spain",
     "alsoIn": [],
@@ -226103,7 +226104,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -226119,6 +226119,7 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2026,
     "id": "catalonia-neurothread",
     "country": "Spain",
     "alsoIn": [],
@@ -226152,6 +226153,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -226167,7 +226169,6 @@
       "country": "Spain"
     },
     "teamSize": 3,
-    "founded": 2020,
     "id": "catalonia-newtonlab-space",
     "country": "Spain",
     "alsoIn": [],
@@ -226339,6 +226340,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -226367,7 +226369,6 @@
       ]
     },
     "teamSize": 18,
-    "founded": 2019,
     "id": "catalonia-nextmol",
     "country": "Spain",
     "alsoIn": [],
@@ -226577,6 +226578,49 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
+    "id": "catalonia-nidus-fertility",
+    "source": "catalonia",
+    "name": "Nidus Fertility",
+    "description": "",
+    "logo": "",
+    "website": "https://nidus.health/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/nidus-fertility/8051",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech",
+      "B2B Software",
+      "Digital health",
+      "AI",
+      "Data"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "founded": 2026,
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 1,
+    "firstSeen": "2026-12-29",
+    "country": "Spain",
+    "alsoIn": []
+  },
+  {
     "source": "catalonia",
     "name": "Niikiis",
     "description": "Front-line workforce operating system for the mid-market. B2b SaaS that covers the entire life-cycle of an employee improving operational efficiency while boosting employee engagement.",
@@ -226599,6 +226643,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -226632,7 +226677,6 @@
       ]
     },
     "teamSize": 5,
-    "founded": 2018,
     "id": "catalonia-niikiis",
     "country": "Spain",
     "alsoIn": [],
@@ -226779,7 +226823,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -226795,6 +226838,7 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2024,
     "id": "catalonia-nobrac",
     "country": "Spain",
     "alsoIn": [],
@@ -227006,6 +227050,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -227021,7 +227066,6 @@
       "country": "Spain"
     },
     "teamSize": 4,
-    "founded": 2026,
     "id": "catalonia-noobit",
     "country": "Spain",
     "alsoIn": [],
@@ -227090,6 +227134,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -227105,7 +227150,6 @@
       "country": "Spain"
     },
     "teamSize": 7,
-    "founded": 2021,
     "id": "catalonia-novafarma",
     "country": "Spain",
     "alsoIn": [],
@@ -227143,6 +227187,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -227196,7 +227241,6 @@
       ]
     },
     "teamSize": 42,
-    "founded": 2018,
     "id": "catalonia-novameat",
     "country": "Spain",
     "alsoIn": [
@@ -227282,7 +227326,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -227298,6 +227341,7 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2021,
     "id": "catalonia-nutual",
     "country": "Spain",
     "alsoIn": []
@@ -227373,6 +227417,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -227414,7 +227459,6 @@
       ]
     },
     "teamSize": 19,
-    "founded": 2017,
     "id": "catalonia-oct8ne",
     "country": "Spain",
     "alsoIn": [],
@@ -227732,7 +227776,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -227759,6 +227802,7 @@
       ]
     },
     "teamSize": 4,
+    "founded": 2019,
     "id": "catalonia-oliver",
     "country": "Spain",
     "alsoIn": [],
@@ -228040,6 +228084,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -228055,7 +228100,6 @@
       "country": "Spain"
     },
     "teamSize": 3,
-    "founded": 2025,
     "id": "catalonia-onecareai",
     "country": "Spain",
     "alsoIn": [],
@@ -228287,7 +228331,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -228327,6 +228370,7 @@
       ]
     },
     "teamSize": 33,
+    "founded": 2021,
     "id": "catalonia-openchip",
     "country": "Spain",
     "alsoIn": [],
@@ -229182,7 +229226,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -229253,6 +229296,7 @@
       ]
     },
     "teamSize": 28,
+    "founded": 2024,
     "id": "catalonia-pack",
     "country": "Spain",
     "alsoIn": [
@@ -230173,6 +230217,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -230188,7 +230233,6 @@
       "country": "Spain"
     },
     "teamSize": 1,
-    "founded": 2019,
     "id": "catalonia-pentabilities",
     "country": "Spain",
     "alsoIn": [],
@@ -230220,6 +230264,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -230235,7 +230280,6 @@
       "country": "Spain"
     },
     "teamSize": 4,
-    "founded": 2023,
     "id": "catalonia-pets-vets",
     "country": "Spain",
     "alsoIn": [],
@@ -230763,6 +230807,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -230778,7 +230823,6 @@
       "country": "Spain"
     },
     "teamSize": 1,
-    "founded": 2021,
     "id": "catalonia-planteka",
     "country": "Spain",
     "alsoIn": [],
@@ -231119,6 +231163,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -231167,7 +231212,6 @@
       ]
     },
     "teamSize": 32,
-    "founded": 2017,
     "id": "catalonia-polaroo",
     "country": "Spain",
     "alsoIn": [
@@ -231595,7 +231639,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -231632,6 +231675,7 @@
       ]
     },
     "teamSize": 11,
+    "founded": 2019,
     "id": "catalonia-predictheon",
     "country": "Spain",
     "alsoIn": [],
@@ -232049,6 +232093,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -232076,7 +232121,6 @@
       ]
     },
     "teamSize": 4,
-    "founded": 2020,
     "id": "catalonia-process-talks",
     "country": "Spain",
     "alsoIn": [],
@@ -232255,7 +232299,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -232270,6 +232313,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2022,
     "id": "catalonia-projecteorbita",
     "country": "Spain",
     "alsoIn": [],
@@ -233806,7 +233850,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -233822,6 +233865,7 @@
       "country": "Spain"
     },
     "teamSize": 8,
+    "founded": 2023,
     "id": "catalonia-remote-and-talent",
     "country": "Spain",
     "alsoIn": []
@@ -234027,7 +234071,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -234043,6 +234086,7 @@
       "country": "Spain"
     },
     "teamSize": 29,
+    "founded": 2016,
     "id": "catalonia-remy-robotics",
     "country": "Spain",
     "alsoIn": [],
@@ -234073,6 +234117,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -234088,7 +234133,6 @@
       "country": "Spain"
     },
     "teamSize": 6,
-    "founded": 2017,
     "id": "catalonia-rentuos",
     "country": "Spain",
     "alsoIn": [],
@@ -234192,6 +234236,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -234230,7 +234275,6 @@
         }
       ]
     },
-    "founded": 2024,
     "id": "catalonia-replexica",
     "country": "Spain",
     "alsoIn": [],
@@ -234997,7 +235041,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -235013,6 +235056,7 @@
       "country": "Spain"
     },
     "teamSize": 9,
+    "founded": 2021,
     "id": "catalonia-rubicon-software",
     "country": "Spain",
     "alsoIn": []
@@ -235426,7 +235470,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -235443,6 +235486,7 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2024,
     "id": "catalonia-scandraw",
     "country": "Spain",
     "alsoIn": []
@@ -235583,7 +235627,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -235599,6 +235642,7 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2024,
     "id": "catalonia-scrads",
     "country": "Spain",
     "alsoIn": []
@@ -235674,6 +235718,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -235689,7 +235734,6 @@
       "country": "Spain"
     },
     "teamSize": 4,
-    "founded": 2025,
     "id": "catalonia-semantico",
     "country": "Spain",
     "alsoIn": [],
@@ -236520,7 +236564,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -236546,6 +236589,7 @@
       ]
     },
     "teamSize": 36,
+    "founded": 2019,
     "id": "catalonia-shalion",
     "country": "Spain",
     "alsoIn": [],
@@ -237545,6 +237589,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -237560,7 +237605,6 @@
       "country": "Spain"
     },
     "teamSize": 1,
-    "founded": 2019,
     "id": "catalonia-smartlock-key4h",
     "country": "Spain",
     "alsoIn": [],
@@ -237635,6 +237679,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -237650,7 +237695,6 @@
       "country": "Spain"
     },
     "teamSize": 7,
-    "founded": 2021,
     "id": "catalonia-snuffle",
     "country": "Spain",
     "alsoIn": [],
@@ -237877,7 +237921,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -237893,6 +237936,7 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2024,
     "id": "catalonia-solvify",
     "country": "Spain",
     "alsoIn": []
@@ -238047,6 +238091,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -238061,7 +238106,6 @@
     "extra": {
       "country": "Spain"
     },
-    "founded": 2023,
     "id": "catalonia-soulpictures",
     "country": "Spain",
     "alsoIn": [],
@@ -239309,6 +239353,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -239323,7 +239368,6 @@
     "extra": {
       "country": "Spain"
     },
-    "founded": 2025,
     "id": "catalonia-supersonik",
     "country": "Spain",
     "alsoIn": [
@@ -239485,7 +239529,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -239501,6 +239544,7 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2025,
     "id": "catalonia-sustainable-agroforestry-precision-solutions",
     "country": "Spain",
     "alsoIn": [],
@@ -239728,7 +239772,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -239744,6 +239787,7 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2024,
     "id": "catalonia-synergen",
     "country": "Spain",
     "alsoIn": [],
@@ -240217,7 +240261,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -240233,6 +240276,7 @@
       "country": "Spain"
     },
     "teamSize": 6,
+    "founded": 2023,
     "id": "catalonia-talpo",
     "country": "Spain",
     "alsoIn": [],
@@ -240767,7 +240811,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -240783,6 +240826,7 @@
       "country": "Spain"
     },
     "teamSize": 8,
+    "founded": 2022,
     "id": "catalonia-techtiva",
     "country": "Spain",
     "alsoIn": [],
@@ -242046,7 +242090,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -242087,6 +242130,7 @@
       ]
     },
     "teamSize": 4,
+    "founded": 2020,
     "id": "catalonia-timeisbrain",
     "country": "Spain",
     "alsoIn": [
@@ -242902,7 +242946,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -242918,6 +242961,7 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2020,
     "id": "catalonia-transportcomparator-com",
     "country": "Spain",
     "alsoIn": [],
@@ -243100,6 +243144,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -243135,7 +243180,6 @@
       ]
     },
     "teamSize": 85,
-    "founded": 2018,
     "id": "catalonia-trioteca",
     "country": "Spain",
     "alsoIn": [],
@@ -243797,6 +243841,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -243811,7 +243856,6 @@
     "extra": {
       "country": "Spain"
     },
-    "founded": 2020,
     "id": "catalonia-unbuzi",
     "country": "Spain",
     "alsoIn": [],
@@ -243947,6 +243991,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -243962,7 +244007,6 @@
       "country": "Spain"
     },
     "teamSize": 3,
-    "founded": 2019,
     "id": "catalonia-up2smart",
     "country": "Spain",
     "alsoIn": [],
@@ -244464,7 +244508,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -244479,6 +244522,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2024,
     "id": "catalonia-vecinfy",
     "country": "Spain",
     "alsoIn": [],
@@ -244617,7 +244661,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -244632,6 +244675,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2026,
     "id": "catalonia-vermoonagi-s-l",
     "country": "Spain",
     "alsoIn": [],
@@ -244989,6 +245033,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -245003,7 +245048,6 @@
     "extra": {
       "country": "Spain"
     },
-    "founded": 2024,
     "id": "catalonia-vip-robotics",
     "country": "Spain",
     "alsoIn": [],
@@ -245126,6 +245170,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -245141,7 +245186,6 @@
       "country": "Spain"
     },
     "teamSize": 7,
-    "founded": 2016,
     "id": "catalonia-virtual-doctor-and-medicines",
     "country": "Spain",
     "alsoIn": [],
@@ -245278,6 +245322,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -245292,7 +245337,6 @@
     "extra": {
       "country": "Spain"
     },
-    "founded": 2020,
     "id": "catalonia-visaltium",
     "country": "Spain",
     "alsoIn": [],
@@ -245696,7 +245740,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -245721,6 +245764,7 @@
         }
       ]
     },
+    "founded": 2022,
     "id": "catalonia-voiceb-ai",
     "country": "Spain",
     "alsoIn": [],
@@ -246151,6 +246195,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -246176,7 +246221,6 @@
         }
       ]
     },
-    "founded": 2022,
     "id": "catalonia-wagmi-venture-studio",
     "country": "Spain",
     "alsoIn": [],
@@ -246287,6 +246331,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -246302,7 +246347,6 @@
       "country": "Spain"
     },
     "teamSize": 1,
-    "founded": 2020,
     "id": "catalonia-waital",
     "country": "Spain",
     "alsoIn": [],
@@ -246383,7 +246427,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -246400,6 +246443,7 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2024,
     "id": "catalonia-wallinvent",
     "country": "Spain",
     "alsoIn": [],
@@ -246682,7 +246726,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -246698,6 +246741,7 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2023,
     "id": "catalonia-wepleia",
     "country": "Spain",
     "notStartup": "services",
@@ -246942,7 +246986,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -246966,6 +247009,7 @@
       ]
     },
     "teamSize": 12,
+    "founded": 2021,
     "id": "catalonia-winahost",
     "country": "Spain",
     "alsoIn": [],
@@ -247682,6 +247726,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -247697,7 +247742,6 @@
       "country": "Spain"
     },
     "teamSize": 8,
-    "founded": 2019,
     "id": "catalonia-xave-world",
     "country": "Spain",
     "alsoIn": [],
@@ -247858,7 +247902,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -247903,6 +247946,7 @@
       ]
     },
     "teamSize": 6,
+    "founded": 2020,
     "id": "catalonia-yaba",
     "country": "Spain",
     "alsoIn": [],
@@ -248315,6 +248359,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -248330,7 +248375,6 @@
       "country": "Spain"
     },
     "teamSize": 10,
-    "founded": 2022,
     "id": "catalonia-zenit",
     "country": "Spain",
     "alsoIn": [],
@@ -249550,6 +249594,7 @@
     "extra": {
       "country": ""
     },
+    "founded": 2017,
     "id": "indexventures-deepl",
     "country": "Germany",
     "alsoIn": [],
@@ -249587,8 +249632,6 @@
     ],
     "countryVia": "round",
     "wikidata": "Q43968444",
-    "founded": 2017,
-    "foundedVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
       "chance": 12,
@@ -252115,6 +252158,7 @@
     "extra": {
       "country": "Czechia"
     },
+    "founded": 2025,
     "id": "northzone-duvo-ai",
     "country": "Czechia",
     "alsoIn": [
@@ -252157,9 +252201,7 @@
         "url": "https://funding.tech.eu/deals/DA0CD3EC-DBF4-4944-9916-FC4B8D2BAF13"
       }
     ],
-    "wikidata": "Q137258443",
-    "founded": 2025,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q137258443"
   },
   {
     "source": "northzone",
@@ -253352,6 +253394,7 @@
     "extra": {
       "country": "Norway"
     },
+    "founded": 2021,
     "id": "northzone-tana",
     "country": "Norway",
     "alsoIn": [],
@@ -253373,9 +253416,7 @@
         "url": "https://funding.tech.eu/deals/98F89B85-0BA1-48F9-80FD-9FA4F0A3A564"
       }
     ],
-    "wikidata": "Q140290764",
-    "founded": 2021,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q140290764"
   },
   {
     "source": "northzone",
@@ -279646,12 +279687,11 @@
       "country": "Turkey"
     },
     "id": "qnbeyond-ango-ai",
+    "status": "acquired",
     "country": "Turkey",
     "alsoIn": [
       "turkeyraised"
     ],
-    "status": "acquired",
-    "acquirer": "iMerit",
     "sameAs": [
       "turkeyraised-ango-ai"
     ],
@@ -280167,14 +280207,11 @@
       "country": "Turkey"
     },
     "id": "qnbeyond-mindbehind",
+    "status": "acquired",
     "country": "Turkey",
     "alsoIn": [
       "turkeyraised"
     ],
-    "status": "acquired",
-    "acquirer": "Insider",
-    "acquiredYear": 2023,
-    "acquiredSource": "https://funding.tech.eu/companies/mindbehind-060ffa18",
     "sameAs": [
       "turkeyraised-mindbehind"
     ],

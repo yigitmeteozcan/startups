@@ -4,12 +4,12 @@ _Auto-generated from the dataset on 2026-12-29._
 
 | Metric | Count |
 |---|---|
-| Startups | **37,759** |
-| Portfolio entries (a startup in two accelerators has two) | **41,190** |
+| Startups | **37,761** |
+| Portfolio entries (a startup in two accelerators has two) | **41,192** |
 | 🦄 Unicorns ($1B+) | **427** |
 | 💰 Exits | **3945** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **25,596** |
+| 👤 Founder profiles | **25,604** |
 | Current session | **0** |
 
 ## By source
@@ -19,7 +19,7 @@ _Auto-generated from the dataset on 2026-12-29._
 | yc | 6,474 |
 | plugandplay | 5,668 |
 | techstars | 5,208 |
-| catalonia | 2,465 |
+| catalonia | 2,467 |
 | 500 | 2,244 |
 | eic | 2,215 |
 | sbir | 2,128 |
@@ -106,7 +106,7 @@ _Auto-generated from the dataset on 2026-12-29._
 ## Top countries
 1. **United States** — 16605
 2. **Japan** — 3135
-3. **Spain** — 2941
+3. **Spain** — 2943
 4. **Turkey** — 2171
 5. **United Kingdom** — 1797
 6. **France** — 1342
@@ -139,7 +139,7 @@ _Auto-generated from the dataset on 2026-12-29._
 
 ## Top programs
 1. **Plug and Play** — 5668
-2. **Barcelona & Catalonia Startup Hub** — 2465
+2. **Barcelona & Catalonia Startup Hub** — 2467
 3. **US SBIR awards** — 2128
 4. **500 Global** — 1403
 5. **SME Instrument Phase 2** — 1150
@@ -155,21 +155,21 @@ _Auto-generated from the dataset on 2026-12-29._
 15. **YC Winter 2022** — 401
 
 ## Top industries
-1. **AI** — 4860
+1. **AI** — 4861
 2. **Fintech** — 3683
-3. **SaaS** — 2511
+3. **SaaS** — 2512
 4. **Healthcare** — 1972
 5. **Artificial intelligence and machine learning** — 1686
 6. **Consumer** — 1460
-7. **Data** — 1303
-8. **Mobile** — 1249
-9. **Healthtech** — 1242
+7. **Data** — 1304
+8. **Mobile** — 1250
+9. **Healthtech** — 1244
 10. **E-commerce** — 1193
 11. **Climate** — 1072
 12. **Health** — 962
 13. **Developer Tools** — 961
 14. **Industrials** — 875
-15. **B2B Software** — 843
+15. **B2B Software** — 844
 16. **Manufacturing** — 839
 17. **Energy** — 833
 18. **Infrastructure** — 801

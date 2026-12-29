@@ -1,17 +1,17 @@
 [
   {
     "source": "platanus",
-    "name": "Sendmage",
-    "description": "A CRM for outbound sales that works on its own: it contacts potential customers, follows up and aims to double meeting rates, using public data, predictive models and generated text.",
+    "name": "Blar",
+    "description": "Blar is a 24/7 AI senior developer that continuously monitors, optimizes, and self-heals your codebase for unmatched scalability, maintainability, and security.",
     "logo": "",
-    "website": "https://sendmage.com",
-    "sourceUrl": "https://platan.us/startups/sendmage",
+    "website": "https://blar.io/",
+    "sourceUrl": "https://platan.us/startups/blar",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
       "AI",
-      "Sales"
+      "Developer Tools"
     ],
     "year": 2023,
     "program": "Platanus 2023-2",
@@ -30,15 +30,159 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Argentina"
+      "country": "Chile"
     },
-    "id": "platanus-sendmage",
-    "country": "Argentina",
-    "descriptionOriginal": "SendMage es un CRM para ventas outbound que trabaja solo. Contacta en frío a potenciales clientes, les hace seguimiento y consigue duplicar tasas de reuniones de forma autónoma. Para lograrlo, combina análisis de datos públicos con modelos predictivos y generación de texto. De esta forma puede tomar decisiones: personaliza mensajes para cada contacto y decide cuándo es el mejor momento para contactar.",
+    "id": "platanus-blar",
+    "country": "Chile",
     "alsoIn": [],
     "tagsVia": "description",
-    "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@blar.io"
+  },
+  {
+    "source": "platanus",
+    "name": "Manifest",
+    "description": "Manifest is a platform that allows anyone to create an app from a prompt. It generates genuine, developer-ready code but also has a friendly no code interface which allows everyone in the team to continue making changes to it, including database, backend and frontend.",
+    "logo": "",
+    "website": "https://manifest-hq.com",
+    "sourceUrl": "https://platan.us/startups/grandpa",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Developer Tools"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "id": "platanus-manifest",
+    "country": "United States",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "with-duo.com"
+  },
+  {
+    "source": "platanus",
+    "name": "Altur",
+    "description": "Automates debt collection and payment reminders by phone and message at scale, with AI agents designed to feel as human as possible.",
+    "logo": "",
+    "website": "https://www.altur.io",
+    "sourceUrl": "https://platan.us/startups/altur",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Luis Olave",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/luis-olave",
+        "bio": "CEO @ Altur",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/96d9fdc77c40c16384bd470c71811e0fbc5dff80.jpg"
+      },
+      {
+        "name": "Pedro Fernández",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/pedrofdzl",
+        "bio": "CTO @ Altur",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f0f6f129820f56ac973565b6999961ee9c81bb19.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/alturio",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-altur",
+    "country": "Mexico",
+    "descriptionOriginal": "Altur automatiza procesos de cobranza y recordatorios de pago mediante llamadas y mensajería de forma escalable, utilizando agentes de inteligencia artificial diseñados para ofrecer una experiencia lo más humana posible.",
+    "alsoIn": [
+      "yc"
+    ],
+    "tagsVia": "description",
+    "sameAs": [
+      "yc-altur"
+    ],
+    "foundersFrom": "yc-altur",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "platanus",
+    "name": "Morfy",
+    "description": "App and social marketplace that shows all the food places of a city and saves money on every visit.",
+    "logo": "",
+    "website": "https://morfy.app/",
+    "sourceUrl": "https://platan.us/startups/morfy",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech",
+      "Marketplace"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/morfyapp",
+      "twitter": "https://x.com/morfyapp",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Argentina"
+    },
+    "id": "platanus-morfy",
+    "country": "Argentina",
+    "descriptionOriginal": "Morfy es una app mobile y marketplace social que muestra a los usuarios todas las propuestas gastronómicas de su ciudad y les permite ahorrar en cada salida.",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
@@ -122,17 +266,17 @@
   },
   {
     "source": "platanus",
-    "name": "Morfy",
-    "description": "App and social marketplace that shows all the food places of a city and saves money on every visit.",
+    "name": "Wizybot",
+    "description": "Automates customer support with ChatGPT for Shopify sellers, small to mid-market.",
     "logo": "",
-    "website": "https://morfy.app/",
-    "sourceUrl": "https://platan.us/startups/morfy",
+    "website": "https://wizybot.com",
+    "sourceUrl": "https://platan.us/startups/wizybot",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Foodtech",
-      "Marketplace"
+      "AI",
+      "Customer Support"
     ],
     "year": 2023,
     "program": "Platanus 2023-2",
@@ -145,17 +289,54 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/morfyapp",
-      "twitter": "https://x.com/morfyapp",
+      "linkedin": "",
+      "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "Argentina"
+      "country": "Colombia"
     },
-    "id": "platanus-morfy",
-    "country": "Argentina",
-    "descriptionOriginal": "Morfy es una app mobile y marketplace social que muestra a los usuarios todas las propuestas gastronómicas de su ciudad y les permite ahorrar en cada salida.",
+    "id": "platanus-wizybot",
+    "country": "Colombia",
+    "descriptionOriginal": "Automatizamos el customer support a partir de ChatGPT para los vendedores de Shopify (SMBEs & Mid Market).",
+    "alsoIn": [],
+    "tagsVia": "description"
+  },
+  {
+    "source": "platanus",
+    "name": "Plenti",
+    "description": "We are a global account in dollars, Colombian pesos, euros that allows you to: 1. Open a bank account in the United States. 2. Buy and sell dollars, euros at the best fx. 3. Make transfers to accounts in Colombia, the United States and Europe. 4. Buy with a multi-currency VISA card in more than 200 countries and 100 million establishments. 5. Receive rewards that vary from 5% APR to 10% APR. 6. Save in a multicurrency account. Redefine global financial accessibility with Plenti",
+    "logo": "",
+    "website": "https://plenti.com.co",
+    "sourceUrl": "https://platan.us/startups/plenti",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/somosplenti",
+      "twitter": "https://x.com/somosplenti",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Colombia"
+    },
+    "id": "platanus-plenti",
+    "country": "Colombia",
     "alsoIn": [],
     "tagsVia": "description",
     "websiteStatus": "ok",
@@ -205,118 +386,17 @@
   },
   {
     "source": "platanus",
-    "name": "Altur",
-    "description": "Automates debt collection and payment reminders by phone and message at scale, with AI agents designed to feel as human as possible.",
+    "name": "Sendmage",
+    "description": "A CRM for outbound sales that works on its own: it contacts potential customers, follows up and aims to double meeting rates, using public data, predictive models and generated text.",
     "logo": "",
-    "website": "https://www.altur.io",
-    "sourceUrl": "https://platan.us/startups/altur",
+    "website": "https://sendmage.com",
+    "sourceUrl": "https://platan.us/startups/sendmage",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
       "AI",
-      "Fintech"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Luis Olave",
-        "role": "Founder/CEO",
-        "linkedin": "https://linkedin.com/in/luis-olave",
-        "bio": "CEO @ Altur",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/96d9fdc77c40c16384bd470c71811e0fbc5dff80.jpg"
-      },
-      {
-        "name": "Pedro Fernández",
-        "role": "Founder/CTO",
-        "linkedin": "https://www.linkedin.com/in/pedrofdzl",
-        "bio": "CTO @ Altur",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f0f6f129820f56ac973565b6999961ee9c81bb19.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/alturio",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-altur",
-    "country": "Mexico",
-    "descriptionOriginal": "Altur automatiza procesos de cobranza y recordatorios de pago mediante llamadas y mensajería de forma escalable, utilizando agentes de inteligencia artificial diseñados para ofrecer una experiencia lo más humana posible.",
-    "alsoIn": [
-      "yc"
-    ],
-    "tagsVia": "description",
-    "sameAs": [
-      "yc-altur"
-    ],
-    "foundersFrom": "yc-altur",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "source": "platanus",
-    "name": "Plenti",
-    "description": "We are a global account in dollars, Colombian pesos, euros that allows you to: 1. Open a bank account in the United States. 2. Buy and sell dollars, euros at the best fx. 3. Make transfers to accounts in Colombia, the United States and Europe. 4. Buy with a multi-currency VISA card in more than 200 countries and 100 million establishments. 5. Receive rewards that vary from 5% APR to 10% APR. 6. Save in a multicurrency account. Redefine global financial accessibility with Plenti",
-    "logo": "",
-    "website": "https://plenti.com.co",
-    "sourceUrl": "https://platan.us/startups/plenti",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Fintech"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/somosplenti",
-      "twitter": "https://x.com/somosplenti",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Colombia"
-    },
-    "id": "platanus-plenti",
-    "country": "Colombia",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Blar",
-    "description": "Blar is a 24/7 AI senior developer that continuously monitors, optimizes, and self-heals your codebase for unmatched scalability, maintainability, and security.",
-    "logo": "",
-    "website": "https://blar.io/",
-    "sourceUrl": "https://platan.us/startups/blar",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Developer Tools"
+      "Sales"
     ],
     "year": 2023,
     "program": "Platanus 2023-2",
@@ -335,15 +415,15 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Chile"
+      "country": "Argentina"
     },
-    "id": "platanus-blar",
-    "country": "Chile",
+    "id": "platanus-sendmage",
+    "country": "Argentina",
+    "descriptionOriginal": "SendMage es un CRM para ventas outbound que trabaja solo. Contacta en frío a potenciales clientes, les hace seguimiento y consigue duplicar tasas de reuniones de forma autónoma. Para lograrlo, combina análisis de datos públicos con modelos predictivos y generación de texto. De esta forma puede tomar decisiones: personaliza mensajes para cada contacto y decide cuándo es el mejor momento para contactar.",
     "alsoIn": [],
     "tagsVia": "description",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@blar.io"
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25"
   },
   {
     "source": "platanus",
@@ -384,85 +464,5 @@
     "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Wizybot",
-    "description": "Automates customer support with ChatGPT for Shopify sellers, small to mid-market.",
-    "logo": "",
-    "website": "https://wizybot.com",
-    "sourceUrl": "https://platan.us/startups/wizybot",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Customer Support"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Colombia"
-    },
-    "id": "platanus-wizybot",
-    "country": "Colombia",
-    "descriptionOriginal": "Automatizamos el customer support a partir de ChatGPT para los vendedores de Shopify (SMBEs & Mid Market).",
-    "alsoIn": [],
-    "tagsVia": "description"
-  },
-  {
-    "source": "platanus",
-    "name": "Manifest",
-    "description": "Manifest is a platform that allows anyone to create an app from a prompt. It generates genuine, developer-ready code but also has a friendly no code interface which allows everyone in the team to continue making changes to it, including database, backend and frontend.",
-    "logo": "",
-    "website": "https://manifest-hq.com",
-    "sourceUrl": "https://platan.us/startups/grandpa",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Developer Tools"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "id": "platanus-manifest",
-    "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "moved",
-    "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "with-duo.com"
   }
 ]

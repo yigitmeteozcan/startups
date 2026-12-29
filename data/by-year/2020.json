@@ -79428,46 +79428,6 @@
   },
   {
     "source": "platanus",
-    "name": "Milla",
-    "description": "Simple management of your team’s travel.",
-    "logo": "",
-    "website": "https://www.milla.travel",
-    "sourceUrl": "https://platan.us/startups/milla",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Travel"
-    ],
-    "year": 2020,
-    "program": "Platanus 2020",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-milla",
-    "country": "Chile",
-    "descriptionOriginal": "Gestiona los viajes de tu equipo de forma simple.",
-    "alsoIn": [],
-    "tagsVia": "description",
-    "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25"
-  },
-  {
-    "source": "platanus",
     "name": "Fintoc",
     "description": "Bank-to-bank payments in real time.",
     "logo": "",
@@ -79541,6 +79501,46 @@
         "by": "techcrunch.com"
       }
     ]
+  },
+  {
+    "source": "platanus",
+    "name": "Milla",
+    "description": "Simple management of your team’s travel.",
+    "logo": "",
+    "website": "https://www.milla.travel",
+    "sourceUrl": "https://platan.us/startups/milla",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Travel"
+    ],
+    "year": 2020,
+    "program": "Platanus 2020",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-milla",
+    "country": "Chile",
+    "descriptionOriginal": "Gestiona los viajes de tu equipo de forma simple.",
+    "alsoIn": [],
+    "tagsVia": "description",
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25"
   },
   {
     "source": "platanus",
@@ -79698,7 +79698,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -79719,6 +79718,7 @@
     "extra": {
       "country": "Hong Kong"
     },
+    "founded": 2020,
     "id": "aef-atom-semiconductor",
     "country": "Hong Kong",
     "alsoIn": [],
@@ -79840,6 +79840,7 @@
     "programSlugs": [
       "aef"
     ],
+    "founded": 2015,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -79865,7 +79866,6 @@
     "extra": {
       "country": "Hong Kong"
     },
-    "founded": 2015,
     "id": "aef-ecoinno",
     "country": "Hong Kong",
     "alsoIn": [],
@@ -125969,14 +125969,11 @@
       "country": "Turkey"
     },
     "id": "qnbeyond-mindbehind",
+    "status": "acquired",
     "country": "Turkey",
     "alsoIn": [
       "turkeyraised"
     ],
-    "status": "acquired",
-    "acquirer": "Insider",
-    "acquiredYear": 2023,
-    "acquiredSource": "https://funding.tech.eu/companies/mindbehind-060ffa18",
     "sameAs": [
       "turkeyraised-mindbehind"
     ],
