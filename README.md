@@ -79,7 +79,7 @@ Raising instead? [Investors](https://yigitmeteozcan.github.io/startups/investors
 
 ### 🕴️ Find founders by where they worked before
 
-[Turkey's startup mafias](https://yigitmeteozcan.github.io/startups/alumni.html): 195 founders who left one of 45 Turkish companies, like [Peak](https://yigitmeteozcan.github.io/startups/alumni.html?from=peak), [Dream Games](https://yigitmeteozcan.github.io/startups/alumni.html?from=dream-games), [Akbank](https://yigitmeteozcan.github.io/startups/alumni.html?from=akbank) and [Getir](https://yigitmeteozcan.github.io/startups/alumni.html?from=getir). Each comes with the startup, its last known round and the proof: the news article that says so, or what founders write about themselves. The job has to come before the startup, and only proven ones are counted, so the real numbers are higher. The [family tree](https://yigitmeteozcan.github.io/startups/alumni.html?tree=Turkey) shows who came out of which company. The file holds founders from companies elsewhere too (2,863 in all, for example [Palantir](https://yigitmeteozcan.github.io/startups/alumni.html?from=palantir) and [Stripe](https://yigitmeteozcan.github.io/startups/alumni.html?from=stripe)). Data: [`alumni.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/alumni.json).
+[Turkey's startup mafias](https://yigitmeteozcan.github.io/startups/alumni.html): 196 founders who left one of 45 Turkish companies, like [Peak](https://yigitmeteozcan.github.io/startups/alumni.html?from=peak), [Dream Games](https://yigitmeteozcan.github.io/startups/alumni.html?from=dream-games), [Akbank](https://yigitmeteozcan.github.io/startups/alumni.html?from=akbank) and [Getir](https://yigitmeteozcan.github.io/startups/alumni.html?from=getir). Each comes with the startup, its last known round and the proof: the news article that says so, or what founders write about themselves. The job has to come before the startup, and only proven ones are counted, so the real numbers are higher. The [family tree](https://yigitmeteozcan.github.io/startups/alumni.html?tree=Turkey) shows who came out of which company. The file holds founders from companies elsewhere too (2,864 in all, for example [Palantir](https://yigitmeteozcan.github.io/startups/alumni.html?from=palantir) and [Stripe](https://yigitmeteozcan.github.io/startups/alumni.html?from=stripe)). Data: [`alumni.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/alumni.json).
 
 ### 📡 See who may raise next
 
@@ -123,7 +123,7 @@ How the portfolios compare, recomputed every day from the data (also as [`leader
 | [Entrepreneur First](https://www.joinef.com/portfolio/) | 546 | 7 | 1.3% | 0 | 8 | United Kingdom | 2014–2026 | 1,049 |
 | [parallel18](https://parallel18.com/startup-directory/) | 527 | 7 | 1.3% | 0 | 18 | Puerto Rico | — | 0 |
 | [Alchemist](https://www.alchemistaccelerator.com/portfolio) | 515 | 74 | 14.4% | 3 | 35 | United States | 2012–2026 | 1,014 |
-| [More Turkish programs](https://github.com/yigitmeteozcan/startups/blob/main/src/data/turkey-programs.json) | 431 | 1 | 0.2% | 0 | 1 | Turkey | 2018–2026 | 3 |
+| [More Turkish programs](https://github.com/yigitmeteozcan/startups/blob/main/src/data/turkey-programs.json) | 431 | 1 | 0.2% | 0 | 1 | Turkey | 2018–2026 | 4 |
 | [imec.istart](https://www.imecistart.com/portfolio) | 396 | 53 | 13.4% | 0 | 4 | Belgium | 2008–2026 | 1 |
 | [ERA](https://www.eranyc.com/companies/) | 384 | 50 | 13.0% | 0 | 4 | United States | 2011–2026 | 774 |
 | [Index Ventures](https://www.indexventures.com/companies/) | 335 | 42 | 12.5% | 20 | 22 | United States | — | 167 |
@@ -136,7 +136,7 @@ How the portfolios compare, recomputed every day from the data (also as [`leader
 | [Iterative](https://www.iterative.vc/companies) | 199 | 2 | 1.0% | 1 | 12 | Singapore | 2020–2026 | 0 |
 | [Point Nine](https://www.pointnine.com/all-companies) | 198 | 63 | 31.8% | 7 | 33 | Germany | 2008–2026 | 3 |
 | [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | 31 | 16.6% | 0 | 6 | South Korea | 2000–2024 | 196 |
-| [Workup (İş Bankası)](https://www.workup.ist/) | 180 | 1 | 0.6% | 0 | 1 | Turkey | 2017–2026 | 2 |
+| [Workup (İş Bankası)](https://www.workup.ist/) | 180 | 1 | 0.6% | 0 | 1 | Turkey | 2017–2026 | 3 |
 | [SV Angel](https://svangel.com/portfolio) | 162 | 43 | 26.5% | 67 | 7 | United States | — | 44 |
 | [Surge (Peak XV)](https://surge.peakxv.com/) | 149 | 1 | 0.7% | 1 | 13 | India | — | 330 |
 | [Northzone](https://northzone.com/portfolio) | 143 | 44 | 30.8% | 2 | 17 | United States | — | 34 |
@@ -167,7 +167,7 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 - **746** accelerator programs / cohorts
 - **843** industry verticals
 - **126** countries · **104** world regions, across **31** cohort years
-- 🦄 **246** unicorns · 💰 **3,486** exits · 🌱 **29** B Corps · 👤 **25,617** founder profiles
+- 🦄 **246** unicorns · 💰 **3,486** exits · 🌱 **29** B Corps · 👤 **25,620** founder profiles
 - 📦 **204** companies no longer listed by their source are kept (`listed: false`) — nothing is ever deleted
 
 ### Source freshness
