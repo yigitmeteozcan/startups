@@ -38465,7 +38465,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 14,
+      "chance": 13,
       "times": 2.5,
       "phase": "later"
     }
@@ -100440,7 +100440,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
+      "chance": 9,
       "times": 1.6,
       "phase": "early"
     }
@@ -103903,6 +103903,13 @@
     "websiteMovedTo": "rerun.com",
     "rounds": [
       {
+        "date": "2026-12-30",
+        "stage": "",
+        "amountEur": 33813846,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/DDB6AF89-9DA4-4CD5-A19C-8DD1041CCB67"
+      },
+      {
         "date": "2025-03-21",
         "stage": "Seed",
         "amountEur": 15600000,
@@ -103932,13 +103939,7 @@
         ],
         "url": "https://funding.tech.eu/deals/49EB3FD6-B46D-402D-8D38-55D6B9F88F04"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 12,
-      "times": 2.3,
-      "phase": "a"
-    }
+    ]
   },
   {
     "source": "seedcamp",
@@ -108322,13 +108323,7 @@
         ],
         "url": "https://funding.tech.eu/deals/DE31DDB6-634E-426E-B847-B56D02B2B08F"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.6,
-      "phase": "a"
-    }
+    ]
   },
   {
     "source": "startupwiseguys",
@@ -114916,7 +114911,16 @@
     "alsoIn": [],
     "id": "sbir-kericure",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-07-18",
+        "title": "Field Shield Wound Dressing",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K212521"
+      }
+    ]
   },
   {
     "source": "sbir",
@@ -123961,7 +123965,23 @@
     "alsoIn": [],
     "id": "sbir-sway-medical",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-10-18",
+        "title": "Sway System (Sports Plus)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262000"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-02-15",
+        "title": "Sway System Sports Plus",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241737"
+      }
+    ]
   },
   {
     "source": "sbir",
@@ -129503,8 +129523,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.5,
+      "chance": 9,
+      "times": 1.6,
       "phase": "later"
     }
   },
@@ -130007,7 +130027,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.6,
+      "times": 1.7,
       "phase": "later"
     }
   },
@@ -132960,7 +132980,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 1.9,
+      "times": 1.8,
       "phase": "later"
     }
   },
@@ -135179,6 +135199,13 @@
     "tagsVia": "description",
     "milestones": [
       {
+        "kind": "fda",
+        "date": "2026-04-07",
+        "title": "Voyager DSLT (430840610)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252979"
+      },
+      {
         "kind": "eu",
         "date": "2016-08-25",
         "title": "External Automatic Glaucoma Laser (EAGLE) for the first-line glaucoma treatment: Commercial prototype development and validation",
@@ -135815,13 +135842,7 @@
         "amountEur": 506048,
         "url": "https://cordis.europa.eu/project/id/101139972"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.6,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "eic",
@@ -140309,7 +140330,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 16,
-      "times": 3,
+      "times": 2.9,
       "phase": "later"
     }
   },
@@ -144596,8 +144617,8 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/biriktirapp",
+      "twitter": "https://x.com/biriktirapp",
       "facebook": "",
       "crunchbase": ""
     },
@@ -144613,7 +144634,9 @@
     "sameAs": [
       "itucekirdek-biriktir",
       "turkeyprograms-biriktir"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-30"
   },
   {
     "source": "lonca",
@@ -152632,6 +152655,8 @@
     "id": "turkeyraised-vole",
     "country": "Turkey",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-30",
     "rounds": [
       {
         "date": "2022-09-19",
@@ -153001,7 +153026,7 @@
     "country": "Turkey",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24",
+    "websiteCheckedAt": "2026-12-30",
     "rounds": [
       {
         "date": "2022-08-15",
@@ -153917,7 +153942,7 @@
     "country": "Turkey",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-29",
+    "websiteCheckedAt": "2026-12-30",
     "rounds": [
       {
         "date": "2022-05-23",
@@ -154387,9 +154412,8 @@
     "id": "turkeyraised-givlon",
     "country": "Turkey",
     "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-24",
-    "contactEmail": "info@givlon.com",
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-30",
     "rounds": [
       {
         "date": "2022-04-28",

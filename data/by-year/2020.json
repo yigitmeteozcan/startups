@@ -98166,6 +98166,13 @@
     "websiteCheckedAt": "2026-12-23",
     "milestones": [
       {
+        "kind": "fda",
+        "date": "2026-06-18",
+        "title": "RadOncAI",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253050"
+      },
+      {
         "kind": "grant",
         "date": "2024-02-05",
         "title": "Artificial Intelligence Tool to Optimize Organ Transplantation Outcomes (Transplant-AI)",
@@ -98481,7 +98488,16 @@
     "id": "sbir-intelligent-dots",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@intelligentdots.com"
+    "contactEmail": "info@intelligentdots.com",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-06-25",
+        "title": "BedDot (G1)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253274"
+      }
+    ]
   },
   {
     "source": "sbir",
@@ -98583,6 +98599,13 @@
         "step": "Study",
         "status": "recruiting",
         "url": "https://clinicaltrials.gov/study/NCT06418282"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-01-04",
+        "title": "Dayspring",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K223228"
       }
     ]
   },
@@ -125464,7 +125487,9 @@
     },
     "id": "pilot-resardis",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-30"
   },
   {
     "source": "pilot",

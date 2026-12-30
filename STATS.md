@@ -1,6 +1,6 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-29._
+_Auto-generated from the dataset on 2026-12-30._
 
 | Metric | Count |
 |---|---|
@@ -104,7 +104,7 @@ _Auto-generated from the dataset on 2026-12-29._
 ```
 
 ## Top countries
-1. **United States** — 16606
+1. **United States** — 16607
 2. **Japan** — 3135
 3. **Spain** — 2943
 4. **Turkey** — 2176

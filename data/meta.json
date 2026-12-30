@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T19:52:58.645Z",
+  "generatedAt": "2026-12-30T14:49:02.901Z",
   "sources": [
     {
       "name": "500",
@@ -496,8 +496,8 @@
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/founders.json"
     },
     "turkeyJobs": {
-      "count": 531,
-      "companies": 160,
+      "count": 532,
+      "companies": 161,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/turkey-jobs.json",
       "note": "Open jobs at startups and technopark companies in Turkey, read on their own careers pages in the last 30 days, with what shows that the company is real"
     },
@@ -510,7 +510,7 @@
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/news.json"
     },
     "funding": {
-      "count": 10856,
+      "count": 10865,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/funding.json",
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.csv",
       "atom": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/funding.xml",
@@ -537,18 +537,18 @@
       "note": "Turkish companies that were bought: when, by whom and, where it is known, for how much"
     },
     "filings": {
-      "count": 4538,
+      "count": 4552,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/filings.json",
       "credit": "Form D filings, U.S. Securities and Exchange Commission (public records)",
       "note": "Private rounds in the United States since October 2025 as the companies reported them: how much is sold, of how much offered, since when and to how many investors. Chosen by us from all filings: operating companies in startup fields, no funds, listed companies or amendments. The form names no lead investor and no Series; told has the story when a headline is known"
     },
     "events": {
-      "count": 147,
+      "count": 148,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/events.json",
       "csv": "https://cdn.jsdelivr.net/gh/yigitmeteozcan/startups@main/data/events.csv"
     },
     "projects": {
-      "count": 833,
+      "count": 838,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/projects.json",
       "note": "Hackathon results as the teams state them on GitHub"
     },
@@ -559,7 +559,7 @@
       "note": "US startups that won an SBIR or STTR grant of the National Science Foundation or the National Institutes of Health since 2024, newest first."
     },
     "milestones": {
-      "count": 708,
+      "count": 749,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/milestones.json",
       "credit": "openFDA (CC0) and ClinicalTrials.gov, U.S. National Library of Medicine",
       "note": "Medical devices of these startups that the FDA cleared, and clinical studies they registered, since 2024. Matched by us on name, field and country"
@@ -572,12 +572,12 @@
       "note": "Horizon Europe and Horizon 2020 projects these startups take part in, with the money each one gets. Matched by us: by number for EIC startups, on name, country and field for all others"
     },
     "movers": {
-      "count": 406,
+      "count": 408,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/movers.json",
       "note": "Startups on the move: GitHub stars, npm downloads, Hugging Face, Hacker News, started hiring, asking for people in \"Who is hiring?\", FDA clearances and new clinical studies; counted several times a day"
     },
     "game": {
-      "count": 35,
+      "count": 36,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/game.json",
       "note": "Would you have backed it? Five old startups a day, with the answers"
     },
@@ -587,17 +587,17 @@
       "note": "Independent AI startups from the open list awesome-ai-startups (CC0), newest first."
     },
     "technoparks": {
-      "count": 11764,
+      "count": 11769,
       "parks": 83,
       "turkey": {
-        "count": 11434,
+        "count": 11439,
         "parks": 79
       },
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/technoparks.json",
       "note": "Companies with an office in technoparks in Turkey and the US, from the parks’ own lists (`parks[].country`); one its park’s list lacks has `foundAt`, with the open source that gives it an address there, and a park with `partial` publishes no list. Not startups of an accelerator, and not counted among them. `raised` is the newest funding round under the same name in the same country (Tech.eu Funding Explorer, CC BY 4.0). `patents`: linked open EP data, European Patent Office (CC BY 4.0)"
     },
     "launches": {
-      "count": 112,
+      "count": 113,
       "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/launches.json",
       "note": "Products shown on Hacker News that sound like a company, in the makers’ own words"
     },
@@ -618,7 +618,7 @@
       "log": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise-log.json",
       "model": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/raise-model.json",
       "tested": {
-        "ranked": 7047,
+        "ranked": 7053,
         "months": 6,
         "days": 13,
         "top": 100,
@@ -628,7 +628,7 @@
         "usualYear": 9.6,
         "rateEarly": 11.3,
         "usualEarly": 4.9,
-        "learnedFrom": 52956
+        "learnedFrom": 52965
       },
       "note": "Our estimate of who raises next, with how earlier ones did. Not investment advice"
     },
@@ -6273,7 +6273,7 @@
       {
         "name": "United States",
         "slug": "united-states",
-        "count": 16606,
+        "count": 16607,
         "api": "https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-country/united-states.json"
       },
       {

@@ -1240,8 +1240,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.8,
+      "chance": 9,
+      "times": 1.7,
       "phase": "early"
     }
   },
@@ -4562,8 +4562,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 8,
+      "times": 1.5,
       "phase": "early"
     }
   },
@@ -9273,7 +9273,16 @@
     "country": "Finland",
     "alsoIn": [],
     "id": "eic-biomendex",
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-02-17",
+        "title": "Adaptos®Fuse Bone Graft",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K253524"
+      }
+    ]
   },
   {
     "source": "eic",

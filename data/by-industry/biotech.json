@@ -24396,7 +24396,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
+      "chance": 10,
       "times": 1.8,
       "phase": "later"
     }
@@ -27418,8 +27418,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 10,
+      "times": 1.8,
       "phase": "a"
     }
   },
@@ -27982,7 +27982,13 @@
         "amountEur": 932400,
         "url": "https://cordis.europa.eu/project/id/101134997"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "a"
+    }
   },
   {
     "source": "eic",
@@ -28993,7 +28999,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "a"
     }
   },

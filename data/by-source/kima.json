@@ -1830,7 +1830,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 11,
-      "times": 2.1,
+      "times": 2,
       "phase": "later"
     }
   },
@@ -14367,8 +14367,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.2,
+      "chance": 11,
+      "times": 2.1,
       "phase": "later"
     }
   },
@@ -16721,6 +16721,29 @@
         ],
         "url": "https://funding.tech.eu/deals/B177281E-0A30-4DC2-EF17-08D91092C887"
       }
+    ],
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-09-09",
+        "title": "ChestView US (1.1)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252486"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-02-27",
+        "title": "ChestView US",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241620"
+      },
+      {
+        "kind": "fda",
+        "date": "2025-02-05",
+        "title": "BoneMetrics (US)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241593"
+      }
     ]
   },
   {
@@ -16820,8 +16843,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 10,
+      "times": 1.8,
       "phase": "early"
     }
   },
@@ -18344,16 +18367,7 @@
       "startx-hinlab-inc"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "milestones": [
-      {
-        "kind": "fda",
-        "date": "2024-11-14",
-        "title": "Hinscope",
-        "step": "510(k) cleared",
-        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241397"
-      }
-    ]
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "kima",
@@ -20498,7 +20512,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 8,
-      "times": 1.5,
+      "times": 1.6,
       "phase": "early"
     }
   },
@@ -25279,7 +25293,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
+      "chance": 8,
       "times": 1.6,
       "phase": "a"
     }
@@ -27319,8 +27333,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.6,
+      "chance": 8,
+      "times": 1.5,
       "phase": "a"
     }
   },
@@ -29049,6 +29063,13 @@
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@norberthealth.com",
     "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-11-12",
+        "title": "Norbert Device (Norbert Health Sensing Device)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K261172"
+      },
       {
         "kind": "trial",
         "date": "2025-04-08",
@@ -32146,8 +32167,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 17,
-      "times": 3.1,
+      "chance": 16,
+      "times": 3,
       "phase": "later"
     }
   },
@@ -38544,8 +38565,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.2,
+      "chance": 13,
+      "times": 2.4,
       "phase": "a"
     }
   },
@@ -43899,7 +43920,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 11,
-      "times": 2.1,
+      "times": 2,
       "phase": "later"
     }
   },
@@ -45149,8 +45170,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 10,
+      "times": 1.8,
       "phase": "early"
     }
   },

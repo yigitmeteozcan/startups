@@ -3951,7 +3951,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 8,
-      "times": 1.6,
+      "times": 1.5,
       "phase": "a"
     }
   },
@@ -5379,6 +5379,13 @@
     "websiteMovedTo": "rerun.com",
     "rounds": [
       {
+        "date": "2026-12-30",
+        "stage": "",
+        "amountEur": 33813846,
+        "investors": [],
+        "url": "https://funding.tech.eu/deals/DDB6AF89-9DA4-4CD5-A19C-8DD1041CCB67"
+      },
+      {
         "date": "2025-03-21",
         "stage": "Seed",
         "amountEur": 15600000,
@@ -5408,13 +5415,7 @@
         ],
         "url": "https://funding.tech.eu/deals/49EB3FD6-B46D-402D-8D38-55D6B9F88F04"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 12,
-      "times": 2.3,
-      "phase": "a"
-    }
+    ]
   },
   {
     "source": "seedcamp",
@@ -8730,7 +8731,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 19,
-      "times": 3.5,
+      "times": 3.6,
       "phase": "later"
     }
   },
@@ -10053,7 +10054,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 18,
-      "times": 3.3,
+      "times": 3.4,
       "phase": "later"
     }
   },
@@ -11842,8 +11843,8 @@
     "foundedVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
-      "chance": 14,
-      "times": 2.5,
+      "chance": 13,
+      "times": 2.4,
       "phase": "later"
     }
   },
@@ -12312,8 +12313,8 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "countryVia": "fda",
     "wikidata": "Q139819329",
-    "countryVia": "Wikidata",
     "founded": 2016,
     "foundedVia": "Wikidata",
     "foundersVia": "Wikidata",
@@ -12335,12 +12336,26 @@
         "url": "https://clinicaltrials.gov/study/NCT07103057"
       },
       {
+        "kind": "fda",
+        "date": "2025-06-10",
+        "title": "Viz Subdural+, Viz SUBDURAL PLUS",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250354"
+      },
+      {
         "kind": "trial",
         "date": "2024-09-19",
         "title": "Viz HCM (ECG Assist) Utilization Workflow Pilot",
         "step": "Study",
         "status": "completed",
         "url": "https://clinicaltrials.gov/study/NCT06600256"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-02-05",
+        "title": "Viz HDS, Viz Volume Plus, Viz ICH+",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K232363"
       }
     ]
   },
@@ -13296,7 +13311,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
+      "chance": 9,
       "times": 1.6,
       "phase": "a"
     }

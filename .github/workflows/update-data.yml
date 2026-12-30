@@ -46,8 +46,10 @@ jobs:
       - name: Install Playwright Chromium (browser-based sources)
         run: npx playwright install --with-deps chromium
 
+      # A file another job left behind must not stop the job that writes it anew:
+      # build the files from the data we have, then the tests have to pass.
       - name: Run tests
-        run: npm test
+        run: npm test || { echo "::notice::Tests failed, building the files anew and testing again."; npm run rebuild && npm test; }
 
       - name: Fetch latest portfolio data (all sources)
         id: fetch

@@ -1442,7 +1442,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 12,
-      "times": 2.2,
+      "times": 2.3,
       "phase": "later"
     }
   },
@@ -24167,13 +24167,7 @@
         "amountEur": 506048,
         "url": "https://cordis.europa.eu/project/id/101139972"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.6,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "eic",
@@ -25214,7 +25208,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 16,
-      "times": 3,
+      "times": 2.9,
       "phase": "later"
     }
   },
@@ -27847,13 +27841,7 @@
         "step": "De Novo granted",
         "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN250046"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "eic",
@@ -28312,8 +28300,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.8,
+      "chance": 11,
+      "times": 2,
       "phase": "later"
     }
   },
@@ -28842,8 +28830,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 20,
-      "times": 3.7,
+      "chance": 18,
+      "times": 3.4,
       "phase": "later"
     }
   },
@@ -32661,13 +32649,7 @@
         ],
         "url": "https://funding.tech.eu/deals/0459504B-3445-4829-8516-A855059226B9"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "eic",
@@ -43981,6 +43963,8 @@
     "id": "turkeyraised-riders",
     "country": "Turkey",
     "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-30",
     "rounds": [
       {
         "date": "2021-09-15",

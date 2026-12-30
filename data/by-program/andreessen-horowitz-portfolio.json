@@ -3749,10 +3749,20 @@
       "country": ""
     },
     "id": "a16z-bayesian-health",
-    "country": "",
+    "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "fda",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-04-30",
+        "title": "Bayesian Health Sepsis Flagging Device",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K250680"
+      }
+    ]
   },
   {
     "source": "a16z",
@@ -29178,7 +29188,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.6,
+      "times": 1.7,
       "phase": "a"
     }
   },
@@ -29583,7 +29593,16 @@
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
     "contactEmail": "hello@q.bio",
-    "nameOriginal": "Q Bio, Inc."
+    "nameOriginal": "Q Bio, Inc.",
+    "milestones": [
+      {
+        "kind": "fda",
+        "date": "2024-09-12",
+        "title": "Constellation (CON-001)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K241280"
+      }
+    ]
   },
   {
     "source": "a16z",

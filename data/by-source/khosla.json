@@ -4079,8 +4079,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.9,
+      "chance": 11,
+      "times": 2,
       "phase": "later"
     }
   },
@@ -4209,11 +4209,46 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "countryVia": "fda",
     "wikidata": "Q54829299",
-    "countryVia": "Wikidata",
     "founded": 2011,
     "foundedVia": "Wikidata",
     "milestones": [
+      {
+        "kind": "fda",
+        "date": "2026-11-18",
+        "title": "Kardia 12L System",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262940"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-11-16",
+        "title": "Kardia 1L (AC-037)",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K262139"
+      },
+      {
+        "kind": "fda",
+        "date": "2026-01-09",
+        "title": "Corvair Monza",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K252589"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-06-07",
+        "title": "Corvair",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K231010"
+      },
+      {
+        "kind": "fda",
+        "date": "2024-06-07",
+        "title": "Impala",
+        "step": "510(k) cleared",
+        "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K232035"
+      },
       {
         "kind": "trial",
         "date": "2024-02-22",

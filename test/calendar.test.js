@@ -54,3 +54,7 @@ test('every event on the site has its calendar file', () => {
   const today = new Date().toISOString().slice(0, 10);
   for (const e of list.filter((x) => (x.end || x.deadline || x.start) > today)) assert.ok(fs.existsSync(path.join(__dirname, '../docs', C.file(e))), e.id);
 });
+
+test('every job that writes events writes their calendar files too', () => {
+  for (const f of ['scripts/fetch-live.js', 'src/dataset.js']) assert.match(fs.readFileSync(path.join(__dirname, '..', f), 'utf8'), /^\s+writeCalendars\(/m, f);
+});

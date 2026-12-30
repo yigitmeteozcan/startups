@@ -25,6 +25,7 @@ const { writeFeed } = require('../src/feed');
 const { writeTrends } = require('../src/trends');
 const { writeLeads } = require('../src/leads');
 const { updateBriefs } = require('../src/brief');
+const { writeCalendars } = require('../src/calendar');
 const { SOURCE_LABELS } = require('../src/dataset');
 
 async function main() {
@@ -55,6 +56,7 @@ async function main() {
   writeFeed(path.join(rootDir, 'data'), { companies, rounds, events, news: readJson(path.join(rootDir, 'data', 'news.json'), []) });
   writeTrends(path.join(rootDir, 'data'), { companies, rounds });
   writeLeads(path.join(rootDir, 'data'));
+  writeCalendars(rootDir, events, Date.now()); // a new event comes with its file
   updateBriefs(rootDir, { companies, labels: SOURCE_LABELS });
   writeNear(rootDir, companies, rounds);
   const funds = writeFunds(path.join(rootDir, 'data'), rounds);
