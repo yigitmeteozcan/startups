@@ -7,7 +7,7 @@ _Auto-generated from the dataset on 2026-12-30._
 | Startups | **37,764** |
 | Portfolio entries (a startup in two accelerators has two) | **41,197** |
 | 🦄 Unicorns ($1B+) | **427** |
-| 💰 Exits | **3945** |
+| 💰 Exits | **3947** |
 | 🌱 B Corps | **29** |
 | 👤 Founder profiles | **25,632** |
 | Current session | **0** |
@@ -155,18 +155,18 @@ _Auto-generated from the dataset on 2026-12-30._
 15. **YC Winter 2022** — 401
 
 ## Top industries
-1. **AI** — 4861
+1. **AI** — 4863
 2. **Fintech** — 3683
-3. **SaaS** — 2512
+3. **SaaS** — 2513
 4. **Healthcare** — 1972
 5. **Artificial intelligence and machine learning** — 1686
-6. **Consumer** — 1460
-7. **Data** — 1304
+6. **Consumer** — 1461
+7. **Data** — 1305
 8. **Mobile** — 1250
-9. **Healthtech** — 1244
+9. **Healthtech** — 1245
 10. **E-commerce** — 1193
 11. **Climate** — 1072
-12. **Health** — 962
+12. **Health** — 963
 13. **Developer Tools** — 961
 14. **Industrials** — 875
 15. **B2B Software** — 844

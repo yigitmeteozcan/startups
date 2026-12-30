@@ -16289,7 +16289,7 @@
   },
   {
     "source": "plugandplay",
-    "name": "Quadlytics",
+    "name": "クアドリティクス",
     "description": "Quadlytics provides Medical device development, Software development, Consulting services related to medical services and data analysis.",
     "logo": "",
     "website": "https://www.quadlytics.com/",
@@ -16297,7 +16297,8 @@
     "region": "Asia",
     "subregion": "",
     "tags": [
-      "Health"
+      "Health",
+      "Deeptech"
     ],
     "year": "",
     "program": "Plug and Play",
@@ -16320,15 +16321,18 @@
       "state_province": "Japan",
       "country": "Japan"
     },
-    "id": "plugandplay-unknown-quadlytics-com",
+    "id": "plugandplay-quadlytics",
+    "formerNames": [
+      "Quadlytics"
+    ],
+    "firstSeen": "2026-12-04",
     "country": "Japan",
     "alsoIn": [],
     "sameAs": [
-      "plugandplay-quadlytics"
+      "plugandplay-unknown-quadlytics-com"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "nameOriginal": "クアドリティクス"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "plugandplay",
@@ -23816,6 +23820,50 @@
   },
   {
     "source": "plugandplay",
+    "name": "Quadlytics",
+    "description": "Quadlytics provides Medical device development, Software development, Consulting services related to medical services and data analysis.",
+    "logo": "",
+    "website": "https://www.quadlytics.com/",
+    "location": "Japan",
+    "region": "Asia",
+    "subregion": "",
+    "tags": [
+      "Deeptech",
+      "Health"
+    ],
+    "year": "",
+    "program": "Plug and Play",
+    "programSlugs": [
+      "plugandplay"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Tokyo",
+      "state_province": "Japan",
+      "country": "Japan"
+    },
+    "id": "plugandplay-unknown-quadlytics-com",
+    "country": "Japan",
+    "alsoIn": [],
+    "sameAs": [
+      "plugandplay-quadlytics"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "nameOriginal": "クアドリティクス"
+  },
+  {
+    "source": "plugandplay",
     "name": "Senno Therapeutics",
     "description": "Cell therapy for acute liver failure with liver progenitor cells made from human iPS cells.",
     "logo": "",
@@ -25474,7 +25522,6 @@
     "extra": {
       "country": ""
     },
-    "founded": 2018,
     "id": "cdl-cellfe",
     "country": "United States",
     "alsoIn": [],
@@ -25482,6 +25529,8 @@
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
     "wikidata": "Q141670213",
+    "founded": 2018,
+    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "grant",
