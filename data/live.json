@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T06:36:20.526Z",
+ "generatedAt": "2026-12-31T09:38:52.504Z",
  "days": 7,
  "totals": {
   "companies": 41198,
@@ -10,8 +10,8 @@
    "at": "2026-12-31T06:27:58.448Z"
   },
   "companiesAdded": 6,
-  "rounds": 16,
-  "raisedEur": 123177222,
+  "rounds": 19,
+  "raisedEur": 128902222,
   "upcomingEvents": 147
  },
  "items": [
@@ -20,7 +20,7 @@
    "date": "2026-12-31",
    "country": "",
    "count": 1,
-   "text": "Diffusion Studio from Germany got 155 GitHub stars in 4 days",
+   "text": "Diffusion Studio from Germany got 157 GitHub stars in 4 days",
    "url": "startup.html?id=yc-diffusion-studio"
   },
   {
@@ -41,12 +41,28 @@
    "url": "funding.html?in=world&q=Coverd"
   },
   {
+   "type": "grant",
+   "date": "2026-12-30",
+   "country": "United States",
+   "count": 1,
+   "text": "Radical Solutions from Florida won $305K from the US government",
+   "url": "funding.html?in=us&q=Radical%20Solutions"
+  },
+  {
    "type": "round",
    "date": "2026-12-29",
    "country": "China",
    "count": 1,
    "text": "Robbyant from China raised $900M (Series A)",
    "url": "funding.html?in=world&q=Robbyant"
+  },
+  {
+   "type": "total",
+   "date": "2026-12-31",
+   "country": "",
+   "count": 19,
+   "text": "19 rounds in Europe, €129M raised in seven days",
+   "url": "funding.html?period=7&sort=amount"
   },
   {
    "type": "round",
@@ -57,28 +73,12 @@
    "url": "funding.html?q=Cypher%20Games"
   },
   {
-   "type": "total",
-   "date": "2026-12-31",
-   "country": "",
-   "count": 16,
-   "text": "16 rounds in Europe, €123M raised in seven days",
-   "url": "funding.html?period=7&sort=amount"
-  },
-  {
    "type": "launch",
    "date": "2026-12-28",
    "country": "",
    "count": 1,
    "text": "lukasschwab.me: Glint is faster and more extensible than golangci-lint",
    "url": "projects.html?list=launches&q=lukasschwab.me"
-  },
-  {
-   "type": "grant",
-   "date": "2026-12-22",
-   "country": "United States",
-   "count": 1,
-   "text": "Haptych from California won $305K from the US government",
-   "url": "funding.html?in=us&q=Haptych"
   },
   {
    "type": "morning",
@@ -155,12 +155,12 @@
    "url": "funding.html?in=world&q=ConverSight.ai"
   },
   {
-   "type": "round",
-   "date": "2026-12-25",
-   "country": "",
+   "type": "grant",
+   "date": "2026-12-22",
+   "country": "United States",
    "count": 1,
-   "text": "Plaud raised $73M (Series A)",
-   "url": "funding.html?in=world&q=Plaud"
+   "text": "Haptych from California won $305K from the US government",
+   "url": "funding.html?in=us&q=Haptych"
   },
   {
    "type": "card",
@@ -169,6 +169,14 @@
    "count": 1,
    "text": "What kind of fund are you? Get your card: rank, type and who you back",
    "url": "investors.html?card="
+  },
+  {
+   "type": "round",
+   "date": "2026-12-25",
+   "country": "",
+   "count": 1,
+   "text": "Plaud raised $73M (Series A)",
+   "url": "funding.html?in=world&q=Plaud"
   },
   {
    "type": "round",
@@ -185,14 +193,6 @@
    "count": 1,
    "text": "Charter: Open-source AI agents builder, alternative to Dify",
    "url": "projects.html?list=launches&q=Charter"
-  },
-  {
-   "type": "grant",
-   "date": "2026-12-21",
-   "country": "United States",
-   "count": 1,
-   "text": "Underlying Pathos from California won $293K from the US government",
-   "url": "funding.html?in=us&q=Underlying%20Pathos"
   },
   {
    "type": "health",
@@ -253,6 +253,14 @@
    "url": "funding.html?in=world&q=Journey%20Foods"
   },
   {
+   "type": "grant",
+   "date": "2026-12-21",
+   "country": "United States",
+   "count": 1,
+   "text": "Underlying Pathos from California won $293K from the US government",
+   "url": "funding.html?in=us&q=Underlying%20Pathos"
+  },
+  {
    "type": "round",
    "date": "2026-12-24",
    "country": "China",
@@ -275,14 +283,6 @@
    "count": 1,
    "text": "Wikimile: Pokémon Go for Wikipedia",
    "url": "projects.html?list=launches&q=Wikimile"
-  },
-  {
-   "type": "grant",
-   "date": "2026-12-18",
-   "country": "United States",
-   "count": 1,
-   "text": "Captura Biopharma from Arkansas won $1M from the US government",
-   "url": "funding.html?in=us&q=Captura%20Biopharma"
   },
   {
    "type": "health",
