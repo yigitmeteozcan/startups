@@ -95,13 +95,7 @@
         "url": "https://funding.tech.eu/deals/13E828CA-A6DE-49C6-896D-1972F36B97FE"
       }
     ],
-    "countryVia": "round",
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "early"
-    }
+    "countryVia": "round"
   },
   {
     "source": "cdl",
@@ -184,7 +178,13 @@
         "url": "https://funding.tech.eu/deals/881A88E1-09AD-4776-ABE3-5670ABA266A6"
       }
     ],
-    "wikidata": "Q141736777"
+    "wikidata": "Q141736777",
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "early"
+    }
   },
   {
     "source": "cdl",
@@ -2172,7 +2172,13 @@
         "amountEur": 50000,
         "url": "https://cordis.europa.eu/project/id/876049"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "later"
+    }
   },
   {
     "source": "cdl",

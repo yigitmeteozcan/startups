@@ -229,114 +229,6 @@
   },
   {
     "source": "khosla",
-    "name": "Emergent",
-    "description": "Build websites & apps with AI",
-    "logo": "",
-    "website": "https://app.emergent.sh/",
-    "sourceUrl": "https://www.khoslaventures.com/portfolio",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": "",
-    "program": "Khosla Ventures",
-    "programSlugs": [
-      "khosla"
-    ],
-    "isExit": false,
-    "isUnicorn": true,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Mukund Jha",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/mukund-jha-a1596413/",
-        "twitter": "https://twitter.com/mukundjha",
-        "bio": "Emergent (Autonomous Coding Agents) , Ex-Google, Ex-Dunzo, Bangalore/SF",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2a9c1ab1643ef82c1ca891801a23e6504fcc695c.jpg"
-      },
-      {
-        "name": "Madhav Jha",
-        "role": "Founder/CTO",
-        "linkedin": "https://www.linkedin.com/in/madhavjha",
-        "twitter": "https://twitter.com/madhavjha",
-        "bio": "CTO & Co-Founder. Madhav got his PhD in Theoretical Computer Science from Penn State University and was a von Neumann postdoctoral fellow at Sandia National Labs. He was the founding member of the research team that built and shipped Amazon Sagemaker.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f8223aa7f0c82fe4053c2478ed4ef1a36fd3f9ae.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/emergentlabs",
-      "twitter": "https://x.com/emergentlabs",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "id": "khosla-emergent",
-    "country": "United States",
-    "alsoIn": [
-      "yc"
-    ],
-    "sameAs": [
-      "yc-emergent"
-    ],
-    "foundersFrom": "yc-emergent",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "rounds": [
-      {
-        "date": "2025-09-24",
-        "stage": "",
-        "amountEur": 19900000,
-        "amountUsd": 23000000,
-        "investors": [],
-        "url": "https://techcrunch.com/2025/09/24/emergent-raises-23m-from-lightspeed-to-let-consumers-build-apps/",
-        "by": "techcrunch.com"
-      }
-    ]
-  },
-  {
-    "source": "khosla",
-    "name": "Honey Homes",
-    "description": "One dedicated handyman for your home",
-    "logo": "",
-    "website": "https://www.honeyhomes.com/",
-    "sourceUrl": "https://www.khoslaventures.com/portfolio",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": "",
-    "program": "Khosla Ventures",
-    "programSlugs": [
-      "khosla"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/honey-homes-hq",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "id": "khosla-honey-homes",
-    "country": "United States",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@honeyhomes.com",
-    "countryVia": "known"
-  },
-  {
-    "source": "khosla",
     "name": "Impossible Foods",
     "description": "Burgers, chicken nuggets and pork all from plants",
     "logo": "",
@@ -671,11 +563,12 @@
     "websiteCheckedAt": "2026-12-23"
   },
   {
+    "id": "khosla-sekai",
     "source": "khosla",
-    "name": "Speak",
-    "description": "AI-powered tutor",
+    "name": "Sekai",
+    "description": "A social feed of AI-powered mini-games",
     "logo": "",
-    "website": "https://www.speak.com/",
+    "website": "https://sekai.ai/",
     "sourceUrl": "https://www.khoslaventures.com/portfolio",
     "location": "",
     "region": "",
@@ -687,58 +580,41 @@
       "khosla"
     ],
     "isExit": false,
-    "isUnicorn": true,
+    "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Connor Zwick",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/connorzwick",
-        "twitter": "https://x.com/connorzwick",
-        "bio": "Sold previous company Flashcards+ to Chegg (NYSE: CHGG)",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/26a4946f67bc02fb6b0b37c34059397e0476c09f.jpg"
+        "name": "Lucky Zhang",
+        "role": "CEO",
+        "linkedin": "https://linkedin.com/in/luckyzhang",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/49fcc330-bded-4cf8-9052-d8dbc6beb42a/images/lucky_profile_small.jpeg"
       },
       {
-        "name": "Andrew Hsu",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/andrewdhsu",
-        "twitter": "https://x.com/adhsu",
-        "bio": "Speak cofounder/cto",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/59b726627bbdc4cba1491c708e462bb331d96666.jpg"
+        "name": "Arthur Cheung",
+        "role": "Cofounder",
+        "linkedin": "https://linkedin.com/in/arthurcheungai",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/24f242e5-d65f-485b-88b6-730f485dba9c/images/1524623825496.jpeg"
       }
     ],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/usespeak",
-      "twitter": "",
+      "linkedin": "",
+      "twitter": "https://x.com/lucky_z2",
       "facebook": "",
-      "crunchbase": "https://www.crunchbase.com/organization/speak-3"
+      "crunchbase": ""
     },
     "extra": {
       "country": ""
     },
-    "id": "khosla-speak",
+    "firstSeen": "2026-12-31",
     "country": "United States",
     "alsoIn": [
-      "yc"
+      "speedrun"
     ],
     "sameAs": [
-      "yc-speak"
+      "speedrun-sekai"
     ],
-    "foundersFrom": "yc-speak",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "rounds": [
-      {
-        "date": "2024-06-20",
-        "stage": "",
-        "amountEur": 17300000,
-        "amountUsd": 20000000,
-        "investors": [],
-        "url": "https://techcrunch.com/2024/06/20/language-learning-app-speak-nets-20m-doubles-valuation/",
-        "by": "techcrunch.com"
-      }
-    ]
+    "foundersFrom": "speedrun-sekai"
   },
   {
     "source": "khosla",
@@ -776,6 +652,64 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "known"
+  },
+  {
+    "id": "khosla-worldcoin",
+    "source": "khosla",
+    "name": "Worldcoin",
+    "description": "Building identity and financial network as a public utility for all",
+    "logo": "",
+    "website": "https://worldcoin.org/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Sam Altman",
+        "role": "Founder",
+        "linkedin": ""
+      },
+      {
+        "name": "Alex Blania",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/worldcoinfoundation/",
+      "twitter": "https://twitter.com/worldcoin",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "firstSeen": "2026-12-31",
+    "country": "",
+    "alsoIn": [
+      "a16z"
+    ],
+    "sameAs": [
+      "a16z-worldcoin"
+    ],
+    "foundersFrom": "a16z-worldcoin",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "world.org",
+    "wikidata": "Q118868596",
+    "founded": 2019,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "khosla",
@@ -1244,6 +1178,67 @@
     ]
   },
   {
+    "id": "khosla-broccoli",
+    "source": "khosla",
+    "name": "Broccoli",
+    "description": "AI platform for home services",
+    "logo": "",
+    "website": "https://www.broccoli.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Abhishek (AJ) Jain",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/abhishek-jain9925/",
+        "twitter": "https://twitter.com/abhishekjain25",
+        "bio": "CEO @ Broccoli, Previously: Computer Science graduate from BITS Pilani. Started career at Adobe and has built companies for last nine years.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/80e856d6e2a6eaaec6dfaf1d3275571d3f264b89.jpg"
+      },
+      {
+        "name": "Aditya Ketkar",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/adityaketkar",
+        "twitter": "https://twitter.com/adityaketkar",
+        "bio": "CTO @ Broccoli AI, building voice agents for the trades. Previously: Computer Science graduate from BITS Pilani. Did research at the CVC lab at UAB Barcelona and worked at Microsoft before starting Telematica and then Broccoli AI.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/aa208fcd1c03d65ad61ff1dfe4ed2f60fbc1a4df.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/broccoli-com",
+      "twitter": "https://x.com/call_broccoli",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "firstSeen": "2026-12-31",
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-broccoli-ai"
+    ],
+    "foundersFrom": "yc-broccoli-ai",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "sales@broccoli.com"
+  },
+  {
     "source": "khosla",
     "name": "Clickhouse",
     "description": "Real-time data warehouse and open-source database",
@@ -1350,6 +1345,41 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "known"
+  },
+  {
+    "id": "khosla-dualentry",
+    "source": "khosla",
+    "name": "DualEntry",
+    "description": "AI-native ERP",
+    "logo": "",
+    "website": "https://www.dualentry.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "firstSeen": "2026-12-31",
+    "country": "",
+    "alsoIn": []
   },
   {
     "source": "khosla",
@@ -1690,6 +1720,41 @@
     ]
   },
   {
+    "id": "khosla-point-one-navigation",
+    "source": "khosla",
+    "name": "Point One Navigation",
+    "description": "Precision location platform with centimeter-level accuracy",
+    "logo": "",
+    "website": "https://pointonenav.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "firstSeen": "2026-12-31",
+    "country": "",
+    "alsoIn": []
+  },
+  {
     "source": "khosla",
     "name": "Poly AI",
     "description": "Superhuman customer support voice assistants powered by AI",
@@ -1812,13 +1877,7 @@
         ],
         "url": "https://funding.tech.eu/deals/1C2D6F86-19C2-45F8-D89E-08D91092C887"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.7,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "khosla",
@@ -2052,6 +2111,41 @@
     "founded": 2015,
     "foundedVia": "Wikidata",
     "foundersVia": "Wikidata"
+  },
+  {
+    "id": "khosla-workwhile",
+    "source": "khosla",
+    "name": "WorkWhile",
+    "description": "AI-powered labor platform",
+    "logo": "",
+    "website": "https://www.workwhile.ai/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "firstSeen": "2026-12-31",
+    "country": "",
+    "alsoIn": []
   },
   {
     "source": "khosla",
@@ -2591,6 +2685,41 @@
     "foundedVia": "Wikidata"
   },
   {
+    "id": "khosla-discovery-loop",
+    "source": "khosla",
+    "name": "Discovery Loop",
+    "description": "Continuous exploration",
+    "logo": "",
+    "website": "https://www.discoveryloop.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "firstSeen": "2026-12-31",
+    "country": "",
+    "alsoIn": []
+  },
+  {
     "source": "khosla",
     "name": "Rocket Lab",
     "description": "Frequent, reliable access to space",
@@ -2821,6 +2950,92 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "id": "khosla-blue-origin",
+    "source": "khosla",
+    "name": "Blue Origin",
+    "description": "Building a road to space",
+    "logo": "",
+    "website": "https://www.blueorigin.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Jeff Bezos",
+        "role": "Founder",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/blue-origin",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/blue-origin"
+    },
+    "extra": {
+      "country": ""
+    },
+    "firstSeen": "2026-12-31",
+    "country": "United States",
+    "alsoIn": [
+      "svangel"
+    ],
+    "sameAs": [
+      "svangel-blue-origin"
+    ],
+    "wikidata": "Q885836",
+    "countryVia": "Wikidata",
+    "founded": 2000,
+    "foundedVia": "Wikidata",
+    "foundersVia": "Wikidata"
+  },
+  {
+    "id": "khosla-foundry-robotics",
+    "source": "khosla",
+    "name": "Foundry Robotics",
+    "description": "Fast, flexible, autonomous contract manufacturing built to scale",
+    "logo": "",
+    "website": "https://foundryrobotics.ai/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "firstSeen": "2026-12-31",
+    "country": "",
+    "alsoIn": []
   },
   {
     "source": "khosla",
@@ -3872,45 +4087,6 @@
   },
   {
     "source": "khosla",
-    "name": "Realta Fusion",
-    "description": "Compact, scalable, modular fusion",
-    "logo": "",
-    "website": "https://realtafusion.com/",
-    "sourceUrl": "https://www.khoslaventures.com/portfolio",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": "",
-    "program": "Khosla Ventures",
-    "programSlugs": [
-      "khosla"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/realta-fusion",
-      "twitter": "https://x.com/RealtaFusion",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "id": "khosla-realta-fusion",
-    "country": "United States",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "countryVia": "website",
-    "contactEmail": "info@realtafusion.com",
-    "wikidata": "Q130286917"
-  },
-  {
-    "source": "khosla",
     "name": "Tempo",
     "description": "Energy storage solution",
     "logo": "",
@@ -3947,6 +4123,41 @@
     "websiteMovedTo": "tempoenergy.com",
     "nameOriginal": "Redoxblox",
     "countryVia": "known"
+  },
+  {
+    "id": "khosla-subcritical-systems",
+    "source": "khosla",
+    "name": "Subcritical Systems",
+    "description": "Accelerator-driven nuclear fission",
+    "logo": "",
+    "website": "https://subcritical.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "firstSeen": "2026-12-31",
+    "country": "",
+    "alsoIn": []
   },
   {
     "source": "khosla",
@@ -4079,8 +4290,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2,
+      "chance": 10,
+      "times": 1.9,
       "phase": "later"
     }
   },
@@ -4433,6 +4644,63 @@
         "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K240369"
       }
     ]
+  },
+  {
+    "id": "khosla-circadia-health",
+    "source": "khosla",
+    "name": "Circadia Health",
+    "description": "Predictive technology for proactive senior care",
+    "logo": "",
+    "website": "https://circadiahealth.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Michal Maslik",
+        "role": "Co-Founder",
+        "linkedin": "https://linkedin.com/in/mmaslik",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1522906940/k3ivx2u6edn64zhwotov.jpg?_a=BACMTiGT"
+      },
+      {
+        "name": "Fares Siddiqui",
+        "role": "CEO and Co-founder",
+        "linkedin": "https://uk.linkedin.com/in/faressiddiqui",
+        "twitter": "",
+        "avatar": "https://res.cloudinary.com/sosv-development/image/upload/v1592413395/j5bswlcpxigbdttch0uh.jpg?_a=BACMTiGT"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/circadia/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "firstSeen": "2026-12-31",
+    "country": "United Kingdom",
+    "alsoIn": [
+      "sosv",
+      "villageglobal"
+    ],
+    "sameAs": [
+      "sosv-circadia",
+      "villageglobal-circadia"
+    ],
+    "foundersFrom": "sosv-circadia"
   },
   {
     "source": "khosla",
@@ -5597,53 +5865,6 @@
   },
   {
     "source": "khosla",
-    "name": "EveryONE Medicines",
-    "description": "Individualized precision therapeutics",
-    "logo": "",
-    "website": "https://www.everyonemedicines.com/",
-    "sourceUrl": "https://www.khoslaventures.com/portfolio",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": "",
-    "program": "Khosla Ventures",
-    "programSlugs": [
-      "khosla"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "id": "khosla-everyone-medicines",
-    "country": "United States",
-    "alsoIn": [],
-    "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25",
-    "countryVia": "known",
-    "milestones": [
-      {
-        "kind": "trial",
-        "date": "2026-02-13",
-        "title": "Investigation of Individualised Antisense Oligonucleotides (ASOs) in People With Unique Genetic Variants Causing Severely Debilitating, Life Threatening (SDLT) Central Nervous System (CNS) Conditions",
-        "step": "Phase 1 and Phase 2",
-        "status": "active not recruiting",
-        "url": "https://clinicaltrials.gov/study/NCT07410143"
-      }
-    ]
-  },
-  {
-    "source": "khosla",
     "name": "Excelsior Sciences",
     "description": "AI-based design and robotic synthesis of chemistry",
     "logo": "",
@@ -5900,6 +6121,280 @@
         "step": "Phase 1 and Phase 2",
         "status": "recruiting",
         "url": "https://clinicaltrials.gov/study/NCT07349212"
+      }
+    ]
+  },
+  {
+    "source": "khosla",
+    "name": "Emergent",
+    "description": "Build websites & apps with AI",
+    "logo": "",
+    "website": "https://app.emergent.sh/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Mukund Jha",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/mukund-jha-a1596413/",
+        "twitter": "https://twitter.com/mukundjha",
+        "bio": "Emergent (Autonomous Coding Agents) , Ex-Google, Ex-Dunzo, Bangalore/SF",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2a9c1ab1643ef82c1ca891801a23e6504fcc695c.jpg"
+      },
+      {
+        "name": "Madhav Jha",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/madhavjha",
+        "twitter": "https://twitter.com/madhavjha",
+        "bio": "CTO & Co-Founder. Madhav got his PhD in Theoretical Computer Science from Penn State University and was a von Neumann postdoctoral fellow at Sandia National Labs. He was the founding member of the research team that built and shipped Amazon Sagemaker.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f8223aa7f0c82fe4053c2478ed4ef1a36fd3f9ae.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/emergentlabs",
+      "twitter": "https://x.com/emergentlabs",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "khosla-emergent",
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "listed": false,
+    "delistedAt": "2026-12-31",
+    "sameAs": [
+      "yc-emergent"
+    ],
+    "foundersFrom": "yc-emergent",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-09-24",
+        "stage": "",
+        "amountEur": 19900000,
+        "amountUsd": 23000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2025/09/24/emergent-raises-23m-from-lightspeed-to-let-consumers-build-apps/",
+        "by": "techcrunch.com"
+      }
+    ]
+  },
+  {
+    "source": "khosla",
+    "name": "Honey Homes",
+    "description": "One dedicated handyman for your home",
+    "logo": "",
+    "website": "https://www.honeyhomes.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/honey-homes-hq",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "khosla-honey-homes",
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-31",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@honeyhomes.com",
+    "countryVia": "known"
+  },
+  {
+    "source": "khosla",
+    "name": "Speak",
+    "description": "AI-powered tutor",
+    "logo": "",
+    "website": "https://www.speak.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Connor Zwick",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/connorzwick",
+        "twitter": "https://x.com/connorzwick",
+        "bio": "Sold previous company Flashcards+ to Chegg (NYSE: CHGG)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/26a4946f67bc02fb6b0b37c34059397e0476c09f.jpg"
+      },
+      {
+        "name": "Andrew Hsu",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/andrewdhsu",
+        "twitter": "https://x.com/adhsu",
+        "bio": "Speak cofounder/cto",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/59b726627bbdc4cba1491c708e462bb331d96666.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/usespeak",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/speak-3"
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "khosla-speak",
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "listed": false,
+    "delistedAt": "2026-12-31",
+    "sameAs": [
+      "yc-speak"
+    ],
+    "foundersFrom": "yc-speak",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-06-20",
+        "stage": "",
+        "amountEur": 17300000,
+        "amountUsd": 20000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2024/06/20/language-learning-app-speak-nets-20m-doubles-valuation/",
+        "by": "techcrunch.com"
+      }
+    ]
+  },
+  {
+    "source": "khosla",
+    "name": "Realta Fusion",
+    "description": "Compact, scalable, modular fusion",
+    "logo": "",
+    "website": "https://realtafusion.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/realta-fusion",
+      "twitter": "https://x.com/RealtaFusion",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "khosla-realta-fusion",
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-31",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "countryVia": "website",
+    "contactEmail": "info@realtafusion.com",
+    "wikidata": "Q130286917"
+  },
+  {
+    "source": "khosla",
+    "name": "EveryONE Medicines",
+    "description": "Individualized precision therapeutics",
+    "logo": "",
+    "website": "https://www.everyonemedicines.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "khosla-everyone-medicines",
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-31",
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25",
+    "countryVia": "known",
+    "milestones": [
+      {
+        "kind": "trial",
+        "date": "2026-02-13",
+        "title": "Investigation of Individualised Antisense Oligonucleotides (ASOs) in People With Unique Genetic Variants Causing Severely Debilitating, Life Threatening (SDLT) Central Nervous System (CNS) Conditions",
+        "step": "Phase 1 and Phase 2",
+        "status": "active not recruiting",
+        "url": "https://clinicaltrials.gov/study/NCT07410143"
       }
     ]
   }

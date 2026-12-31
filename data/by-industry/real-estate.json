@@ -34,8 +34,8 @@
     },
     "id": "techstars-team-livo",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24"
   },
@@ -4670,7 +4670,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Tyler Bosmeny",
-    "openRoles": 6,
+    "openRoles": 7,
     "latestNews": {
       "title": "Office sharing startup Tandem raises $6.1 million",
       "url": "https://www.axios.com/pro/fintech-deals/2025/02/03/office-sharing-startup-tandem-6-million",
@@ -4812,7 +4812,7 @@
     "alsoIn": [],
     "founded": 2022,
     "partner": "Brad Flora",
-    "openRoles": 15,
+    "openRoles": 13,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hello@assemblyhoa.com"
@@ -5941,7 +5941,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 13,
-      "times": 2.4,
+      "times": 2.5,
       "phase": "later"
     }
   },
@@ -8361,7 +8361,13 @@
         ],
         "url": "https://funding.tech.eu/deals/718A551E-0147-47F0-87C2-00D48755C4B2"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "a"
+    }
   },
   {
     "source": "500",
@@ -12090,8 +12096,8 @@
     },
     "id": "sosv-navlive",
     "country": "United Kingdom",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -12157,8 +12163,8 @@
     },
     "id": "sosv-air-corp",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
@@ -12204,10 +12210,10 @@
     },
     "id": "founderinstitute-esusu",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "plugandplay"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "plugandplay-esusu-financial"
     ],
@@ -12254,10 +12260,10 @@
     },
     "id": "founderinstitute-upright",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "era"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "era-upright-fka-fund-that-flip"
     ],
@@ -12304,10 +12310,10 @@
     },
     "id": "founderinstitute-realty-mogul",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "techstars-realty-mogul"
     ],
@@ -12353,10 +12359,10 @@
     },
     "id": "founderinstitute-empeq",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "sbir"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "sbir-empower-equity"
     ],
@@ -12403,8 +12409,8 @@
     },
     "id": "founderinstitute-leasecake",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -12450,8 +12456,8 @@
     "country": "Chile",
     "acquirer": "Capitalizarme",
     "acquiredYear": 2022,
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -13613,10 +13619,10 @@
     },
     "id": "parallel18-hometuls",
     "country": "Colombia",
+    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "techstars-suplio"
     ]
@@ -15580,84 +15586,6 @@
   },
   {
     "source": "platanus",
-    "name": "WallState",
-    "description": "Easy investing in a portfolio of tokenized properties around the world, earning from rent and rising value. No minimums, no small print, and money can be taken out at any time.",
-    "logo": "",
-    "website": "https://www.wallstate.cl/",
-    "sourceUrl": "https://platan.us/startups/wallstate",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Blockchain",
-      "Real Estate"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-wallstate",
-    "country": "Chile",
-    "descriptionOriginal": "WallState es una plataforma de inversión fácil en un portafolio de propiedades tokenizadas de todo el mundo. Gana por el arriendo y la plusvalía de todas las propiedades. Sin mínimos, sin letra chica y retira cuando quieras.",
-    "tagsVia": "description",
-    "alsoIn": []
-  },
-  {
-    "source": "platanus",
-    "name": "Divisso",
-    "description": "An investment platform that makes it easier to buy property by connecting people with real estate companies and financial institutions.",
-    "logo": "",
-    "website": "https://www.divisso.com",
-    "sourceUrl": "https://platan.us/startups/divisso",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Real Estate",
-      "Fintech"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-divisso",
-    "country": "Chile",
-    "descriptionOriginal": "Plataforma de inversión que facilita la compra de propiedades conectando personas con inmobiliarias y entidades financieras.",
-    "tagsVia": "description",
-    "alsoIn": []
-  },
-  {
-    "source": "platanus",
     "name": "Vivvidero",
     "description": "Remodels homes from start to finish, by a fixed date and at a fixed price.",
     "logo": "",
@@ -15736,6 +15664,84 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Divisso",
+    "description": "An investment platform that makes it easier to buy property by connecting people with real estate companies and financial institutions.",
+    "logo": "",
+    "website": "https://www.divisso.com",
+    "sourceUrl": "https://platan.us/startups/divisso",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Real Estate",
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-divisso",
+    "country": "Chile",
+    "descriptionOriginal": "Plataforma de inversión que facilita la compra de propiedades conectando personas con inmobiliarias y entidades financieras.",
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
+    "name": "WallState",
+    "description": "Easy investing in a portfolio of tokenized properties around the world, earning from rent and rising value. No minimums, no small print, and money can be taken out at any time.",
+    "logo": "",
+    "website": "https://www.wallstate.cl/",
+    "sourceUrl": "https://platan.us/startups/wallstate",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Blockchain",
+      "Real Estate"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-wallstate",
+    "country": "Chile",
+    "descriptionOriginal": "WallState es una plataforma de inversión fácil en un portafolio de propiedades tokenizadas de todo el mundo. Gana por el arriendo y la plusvalía de todas las propiedades. Sin mínimos, sin letra chica y retira cuando quieras.",
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "platanus",
@@ -16614,6 +16620,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -16628,7 +16635,6 @@
     "extra": {
       "country": "Spain"
     },
-    "founded": 2023,
     "id": "catalonia-amonton",
     "country": "Spain",
     "alsoIn": [],
@@ -17264,16 +17270,21 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Spain"
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2024-04",
+          "stage": "",
+          "amountEur": 700000,
+          "investors": []
+        }
+      ]
     },
     "teamSize": 14,
     "founded": 2024,
     "id": "catalonia-balize-balize-com",
     "country": "Spain",
     "alsoIn": [],
-    "sameAs": [
-      "catalonia-balize-balize-com-2"
-    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -17309,7 +17320,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -17324,6 +17334,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2023,
     "id": "catalonia-betipo",
     "country": "Spain",
     "alsoIn": []
@@ -17458,6 +17469,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -17495,7 +17507,6 @@
       ]
     },
     "teamSize": 51,
-    "founded": 2019,
     "id": "catalonia-brickbro",
     "country": "Spain",
     "alsoIn": [
@@ -17605,7 +17616,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -17629,6 +17639,7 @@
       ]
     },
     "teamSize": 6,
+    "founded": 2022,
     "id": "catalonia-buildlovers",
     "country": "Spain",
     "alsoIn": [],
@@ -18361,6 +18372,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -18376,7 +18388,6 @@
       "country": "Spain"
     },
     "teamSize": 2,
-    "founded": 2016,
     "id": "catalonia-daysk",
     "country": "Spain",
     "alsoIn": [],
@@ -18404,7 +18415,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -18420,6 +18430,7 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2016,
     "id": "catalonia-de-piso-en-piso",
     "country": "Spain",
     "alsoIn": [],
@@ -18850,7 +18861,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -18904,6 +18914,7 @@
       ]
     },
     "teamSize": 23,
+    "founded": 2019,
     "id": "catalonia-enso-co-living",
     "country": "Spain",
     "alsoIn": [],
@@ -18978,7 +18989,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -18993,6 +19003,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2018,
     "id": "catalonia-entercoliving",
     "country": "Spain",
     "alsoIn": [],
@@ -19675,7 +19686,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -19691,6 +19701,7 @@
       "country": "Spain"
     },
     "teamSize": 17,
+    "founded": 2019,
     "id": "catalonia-habemus-pro",
     "country": "Spain",
     "alsoIn": [],
@@ -20461,6 +20472,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -20476,7 +20488,6 @@
       "country": "Spain"
     },
     "teamSize": 1,
-    "founded": 2023,
     "id": "catalonia-janvi-espais-sl",
     "country": "Spain",
     "alsoIn": [],
@@ -20706,6 +20717,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -20731,7 +20743,6 @@
       ]
     },
     "teamSize": 3,
-    "founded": 2023,
     "id": "catalonia-kalma",
     "country": "Spain",
     "alsoIn": [],
@@ -21016,7 +21027,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -21032,6 +21042,7 @@
       "country": "Spain"
     },
     "teamSize": 9,
+    "founded": 2021,
     "id": "catalonia-lorum4re",
     "country": "Spain",
     "alsoIn": [],
@@ -21604,13 +21615,7 @@
         ],
         "url": "https://funding.tech.eu/deals/A00BE424-A62E-4A12-9145-B7E8C9DCFF95"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "catalonia",
@@ -22081,6 +22086,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22096,7 +22102,6 @@
       "country": "Spain"
     },
     "teamSize": 5,
-    "founded": 2018,
     "id": "catalonia-orpheus",
     "country": "Spain",
     "alsoIn": [],
@@ -22683,6 +22688,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22726,7 +22732,6 @@
       ]
     },
     "teamSize": 2,
-    "founded": 2019,
     "id": "catalonia-psquared",
     "country": "Spain",
     "alsoIn": [],
@@ -22786,7 +22791,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22802,6 +22806,7 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2023,
     "id": "catalonia-pure-tech",
     "country": "Spain",
     "alsoIn": [],
@@ -23126,6 +23131,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -23167,7 +23173,6 @@
       ]
     },
     "teamSize": 23,
-    "founded": 2016,
     "id": "catalonia-saalg-geomechanics",
     "country": "Spain",
     "alsoIn": [
@@ -23815,7 +23820,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -23831,6 +23835,7 @@
       "country": "Spain"
     },
     "teamSize": 7,
+    "founded": 2018,
     "id": "catalonia-strato-analytics",
     "country": "Spain",
     "alsoIn": [],
@@ -24161,7 +24166,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -24177,6 +24181,7 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2020,
     "id": "catalonia-tracedat",
     "country": "Spain",
     "alsoIn": [],
@@ -24740,7 +24745,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -24755,6 +24759,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2025,
     "id": "catalonia-wabilon",
     "country": "Spain",
     "alsoIn": [],
@@ -25166,6 +25171,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -25180,7 +25186,6 @@
     "extra": {
       "country": "Spain"
     },
-    "founded": 2023,
     "id": "catalonia-4dmovin",
     "country": "Spain",
     "alsoIn": [],

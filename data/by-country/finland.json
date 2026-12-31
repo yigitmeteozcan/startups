@@ -1237,13 +1237,7 @@
         ],
         "url": "https://funding.tech.eu/deals/951AB12F-3C3E-40D8-BAFE-365C7AAF9522"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.7,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "antler",
@@ -2415,7 +2409,13 @@
         "amountEur": 50000,
         "url": "https://cordis.europa.eu/project/id/876049"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "later"
+    }
   },
   {
     "source": "startx",
@@ -4562,8 +4562,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.5,
+      "chance": 10,
+      "times": 1.8,
       "phase": "early"
     }
   },
@@ -4672,7 +4672,13 @@
         "amountEur": 50000,
         "url": "https://cordis.europa.eu/project/id/876049"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "later"
+    }
   },
   {
     "source": "eic",
@@ -4857,7 +4863,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "later"
     }
   },

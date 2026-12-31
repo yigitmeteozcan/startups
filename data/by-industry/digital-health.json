@@ -3598,9 +3598,9 @@
     "firstSeen": "2026-11-24",
     "country": "United States",
     "alsoIn": [],
-    "newSince": "2026-11-24",
     "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-24"
+    "websiteCheckedAt": "2026-12-24",
+    "newSince": "2026-11-24"
   },
   {
     "source": "techstars",
@@ -8509,7 +8509,7 @@
   {
     "source": "techstars",
     "name": "Kaya",
-    "description": "Kaya is an AI-powered people analytics platform that blends organizational psychology with predictive insights to help HR and L&D teams enhance workforce well-being, engagement, and productivity.",
+    "description": "Kaya combined AI-powered organizational health insights with clinician-led mental health and leadership development programs to help companies better understand and support their people.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_437dc13dfee2447683acaf5a8.png",
     "website": "https://joinkaya.com",
     "location": "Chattanooga, Tennessee, United States",
@@ -18202,8 +18202,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.6,
+      "chance": 9,
+      "times": 1.7,
       "phase": "a"
     }
   },
@@ -19501,10 +19501,12 @@
     "id": "sosv-circadia",
     "country": "United Kingdom",
     "alsoIn": [
+      "khosla",
       "villageglobal"
     ],
     "sameAs": [
-      "villageglobal-circadia"
+      "villageglobal-circadia",
+      "khosla-circadia-health"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -20544,6 +20546,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -20559,7 +20562,6 @@
       "country": "Spain"
     },
     "teamSize": 50,
-    "founded": 2019,
     "id": "catalonia-adas-3d",
     "country": "Spain",
     "alsoIn": [],
@@ -20631,6 +20633,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -20647,7 +20650,6 @@
       "country": "Spain"
     },
     "teamSize": 42,
-    "founded": 2019,
     "id": "catalonia-adtende",
     "country": "Spain",
     "alsoIn": []
@@ -20780,53 +20782,6 @@
   },
   {
     "source": "catalonia",
-    "name": "Aima",
-    "description": "AIMA has developed a digital companion designed to combat loneliness. Their AI-driven platform offers emotional support and companionship to users in need.",
-    "logo": "",
-    "website": "https://aima.chat/",
-    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/aima/6766",
-    "location": "Barcelona, Spain",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Healthtech",
-      "Edtech",
-      "AI",
-      "Data",
-      "Digital health"
-    ],
-    "year": "",
-    "program": "Barcelona & Catalonia Startup Hub",
-    "programSlugs": [
-      "catalonia"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/aima-beyond-ai/",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Spain"
-    },
-    "teamSize": 6,
-    "founded": 2021,
-    "id": "catalonia-aima-aima-chat",
-    "country": "Spain",
-    "alsoIn": [],
-    "sameAs": [
-      "catalonia-aima-aima-chat-2"
-    ],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "catalonia",
     "name": "AiMA",
     "description": "AiMA Beyond AI develops empathetic digital assistants that use voice, vision and emotional intelligence to support elderly people, caregivers and healthcare institutions. Its local edge AI technology ensures privacy, reliability and clinical integration. The assistants enhance wellbeing, reduce care costs and complement human care with constant, accessible digital presence.",
     "logo": "",
@@ -20849,7 +20804,8 @@
       "Cloud & Edge Computing",
       "Supercomputing",
       "Digital health",
-      "Personalized medicine"
+      "Personalized medicine",
+      "Edtech"
     ],
     "year": "",
     "program": "Barcelona & Catalonia Startup Hub",
@@ -20875,9 +20831,6 @@
     "id": "catalonia-aima-aima-chat-2",
     "country": "Spain",
     "alsoIn": [],
-    "sameAs": [
-      "catalonia-aima-aima-chat"
-    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -21022,6 +20975,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -21045,7 +20999,6 @@
       ]
     },
     "teamSize": 2,
-    "founded": 2025,
     "id": "catalonia-allpriv",
     "country": "Spain",
     "alsoIn": [],
@@ -22279,7 +22232,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22296,6 +22248,7 @@
       "country": "Spain"
     },
     "teamSize": 8,
+    "founded": 2022,
     "id": "catalonia-book-a-hospi",
     "country": "Spain",
     "alsoIn": [],
@@ -22845,6 +22798,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22861,7 +22815,6 @@
       "country": "Spain"
     },
     "teamSize": 1,
-    "founded": 2016,
     "id": "catalonia-chatprise",
     "country": "Spain",
     "alsoIn": [],
@@ -23059,6 +23012,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -23074,7 +23028,6 @@
       "country": "Spain"
     },
     "teamSize": 3,
-    "founded": 2019,
     "id": "catalonia-clinicgram",
     "country": "Spain",
     "alsoIn": [],
@@ -23261,6 +23214,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -23275,7 +23229,6 @@
     "extra": {
       "country": "Spain"
     },
-    "founded": 2017,
     "id": "catalonia-content-delivery",
     "country": "Spain",
     "alsoIn": []
@@ -23426,6 +23379,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -23452,7 +23406,6 @@
       ]
     },
     "teamSize": 4,
-    "founded": 2023,
     "id": "catalonia-dipneo",
     "country": "Spain",
     "alsoIn": [],
@@ -24065,7 +24018,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -24108,6 +24060,7 @@
       ]
     },
     "teamSize": 32,
+    "founded": 2021,
     "id": "catalonia-eholo",
     "country": "Spain",
     "alsoIn": [],
@@ -24673,6 +24626,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -24688,7 +24642,6 @@
       "country": "Spain"
     },
     "teamSize": 9,
-    "founded": 2023,
     "id": "catalonia-eshodo",
     "country": "Spain",
     "alsoIn": [],
@@ -24719,6 +24672,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -24734,7 +24688,6 @@
       "country": "Spain"
     },
     "teamSize": 4,
-    "founded": 2019,
     "id": "catalonia-famileo",
     "country": "Spain",
     "alsoIn": [],
@@ -24803,7 +24756,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -24830,6 +24782,7 @@
         }
       ]
     },
+    "founded": 2022,
     "id": "catalonia-fecundis",
     "country": "Spain",
     "alsoIn": [],
@@ -25346,7 +25299,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -25362,6 +25314,7 @@
       "country": "Spain"
     },
     "teamSize": 7,
+    "founded": 2020,
     "id": "catalonia-genotica",
     "country": "Spain",
     "alsoIn": []
@@ -25768,6 +25721,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -25805,7 +25759,6 @@
         }
       ]
     },
-    "founded": 2023,
     "id": "catalonia-health-lean-analytics",
     "country": "Spain",
     "alsoIn": [],
@@ -25858,6 +25811,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -25872,7 +25826,6 @@
     "extra": {
       "country": "Spain"
     },
-    "founded": 2022,
     "id": "catalonia-healthoneclick",
     "country": "Spain",
     "alsoIn": [],
@@ -26319,8 +26272,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.2,
+      "chance": 10,
+      "times": 1.8,
       "phase": "later"
     }
   },
@@ -26459,7 +26412,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -26485,6 +26437,7 @@
       ]
     },
     "teamSize": 2,
+    "founded": 2021,
     "id": "catalonia-inhala",
     "country": "Spain",
     "alsoIn": [],
@@ -27332,7 +27285,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -27347,6 +27299,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2023,
     "id": "catalonia-liseners",
     "country": "Spain",
     "alsoIn": [],
@@ -27422,6 +27375,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -27437,7 +27391,6 @@
       "country": "Spain"
     },
     "teamSize": 30,
-    "founded": 2023,
     "id": "catalonia-livo",
     "country": "Spain",
     "alsoIn": [],
@@ -27775,6 +27728,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -27790,7 +27744,6 @@
       "country": "Spain"
     },
     "teamSize": 8,
-    "founded": 2016,
     "id": "catalonia-maccion",
     "country": "Spain",
     "alsoIn": [],
@@ -28999,6 +28952,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -29024,7 +28978,6 @@
       ]
     },
     "teamSize": 4,
-    "founded": 2019,
     "id": "catalonia-neurekalab",
     "country": "Spain",
     "alsoIn": [],
@@ -29179,7 +29132,6 @@
       "country": "Spain"
     },
     "teamSize": 1,
-    "founded": 2026,
     "id": "catalonia-nidus-fertility",
     "firstSeen": "2026-12-29",
     "country": "Spain",
@@ -29217,7 +29169,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -29233,6 +29184,7 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2026,
     "id": "catalonia-nodo48",
     "country": "Spain",
     "alsoIn": [],
@@ -30929,77 +30881,6 @@
   },
   {
     "source": "catalonia",
-    "name": "Renalyse",
-    "description": "Creatsens provides a medical platform to help healthcare professionals to better manage the information that can be generated in primary care centers, doctor's office or patient's home. Our novel platform aims to improve the well-being of people by allowing decentralized analyses of relevant biochemical parameters in blood. The information is integrated in a cloud platform allowing creatsens to predict and early detect acute conditions from home.",
-    "logo": "",
-    "website": "https://renalyse.com/",
-    "sourceUrl": "https://startupshub.catalonia.com/startup/tarragona/renalyse/4064",
-    "location": "Reus, Spain",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Healthtech",
-      "Hardware",
-      "Electronics",
-      "POCT (Point of Care Testing)",
-      "Digital health"
-    ],
-    "year": "",
-    "program": "Barcelona & Catalonia Startup Hub",
-    "programSlugs": [
-      "catalonia"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/20342297",
-      "twitter": "https://twitter.com/creatsens",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Spain",
-      "raised": [
-        {
-          "date": "2023-10",
-          "stage": "",
-          "amountEur": 1000000,
-          "investors": [
-            "EUREKA Network Projects",
-            "Genesis Biomed",
-            "Fundacion Botin"
-          ]
-        }
-      ]
-    },
-    "teamSize": 8,
-    "founded": 2017,
-    "id": "catalonia-renalyse-renalyse-com",
-    "country": "Spain",
-    "alsoIn": [],
-    "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25",
-    "rounds": [
-      {
-        "date": "2023-10-01",
-        "month": true,
-        "stage": "",
-        "amountEur": 1000000,
-        "investors": [
-          "EUREKA Network Projects",
-          "Genesis Biomed",
-          "Fundacion Botin"
-        ],
-        "url": "https://startupshub.catalonia.com/startup/tarragona/renalyse/4064",
-        "by": "Barcelona & Catalonia Startup Hub"
-      }
-    ]
-  },
-  {
-    "source": "catalonia",
     "name": "CreatSens Health",
     "description": "CreatSens Health S.L is a spin-off from Universitat Rovira i Virgili (URV) working on improving the management of chronic kidney disease (CKD) by delivering diagnostic tools to help the healthcare system and better manage the information generated in the primary care centers, doctor's office or patient's home.",
     "logo": "",
@@ -31246,6 +31127,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -31261,7 +31143,6 @@
       "country": "Spain"
     },
     "teamSize": 6,
-    "founded": 2023,
     "id": "catalonia-saluderint",
     "country": "Spain",
     "alsoIn": []
@@ -31285,6 +31166,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -31300,7 +31182,6 @@
       "country": "Spain"
     },
     "teamSize": 10,
-    "founded": 2019,
     "id": "catalonia-sana-digital",
     "country": "Spain",
     "alsoIn": []
@@ -32091,6 +31972,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -32106,7 +31988,6 @@
       "country": "Spain"
     },
     "teamSize": 8,
-    "founded": 2018,
     "id": "catalonia-stalicla",
     "country": "Spain",
     "alsoIn": [],
@@ -32175,7 +32056,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -32191,6 +32071,7 @@
       "country": "Spain"
     },
     "teamSize": 8,
+    "founded": 2017,
     "id": "catalonia-starshot-software",
     "country": "Spain",
     "notStartup": "services",
@@ -32341,7 +32222,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -32357,6 +32237,7 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2021,
     "id": "catalonia-sweanty",
     "country": "Spain",
     "alsoIn": [],
@@ -32893,6 +32774,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -32921,7 +32803,6 @@
       ]
     },
     "teamSize": 5,
-    "founded": 2020,
     "id": "catalonia-the-smart-lollipop",
     "country": "Spain",
     "alsoIn": [],
@@ -33393,6 +33274,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -33408,7 +33290,6 @@
       "country": "Spain"
     },
     "teamSize": 55,
-    "founded": 2016,
     "id": "catalonia-urbanfisio",
     "country": "Spain",
     "alsoIn": [],
@@ -33435,6 +33316,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -33457,7 +33339,6 @@
         }
       ]
     },
-    "founded": 2022,
     "id": "catalonia-utopikalabs",
     "country": "Spain",
     "alsoIn": [],
@@ -33977,6 +33858,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -33992,7 +33874,6 @@
       "country": "Spain"
     },
     "teamSize": 5,
-    "founded": 2025,
     "id": "catalonia-volum",
     "country": "Spain",
     "alsoIn": [],
@@ -34721,6 +34602,64 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@3dthinks.com"
+  },
+  {
+    "source": "catalonia",
+    "name": "Renalyse",
+    "description": "Creatsens provides a medical platform to help healthcare professionals to better manage the information that can be generated in primary care centers, doctor's office or patient's home. Our novel platform aims to improve the well-being of people by allowing decentralized analyses of relevant biochemical parameters in blood. The information is integrated in a cloud platform allowing creatsens to predict and early detect acute conditions from home.",
+    "logo": "",
+    "website": "https://renalyse.com/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/tarragona/renalyse/4064",
+    "location": "Reus, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthtech",
+      "Hardware",
+      "Electronics",
+      "POCT (Point of Care Testing)",
+      "Digital health"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/20342297",
+      "twitter": "https://twitter.com/creatsens",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain",
+      "raised": [
+        {
+          "date": "2023-10",
+          "stage": "",
+          "amountEur": 1000000,
+          "investors": [
+            "EUREKA Network Projects",
+            "Genesis Biomed",
+            "Fundacion Botin"
+          ]
+        }
+      ]
+    },
+    "teamSize": 8,
+    "founded": 2017,
+    "id": "catalonia-renalyse-renalyse-com",
+    "country": "Spain",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-31",
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25"
   },
   {
     "id": "catalonia-doctory",

@@ -35,8 +35,8 @@
     },
     "id": "techstars-bos-framework",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@bosframework.com"
@@ -76,8 +76,8 @@
     },
     "id": "techstars-java-eda",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -29329,7 +29329,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Nicolas Dessaigne",
-    "openRoles": 4,
+    "openRoles": 3,
     "latestNews": {
       "title": "YC-backed Cekura plans to open office in India following $2 million fundraise - The Economic Times",
       "url": "https://economictimes.indiatimes.com/tech/startups/yc-backed-cekura-plans-to-open-office-in-india-following-2-million-fundraise/articleshow/122233573.cms?from=mdr",
@@ -31208,7 +31208,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Harj Taggar"
+    "partner": "Harj Taggar",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-31"
   },
   {
     "source": "yc",
@@ -50599,8 +50601,8 @@
     },
     "id": "ef-cofibrant",
     "country": "",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "ef",
@@ -50646,8 +50648,8 @@
     },
     "id": "ef-promethee",
     "country": "",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "id": "alchemist-launchdarkly",
@@ -53643,11 +53645,11 @@
     "id": "founderinstitute-refactr",
     "country": "United States",
     "acquirer": "Sophos",
+    "tagsVia": "description",
     "alsoIn": [
       "alchemist",
       "sbir"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "alchemist-refactr",
       "sbir-refactr-it"
@@ -53696,10 +53698,10 @@
     },
     "id": "founderinstitute-caylent",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "era"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "era-caylent"
     ],
@@ -56763,19 +56765,19 @@
   },
   {
     "source": "platanus",
-    "name": "Kapso",
-    "description": "The fastest way to add WhatsApp to your product. Connect via API, build AI agents, or design conversation flows. Ship to 3 billion WhatsApp users today.",
+    "name": "Teambit",
+    "description": "Analyses code, time in meetings and interactions to measure and improve how software teams perform.",
     "logo": "",
-    "website": "https://www.kapso.ai/",
-    "sourceUrl": "https://platan.us/startups/kapso",
+    "website": "https://teambit.dev",
+    "sourceUrl": "https://platan.us/startups/teambit",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
       "Developer Tools"
     ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
+    "year": 2023,
+    "program": "Platanus 2023-2",
     "programSlugs": [
       "platanus"
     ],
@@ -56793,10 +56795,13 @@
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-kapso",
+    "id": "platanus-teambit",
     "country": "Chile",
+    "descriptionOriginal": "Teambit analiza código, tiempo en reuniones e interacciones para evaluar y potenciar la performance de equipos de desarrollo de software entregando métricas objetivas",
     "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
@@ -56881,183 +56886,6 @@
   },
   {
     "source": "platanus",
-    "name": "Teambit",
-    "description": "Analyses code, time in meetings and interactions to measure and improve how software teams perform.",
-    "logo": "",
-    "website": "https://teambit.dev",
-    "sourceUrl": "https://platan.us/startups/teambit",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-teambit",
-    "country": "Chile",
-    "descriptionOriginal": "Teambit analiza código, tiempo en reuniones e interacciones para evaluar y potenciar la performance de equipos de desarrollo de software entregando métricas objetivas",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Pullpo",
-    "description": "Pullpo allows development teams to detect, understand, prioritize, and resolve bottlenecks in their processes through the analysis of objective performance metrics combined with feedback from the developers themselves.",
-    "logo": "",
-    "website": "https://pullpo.io",
-    "sourceUrl": "https://platan.us/startups/pullpo",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/pullpo-io/",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Spain"
-    },
-    "id": "platanus-pullpo",
-    "country": "Spain",
-    "tagsVia": "description",
-    "alsoIn": [
-      "catalonia"
-    ],
-    "sameAs": [
-      "catalonia-pullpo"
-    ],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "rounds": [
-      {
-        "date": "2023-04-01",
-        "month": true,
-        "stage": "",
-        "amountEur": 100000,
-        "investors": [
-          "Platanus Ventures"
-        ],
-        "url": "https://startupshub.catalonia.com/startup/barcelona/pullpo/6577",
-        "by": "Barcelona & Catalonia Startup Hub"
-      }
-    ]
-  },
-  {
-    "source": "platanus",
-    "name": "Blokay",
-    "description": "Create dashboards, backoffices, API endpoints in seconds to your app.",
-    "logo": "",
-    "website": "https://blokay.com/",
-    "sourceUrl": "https://platan.us/startups/pronty",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Colombia"
-    },
-    "id": "platanus-blokay",
-    "country": "Colombia",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Calypso",
-    "description": "Multimodal Retrieval-Augmented Generation, made easy. Launch a hosted Multimodal Search RAG layer that answers from your PDFs, docs, screenshots, charts, diagrams, help center, FAQs, and images with citations people can verify. Calypso gives your website, AI agents, workflows, and product UI one reusable knowledge layer for grounded answers across text and visual content.",
-    "logo": "",
-    "website": "https://www.calypso.so/",
-    "sourceUrl": "https://platan.us/startups/calypso",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Developer Tools"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/calypso1",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "id": "platanus-calypso",
-    "country": "United States",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@calypso.so"
-  },
-  {
-    "source": "platanus",
     "name": "Blar",
     "description": "Blar is a 24/7 AI senior developer that continuously monitors, optimizes, and self-heals your codebase for unmatched scalability, maintainability, and security.",
     "logo": "",
@@ -57133,6 +56961,180 @@
     "country": "Colombia",
     "tagsVia": "description",
     "alsoIn": []
+  },
+  {
+    "source": "platanus",
+    "name": "Pullpo",
+    "description": "Pullpo allows development teams to detect, understand, prioritize, and resolve bottlenecks in their processes through the analysis of objective performance metrics combined with feedback from the developers themselves.",
+    "logo": "",
+    "website": "https://pullpo.io",
+    "sourceUrl": "https://platan.us/startups/pullpo",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/pullpo-io/",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "id": "platanus-pullpo",
+    "country": "Spain",
+    "tagsVia": "description",
+    "alsoIn": [
+      "catalonia"
+    ],
+    "sameAs": [
+      "catalonia-pullpo"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2023-04-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 100000,
+        "investors": [
+          "Platanus Ventures"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/pullpo/6577",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
+  },
+  {
+    "source": "platanus",
+    "name": "Kapso",
+    "description": "The fastest way to add WhatsApp to your product. Connect via API, build AI agents, or design conversation flows. Ship to 3 billion WhatsApp users today.",
+    "logo": "",
+    "website": "https://www.kapso.ai/",
+    "sourceUrl": "https://platan.us/startups/kapso",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-kapso",
+    "country": "Chile",
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
+    "name": "Calypso",
+    "description": "Multimodal Retrieval-Augmented Generation, made easy. Launch a hosted Multimodal Search RAG layer that answers from your PDFs, docs, screenshots, charts, diagrams, help center, FAQs, and images with citations people can verify. Calypso gives your website, AI agents, workflows, and product UI one reusable knowledge layer for grounded answers across text and visual content.",
+    "logo": "",
+    "website": "https://www.calypso.so/",
+    "sourceUrl": "https://platan.us/startups/calypso",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Developer Tools"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/calypso1",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "id": "platanus-calypso",
+    "country": "United States",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@calypso.so"
+  },
+  {
+    "source": "platanus",
+    "name": "Blokay",
+    "description": "Create dashboards, backoffices, API endpoints in seconds to your app.",
+    "logo": "",
+    "website": "https://blokay.com/",
+    "sourceUrl": "https://platan.us/startups/pronty",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Colombia"
+    },
+    "id": "platanus-blokay",
+    "country": "Colombia",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupchile",

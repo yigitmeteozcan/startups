@@ -7123,8 +7123,8 @@
     },
     "id": "techstars-naca-fermentation",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -8240,8 +8240,8 @@
     },
     "id": "techstars-danger-awesome",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -29349,7 +29349,13 @@
         ],
         "url": "https://funding.tech.eu/deals/718A551E-0147-47F0-87C2-00D48755C4B2"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "a"
+    }
   },
   {
     "source": "500",
@@ -36054,8 +36060,8 @@
     },
     "id": "ef-thinksono",
     "country": "United Kingdom",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hello@thinksono.com",
@@ -39734,10 +39740,12 @@
     "id": "sosv-circadia",
     "country": "United Kingdom",
     "alsoIn": [
+      "khosla",
       "villageglobal"
     ],
     "sameAs": [
-      "villageglobal-circadia"
+      "villageglobal-circadia",
+      "khosla-circadia-health"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -42969,8 +42977,8 @@
     },
     "id": "sosv-demystdata",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -48026,13 +48034,7 @@
         ],
         "url": "https://funding.tech.eu/deals/4CFB3960-27F9-4334-F617-08D91092C887"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.6,
-      "phase": "a"
-    }
+    ]
   },
   {
     "source": "startupwiseguys",
@@ -50266,8 +50268,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2,
+      "chance": 10,
+      "times": 1.8,
       "phase": "later"
     }
   },
@@ -51481,8 +51483,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.2,
+      "chance": 14,
+      "times": 2.6,
       "phase": "later"
     }
   },

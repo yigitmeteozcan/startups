@@ -9692,7 +9692,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Diana Hu",
-    "openRoles": 9,
+    "openRoles": 7,
     "latestNews": {
       "title": "This AI Startup Is Taking Over Phone Sales",
       "url": "https://www.youtube.com/watch?v=6iilze3aDkU",
@@ -10937,7 +10937,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Harj Taggar"
+    "partner": "Harj Taggar",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-31"
   },
   {
     "source": "yc",
@@ -14416,8 +14418,8 @@
     },
     "id": "founderinstitute-autobound",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14461,8 +14463,8 @@
     },
     "id": "founderinstitute-expando",
     "country": "Hong Kong",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -15293,20 +15295,19 @@
   },
   {
     "source": "platanus",
-    "name": "Sendmage",
-    "description": "A CRM for outbound sales that works on its own: it contacts potential customers, follows up and aims to double meeting rates, using public data, predictive models and generated text.",
+    "name": "Mirlo",
+    "description": "Handle WhatsApp, Instagram, Messenger, webchat, email and calls from one shared inbox. AI agents, CRM, virtual phone system and mobile lines. No lock-in.",
     "logo": "",
-    "website": "https://sendmage.com",
-    "sourceUrl": "https://platan.us/startups/sendmage",
+    "website": "https://mirlo.mx/",
+    "sourceUrl": "https://mirlo.mx/",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "AI",
       "Sales"
     ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
+    "year": "",
+    "program": "Platanus",
     "programSlugs": [
       "platanus"
     ],
@@ -15316,21 +15317,21 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/mirlo.com",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "Argentina"
+      "country": "Mexico"
     },
-    "id": "platanus-sendmage",
-    "country": "Argentina",
-    "descriptionOriginal": "SendMage es un CRM para ventas outbound que trabaja solo. Contacta en frío a potenciales clientes, les hace seguimiento y consigue duplicar tasas de reuniones de forma autónoma. Para lograrlo, combina análisis de datos públicos con modelos predictivos y generación de texto. De esta forma puede tomar decisiones: personaliza mensajes para cada contacto y decide cuándo es el mejor momento para contactar.",
+    "id": "platanus-mirlo",
+    "country": "Mexico",
     "tagsVia": "description",
     "alsoIn": [],
-    "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "mirlo.com"
   },
   {
     "source": "platanus",
@@ -15379,19 +15380,20 @@
   },
   {
     "source": "platanus",
-    "name": "Mirlo",
-    "description": "Handle WhatsApp, Instagram, Messenger, webchat, email and calls from one shared inbox. AI agents, CRM, virtual phone system and mobile lines. No lock-in.",
+    "name": "Sendmage",
+    "description": "A CRM for outbound sales that works on its own: it contacts potential customers, follows up and aims to double meeting rates, using public data, predictive models and generated text.",
     "logo": "",
-    "website": "https://mirlo.mx/",
-    "sourceUrl": "https://mirlo.mx/",
+    "website": "https://sendmage.com",
+    "sourceUrl": "https://platan.us/startups/sendmage",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
+      "AI",
       "Sales"
     ],
-    "year": "",
-    "program": "Platanus",
+    "year": 2023,
+    "program": "Platanus 2023-2",
     "programSlugs": [
       "platanus"
     ],
@@ -15401,21 +15403,21 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/mirlo.com",
+      "linkedin": "",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "Mexico"
+      "country": "Argentina"
     },
-    "id": "platanus-mirlo",
-    "country": "Mexico",
+    "id": "platanus-sendmage",
+    "country": "Argentina",
+    "descriptionOriginal": "SendMage es un CRM para ventas outbound que trabaja solo. Contacta en frío a potenciales clientes, les hace seguimiento y consigue duplicar tasas de reuniones de forma autónoma. Para lograrlo, combina análisis de datos públicos con modelos predictivos y generación de texto. De esta forma puede tomar decisiones: personaliza mensajes para cada contacto y decide cuándo es el mejor momento para contactar.",
     "tagsVia": "description",
     "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "mirlo.com"
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25"
   },
   {
     "source": "zhenfund",

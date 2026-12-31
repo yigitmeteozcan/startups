@@ -1,17 +1,16 @@
 [
   {
     "source": "platanus",
-    "name": "Wizybot",
-    "description": "Automates customer support with ChatGPT for Shopify sellers, small to mid-market.",
+    "name": "Teambit",
+    "description": "Analyses code, time in meetings and interactions to measure and improve how software teams perform.",
     "logo": "",
-    "website": "https://wizybot.com",
-    "sourceUrl": "https://platan.us/startups/wizybot",
+    "website": "https://teambit.dev",
+    "sourceUrl": "https://platan.us/startups/teambit",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "AI",
-      "Customer Support"
+      "Developer Tools"
     ],
     "year": 2023,
     "program": "Platanus 2023-2",
@@ -30,13 +29,15 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Colombia"
+      "country": "Chile"
     },
-    "id": "platanus-wizybot",
-    "country": "Colombia",
-    "descriptionOriginal": "Automatizamos el customer support a partir de ChatGPT para los vendedores de Shopify (SMBEs & Mid Market).",
+    "id": "platanus-teambit",
+    "country": "Chile",
+    "descriptionOriginal": "Teambit analiza código, tiempo en reuniones e interacciones para evaluar y potenciar la performance de equipos de desarrollo de software entregando métricas objetivas",
     "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
@@ -81,88 +82,6 @@
   },
   {
     "source": "platanus",
-    "name": "Morfy",
-    "description": "App and social marketplace that shows all the food places of a city and saves money on every visit.",
-    "logo": "",
-    "website": "https://morfy.app/",
-    "sourceUrl": "https://platan.us/startups/morfy",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Foodtech",
-      "Marketplace"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/morfyapp",
-      "twitter": "https://x.com/morfyapp",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Argentina"
-    },
-    "id": "platanus-morfy",
-    "country": "Argentina",
-    "descriptionOriginal": "Morfy es una app mobile y marketplace social que muestra a los usuarios todas las propuestas gastronómicas de su ciudad y les permite ahorrar en cada salida.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Sendmage",
-    "description": "A CRM for outbound sales that works on its own: it contacts potential customers, follows up and aims to double meeting rates, using public data, predictive models and generated text.",
-    "logo": "",
-    "website": "https://sendmage.com",
-    "sourceUrl": "https://platan.us/startups/sendmage",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Sales"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Argentina"
-    },
-    "id": "platanus-sendmage",
-    "country": "Argentina",
-    "descriptionOriginal": "SendMage es un CRM para ventas outbound que trabaja solo. Contacta en frío a potenciales clientes, les hace seguimiento y consigue duplicar tasas de reuniones de forma autónoma. Para lograrlo, combina análisis de datos públicos con modelos predictivos y generación de texto. De esta forma puede tomar decisiones: personaliza mensajes para cada contacto y decide cuándo es el mejor momento para contactar.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25"
-  },
-  {
-    "source": "platanus",
     "name": "Frust",
     "description": "Helps companies save on cloud costs without touching what their engineers do. It works automatically, keeps improving, and charges only a share of the savings it makes.",
     "logo": "",
@@ -203,6 +122,86 @@
   },
   {
     "source": "platanus",
+    "name": "Wizybot",
+    "description": "Automates customer support with ChatGPT for Shopify sellers, small to mid-market.",
+    "logo": "",
+    "website": "https://wizybot.com",
+    "sourceUrl": "https://platan.us/startups/wizybot",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Customer Support"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Colombia"
+    },
+    "id": "platanus-wizybot",
+    "country": "Colombia",
+    "descriptionOriginal": "Automatizamos el customer support a partir de ChatGPT para los vendedores de Shopify (SMBEs & Mid Market).",
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
+    "name": "Blar",
+    "description": "Blar is a 24/7 AI senior developer that continuously monitors, optimizes, and self-heals your codebase for unmatched scalability, maintainability, and security.",
+    "logo": "",
+    "website": "https://blar.io/",
+    "sourceUrl": "https://platan.us/startups/blar",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Developer Tools"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-blar",
+    "country": "Chile",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@blar.io"
+  },
+  {
+    "source": "platanus",
     "name": "Plenti",
     "description": "We are a global account in dollars, Colombian pesos, euros that allows you to: 1. Open a bank account in the United States. 2. Buy and sell dollars, euros at the best fx. 3. Make transfers to accounts in Colombia, the United States and Europe. 4. Buy with a multi-currency VISA card in more than 200 countries and 100 million establishments. 5. Receive rewards that vary from 5% APR to 10% APR. 6. Save in a multicurrency account. Redefine global financial accessibility with Plenti",
     "logo": "",
@@ -235,46 +234,6 @@
     },
     "id": "platanus-plenti",
     "country": "Colombia",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Teambit",
-    "description": "Analyses code, time in meetings and interactions to measure and improve how software teams perform.",
-    "logo": "",
-    "website": "https://teambit.dev",
-    "sourceUrl": "https://platan.us/startups/teambit",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-teambit",
-    "country": "Chile",
-    "descriptionOriginal": "Teambit analiza código, tiempo en reuniones e interacciones para evaluar y potenciar la performance de equipos de desarrollo de software entregando métricas objetivas",
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -384,17 +343,17 @@
   },
   {
     "source": "platanus",
-    "name": "Blar",
-    "description": "Blar is a 24/7 AI senior developer that continuously monitors, optimizes, and self-heals your codebase for unmatched scalability, maintainability, and security.",
+    "name": "Sendmage",
+    "description": "A CRM for outbound sales that works on its own: it contacts potential customers, follows up and aims to double meeting rates, using public data, predictive models and generated text.",
     "logo": "",
-    "website": "https://blar.io/",
-    "sourceUrl": "https://platan.us/startups/blar",
+    "website": "https://sendmage.com",
+    "sourceUrl": "https://platan.us/startups/sendmage",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
       "AI",
-      "Developer Tools"
+      "Sales"
     ],
     "year": 2023,
     "program": "Platanus 2023-2",
@@ -413,15 +372,56 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Chile"
+      "country": "Argentina"
     },
-    "id": "platanus-blar",
-    "country": "Chile",
+    "id": "platanus-sendmage",
+    "country": "Argentina",
+    "descriptionOriginal": "SendMage es un CRM para ventas outbound que trabaja solo. Contacta en frío a potenciales clientes, les hace seguimiento y consigue duplicar tasas de reuniones de forma autónoma. Para lograrlo, combina análisis de datos públicos con modelos predictivos y generación de texto. De esta forma puede tomar decisiones: personaliza mensajes para cada contacto y decide cuándo es el mejor momento para contactar.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25"
+  },
+  {
+    "source": "platanus",
+    "name": "Morfy",
+    "description": "App and social marketplace that shows all the food places of a city and saves money on every visit.",
+    "logo": "",
+    "website": "https://morfy.app/",
+    "sourceUrl": "https://platan.us/startups/morfy",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Foodtech",
+      "Marketplace"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/morfyapp",
+      "twitter": "https://x.com/morfyapp",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Argentina"
+    },
+    "id": "platanus-morfy",
+    "country": "Argentina",
+    "descriptionOriginal": "Morfy es una app mobile y marketplace social que muestra a los usuarios todas las propuestas gastronómicas de su ciudad y les permite ahorrar en cada salida.",
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@blar.io"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",

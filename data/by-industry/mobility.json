@@ -32,8 +32,8 @@
     },
     "id": "techstars-c-log",
     "country": "Singapore",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -2417,7 +2417,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.8,
       "phase": "early"
     }
   },
@@ -4783,8 +4783,8 @@
     },
     "id": "ef-marv-labs",
     "country": "",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "id": "alchemist-scalvy",
@@ -5828,8 +5828,8 @@
     },
     "id": "founderinstitute-palki-motors",
     "country": "Bangladesh",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -5872,8 +5872,8 @@
     },
     "id": "founderinstitute-gofar",
     "country": "Australia",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "founderinstitute",
@@ -5919,8 +5919,8 @@
     "country": "France",
     "acquirer": "Groupe PSA",
     "acquiredYear": 2019,
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "travelcar.com",
@@ -5992,8 +5992,8 @@
     },
     "id": "founderinstitute-orange-charger",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -6037,8 +6037,8 @@
     },
     "id": "founderinstitute-transtrack",
     "country": "Indonesia",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "founderinstitute",
@@ -6080,8 +6080,8 @@
     },
     "id": "founderinstitute-mytm",
     "country": "Pakistan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -6124,10 +6124,10 @@
     },
     "id": "founderinstitute-autoparti-kiddo",
     "country": "Colombia",
+    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "techstars-autoparti"
     ],
@@ -6174,8 +6174,8 @@
     },
     "id": "founderinstitute-onecarnow",
     "country": "Mexico",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -7441,8 +7441,8 @@
     },
     "id": "astanahub-citix",
     "country": "",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "astanahub",
@@ -7630,6 +7630,45 @@
   },
   {
     "source": "platanus",
+    "name": "Runni",
+    "description": "Runni is electrifying last-mile delivery. It rents e-bikes with battery swap stations to couriers of platforms such as Rappi, Uber Eats and DiDi Food, who earn up to 80% more with the service.",
+    "logo": "",
+    "website": "https://www.runni.co/",
+    "sourceUrl": "https://platan.us/startups/runni",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Energy",
+      "Mobility"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Colombia"
+    },
+    "id": "platanus-runni",
+    "country": "Colombia",
+    "descriptionOriginal": "En Runni estamos electrificando el delivery de última milla. Alquilamos e-bikes con estaciones de intercambio de batería repartidores de plataformas como Rappi, UberEats o Didifood. Con nuestro servicio los repartidores logran aumentar sus ingresos hasta en un 80%.",
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
     "name": "Partsflow",
     "description": "Partsflow.ai automates parts sales with AI agents for dealers and retailers, improving the speed of response, management of quotes and conversion, without hiring more staff.",
     "logo": "",
@@ -7704,45 +7743,6 @@
     "id": "platanus-elcerokm",
     "country": "Argentina",
     "descriptionOriginal": "El Cero Km es un marketplace de autos nuevos que conecta a compradores con concesionarios oficiales en LATAM. Digitalizamos la experiencia de compra de autos para el comprador de hoy, abordando la transparencia de precios y stock, reduciendo costos para los concesionarios y empoderando a los compradores.",
-    "tagsVia": "description",
-    "alsoIn": []
-  },
-  {
-    "source": "platanus",
-    "name": "Runni",
-    "description": "Runni is electrifying last-mile delivery. It rents e-bikes with battery swap stations to couriers of platforms such as Rappi, Uber Eats and DiDi Food, who earn up to 80% more with the service.",
-    "logo": "",
-    "website": "https://www.runni.co/",
-    "sourceUrl": "https://platan.us/startups/runni",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Energy",
-      "Mobility"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Colombia"
-    },
-    "id": "platanus-runni",
-    "country": "Colombia",
-    "descriptionOriginal": "En Runni estamos electrificando el delivery de última milla. Alquilamos e-bikes con estaciones de intercambio de batería repartidores de plataformas como Rappi, UberEats o Didifood. Con nuestro servicio los repartidores logran aumentar sus ingresos hasta en un 80%.",
     "tagsVia": "description",
     "alsoIn": []
   },
@@ -7884,15 +7884,14 @@
     "extra": {
       "country": "United States"
     },
-    "id": "indexventures-aurora",
+    "founded": 2017,
     "status": "public",
+    "id": "indexventures-aurora",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q101606525",
-    "founded": 2017,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q101606525"
   },
   {
     "source": "indexventures",
@@ -7933,9 +7932,8 @@
     "extra": {
       "country": ""
     },
-    "founded": 2017,
-    "status": "acquired",
     "id": "indexventures-bird",
+    "status": "acquired",
     "country": "United States",
     "acquirer": "Third Lane Mobility",
     "acquiredYear": 2024,
@@ -7945,7 +7943,9 @@
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hello@bird.co",
     "wikidata": "Q55639320",
-    "countryVia": "Wikidata"
+    "countryVia": "Wikidata",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "indexventures",
@@ -8781,11 +8781,12 @@
     "extra": {
       "country": "Belgium"
     },
-    "founded": 2009,
     "id": "imec-uze",
     "country": "Belgium",
     "alsoIn": [],
-    "wikidata": "Q130556807"
+    "wikidata": "Q130556807",
+    "founded": 2009,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "imec",
@@ -9892,8 +9893,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 8,
+      "times": 1.6,
       "phase": "later"
     }
   },
@@ -10824,8 +10825,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 10,
+      "times": 1.9,
       "phase": "later"
     }
   },
@@ -12605,7 +12606,13 @@
     ],
     "wikidata": "Q109017103",
     "founded": 2018,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "later"
+    }
   },
   {
     "source": "eic",
@@ -12961,7 +12968,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 1.8,
+      "times": 1.9,
       "phase": "early"
     }
   },
@@ -20789,8 +20796,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.9,
+      "chance": 11,
+      "times": 2,
       "phase": "later"
     }
   },

@@ -1180,7 +1180,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
+      "chance": 9,
       "times": 1.6,
       "phase": "early"
     }
@@ -7996,8 +7996,8 @@
     },
     "id": "techstars-shopturn",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -27076,7 +27076,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 13,
-      "times": 2.4,
+      "times": 2.5,
       "phase": "later"
     }
   },
@@ -38617,10 +38617,10 @@
     },
     "id": "ef-polyai",
     "country": "United Kingdom",
+    "websiteVia": "Tech.eu",
     "alsoIn": [
       "khosla"
     ],
-    "websiteVia": "Tech.eu",
     "sameAs": [
       "khosla-poly-ai"
     ],
@@ -38693,13 +38693,7 @@
         ],
         "url": "https://funding.tech.eu/deals/1C2D6F86-19C2-45F8-D89E-08D91092C887"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.7,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "ef",
@@ -52677,7 +52671,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 13,
-      "times": 2.4,
+      "times": 2.5,
       "phase": "later"
     }
   },
@@ -54260,7 +54254,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2014,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -54281,6 +54274,7 @@
     "extra": {
       "country": ""
     },
+    "founded": 2014,
     "id": "aef-hyphen-group",
     "country": "Hong Kong",
     "alsoIn": [],
@@ -54363,6 +54357,8 @@
     "programSlugs": [
       "aef"
     ],
+    "founded": 2014,
+    "status": "public",
     "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
@@ -54388,8 +54384,6 @@
     "extra": {
       "country": "Hong Kong"
     },
-    "founded": 2014,
-    "status": "public",
     "id": "aef-prenetics",
     "country": "Hong Kong",
     "alsoIn": [

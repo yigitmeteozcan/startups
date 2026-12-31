@@ -13768,13 +13768,7 @@
         ],
         "url": "https://funding.tech.eu/deals/9A3322BA-BF16-4D14-8F17-FD102DEEBF72"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "yc",
@@ -16935,7 +16929,12 @@
     "extra": {},
     "id": "yc-broccoli-ai",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
+    "sameAs": [
+      "khosla-broccoli"
+    ],
     "founded": 2022,
     "partner": "Gustaf Alstromer",
     "openRoles": 10,
@@ -27768,7 +27767,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Tom Blomfield",
-    "openRoles": 15,
+    "openRoles": 16,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@entangl.com"
@@ -30292,7 +30291,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Nicolas Dessaigne",
-    "openRoles": 4,
+    "openRoles": 3,
     "latestNews": {
       "title": "YC-backed Cekura plans to open office in India following $2 million fundraise - The Economic Times",
       "url": "https://economictimes.indiatimes.com/tech/startups/yc-backed-cekura-plans-to-open-office-in-india-following-2-million-fundraise/articleshow/122233573.cms?from=mdr",
@@ -31549,7 +31548,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Jared Friedman",
-    "openRoles": 11,
+    "openRoles": 8,
     "latestNews": {
       "title": "A YC Startup That Wants to Kill Tokenmaxxing Just Raised $13.5 Million - Business Insider",
       "url": "https://www.businessinsider.com/weave-funding-tokenmaxxing-startup-y-combinator-ai-coding-spend-developers-2026-7",
@@ -32617,7 +32616,9 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Harj Taggar"
+    "partner": "Harj Taggar",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-31"
   },
   {
     "source": "yc",
@@ -41816,7 +41817,6 @@
     "newSince": "2026-12-03"
   },
   {
-    "id": "yc-paradigm-machines",
     "source": "yc",
     "name": "Paradigm Machines",
     "description": "Foundation models of human instinct.",
@@ -41873,11 +41873,15 @@
       "crunchbase": ""
     },
     "extra": {},
+    "id": "yc-paradigm-machines",
     "firstSeen": "2026-12-31",
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
     "partner": "Harshita Arora",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-31",
+    "contactEmail": "contact@paradigmmachines.ai",
     "newSince": "2026-12-31"
   },
   {

@@ -10300,7 +10300,7 @@
         "name": "Nico Laqua",
         "role": "Founder",
         "linkedin": "https://www.linkedin.com/in/nico-laqua-302b17233",
-        "twitter": "https://twitter.com/nico_laqua",
+        "twitter": "https://twitter.com/nicolaqua",
         "bio": "CEO/CTO of corgi - we do ai financial infrastructure. Pricing risk in the singularity is pretty cool.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e222f04cd20a4080e78b9383ac320db917278672.jpg"
       },
@@ -10324,7 +10324,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Jared Friedman",
-    "openRoles": 72,
+    "openRoles": 77,
     "latestNews": {
       "title": "AI-Driven Firm Corgi Ventures Into Banking After ETFs, Insurance - Bloomberg",
       "url": "https://www.bloomberg.com/news/articles/2026-11-18/ai-driven-firm-corgi-ventures-into-banking-after-etfs-insurance",
@@ -14004,8 +14004,8 @@
     "foundedVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.8,
+      "chance": 9,
+      "times": 1.6,
       "phase": "later"
     }
   },
@@ -15525,8 +15525,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.1,
+      "chance": 11,
+      "times": 2,
       "phase": "later"
     }
   },
@@ -16225,8 +16225,8 @@
     },
     "id": "founderinstitute-udemy",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "wikidata": "Q7877165",
     "founded": 2010,
     "foundedVia": "Wikidata"
@@ -16271,10 +16271,10 @@
     },
     "id": "founderinstitute-esusu",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "plugandplay"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "plugandplay-esusu-financial"
     ],
@@ -17242,6 +17242,7 @@
     "programSlugs": [
       "aef"
     ],
+    "founded": 2015,
     "isExit": false,
     "isUnicorn": true,
     "isBCorp": false,
@@ -17277,7 +17278,6 @@
     "extra": {
       "country": ""
     },
-    "founded": 2015,
     "id": "aef-airwallex",
     "country": "Australia",
     "alsoIn": [
@@ -29133,76 +29133,6 @@
   },
   {
     "source": "khosla",
-    "name": "Emergent",
-    "description": "Build websites & apps with AI",
-    "logo": "",
-    "website": "https://app.emergent.sh/",
-    "sourceUrl": "https://www.khoslaventures.com/portfolio",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": "",
-    "program": "Khosla Ventures",
-    "programSlugs": [
-      "khosla"
-    ],
-    "isExit": false,
-    "isUnicorn": true,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Mukund Jha",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/mukund-jha-a1596413/",
-        "twitter": "https://twitter.com/mukundjha",
-        "bio": "Emergent (Autonomous Coding Agents) , Ex-Google, Ex-Dunzo, Bangalore/SF",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2a9c1ab1643ef82c1ca891801a23e6504fcc695c.jpg"
-      },
-      {
-        "name": "Madhav Jha",
-        "role": "Founder/CTO",
-        "linkedin": "https://www.linkedin.com/in/madhavjha",
-        "twitter": "https://twitter.com/madhavjha",
-        "bio": "CTO & Co-Founder. Madhav got his PhD in Theoretical Computer Science from Penn State University and was a von Neumann postdoctoral fellow at Sandia National Labs. He was the founding member of the research team that built and shipped Amazon Sagemaker.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f8223aa7f0c82fe4053c2478ed4ef1a36fd3f9ae.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/emergentlabs",
-      "twitter": "https://x.com/emergentlabs",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": ""
-    },
-    "id": "khosla-emergent",
-    "country": "United States",
-    "alsoIn": [
-      "yc"
-    ],
-    "sameAs": [
-      "yc-emergent"
-    ],
-    "foundersFrom": "yc-emergent",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "rounds": [
-      {
-        "date": "2025-09-24",
-        "stage": "",
-        "amountEur": 19900000,
-        "amountUsd": 23000000,
-        "investors": [],
-        "url": "https://techcrunch.com/2025/09/24/emergent-raises-23m-from-lightspeed-to-let-consumers-build-apps/",
-        "by": "techcrunch.com"
-      }
-    ]
-  },
-  {
-    "source": "khosla",
     "name": "Lovable",
     "description": "AI app builder for everyone",
     "logo": "",
@@ -29330,76 +29260,6 @@
     "founded": 2023,
     "foundedVia": "Wikidata",
     "foundersVia": "Wikidata"
-  },
-  {
-    "source": "khosla",
-    "name": "Speak",
-    "description": "AI-powered tutor",
-    "logo": "",
-    "website": "https://www.speak.com/",
-    "sourceUrl": "https://www.khoslaventures.com/portfolio",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [],
-    "year": "",
-    "program": "Khosla Ventures",
-    "programSlugs": [
-      "khosla"
-    ],
-    "isExit": false,
-    "isUnicorn": true,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Connor Zwick",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/connorzwick",
-        "twitter": "https://x.com/connorzwick",
-        "bio": "Sold previous company Flashcards+ to Chegg (NYSE: CHGG)",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/26a4946f67bc02fb6b0b37c34059397e0476c09f.jpg"
-      },
-      {
-        "name": "Andrew Hsu",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/andrewdhsu",
-        "twitter": "https://x.com/adhsu",
-        "bio": "Speak cofounder/cto",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/59b726627bbdc4cba1491c708e462bb331d96666.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/usespeak",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": "https://www.crunchbase.com/organization/speak-3"
-    },
-    "extra": {
-      "country": ""
-    },
-    "id": "khosla-speak",
-    "country": "United States",
-    "alsoIn": [
-      "yc"
-    ],
-    "sameAs": [
-      "yc-speak"
-    ],
-    "foundersFrom": "yc-speak",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "rounds": [
-      {
-        "date": "2024-06-20",
-        "stage": "",
-        "amountEur": 17300000,
-        "amountUsd": 20000000,
-        "investors": [],
-        "url": "https://techcrunch.com/2024/06/20/language-learning-app-speak-nets-20m-doubles-valuation/",
-        "by": "techcrunch.com"
-      }
-    ]
   },
   {
     "source": "khosla",
@@ -30066,6 +29926,150 @@
         "step": "Study",
         "status": "recruiting",
         "url": "https://clinicaltrials.gov/study/NCT06880055"
+      }
+    ]
+  },
+  {
+    "source": "khosla",
+    "name": "Emergent",
+    "description": "Build websites & apps with AI",
+    "logo": "",
+    "website": "https://app.emergent.sh/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Mukund Jha",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/mukund-jha-a1596413/",
+        "twitter": "https://twitter.com/mukundjha",
+        "bio": "Emergent (Autonomous Coding Agents) , Ex-Google, Ex-Dunzo, Bangalore/SF",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2a9c1ab1643ef82c1ca891801a23e6504fcc695c.jpg"
+      },
+      {
+        "name": "Madhav Jha",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/madhavjha",
+        "twitter": "https://twitter.com/madhavjha",
+        "bio": "CTO & Co-Founder. Madhav got his PhD in Theoretical Computer Science from Penn State University and was a von Neumann postdoctoral fellow at Sandia National Labs. He was the founding member of the research team that built and shipped Amazon Sagemaker.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f8223aa7f0c82fe4053c2478ed4ef1a36fd3f9ae.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/emergentlabs",
+      "twitter": "https://x.com/emergentlabs",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "khosla-emergent",
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "listed": false,
+    "delistedAt": "2026-12-31",
+    "sameAs": [
+      "yc-emergent"
+    ],
+    "foundersFrom": "yc-emergent",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2025-09-24",
+        "stage": "",
+        "amountEur": 19900000,
+        "amountUsd": 23000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2025/09/24/emergent-raises-23m-from-lightspeed-to-let-consumers-build-apps/",
+        "by": "techcrunch.com"
+      }
+    ]
+  },
+  {
+    "source": "khosla",
+    "name": "Speak",
+    "description": "AI-powered tutor",
+    "logo": "",
+    "website": "https://www.speak.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Connor Zwick",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/connorzwick",
+        "twitter": "https://x.com/connorzwick",
+        "bio": "Sold previous company Flashcards+ to Chegg (NYSE: CHGG)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/26a4946f67bc02fb6b0b37c34059397e0476c09f.jpg"
+      },
+      {
+        "name": "Andrew Hsu",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/andrewdhsu",
+        "twitter": "https://x.com/adhsu",
+        "bio": "Speak cofounder/cto",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/59b726627bbdc4cba1491c708e462bb331d96666.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/usespeak",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/speak-3"
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "khosla-speak",
+    "country": "United States",
+    "alsoIn": [
+      "yc"
+    ],
+    "listed": false,
+    "delistedAt": "2026-12-31",
+    "sameAs": [
+      "yc-speak"
+    ],
+    "foundersFrom": "yc-speak",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2024-06-20",
+        "stage": "",
+        "amountEur": 17300000,
+        "amountUsd": 20000000,
+        "investors": [],
+        "url": "https://techcrunch.com/2024/06/20/language-learning-app-speak-nets-20m-doubles-valuation/",
+        "by": "techcrunch.com"
       }
     ]
   },

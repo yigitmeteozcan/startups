@@ -3615,10 +3615,10 @@
     },
     "id": "techstars-deliverart",
     "country": "Italy",
+    "tagsVia": "description",
     "alsoIn": [
       "startupwiseguys"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "startupwiseguys-deliverart"
     ],
@@ -7955,8 +7955,8 @@
     },
     "id": "techstars-team-livo",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24"
   },
@@ -8640,8 +8640,8 @@
     },
     "id": "techstars-skindays",
     "country": "United Kingdom",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -13900,8 +13900,8 @@
     },
     "id": "techstars-renbizz",
     "country": "Israel",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@renbizz.com"
@@ -16005,8 +16005,8 @@
     },
     "id": "techstars-punchlist",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -17008,8 +17008,8 @@
     },
     "id": "techstars-java-eda",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -18136,8 +18136,8 @@
     },
     "id": "techstars-communityx",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -23971,8 +23971,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.6,
+      "chance": 10,
+      "times": 1.8,
       "phase": "later"
     }
   },
@@ -37168,13 +37168,7 @@
         ],
         "url": "https://funding.tech.eu/deals/9A3322BA-BF16-4D14-8F17-FD102DEEBF72"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "yc",
@@ -38892,8 +38886,7 @@
       "catalonia"
     ],
     "sameAs": [
-      "catalonia-hubuc-hubuc-com-2",
-      "catalonia-hubuc-hubuc-com"
+      "catalonia-hubuc-hubuc-com-2"
     ],
     "founded": 2020,
     "latestNews": {
@@ -52638,7 +52631,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
+      "chance": 9,
       "times": 1.8,
       "phase": "later"
     }
@@ -68193,43 +68186,6 @@
   },
   {
     "source": "antler",
-    "name": "Ad Auris",
-    "description": "",
-    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F8f72c539b1f31ae973a6.png&w=640&q=80",
-    "website": "https://www.ad-auris.com/",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "ConsumerTech"
-    ],
-    "year": 2021,
-    "program": "Antler",
-    "programSlugs": [
-      "antler"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "https://x.com/AdAuris12",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "id": "antler-ad-auris",
-    "country": "United States",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "source": "antler",
     "name": "Afterefx",
     "description": "Alternative Data for Every Investor",
     "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F19d65807fca40ba512d9.png&w=640&q=80",
@@ -70647,6 +70603,45 @@
     "id": "antler-zibra",
     "country": "Australia",
     "alsoIn": []
+  },
+  {
+    "source": "antler",
+    "name": "Ad Auris",
+    "description": "",
+    "logo": "https://www.antler.co/_vercel/image?url=_hub-images%2F8f72c539b1f31ae973a6.png&w=640&q=80",
+    "website": "https://www.ad-auris.com/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "ConsumerTech"
+    ],
+    "year": 2021,
+    "program": "Antler",
+    "programSlugs": [
+      "antler"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "https://x.com/AdAuris12",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "id": "antler-ad-auris",
+    "country": "United States",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-31",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "id": "antler-kuulie",
@@ -75972,8 +75967,8 @@
     },
     "id": "ef-opply",
     "country": "United Kingdom",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -76053,8 +76048,8 @@
     },
     "id": "ef-scarlet",
     "country": "United Kingdom",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hello@scarlet.cc",
@@ -76121,10 +76116,10 @@
     },
     "id": "ef-genomines",
     "country": "France",
+    "websiteVia": "Tech.eu",
     "alsoIn": [
       "cdl"
     ],
-    "websiteVia": "Tech.eu",
     "sameAs": [
       "cdl-genomines"
     ],
@@ -76200,8 +76195,8 @@
     },
     "id": "ef-faircraft",
     "country": "France",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -76407,8 +76402,8 @@
     },
     "id": "ef-lenkie",
     "country": "United Kingdom",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -76466,8 +76461,8 @@
     },
     "id": "ef-fluent",
     "country": "United Kingdom",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -76877,11 +76872,11 @@
     },
     "id": "ef-ever-dye",
     "country": "France",
+    "websiteVia": "Tech.eu",
     "alsoIn": [
       "eic",
       "vc212"
     ],
-    "websiteVia": "Tech.eu",
     "sameAs": [
       "eic-ever-dye",
       "vc212-everdye"
@@ -77646,8 +77641,8 @@
     },
     "id": "ef-freshflow",
     "country": "Germany",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -83775,8 +83770,8 @@
     "wikidata": "Q140045640",
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 8,
+      "times": 1.6,
       "phase": "a"
     }
   },
@@ -85879,8 +85874,8 @@
     },
     "id": "sparklabs-fluentt",
     "country": "South Korea",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "sales@fluentt.ai"
@@ -103031,6 +103026,118 @@
   },
   {
     "source": "platanus",
+    "name": "Crecy",
+    "description": "Lends regular money at a preferential rate to people who leave their crypto as collateral.",
+    "logo": "",
+    "website": "https://www.crecy.io",
+    "sourceUrl": "https://platan.us/startups/crecy",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Blockchain",
+      "Fintech"
+    ],
+    "year": 2021,
+    "program": "Platanus 2021-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-crecy",
+    "country": "Mexico",
+    "descriptionOriginal": "Otorgan créditos en fiat (con un interés preferencial) a usuarios dejando como garantía sus crypto.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Plutto",
+    "description": "A fintech that lets institutions run due diligence on customers and suppliers, automate onboarding and stay compliant with local regulations.",
+    "logo": "",
+    "website": "https://getplutto.com",
+    "sourceUrl": "https://platan.us/startups/plutto",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Compliance"
+    ],
+    "year": 2021,
+    "program": "Platanus 2021-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Antonia San Martin",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/antoniasanmartinsola/",
+        "bio": "Founder at Plutto, building a verification service for businesses in Latin America.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/eec5d2c3c3657fe3e4bf2fc4dd52b98666c13426.jpg"
+      },
+      {
+        "name": "Felipe Domínguez",
+        "role": "Founder",
+        "linkedin": "https://linkedin.com/in/fdominguezc",
+        "bio": "Fullstack Dev for some years, now co-founder @ Plutto. I spend a lot of time in the mountains.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c43fec48919ef86d4ed15645fd81c9af5c1a2280.jpg"
+      },
+      {
+        "name": "Ignacio Márquez",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/ignaciomarquezc/",
+        "twitter": "https://twitter.com/iMarquezc",
+        "bio": "Graduated as Software Engineer. Worked a couple years as a full-stack developer and scrum master in Platanus, Chile. Co-founded a travel startup for 1 year. Now I'm CTO @ Plutto, building KYB solutions for Latin America.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/41ca14f3cd19638bf2b82772ff4191cae981864d.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/plutto",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-plutto",
+    "country": "Chile",
+    "descriptionOriginal": "Plutto es una fintech que permite a instituciones realizar proceos de debida diligencia sobre clientes y proveedores, automatizar sus procesos de onboarding y mantenerse en cumplimiento con regulaciones locales",
+    "tagsVia": "description",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-plutto"
+    ],
+    "foundersFrom": "yc-plutto",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q142342156"
+  },
+  {
+    "source": "platanus",
     "name": "TuShop",
     "description": "E-commerce for shops on Instagram.",
     "logo": "",
@@ -103109,109 +103216,6 @@
   },
   {
     "source": "platanus",
-    "name": "Crecy",
-    "description": "Lends regular money at a preferential rate to people who leave their crypto as collateral.",
-    "logo": "",
-    "website": "https://www.crecy.io",
-    "sourceUrl": "https://platan.us/startups/crecy",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Blockchain",
-      "Fintech"
-    ],
-    "year": 2021,
-    "program": "Platanus 2021-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-crecy",
-    "country": "Mexico",
-    "descriptionOriginal": "Otorgan créditos en fiat (con un interés preferencial) a usuarios dejando como garantía sus crypto.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Salduu",
-    "description": "profe.social is a social network for teachers: they share resources and experiences, get feedback on their own work and learn best practices from teachers around the world.",
-    "logo": "",
-    "website": "https://salduu.com/",
-    "sourceUrl": "https://platan.us/startups/salduu",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Education"
-    ],
-    "year": 2021,
-    "program": "Platanus 2021-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Angelo López Espíndola",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Benjamín Silva",
-        "role": "",
-        "linkedin": ""
-      },
-      {
-        "name": "Angelo López",
-        "role": "",
-        "linkedin": ""
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/profe-social/",
-      "twitter": "https://x.com/salduu_com",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-salduu",
-    "country": "Chile",
-    "descriptionOriginal": "profe.social es una red social para profesores que buscan enriquecer su experiencia educativa a través de la colaboración con otros profesores. Comparte recursos y experiencias educativas para inspirar y ayudar a otros profesores de la comunidad, pero también para poder recibir feedback sobre tu propio trabajo. Conecta con profesores de todo el mundo para conocer mejores prácticas y llevarlas a tu sala de clases.",
-    "tagsVia": "description",
-    "alsoIn": [
-      "500"
-    ],
-    "sameAs": [
-      "500-salduu-profe-social"
-    ],
-    "foundersFrom": "500-salduu-profe-social",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
     "name": "Unifyr",
     "description": "Data platform that connects all of a company’s tools and builds dashboards in a few clicks with AI, with benchmarks against the market.",
     "logo": "",
@@ -103253,20 +103257,19 @@
   },
   {
     "source": "platanus",
-    "name": "Plutto",
-    "description": "A fintech that lets institutions run due diligence on customers and suppliers, automate onboarding and stay compliant with local regulations.",
+    "name": "Examedi",
+    "description": "SuperApp for all healthcare solutions at home, starting with Lab Testing.",
     "logo": "",
-    "website": "https://getplutto.com",
-    "sourceUrl": "https://platan.us/startups/plutto",
+    "website": "https://examedi.cl",
+    "sourceUrl": "https://platan.us/startups/examedi",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Fintech",
-      "Compliance"
+      "Healthcare"
     ],
     "year": 2021,
-    "program": "Platanus 2021-2",
+    "program": "Platanus 2021-1",
     "programSlugs": [
       "platanus"
     ],
@@ -103276,51 +103279,42 @@
     "isCurrentSession": false,
     "founders": [
       {
-        "name": "Antonia San Martin",
+        "name": "Andres Kemeny",
         "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/antoniasanmartinsola/",
-        "bio": "Founder at Plutto, building a verification service for businesses in Latin America.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/eec5d2c3c3657fe3e4bf2fc4dd52b98666c13426.jpg"
+        "linkedin": "https://www.linkedin.com/in/andres-kemeny/",
+        "bio": "Software Engineer from Santiago, Chile. Started programming when I was 14. Worked at two startups that went through a local accelerator powered by the Chilean government. Gave up a scholarship and dropped out from Civil Engineering to focus 100% on Examedi.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1255d3596d1b34c55ce930214f7dd8e36a0e576d.jpg"
       },
       {
-        "name": "Felipe Domínguez",
+        "name": "Juan Pablo Zepeda",
         "role": "Founder",
-        "linkedin": "https://linkedin.com/in/fdominguezc",
-        "bio": "Fullstack Dev for some years, now co-founder @ Plutto. I spend a lot of time in the mountains.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c43fec48919ef86d4ed15645fd81c9af5c1a2280.jpg"
-      },
-      {
-        "name": "Ignacio Márquez",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/ignaciomarquezc/",
-        "twitter": "https://twitter.com/iMarquezc",
-        "bio": "Graduated as Software Engineer. Worked a couple years as a full-stack developer and scrum master in Platanus, Chile. Co-founded a travel startup for 1 year. Now I'm CTO @ Plutto, building KYB solutions for Latin America.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/41ca14f3cd19638bf2b82772ff4191cae981864d.jpg"
+        "linkedin": "https://www.linkedin.com/in/juan-pablo-zepeda-nu%C3%B1ez-38423570/",
+        "bio": "Industrial engineer from Santiago, Chile. Dropped out of my M Sc, in Optimization to build the logistics infrastructure at Houm (YC W21), where I managed ~150 freelancers in Chile, Mexico, and Colombia—on average showing 1 real-estate property every 6 minutes. Now I'm at Examedi, using logistics to uberize the Healthcare industry.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/61e711e27ce95bf9fadcf378d43bd1cb7bd1cc80.jpg"
       }
     ],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/plutto",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/examedi",
+      "twitter": "https://x.com/examedicl",
       "facebook": "",
-      "crunchbase": ""
+      "crunchbase": "",
+      "github": "https://github.com/Examedi"
     },
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-plutto",
+    "id": "platanus-examedi",
     "country": "Chile",
-    "descriptionOriginal": "Plutto es una fintech que permite a instituciones realizar proceos de debida diligencia sobre clientes y proveedores, automatizar sus procesos de onboarding y mantenerse en cumplimiento con regulaciones locales",
     "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
     "sameAs": [
-      "yc-plutto"
+      "yc-examedi"
     ],
-    "foundersFrom": "yc-plutto",
+    "foundersFrom": "yc-examedi",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "wikidata": "Q142342156"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "platanus",
@@ -103403,45 +103397,6 @@
   },
   {
     "source": "platanus",
-    "name": "Cacttus",
-    "description": "Software based insurance for LATAM's pet, car and home owners, powered by user data and statistics. Our company enables consumers to purchase insurance online and resolve claims in minutes, without intermediaries",
-    "logo": "",
-    "website": "https://cacttus.cl",
-    "sourceUrl": "https://platan.us/startups/cacttus",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Insurtech"
-    ],
-    "year": 2021,
-    "program": "Platanus 2021-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-cacttus",
-    "country": "Chile",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
     "name": "eSponsor",
     "description": "Lets content creators and talents start their own online store.",
     "logo": "",
@@ -103488,16 +103443,78 @@
   },
   {
     "source": "platanus",
-    "name": "Examedi",
-    "description": "SuperApp for all healthcare solutions at home, starting with Lab Testing.",
+    "name": "Salduu",
+    "description": "profe.social is a social network for teachers: they share resources and experiences, get feedback on their own work and learn best practices from teachers around the world.",
     "logo": "",
-    "website": "https://examedi.cl",
-    "sourceUrl": "https://platan.us/startups/examedi",
+    "website": "https://salduu.com/",
+    "sourceUrl": "https://platan.us/startups/salduu",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Healthcare"
+      "Education"
+    ],
+    "year": 2021,
+    "program": "Platanus 2021-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Angelo López Espíndola",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Benjamín Silva",
+        "role": "",
+        "linkedin": ""
+      },
+      {
+        "name": "Angelo López",
+        "role": "",
+        "linkedin": ""
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/profe-social/",
+      "twitter": "https://x.com/salduu_com",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-salduu",
+    "country": "Chile",
+    "descriptionOriginal": "profe.social es una red social para profesores que buscan enriquecer su experiencia educativa a través de la colaboración con otros profesores. Comparte recursos y experiencias educativas para inspirar y ayudar a otros profesores de la comunidad, pero también para poder recibir feedback sobre tu propio trabajo. Conecta con profesores de todo el mundo para conocer mejores prácticas y llevarlas a tu sala de clases.",
+    "tagsVia": "description",
+    "alsoIn": [
+      "500"
+    ],
+    "sameAs": [
+      "500-salduu-profe-social"
+    ],
+    "foundersFrom": "500-salduu-profe-social",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Cacttus",
+    "description": "Software based insurance for LATAM's pet, car and home owners, powered by user data and statistics. Our company enables consumers to purchase insurance online and resolve claims in minutes, without intermediaries",
+    "logo": "",
+    "website": "https://cacttus.cl",
+    "sourceUrl": "https://platan.us/startups/cacttus",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Insurtech"
     ],
     "year": 2021,
     "program": "Platanus 2021-1",
@@ -103508,44 +103525,22 @@
     "isUnicorn": false,
     "isBCorp": false,
     "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Andres Kemeny",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/andres-kemeny/",
-        "bio": "Software Engineer from Santiago, Chile. Started programming when I was 14. Worked at two startups that went through a local accelerator powered by the Chilean government. Gave up a scholarship and dropped out from Civil Engineering to focus 100% on Examedi.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1255d3596d1b34c55ce930214f7dd8e36a0e576d.jpg"
-      },
-      {
-        "name": "Juan Pablo Zepeda",
-        "role": "Founder",
-        "linkedin": "https://www.linkedin.com/in/juan-pablo-zepeda-nu%C3%B1ez-38423570/",
-        "bio": "Industrial engineer from Santiago, Chile. Dropped out of my M Sc, in Optimization to build the logistics infrastructure at Houm (YC W21), where I managed ~150 freelancers in Chile, Mexico, and Colombia—on average showing 1 real-estate property every 6 minutes. Now I'm at Examedi, using logistics to uberize the Healthcare industry.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/61e711e27ce95bf9fadcf378d43bd1cb7bd1cc80.jpg"
-      }
-    ],
+    "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/examedi",
-      "twitter": "https://x.com/examedicl",
+      "linkedin": "",
+      "twitter": "",
       "facebook": "",
-      "crunchbase": "",
-      "github": "https://github.com/Examedi"
+      "crunchbase": ""
     },
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-examedi",
+    "id": "platanus-cacttus",
     "country": "Chile",
     "tagsVia": "description",
-    "alsoIn": [
-      "yc"
-    ],
-    "sameAs": [
-      "yc-examedi"
-    ],
-    "foundersFrom": "yc-examedi",
+    "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "aef",
@@ -103613,6 +103608,7 @@
     "programSlugs": [
       "aef"
     ],
+    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -103638,7 +103634,6 @@
     "extra": {
       "country": "Hong Kong"
     },
-    "founded": 2018,
     "id": "aef-forkast",
     "country": "Hong Kong",
     "alsoIn": [],
@@ -103716,7 +103711,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -103737,6 +103731,7 @@
     "extra": {
       "country": "Hong Kong"
     },
+    "founded": 2018,
     "id": "aef-preface",
     "country": "Hong Kong",
     "alsoIn": [],
@@ -103761,7 +103756,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -103782,6 +103776,7 @@
     "extra": {
       "country": ""
     },
+    "founded": 2019,
     "id": "aef-sleekflow",
     "country": "Hong Kong",
     "alsoIn": [],
@@ -127750,7 +127745,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 13,
-      "times": 2.3,
+      "times": 2.4,
       "phase": "later"
     }
   },
@@ -134007,13 +134002,7 @@
         ],
         "url": "https://funding.tech.eu/deals/86C75DA1-2D6C-4E48-8A92-DEEFF4F75D91"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "pilot",
@@ -136392,8 +136381,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2,
+      "chance": 8,
+      "times": 1.5,
       "phase": "later"
     }
   },

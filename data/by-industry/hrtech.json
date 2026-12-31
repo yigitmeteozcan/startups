@@ -1144,8 +1144,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.9,
+      "chance": 11,
+      "times": 2.1,
       "phase": "a"
     }
   },
@@ -8544,7 +8544,7 @@
   {
     "source": "techstars",
     "name": "Kaya",
-    "description": "Kaya is an AI-powered people analytics platform that blends organizational psychology with predictive insights to help HR and L&D teams enhance workforce well-being, engagement, and productivity.",
+    "description": "Kaya combined AI-powered organizational health insights with clinician-led mental health and leadership development programs to help companies better understand and support their people.",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_437dc13dfee2447683acaf5a8.png",
     "website": "https://joinkaya.com",
     "location": "Chattanooga, Tennessee, United States",
@@ -10860,8 +10860,8 @@
     },
     "id": "techstars-yow",
     "country": "Israel",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -17958,8 +17958,8 @@
     },
     "id": "founderinstitute-remotify",
     "country": "Philippines",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "remotify.com",
@@ -18004,10 +18004,10 @@
     },
     "id": "founderinstitute-instant-teams",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "plugandplay"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "plugandplay-instant-teams"
     ],
@@ -18057,10 +18057,10 @@
     "country": "United States",
     "acquirer": "Degreed",
     "acquiredYear": 2018,
+    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "techstars-pathgather"
     ]
@@ -18104,8 +18104,8 @@
     },
     "id": "founderinstitute-aniday",
     "country": "Vietnam",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "founderinstitute",
@@ -18146,8 +18146,8 @@
     },
     "id": "founderinstitute-mentessa",
     "country": "Germany",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -18861,8 +18861,8 @@
     },
     "id": "parallel18-buzzzy",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -20016,47 +20016,6 @@
   },
   {
     "source": "platanus",
-    "name": "Fiscoclic",
-    "description": "Runs payroll for small businesses in 40 seconds, without an HR department. Operating in Mexico.",
-    "logo": "",
-    "website": "https://www.fiscoclic.mx/",
-    "sourceUrl": "https://platan.us/startups/fiscoclic",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "HRtech",
-      "Fintech"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/fiscoclic",
-      "twitter": "https://x.com/fiscoclic",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-fiscoclic",
-    "country": "Mexico",
-    "descriptionOriginal": "FiscoClic gestiona la nómina de sueldos de los pequeños negocios en 40 segundos sin necesidad de un área de Recursos Humanos. Actualmente con operaciones en México.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
     "name": "Brolly",
     "description": "Connects to a company's HR software to offer its employees financial education and low-cost loans.",
     "logo": "",
@@ -20091,6 +20050,47 @@
     "id": "platanus-brolly",
     "country": "Chile",
     "descriptionOriginal": "Brolly se integra al software de RRHH de las empresas para ofrecer una plataforma de inclusión financiera, en la que sus colaboradores pueden acceder a educación financiera y créditos de bajo costo.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Fiscoclic",
+    "description": "Runs payroll for small businesses in 40 seconds, without an HR department. Operating in Mexico.",
+    "logo": "",
+    "website": "https://www.fiscoclic.mx/",
+    "sourceUrl": "https://platan.us/startups/fiscoclic",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "HRtech",
+      "Fintech"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/fiscoclic",
+      "twitter": "https://x.com/fiscoclic",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-fiscoclic",
+    "country": "Mexico",
+    "descriptionOriginal": "FiscoClic gestiona la nómina de sueldos de los pequeños negocios en 40 segundos sin necesidad de un área de Recursos Humanos. Actualmente con operaciones en México.",
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -21211,7 +21211,13 @@
         ],
         "url": "https://funding.tech.eu/deals/6ADD13AE-06EE-458E-9D59-FA6955E31841"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "early"
+    }
   },
   {
     "source": "turkeyraised",

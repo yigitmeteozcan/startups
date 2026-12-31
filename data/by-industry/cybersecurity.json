@@ -4594,8 +4594,8 @@
     },
     "id": "techstars-bos-framework",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@bosframework.com"
@@ -9060,7 +9060,7 @@
       {
         "name": "Eduardo Velasco",
         "role": "Founder/CTO",
-        "linkedin": "https://www.linkedin.com/in/eduardo-velasco-b10ba826b/",
+        "linkedin": "https://www.linkedin.com/in/ejvelasco",
         "twitter": "https://x.com/EduardoVel36291",
         "bio": "Co-Founder & CTO at Silmaril. I prove the risks are real by finding exploits myself. I chained a prompt injection into root access inside ChatGPT. Ex-Amazon tech lead specializing in low latency ML models that generated $400M in annual revenue.",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/15bf26fd6a23e8d13b2f5e9ebdec669919456c27.jpg"
@@ -12052,8 +12052,8 @@
     },
     "id": "ef-cofibrant",
     "country": "",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "id": "alchemist-cobalt",
@@ -14764,8 +14764,8 @@
     },
     "id": "founderinstitute-breachbits",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14811,11 +14811,11 @@
     "id": "founderinstitute-refactr",
     "country": "United States",
     "acquirer": "Sophos",
+    "tagsVia": "description",
     "alsoIn": [
       "alchemist",
       "sbir"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "alchemist-refactr",
       "sbir-refactr-it"
@@ -15906,8 +15906,8 @@
     },
     "id": "parallel18-guarnic",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -15945,8 +15945,8 @@
     },
     "id": "parallel18-hackmetrix",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -18732,6 +18732,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -18755,7 +18756,6 @@
       ]
     },
     "teamSize": 2,
-    "founded": 2025,
     "id": "catalonia-allpriv",
     "country": "Spain",
     "alsoIn": [],
@@ -18830,68 +18830,6 @@
     "alsoIn": [],
     "sameAs": [
       "catalonia-apoloanalytics"
-    ],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@apolocybersecurity.com",
-    "rounds": [
-      {
-        "date": "2025-05-01",
-        "month": true,
-        "stage": "",
-        "amountEur": 800000,
-        "investors": [
-          "Namarel Ventures",
-          "Braincats"
-        ],
-        "url": "https://startupshub.catalonia.com/startup/barcelona/apolo-analytics/5655",
-        "by": "Barcelona & Catalonia Startup Hub"
-      }
-    ]
-  },
-  {
-    "source": "catalonia",
-    "name": "Apoloanalytics",
-    "description": "We are a company specialized in offering technological solutions for companies and public administrations. We offer advice on digital transformation, analysis and solutions in cybersecurity and digital marketing. In addition, we develop tools and distribute security equipment such as High Security Physical Firewalls.",
-    "logo": "",
-    "website": "https://www.apolocybersecurity.com/",
-    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/apoloanalytics/6564",
-    "location": "Barcelona, Spain",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "GovTech",
-      "Security",
-      "Cybersecurity",
-      "AI",
-      "Data"
-    ],
-    "year": "",
-    "program": "Barcelona & Catalonia Startup Hub",
-    "programSlugs": [
-      "catalonia"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/lighteyestechno/",
-      "twitter": "https://twitter.com/LightEyesNews",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Spain"
-    },
-    "teamSize": 6,
-    "founded": 2016,
-    "id": "catalonia-apoloanalytics",
-    "country": "Spain",
-    "alsoIn": [],
-    "sameAs": [
-      "catalonia-apolo-analytics"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -19170,6 +19108,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -19185,7 +19124,6 @@
       "country": "Spain"
     },
     "teamSize": 1,
-    "founded": 2026,
     "id": "catalonia-blackcycle",
     "country": "Spain",
     "alsoIn": []
@@ -19258,6 +19196,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -19273,7 +19212,6 @@
       "country": "Spain"
     },
     "teamSize": 7,
-    "founded": 2023,
     "id": "catalonia-blackfishid",
     "country": "Spain",
     "alsoIn": []
@@ -19639,6 +19577,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -19655,7 +19594,6 @@
       "country": "Spain"
     },
     "teamSize": 1,
-    "founded": 2016,
     "id": "catalonia-chatprise",
     "country": "Spain",
     "alsoIn": [],
@@ -19974,6 +19912,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -20032,7 +19971,6 @@
       ]
     },
     "teamSize": 11,
-    "founded": 2020,
     "id": "catalonia-didit",
     "country": "Spain",
     "alsoIn": [
@@ -20449,6 +20387,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -20464,7 +20403,6 @@
       "country": "Spain"
     },
     "teamSize": 9,
-    "founded": 2023,
     "id": "catalonia-eshodo",
     "country": "Spain",
     "alsoIn": [],
@@ -20700,7 +20638,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -20716,6 +20653,7 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2024,
     "id": "catalonia-fremmenn-dynamics",
     "country": "Spain",
     "alsoIn": [],
@@ -21180,6 +21118,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -21194,7 +21133,6 @@
     "extra": {
       "country": "Spain"
     },
-    "founded": 2019,
     "id": "catalonia-itrainsec",
     "country": "Spain",
     "alsoIn": []
@@ -21315,6 +21253,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -21343,7 +21282,6 @@
       ]
     },
     "teamSize": 7,
-    "founded": 2021,
     "id": "catalonia-lawwwing",
     "country": "Spain",
     "alsoIn": [],
@@ -21621,7 +21559,13 @@
         "step": "Horizon Europe",
         "url": "https://cordis.europa.eu/project/id/101081441"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.6,
+      "phase": "a"
+    }
   },
   {
     "source": "catalonia",
@@ -21707,6 +21651,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -21722,7 +21667,6 @@
       "country": "Spain"
     },
     "teamSize": 8,
-    "founded": 2016,
     "id": "catalonia-maccion",
     "country": "Spain",
     "alsoIn": [],
@@ -22134,7 +22078,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22150,6 +22093,7 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2026,
     "id": "catalonia-nodo48",
     "country": "Spain",
     "alsoIn": [],
@@ -22178,7 +22122,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22194,6 +22137,7 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2016,
     "id": "catalonia-oficloud",
     "country": "Spain",
     "alsoIn": [],
@@ -22585,6 +22529,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22599,7 +22544,6 @@
     "extra": {
       "country": "Spain"
     },
-    "founded": 2026,
     "id": "catalonia-quantumknowledge",
     "country": "Spain",
     "alsoIn": [],
@@ -22707,7 +22651,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22753,6 +22696,7 @@
       ]
     },
     "teamSize": 20,
+    "founded": 2021,
     "id": "catalonia-repscan",
     "country": "Spain",
     "alsoIn": [],
@@ -22826,6 +22770,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22841,7 +22786,6 @@
       "country": "Spain"
     },
     "teamSize": 1,
-    "founded": 2016,
     "id": "catalonia-samoby",
     "country": "Spain",
     "alsoIn": []
@@ -22905,7 +22849,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22921,6 +22864,7 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2018,
     "id": "catalonia-savetheproof-com",
     "country": "Spain",
     "alsoIn": []
@@ -22944,6 +22888,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22958,7 +22903,6 @@
     "extra": {
       "country": "Spain"
     },
-    "founded": 2019,
     "id": "catalonia-sec2sky",
     "country": "Spain",
     "alsoIn": [],
@@ -23347,7 +23291,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -23363,6 +23306,7 @@
       "country": "Spain"
     },
     "teamSize": 8,
+    "founded": 2017,
     "id": "catalonia-starshot-software",
     "country": "Spain",
     "notStartup": "services",
@@ -23461,6 +23405,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -23476,7 +23421,6 @@
       "country": "Spain"
     },
     "teamSize": 1,
-    "founded": 2025,
     "id": "catalonia-stridox",
     "country": "Spain",
     "alsoIn": [],
@@ -23804,6 +23748,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -23819,7 +23764,6 @@
       "country": "Spain"
     },
     "teamSize": 4,
-    "founded": 2024,
     "id": "catalonia-vocdoni",
     "country": "Spain",
     "alsoIn": [],
@@ -23967,6 +23911,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -23982,7 +23927,6 @@
       "country": "Spain"
     },
     "teamSize": 18,
-    "founded": 2021,
     "id": "catalonia-zertifier",
     "country": "Spain",
     "alsoIn": [],
@@ -24070,6 +24014,70 @@
       "times": 1.7,
       "phase": "early"
     }
+  },
+  {
+    "source": "catalonia",
+    "name": "Apoloanalytics",
+    "description": "We are a company specialized in offering technological solutions for companies and public administrations. We offer advice on digital transformation, analysis and solutions in cybersecurity and digital marketing. In addition, we develop tools and distribute security equipment such as High Security Physical Firewalls.",
+    "logo": "",
+    "website": "https://www.apolocybersecurity.com/",
+    "sourceUrl": "https://startupshub.catalonia.com/startup/barcelona/apoloanalytics/6564",
+    "location": "Barcelona, Spain",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "GovTech",
+      "Security",
+      "Cybersecurity",
+      "AI",
+      "Data"
+    ],
+    "year": "",
+    "program": "Barcelona & Catalonia Startup Hub",
+    "programSlugs": [
+      "catalonia"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/lighteyestechno/",
+      "twitter": "https://twitter.com/LightEyesNews",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Spain"
+    },
+    "teamSize": 6,
+    "founded": 2016,
+    "id": "catalonia-apoloanalytics",
+    "country": "Spain",
+    "alsoIn": [],
+    "listed": false,
+    "delistedAt": "2026-12-31",
+    "sameAs": [
+      "catalonia-apolo-analytics"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@apolocybersecurity.com",
+    "rounds": [
+      {
+        "date": "2025-05-01",
+        "month": true,
+        "stage": "",
+        "amountEur": 800000,
+        "investors": [
+          "Namarel Ventures",
+          "Braincats"
+        ],
+        "url": "https://startupshub.catalonia.com/startup/barcelona/apolo-analytics/5655",
+        "by": "Barcelona & Catalonia Startup Hub"
+      }
+    ]
   },
   {
     "source": "catalonia",
@@ -24984,8 +24992,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.6,
+      "chance": 10,
+      "times": 1.9,
       "phase": "a"
     }
   },
@@ -27526,7 +27534,7 @@
     "name": "FileOrbis",
     "description": "File management and sharing for companies.",
     "logo": "",
-    "website": "",
+    "website": "https://www.fileorbis.com/",
     "sourceUrl": "https://egirisim.com/2026/08/27/yapi-kredi-frwrd-global-programinin-5-donemine-secilen-7-girisim/",
     "location": "",
     "region": "",
@@ -27546,7 +27554,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/fileorbis",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -27556,7 +27564,21 @@
     },
     "id": "turkeyprograms-fileorbis",
     "country": "Turkey",
-    "alsoIn": []
+    "websiteVia": "Tech.eu",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-24",
+    "rounds": [
+      {
+        "date": "2026-12-23",
+        "stage": "",
+        "amountEur": 1170631,
+        "investors": [
+          "INVEST 101"
+        ],
+        "url": "https://funding.tech.eu/deals/8842C54F-37F6-4B1E-BA62-3F6C7B66421E"
+      }
+    ]
   },
   {
     "source": "turkeyprograms",
@@ -28365,7 +28387,13 @@
         ],
         "url": "https://funding.tech.eu/deals/BB3CE422-E66A-4147-8C86-8F06B175FCF6"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "early"
+    }
   },
   {
     "source": "turkeyraised",

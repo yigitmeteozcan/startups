@@ -9247,7 +9247,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 16,
-      "times": 2.9,
+      "times": 3.1,
       "phase": "later"
     }
   },
@@ -25522,6 +25522,7 @@
     "extra": {
       "country": ""
     },
+    "founded": 2018,
     "id": "cdl-cellfe",
     "country": "United States",
     "alsoIn": [],
@@ -25529,8 +25530,6 @@
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
     "wikidata": "Q141670213",
-    "founded": 2018,
-    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "grant",
@@ -29692,14 +29691,15 @@
     "extra": {
       "country": ""
     },
-    "founded": 2019,
     "id": "cdl-organo-therapeutics",
     "country": "Luxembourg",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q141669029",
-    "countryVia": "Wikidata"
+    "countryVia": "Wikidata",
+    "founded": 2019,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -37875,8 +37875,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.5,
+      "chance": 9,
+      "times": 1.7,
       "phase": "a"
     }
   },
@@ -40761,10 +40761,12 @@
     "id": "villageglobal-circadia",
     "country": "United Kingdom",
     "alsoIn": [
+      "khosla",
       "sosv"
     ],
     "sameAs": [
-      "sosv-circadia"
+      "sosv-circadia",
+      "khosla-circadia-health"
     ],
     "foundersFrom": "sosv-circadia",
     "websiteStatus": "ok",

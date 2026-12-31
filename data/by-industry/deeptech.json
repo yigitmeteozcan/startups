@@ -1138,13 +1138,7 @@
         ],
         "url": "https://funding.tech.eu/deals/14CCEA4C-876D-4D13-8261-5BECF14844AD"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "antler",
@@ -1355,13 +1349,7 @@
         ],
         "url": "https://funding.tech.eu/deals/951AB12F-3C3E-40D8-BAFE-365C7AAF9522"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.7,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "antler",
@@ -6462,7 +6450,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 1.8,
+      "times": 1.9,
       "phase": "early"
     }
   },
@@ -6521,7 +6509,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 11,
-      "times": 2.1,
+      "times": 2,
       "phase": "early"
     }
   },
@@ -20206,8 +20194,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2,
+      "chance": 12,
+      "times": 2.3,
       "phase": "a"
     }
   },
@@ -20879,13 +20867,7 @@
         ],
         "url": "https://funding.tech.eu/deals/A05BD65A-CCED-4FAB-A4A0-1DBA5AD7B123"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.6,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "plugandplay",
@@ -20953,13 +20935,7 @@
         ],
         "url": "https://funding.tech.eu/deals/A05BD65A-CCED-4FAB-A4A0-1DBA5AD7B123"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.6,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "plugandplay",
@@ -21576,8 +21552,8 @@
     "extra": {
       "country": ""
     },
-    "id": "cdl-hyperlume",
     "status": "acquired",
+    "id": "cdl-hyperlume",
     "country": "Canada",
     "acquirer": "Credo",
     "acquiredYear": 2025,
@@ -21660,6 +21636,7 @@
     "extra": {
       "country": ""
     },
+    "founded": 2021,
     "id": "cdl-kite-magnetics",
     "country": "Australia",
     "alsoIn": [],
@@ -21667,9 +21644,7 @@
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@kitemagnetics.com",
     "wikidata": "Q142274999",
-    "countryVia": "Wikidata",
-    "founded": 2021,
-    "foundedVia": "Wikidata"
+    "countryVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -22803,8 +22778,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2,
+      "chance": 10,
+      "times": 1.8,
       "phase": "later"
     }
   },
@@ -22908,6 +22883,45 @@
     "foundersFrom": "yc-apollo-atomics-inc",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "kima",
+    "name": "Asage",
+    "description": "placeholdResearch partner for multimodal AI: expert evals and post-training data for frontier models.er",
+    "logo": "",
+    "website": "http://asage.ai",
+    "sourceUrl": "https://www.kimaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Deeptech"
+    ],
+    "year": "",
+    "program": "Kima Ventures",
+    "programSlugs": [
+      "kima"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/asageai",
+      "twitter": "https://x.com/asageai",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "id": "kima-asage",
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@asage.ai"
   },
   {
     "source": "kima",
@@ -23115,7 +23129,13 @@
         ],
         "url": "https://funding.tech.eu/deals/EDCC752B-11EF-46D0-AB05-5C8673204F54"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "early"
+    }
   },
   {
     "source": "kima",
@@ -24364,8 +24384,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.6,
+      "chance": 9,
+      "times": 1.7,
       "phase": "early"
     }
   },

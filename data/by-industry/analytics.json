@@ -35,8 +35,8 @@
     },
     "id": "techstars-signal",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24"
   },
@@ -73,8 +73,8 @@
     },
     "id": "techstars-townfolio",
     "country": "Canada",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "catalisgov.com"
@@ -115,8 +115,8 @@
     },
     "id": "techstars-stocktouch",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -151,8 +151,8 @@
     },
     "id": "techstars-c-log",
     "country": "Singapore",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -190,8 +190,8 @@
     },
     "id": "techstars-1sm",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -14138,7 +14138,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Jared Friedman",
-    "openRoles": 11,
+    "openRoles": 8,
     "latestNews": {
       "title": "A YC Startup That Wants to Kill Tokenmaxxing Just Raised $13.5 Million - Business Insider",
       "url": "https://www.businessinsider.com/weave-funding-tokenmaxxing-startup-y-combinator-ai-coding-spend-developers-2026-7",
@@ -14637,7 +14637,7 @@
         "role": "Founder/CTO",
         "linkedin": "https://www.linkedin.com/in/zihao-lin-14137716b/",
         "twitter": "https://x.com/ZihaoLin685013",
-        "bio": "Co-Founder at Klavis AI 1. Senior Software Engineer at Lyft, tech lead at Lyft recommendation team and Nordstrom data infra team, building product supports millions of users in the last 5 years. 2. CS MS from Northeastern University, Bachelor of Engineering in Computer Science and Technology from Beihang University. 3. The President of the Computer Science Student Council (CSSC) at Beihang University. Research Experience at the NLP Lab and Internship at Baidu.",
+        "bio": "Co-Founder at Klavis AI",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/40360171acdbf43a63483b9fb4bc81f2334ae43b.jpg"
       }
     ],
@@ -14654,7 +14654,7 @@
     "alsoIn": [],
     "founded": 2025,
     "partner": "Diana Hu",
-    "openRoles": 1,
+    "openRoles": 7,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -15371,13 +15371,7 @@
         ],
         "url": "https://funding.tech.eu/deals/3F61FBE4-6A7A-4753-A54F-8C763960B7C9"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.7,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "yc",
@@ -19038,8 +19032,8 @@
     },
     "id": "sosv-demystdata",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -19082,10 +19076,10 @@
     },
     "id": "founderinstitute-bridgr",
     "country": "Canada",
+    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "techstars-bridgr"
     ]
@@ -19133,10 +19127,10 @@
     "country": "Australia",
     "acquirer": "Slinger",
     "acquiredYear": 2021,
+    "tagsVia": "description",
     "alsoIn": [
       "startmate"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "startmate-gameface"
     ]
@@ -19181,8 +19175,8 @@
     },
     "id": "founderinstitute-the-u-group",
     "country": "Australia",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -19229,8 +19223,8 @@
     "country": "United States",
     "acquirer": "Nativo",
     "acquiredYear": 2019,
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-25"
   },
@@ -19277,10 +19271,10 @@
     "country": "United States",
     "acquirer": "ShopAdvisor",
     "acquiredYear": 2016,
+    "tagsVia": "description",
     "alsoIn": [
       "500"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "500-retailigence"
     ],
@@ -19327,8 +19321,8 @@
     },
     "id": "founderinstitute-geomoby",
     "country": "Australia",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "contact@geomoby.com"
@@ -21078,7 +21072,6 @@
     "programSlugs": [
       "startupchile"
     ],
-    "status": "inactive",
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -21093,6 +21086,7 @@
     "extra": {
       "country": ""
     },
+    "status": "inactive",
     "id": "startupchile-sami-beauty",
     "country": "",
     "alsoIn": []
@@ -21331,9 +21325,8 @@
     "extra": {
       "country": "United States"
     },
-    "founded": 2007,
-    "status": "acquired",
     "id": "indexventures-factual",
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -21344,7 +21337,9 @@
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "foursquare.com",
-    "wikidata": "Q5428815"
+    "wikidata": "Q5428815",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "indexventures",

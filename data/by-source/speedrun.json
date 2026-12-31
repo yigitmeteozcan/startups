@@ -723,7 +723,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 17,
-      "times": 3.2,
+      "times": 3.1,
       "phase": "a"
     }
   },
@@ -4020,7 +4020,12 @@
     "extra": {},
     "id": "speedrun-sekai",
     "country": "United States",
-    "alsoIn": [],
+    "alsoIn": [
+      "khosla"
+    ],
+    "sameAs": [
+      "khosla-sekai"
+    ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "sekai.ai"
@@ -7555,7 +7560,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 12,
-      "times": 2.3,
+      "times": 2.1,
       "phase": "early"
     }
   },
@@ -12655,8 +12660,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.1,
+      "chance": 10,
+      "times": 1.8,
       "phase": "early"
     }
   },
@@ -15776,16 +15781,16 @@
     "teamSize": 3,
     "founders": [
       {
-        "name": "Nihal Gunukula",
-        "role": "CEO",
-        "linkedin": "https://linkedin.com/in/nihalgunu",
-        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/a559dbef-313f-4589-ad65-8da9451d4885/images/Screenshot_2026-04-20_at_10.18.52AM_lPssKsE.png"
-      },
-      {
         "name": "Khedaar Kashyap",
         "role": "CTO",
         "linkedin": "https://linkedin.com/in/khedaar-kashyap",
         "avatar": "https://cdn.a16zspeedrun.com/platform/founders/ea4ca403-fce7-4e8e-a234-704f21c5a17e/images/khedaar-kashyap-phyvant.jpeg"
+      },
+      {
+        "name": "Nihal Gunukula",
+        "role": "CEO",
+        "linkedin": "https://linkedin.com/in/nihalgunu",
+        "avatar": "https://cdn.a16zspeedrun.com/platform/founders/a559dbef-313f-4589-ad65-8da9451d4885/images/Screenshot_2026-04-20_at_10.18.52AM_lPssKsE.png"
       }
     ],
     "social": {

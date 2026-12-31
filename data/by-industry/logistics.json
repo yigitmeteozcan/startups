@@ -35,10 +35,10 @@
     },
     "id": "techstars-deliverart",
     "country": "Italy",
+    "tagsVia": "description",
     "alsoIn": [
       "startupwiseguys"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "startupwiseguys-deliverart"
     ],
@@ -80,8 +80,8 @@
     },
     "id": "techstars-shopturn",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -6169,13 +6169,7 @@
         ],
         "url": "https://funding.tech.eu/deals/394A1D97-7776-4B79-99B7-BB72AF01E7A2"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "yc",
@@ -10717,8 +10711,8 @@
     },
     "id": "ef-opply",
     "country": "United Kingdom",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -10897,8 +10891,8 @@
     },
     "id": "ef-ameba",
     "country": "United Kingdom",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@ameba.ai",
@@ -11264,8 +11258,8 @@
     },
     "id": "ef-freshflow",
     "country": "Germany",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -13398,8 +13392,8 @@
     },
     "id": "sosv-cargo-robotics",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "cargorobotics.ai"
@@ -13611,8 +13605,8 @@
     },
     "id": "founderinstitute-andalin",
     "country": "Indonesia",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -13656,8 +13650,8 @@
     },
     "id": "founderinstitute-finverity",
     "country": "United Kingdom",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -13724,8 +13718,8 @@
     },
     "id": "founderinstitute-padash",
     "country": "Jordan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-25"
   },
@@ -13769,8 +13763,8 @@
     },
     "id": "founderinstitute-transtrack",
     "country": "Indonesia",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "founderinstitute",
@@ -13817,8 +13811,8 @@
     },
     "id": "founderinstitute-meuchapa",
     "country": "Brazil",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -13861,8 +13855,8 @@
     },
     "id": "founderinstitute-moovin",
     "country": "Costa Rica",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -13905,8 +13899,8 @@
     },
     "id": "founderinstitute-naporta",
     "country": "Brazil",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -16008,44 +16002,6 @@
   },
   {
     "source": "platanus",
-    "name": "JARO",
-    "description": "Helps every carrier build and scale its own freight network, connecting it with quality companies through technology, guaranteed payments and embedded financing.",
-    "logo": "",
-    "website": "https://www.jaro.mx",
-    "sourceUrl": "https://platan.us/startups/jaro",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Logistics"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-jaro",
-    "country": "Mexico",
-    "descriptionOriginal": "JARO empodera a cada transportista para construir y escalar su propia red de carga — conectando con empresas de calidad mediante tecnología, pagos garantizados y soluciones financieras embebidas. Estamos construyendo la red logística más confiable del mercado.",
-    "tagsVia": "description",
-    "alsoIn": []
-  },
-  {
-    "source": "platanus",
     "name": "Movana",
     "description": "Connects industrial companies with carriers for efficient, punctual transport.",
     "logo": "",
@@ -16079,6 +16035,44 @@
     "id": "platanus-movana",
     "country": "Mexico",
     "descriptionOriginal": "Movana es una plataforma que conecta empresas industriales con operadores para un transporte eficiente y puntual",
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
+    "name": "JARO",
+    "description": "Helps every carrier build and scale its own freight network, connecting it with quality companies through technology, guaranteed payments and embedded financing.",
+    "logo": "",
+    "website": "https://www.jaro.mx",
+    "sourceUrl": "https://platan.us/startups/jaro",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Logistics"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-jaro",
+    "country": "Mexico",
+    "descriptionOriginal": "JARO empodera a cada transportista para construir y escalar su propia red de carga — conectando con empresas de calidad mediante tecnología, pagos garantizados y soluciones financieras embebidas. Estamos construyendo la red logística más confiable del mercado.",
     "tagsVia": "description",
     "alsoIn": []
   },
@@ -17971,7 +17965,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "later"
     }
   },
@@ -18182,7 +18176,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 1.8,
+      "times": 1.9,
       "phase": "early"
     }
   },
@@ -18435,7 +18429,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
+      "chance": 9,
       "times": 1.6,
       "phase": "a"
     }

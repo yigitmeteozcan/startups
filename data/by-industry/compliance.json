@@ -2407,7 +2407,13 @@
         ],
         "url": "https://funding.tech.eu/deals/96992833-5957-40C1-9929-2D43D6328785"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "a"
+    }
   },
   {
     "source": "yc",
@@ -3007,8 +3013,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 10,
+      "times": 1.8,
       "phase": "early"
     }
   },
@@ -3958,7 +3964,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Harj Taggar",
-    "openRoles": 13,
+    "openRoles": 12,
     "latestNews": {
       "title": "YC alumni's Firstwork raises $15M to automate frontline onboarding with AI agents",
       "url": "https://techfundingnews.com/firstwork-raises-15m-series-a-earlybird-frontline-workforce-onboarding/",
@@ -4119,7 +4125,7 @@
     ],
     "founded": 2024,
     "partner": "Gustaf Alstromer",
-    "openRoles": 5,
+    "openRoles": 4,
     "latestNews": {
       "title": "Arva AI raises $20M for bank compliance AI",
       "url": "https://www.axios.com/pro/fintech-deals/2026/11/17/arva-ai-20-million-series-a-bank-compliance",
@@ -6123,10 +6129,10 @@
     },
     "id": "founderinstitute-asenion",
     "country": "Canada",
+    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "techstars-fairly-ai"
     ],
@@ -6173,8 +6179,8 @@
     },
     "id": "founderinstitute-essenvia",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -6314,47 +6320,6 @@
   },
   {
     "source": "platanus",
-    "name": "Artu",
-    "description": "AI software that turns the manual work of monitoring laws and regulations in Mexico into an automated, efficient process.",
-    "logo": "",
-    "website": "https://artu.ai",
-    "sourceUrl": "https://platan.us/startups/artu",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Compliance"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/artuai",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-artu",
-    "country": "Mexico",
-    "descriptionOriginal": "Nuestro software impulsado por IA transforma el proceso manual y laborioso de monitoreo de leyes y regulaciones en México en una operación automatizada, eficiente y libre de errores. Tradicionalmente, un negocio que genera $5M en ingresos asigna al menos 2.6 empleados de tiempo completo para revisar continuamente sitios web gubernamentales complejos en busca de cambios legales que afecten las operaciones. Esto no solo incurre en costos laborales significativos, sino que también arriesga costosos errores debido a errores humanos.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
     "name": "Plutto",
     "description": "A fintech that lets institutions run due diligence on customers and suppliers, automate onboarding and stay compliant with local regulations.",
     "logo": "",
@@ -6423,5 +6388,46 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q142342156"
+  },
+  {
+    "source": "platanus",
+    "name": "Artu",
+    "description": "AI software that turns the manual work of monitoring laws and regulations in Mexico into an automated, efficient process.",
+    "logo": "",
+    "website": "https://artu.ai",
+    "sourceUrl": "https://platan.us/startups/artu",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Compliance"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/artuai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-artu",
+    "country": "Mexico",
+    "descriptionOriginal": "Nuestro software impulsado por IA transforma el proceso manual y laborioso de monitoreo de leyes y regulaciones en México en una operación automatizada, eficiente y libre de errores. Tradicionalmente, un negocio que genera $5M en ingresos asigna al menos 2.6 empleados de tiempo completo para revisar continuamente sitios web gubernamentales complejos en busca de cambios legales que afecten las operaciones. Esto no solo incurre en costos laborales significativos, sino que también arriesga costosos errores debido a errores humanos.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   }
 ]

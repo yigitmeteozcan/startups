@@ -1076,8 +1076,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.2,
+      "chance": 10,
+      "times": 1.8,
       "phase": "later"
     }
   },
@@ -1319,7 +1319,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -1346,6 +1345,7 @@
       ]
     },
     "teamSize": 8,
+    "founded": 2025,
     "id": "catalonia-hirevoice",
     "country": "Spain",
     "alsoIn": [],
@@ -1632,6 +1632,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -1647,7 +1648,6 @@
       "country": "Spain"
     },
     "teamSize": 3,
-    "founded": 2024,
     "id": "catalonia-jobobo",
     "country": "Spain",
     "alsoIn": [],
@@ -3386,6 +3386,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -3401,7 +3402,6 @@
       "country": "Spain"
     },
     "teamSize": 5,
-    "founded": 2020,
     "id": "catalonia-xpertopolis",
     "country": "Spain",
     "alsoIn": [],
@@ -3822,7 +3822,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.6,
+      "times": 1.7,
       "phase": "later"
     }
   },

@@ -8173,8 +8173,8 @@
     },
     "id": "techstars-starbem",
     "country": "Canada",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -8670,8 +8670,8 @@
     },
     "id": "techstars-townfolio",
     "country": "Canada",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "catalisgov.com"
@@ -10436,8 +10436,8 @@
     },
     "id": "techstars-distributedid",
     "country": "Canada",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -36141,8 +36141,8 @@
     },
     "id": "sosv-topologiq-topologiq-ai",
     "country": "Canada",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "sameAs": [
       "sosv-topologiq-topologiq-ai-2",
       "sosv-topologiq-topologiq-ai-3"
@@ -36185,8 +36185,8 @@
     },
     "id": "sosv-topologiq-topologiq-ai-2",
     "country": "Canada",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "sameAs": [
       "sosv-topologiq-topologiq-ai",
       "sosv-topologiq-topologiq-ai-3"
@@ -36229,8 +36229,8 @@
     },
     "id": "sosv-topologiq-topologiq-ai-3",
     "country": "Canada",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "sameAs": [
       "sosv-topologiq-topologiq-ai",
       "sosv-topologiq-topologiq-ai-2"
@@ -39211,10 +39211,10 @@
     },
     "id": "founderinstitute-asenion",
     "country": "Canada",
+    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "techstars-fairly-ai"
     ],
@@ -39260,10 +39260,10 @@
     },
     "id": "founderinstitute-unito",
     "country": "Canada",
+    "tagsVia": "description",
     "alsoIn": [
       "500"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "500-unito"
     ],
@@ -39310,11 +39310,11 @@
     },
     "id": "founderinstitute-fightcamp",
     "country": "Canada",
+    "tagsVia": "description",
     "alsoIn": [
       "500",
       "yc"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "yc-fightcamp",
       "500-hykso"
@@ -39362,10 +39362,10 @@
     },
     "id": "founderinstitute-bridgr",
     "country": "Canada",
+    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "techstars-bridgr"
     ]
@@ -39409,8 +39409,8 @@
     },
     "id": "founderinstitute-expedier",
     "country": "Canada",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -39453,8 +39453,8 @@
     },
     "id": "founderinstitute-intelocate",
     "country": "Canada",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -43217,14 +43217,15 @@
     "extra": {
       "country": ""
     },
-    "founded": 2022,
     "id": "cdl-draft-goal",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
-    "wikidata": "Q140673260"
+    "wikidata": "Q140673260",
+    "founded": 2022,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -46192,8 +46193,8 @@
     "extra": {
       "country": ""
     },
-    "id": "cdl-hyperlume",
     "status": "acquired",
+    "id": "cdl-hyperlume",
     "country": "Canada",
     "acquirer": "Credo",
     "acquiredYear": 2025,
@@ -50051,15 +50052,14 @@
     "extra": {
       "country": ""
     },
+    "founded": 2018,
     "id": "cdl-open-ocean-robotics",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q142263675",
-    "countryVia": "Wikidata",
-    "founded": 2018,
-    "foundedVia": "Wikidata"
+    "countryVia": "Wikidata"
   },
   {
     "source": "cdl",

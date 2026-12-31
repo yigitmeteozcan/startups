@@ -34,8 +34,8 @@
     },
     "id": "techstars-starbem",
     "country": "Canada",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -74,8 +74,8 @@
     },
     "id": "techstars-strohl-medical-technologies",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -30653,8 +30653,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 13,
-      "times": 2.5,
+      "chance": 14,
+      "times": 2.6,
       "phase": "later"
     }
   },
@@ -35670,7 +35670,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "a"
     }
   },
@@ -38739,7 +38739,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 12,
-      "times": 2.3,
+      "times": 2.2,
       "phase": "a"
     }
   },
@@ -42154,7 +42154,7 @@
     "alsoIn": [],
     "founded": 2024,
     "partner": "Nicolas Dessaigne",
-    "openRoles": 8,
+    "openRoles": 9,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -43416,8 +43416,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.6,
+      "chance": 9,
+      "times": 1.7,
       "phase": "a"
     }
   },
@@ -46062,7 +46062,7 @@
         "role": "Founder/CEO",
         "linkedin": "https://www.linkedin.com/in/davidstephenroberts/",
         "twitter": "https://x.com/DSRoberts007",
-        "bio": "Chemistry postdoc and Damon Runyon Cancer Research Fellow in Prof. Carolyn Bertozzi's lab (2022 Nobel Prize in Chemistry) at Stanford University. Next-generation scientific leader in chemical biology and glycobiology with 1900+ citations & h-index 23. Received my B.S. double major in chemistry & mathematics at UC San Diego (2016) and Ph.D. in materials chemistry & analytical chemistry at the University of Wisconsin-Madison (2023).",
+        "bio": "Chemistry postdoc and Damon Runyon Cancer Research Fellow in Prof. Carolyn Bertozzi's lab (2022 Nobel Prize in Chemistry) at Stanford University. Next-generation scientific leader in chemical biology and glycobiology with 1900+ citations & h-index 24. Received my B.S. double major in chemistry & mathematics at UC San Diego (2016) and Ph.D. in materials chemistry & analytical chemistry at the University of Wisconsin-Madison (2023).",
         "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c6458f5ddffbca7a68cf637083a86d14c9d13bfc.jpg"
       },
       {
@@ -46566,6 +46566,14 @@
       "Calliope"
     ],
     "founders": [
+      {
+        "name": "Cathleen Kuo",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/cathleenkuo/",
+        "twitter": "https://x.com/KuoCathleen",
+        "bio": "CEO of Opalite Health. Physician and AI healthcare researcher with 200+ publications. Passionate about building technology that actually moves the needle in healthcare - safer care, fewer barriers, better outcomes for everyone.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2314fc3b3dba31f8e671857149380008d1d078e3.jpg"
+      },
       {
         "name": "Alex Mehregan",
         "role": "Founder/CTO",
@@ -55939,8 +55947,8 @@
     },
     "id": "ef-scarlet",
     "country": "United Kingdom",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hello@scarlet.cc",
@@ -56055,10 +56063,10 @@
     },
     "id": "ef-chipiron",
     "country": "France",
+    "websiteVia": "Tech.eu",
     "alsoIn": [
       "eic"
     ],
-    "websiteVia": "Tech.eu",
     "sameAs": [
       "eic-chipiron"
     ],
@@ -56176,10 +56184,10 @@
     },
     "id": "ef-level-zero-health",
     "country": "United Kingdom",
+    "websiteVia": "Tech.eu",
     "alsoIn": [
       "sosv"
     ],
-    "websiteVia": "Tech.eu",
     "sameAs": [
       "sosv-level-zero-health"
     ],
@@ -56955,8 +56963,8 @@
     },
     "id": "ef-tortus",
     "country": "United Kingdom",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -57088,8 +57096,8 @@
     },
     "id": "ef-assuric",
     "country": "United Kingdom",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@assuric.com",
@@ -57300,10 +57308,10 @@
     },
     "id": "ef-squaremind",
     "country": "France",
+    "websiteVia": "Tech.eu",
     "alsoIn": [
       "eic"
     ],
-    "websiteVia": "Tech.eu",
     "sameAs": [
       "eic-squaremind"
     ],
@@ -57327,7 +57335,13 @@
         ],
         "url": "https://funding.tech.eu/deals/B97E2377-A57C-4275-A96B-E99D2ADE9E19"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "a"
+    }
   },
   {
     "source": "ef",
@@ -57529,8 +57543,8 @@
     },
     "id": "ef-asterix-health",
     "country": "United Kingdom",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -57964,8 +57978,8 @@
     },
     "id": "ef-polari-labs",
     "country": "United Kingdom",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -58167,8 +58181,8 @@
     },
     "id": "ef-juno-bio",
     "country": "United Kingdom",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -58430,8 +58444,8 @@
     },
     "id": "ef-thinksono",
     "country": "United Kingdom",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hello@thinksono.com",
@@ -58650,10 +58664,10 @@
     },
     "id": "ef-uncovr",
     "country": "France",
+    "websiteVia": "Tech.eu",
     "alsoIn": [
       "seedcamp"
     ],
-    "websiteVia": "Tech.eu",
     "sameAs": [
       "seedcamp-uncovr"
     ],
@@ -60885,7 +60899,13 @@
         ],
         "url": "https://funding.tech.eu/deals/E4F0A7CF-22ED-4BE7-AAB5-9F46375F0B77"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "early"
+    }
   },
   {
     "id": "alchemist-healthcrowd",
@@ -63747,10 +63767,10 @@
     },
     "id": "sosv-opal-therapeutics",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "techstars-opal-therapeutics"
     ],
@@ -63923,8 +63943,8 @@
     },
     "id": "sosv-innsight-technology",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "milestones": [
@@ -66149,10 +66169,12 @@
     "id": "sosv-circadia",
     "country": "United Kingdom",
     "alsoIn": [
+      "khosla",
       "villageglobal"
     ],
     "sameAs": [
-      "villageglobal-circadia"
+      "villageglobal-circadia",
+      "khosla-circadia-health"
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
@@ -66677,8 +66699,8 @@
     "wikidata": "Q140045640",
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 8,
+      "times": 1.6,
       "phase": "a"
     }
   },
@@ -69624,8 +69646,8 @@
     },
     "id": "founderinstitute-sleepup",
     "country": "Brazil",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -69669,8 +69691,8 @@
     },
     "id": "founderinstitute-essenvia",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -69714,10 +69736,10 @@
     },
     "id": "founderinstitute-endiatx",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "plugandplay"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "plugandplay-endiatx"
     ],
@@ -69781,10 +69803,10 @@
     "country": "United States",
     "acquirer": "Prima Temp",
     "acquiredYear": 2019,
+    "tagsVia": "description",
     "alsoIn": [
       "500"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "500-kindara"
     ],
@@ -69839,10 +69861,10 @@
     },
     "id": "founderinstitute-doc-doc",
     "country": "Colombia",
+    "tagsVia": "description",
     "alsoIn": [
       "500"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "500-doc-doc"
     ],
@@ -77350,87 +77372,6 @@
   },
   {
     "source": "platanus",
-    "name": "Bree",
-    "description": "Marketplace where health and wellness professionals book consulting rooms and get software for their practice.",
-    "logo": "",
-    "website": "https://bree.mx/",
-    "sourceUrl": "https://platan.us/startups/bree",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Healthcare",
-      "Marketplace"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-bree",
-    "country": "Mexico",
-    "descriptionOriginal": "Bree es un marketplace donde profesionales de salud y bienestar pueden reservar consultorio y acceder a herramientas SaaS para agilizar su práctica",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Neopausia",
-    "description": "A super app for menopause that informs, supports and treats women through the whole transition, with doctor-prescribed hormonal and non-hormonal therapy sent to their door.",
-    "logo": "",
-    "website": "https://neopausia.com",
-    "sourceUrl": "https://platan.us/startups/neopausia",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Healthcare"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-neopausia",
-    "country": "Chile",
-    "descriptionOriginal": "En Neopausia estamos creando una super app para la menopausia que busca empoderar, educar y tratar a las mujeres durante toda su transición menopáusica. Ofrecemos terapia de reemplazo hormonal y no hormonal, prescrita por médicos, respaldada por la ciencia y enviada directamente a tu puerta. El 95% de las mujeres no reciben una terapia eficaz e integral durante su menopausia y son alrededor de 42 millones de mujeres pasando por esta etapa solamente en LATAM.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
     "name": "Saludtech",
     "description": "Connects patients with health professionals through telemedicine.",
     "logo": "",
@@ -77467,86 +77408,6 @@
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Skip",
-    "description": "Book doctors and tests, buy medicines and get health costs refunded automatically by your insurer in Chile.",
-    "logo": "",
-    "website": "https://www.getskip.ai/",
-    "sourceUrl": "https://platan.us/startups/skip",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Healthcare"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/get-skip",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-skip",
-    "country": "Chile",
-    "descriptionOriginal": "Agenda horas médicas y exámenes, compra medicamentos y reembolsa todos tus gastos de salud en tu Isapre y seguro automáticamente",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Lummy",
-    "description": "Personal support for mental wellbeing, by voice or text at any hour, with guides, articles and meditations.",
-    "logo": "",
-    "website": "https://www.getlummy.com",
-    "sourceUrl": "https://platan.us/startups/telaio",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Healthcare"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-lummy",
-    "country": "Chile",
-    "descriptionOriginal": "Habla o escribe a Lummy en cualquier momento; estará siempre disponible para acompañarte. Encuentra apoyo y comprensión personalizada para tu bienestar mental. En Lummy, tendrás acompañamiento 24/7, además de guías, artículos y meditaciones para cuidar de tu salud mental.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
   {
@@ -77621,6 +77482,47 @@
   },
   {
     "source": "platanus",
+    "name": "Bree",
+    "description": "Marketplace where health and wellness professionals book consulting rooms and get software for their practice.",
+    "logo": "",
+    "website": "https://bree.mx/",
+    "sourceUrl": "https://platan.us/startups/bree",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare",
+      "Marketplace"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-bree",
+    "country": "Mexico",
+    "descriptionOriginal": "Bree es un marketplace donde profesionales de salud y bienestar pueden reservar consultorio y acceder a herramientas SaaS para agilizar su práctica",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
     "name": "Superposition Labs",
     "description": "Medical superintelligence will surpass human doctors in diagnosis and treatment. Regulation will follow due to the shortage of health professionals. The bottleneck is the infrastructure and trust layer needed to deploy it safely, We're building it now.",
     "logo": "",
@@ -77659,6 +77561,46 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "contact@superposition.company"
+  },
+  {
+    "source": "platanus",
+    "name": "Skip",
+    "description": "Book doctors and tests, buy medicines and get health costs refunded automatically by your insurer in Chile.",
+    "logo": "",
+    "website": "https://www.getskip.ai/",
+    "sourceUrl": "https://platan.us/startups/skip",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/get-skip",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-skip",
+    "country": "Chile",
+    "descriptionOriginal": "Agenda horas médicas y exámenes, compra medicamentos y reembolsa todos tus gastos de salud en tu Isapre y seguro automáticamente",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
@@ -77720,6 +77662,86 @@
     "foundersFrom": "yc-examedi",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "platanus",
+    "name": "Lummy",
+    "description": "Personal support for mental wellbeing, by voice or text at any hour, with guides, articles and meditations.",
+    "logo": "",
+    "website": "https://www.getlummy.com",
+    "sourceUrl": "https://platan.us/startups/telaio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-lummy",
+    "country": "Chile",
+    "descriptionOriginal": "Habla o escribe a Lummy en cualquier momento; estará siempre disponible para acompañarte. Encuentra apoyo y comprensión personalizada para tu bienestar mental. En Lummy, tendrás acompañamiento 24/7, además de guías, artículos y meditaciones para cuidar de tu salud mental.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Neopausia",
+    "description": "A super app for menopause that informs, supports and treats women through the whole transition, with doctor-prescribed hormonal and non-hormonal therapy sent to their door.",
+    "logo": "",
+    "website": "https://neopausia.com",
+    "sourceUrl": "https://platan.us/startups/neopausia",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Healthcare"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-neopausia",
+    "country": "Chile",
+    "descriptionOriginal": "En Neopausia estamos creando una super app para la menopausia que busca empoderar, educar y tratar a las mujeres durante toda su transición menopáusica. Ofrecemos terapia de reemplazo hormonal y no hormonal, prescrita por médicos, respaldada por la ciencia y enviada directamente a tu puerta. El 95% de las mujeres no reciben una terapia eficaz e integral durante su menopausia y son alrededor de 42 millones de mujeres pasando por esta etapa solamente en LATAM.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "baobab",
@@ -78440,6 +78462,8 @@
     "programSlugs": [
       "aef"
     ],
+    "founded": 2014,
+    "status": "public",
     "isExit": true,
     "isUnicorn": false,
     "isBCorp": false,
@@ -78465,8 +78489,6 @@
     "extra": {
       "country": "Hong Kong"
     },
-    "founded": 2014,
-    "status": "public",
     "id": "aef-prenetics",
     "country": "Hong Kong",
     "alsoIn": [
@@ -79517,7 +79539,13 @@
         ],
         "url": "https://funding.tech.eu/deals/B97E2377-A57C-4275-A96B-E99D2ADE9E19"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "a"
+    }
   },
   {
     "source": "eic",
@@ -88041,8 +88069,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.6,
+      "chance": 10,
+      "times": 1.8,
       "phase": "a"
     }
   },
@@ -88790,7 +88818,13 @@
         "step": "De Novo granted",
         "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN250046"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "later"
+    }
   },
   {
     "source": "eic",
@@ -90633,8 +90667,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2,
+      "chance": 12,
+      "times": 2.3,
       "phase": "a"
     }
   },
@@ -91339,8 +91373,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.6,
+      "chance": 10,
+      "times": 1.8,
       "phase": "later"
     }
   },
@@ -94469,7 +94503,13 @@
         ],
         "url": "https://funding.tech.eu/deals/074195FF-9007-4B7D-B347-8BB6BB0F3A31"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.6,
+      "phase": "a"
+    }
   },
   {
     "source": "eic",
@@ -96438,7 +96478,13 @@
         ],
         "url": "https://funding.tech.eu/deals/0459504B-3445-4829-8516-A855059226B9"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.8,
+      "phase": "early"
+    }
   },
   {
     "source": "eic",
@@ -120881,7 +120927,13 @@
         ],
         "url": "https://funding.tech.eu/deals/E4F0A7CF-22ED-4BE7-AAB5-9F46375F0B77"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "early"
+    }
   },
   {
     "source": "vc212",

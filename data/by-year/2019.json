@@ -7699,8 +7699,8 @@
     },
     "id": "techstars-signal",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-24"
   },
@@ -9522,8 +9522,8 @@
     },
     "id": "techstars-seek-sophie",
     "country": "Singapore",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -12460,8 +12460,8 @@
     },
     "id": "techstars-woorly",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -14168,8 +14168,8 @@
     },
     "id": "techstars-occo",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -14456,8 +14456,8 @@
     },
     "id": "techstars-missfits",
     "country": "Italy",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -15686,8 +15686,8 @@
     },
     "id": "techstars-c-log",
     "country": "Singapore",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -15832,8 +15832,8 @@
     },
     "id": "techstars-bundl-technologies",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -49512,8 +49512,8 @@
     },
     "id": "ef-alcemy",
     "country": "Germany",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@alcemy.tech",
@@ -49595,8 +49595,8 @@
     },
     "id": "ef-la-vie",
     "country": "France",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -50227,10 +50227,10 @@
     },
     "id": "ef-squaremind",
     "country": "France",
+    "websiteVia": "Tech.eu",
     "alsoIn": [
       "eic"
     ],
-    "websiteVia": "Tech.eu",
     "sameAs": [
       "eic-squaremind"
     ],
@@ -50254,7 +50254,13 @@
         ],
         "url": "https://funding.tech.eu/deals/B97E2377-A57C-4275-A96B-E99D2ADE9E19"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "a"
+    }
   },
   {
     "source": "ef",
@@ -51220,8 +51226,8 @@
     },
     "id": "ef-leakmited",
     "country": "France",
-    "alsoIn": [],
     "websiteVia": "Tech.eu",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -61138,6 +61144,7 @@
     "extra": {
       "country": ""
     },
+    "founded": 2018,
     "id": "cdl-cellfe",
     "country": "United States",
     "alsoIn": [],
@@ -61145,8 +61152,6 @@
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
     "wikidata": "Q141670213",
-    "founded": 2018,
-    "foundedVia": "Wikidata",
     "milestones": [
       {
         "kind": "grant",
@@ -63122,8 +63127,8 @@
     "extra": {
       "country": ""
     },
-    "id": "cdl-isize",
     "status": "acquired",
+    "id": "cdl-isize",
     "country": "",
     "acquirer": "Sony Interactive Entertainment",
     "acquiredYear": 2023,
@@ -64696,15 +64701,14 @@
     "extra": {
       "country": ""
     },
+    "founded": 2018,
     "id": "cdl-open-ocean-robotics",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q142263675",
-    "countryVia": "Wikidata",
-    "founded": 2018,
-    "foundedVia": "Wikidata"
+    "countryVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -68119,8 +68123,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2,
+      "chance": 8,
+      "times": 1.5,
       "phase": "later"
     }
   },
@@ -69138,7 +69142,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 19,
-      "times": 3.6,
+      "times": 3.5,
       "phase": "later"
     }
   },
@@ -70072,8 +70076,8 @@
     "countryVia": "round",
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.5,
+      "chance": 9,
+      "times": 1.6,
       "phase": "later"
     }
   },
@@ -70460,8 +70464,8 @@
     "foundedVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
-      "chance": 18,
-      "times": 3.4,
+      "chance": 15,
+      "times": 2.9,
       "phase": "later"
     }
   },
@@ -100241,7 +100245,13 @@
         "step": "De Novo granted",
         "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN250046"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "later"
+    }
   },
   {
     "source": "eic",
@@ -100839,7 +100849,13 @@
         "amountEur": 835363,
         "url": "https://cordis.europa.eu/project/id/101037419"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.6,
+      "phase": "a"
+    }
   },
   {
     "source": "eic",
@@ -101808,8 +101824,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.9,
+      "chance": 11,
+      "times": 2,
       "phase": "later"
     }
   },

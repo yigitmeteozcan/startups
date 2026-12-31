@@ -254,7 +254,13 @@
         "url": "https://funding.tech.eu/deals/4E2DA2B5-A9C1-44F5-8FFB-670EF91DDF99"
       }
     ],
-    "countryVia": "round"
+    "countryVia": "round",
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "early"
+    }
   },
   {
     "source": "surge",
@@ -983,15 +989,14 @@
     "extra": {
       "country": ""
     },
+    "founded": 2025,
     "id": "surge-ten-x-you",
     "country": "India",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q141323626",
-    "countryVia": "Wikidata",
-    "founded": 2025,
-    "foundedVia": "Wikidata"
+    "countryVia": "Wikidata"
   },
   {
     "source": "surge",
@@ -1091,15 +1096,14 @@
     "extra": {
       "country": ""
     },
+    "founded": 2023,
     "id": "surge-vault",
     "country": "United Arab Emirates",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
-    "wikidata": "Q141807176",
-    "founded": 2023,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q141807176"
   },
   {
     "source": "surge",

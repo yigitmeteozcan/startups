@@ -2238,8 +2238,8 @@
     },
     "id": "sosv-topologiq-topologiq-ai",
     "country": "Canada",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "sameAs": [
       "sosv-topologiq-topologiq-ai-2",
       "sosv-topologiq-topologiq-ai-3"
@@ -2282,8 +2282,8 @@
     },
     "id": "sosv-topologiq-topologiq-ai-2",
     "country": "Canada",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "sameAs": [
       "sosv-topologiq-topologiq-ai",
       "sosv-topologiq-topologiq-ai-3"
@@ -2326,8 +2326,8 @@
     },
     "id": "sosv-topologiq-topologiq-ai-3",
     "country": "Canada",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "sameAs": [
       "sosv-topologiq-topologiq-ai",
       "sosv-topologiq-topologiq-ai-2"
@@ -2370,8 +2370,8 @@
     },
     "id": "sosv-halltech-b-v",
     "country": "Netherlands",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "halltech.com",
@@ -2414,10 +2414,10 @@
     },
     "id": "sosv-vision-iv",
     "country": "Japan",
+    "tagsVia": "description",
     "alsoIn": [
       "plugandplay"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "plugandplay-vision-iv"
     ],
@@ -2461,8 +2461,8 @@
     },
     "id": "sosv-tessellate2d",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -3063,6 +3063,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -3078,7 +3079,6 @@
       "country": "Spain"
     },
     "teamSize": 4,
-    "founded": 2024,
     "id": "catalonia-aiquos",
     "country": "Spain",
     "alsoIn": [],
@@ -3199,7 +3199,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -3239,6 +3238,7 @@
       ]
     },
     "teamSize": 13,
+    "founded": 2020,
     "id": "catalonia-deep-detection",
     "country": "Spain",
     "alsoIn": [],
@@ -3484,7 +3484,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -3518,6 +3517,7 @@
         }
       ]
     },
+    "founded": 2023,
     "id": "catalonia-lace-lithography",
     "country": "Spain",
     "alsoIn": [],
@@ -3558,7 +3558,7 @@
     "wikidata": "Q138786947",
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
+      "chance": 8,
       "times": 1.6,
       "phase": "a"
     }
@@ -3715,6 +3715,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -3730,7 +3731,6 @@
       "country": "Spain"
     },
     "teamSize": 6,
-    "founded": 2025,
     "id": "catalonia-pulsensing",
     "country": "Spain",
     "alsoIn": [],
@@ -4308,8 +4308,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 21,
-      "times": 3.8,
+      "chance": 19,
+      "times": 3.5,
       "phase": "later"
     }
   },
@@ -6466,8 +6466,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.5,
+      "chance": 10,
+      "times": 1.8,
       "phase": "early"
     }
   },
@@ -7173,7 +7173,13 @@
         ],
         "url": "https://funding.tech.eu/deals/174186DB-C683-473A-9788-D610B95A2250"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "early"
+    }
   },
   {
     "source": "eic",

@@ -341,9 +341,8 @@
     "extra": {
       "country": "United States"
     },
-    "founded": 2007,
-    "status": "acquired",
     "id": "indexventures-factual",
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -354,7 +353,9 @@
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "foursquare.com",
-    "wikidata": "Q5428815"
+    "wikidata": "Q5428815",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "indexventures",
@@ -596,9 +597,8 @@
     "extra": {
       "country": "United States"
     },
-    "founded": 2012,
-    "status": "acquired",
     "id": "indexventures-lever",
+    "status": "acquired",
     "country": "United States",
     "acquirer": "Employ",
     "acquiredYear": 2022,
@@ -611,7 +611,9 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "wikidata": "Q22077774"
+    "wikidata": "Q22077774",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "indexventures",
@@ -1238,8 +1240,8 @@
     "extra": {
       "country": "United States"
     },
-    "status": "acquired",
     "id": "indexventures-squarespace",
+    "status": "acquired",
     "country": "United States",
     "acquirer": "Permira",
     "acquiredYear": 2024,
@@ -1347,8 +1349,9 @@
     "extra": {
       "country": "Denmark"
     },
-    "id": "indexventures-trustpilot",
+    "founded": 2007,
     "status": "public",
+    "id": "indexventures-trustpilot",
     "country": "Denmark",
     "alsoIn": [
       "northzone"
@@ -1356,9 +1359,7 @@
     "sameAs": [
       "northzone-trustpilot"
     ],
-    "wikidata": "Q7848226",
-    "founded": 2007,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q7848226"
   },
   {
     "source": "imec",

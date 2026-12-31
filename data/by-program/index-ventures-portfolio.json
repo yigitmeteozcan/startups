@@ -236,7 +236,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.6,
+      "times": 1.7,
       "phase": "a"
     }
   },
@@ -1439,8 +1439,8 @@
     "extra": {
       "country": ""
     },
-    "status": "acquired",
     "id": "indexventures-augment",
+    "status": "acquired",
     "country": "United States",
     "acquirer": "Harness",
     "acquiredYear": 2026,
@@ -1497,15 +1497,14 @@
     "extra": {
       "country": "United States"
     },
-    "id": "indexventures-aurora",
+    "founded": 2017,
     "status": "public",
+    "id": "indexventures-aurora",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q101606525",
-    "founded": 2017,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q101606525"
   },
   {
     "source": "indexventures",
@@ -2111,9 +2110,8 @@
     "extra": {
       "country": ""
     },
-    "founded": 2017,
-    "status": "acquired",
     "id": "indexventures-bird",
+    "status": "acquired",
     "country": "United States",
     "acquirer": "Third Lane Mobility",
     "acquiredYear": 2024,
@@ -2123,7 +2121,9 @@
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hello@bird.co",
     "wikidata": "Q55639320",
-    "countryVia": "Wikidata"
+    "countryVia": "Wikidata",
+    "founded": 2017,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "indexventures",
@@ -4905,8 +4905,8 @@
     "wikidata": "Q43968444",
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.2,
+      "chance": 10,
+      "times": 1.9,
       "phase": "later"
     }
   },
@@ -5047,8 +5047,9 @@
     "extra": {
       "country": "United Kingdom"
     },
-    "id": "indexventures-deliveroo",
+    "founded": 2013,
     "status": "acquired",
+    "id": "indexventures-deliveroo",
     "country": "United Kingdom",
     "acquirer": "DoorDash",
     "acquiredYear": 2025,
@@ -5056,9 +5057,7 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q22000919",
-    "founded": 2013,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q22000919"
   },
   {
     "source": "indexventures",
@@ -5590,7 +5589,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 1.8,
+      "times": 1.9,
       "phase": "a"
     }
   },
@@ -6052,9 +6051,8 @@
     "extra": {
       "country": "United States"
     },
-    "founded": 2007,
-    "status": "acquired",
     "id": "indexventures-factual",
+    "status": "acquired",
     "country": "United States",
     "alsoIn": [
       "a16z"
@@ -6065,7 +6063,9 @@
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "foursquare.com",
-    "wikidata": "Q5428815"
+    "wikidata": "Q5428815",
+    "founded": 2007,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "indexventures",
@@ -7059,6 +7059,7 @@
     "extra": {
       "country": "United States"
     },
+    "founded": 2015,
     "id": "indexventures-goat",
     "country": "United States",
     "alsoIn": [
@@ -7067,9 +7068,7 @@
     "sameAs": [
       "svangel-goat"
     ],
-    "wikidata": "Q109544635",
-    "founded": 2015,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q109544635"
   },
   {
     "source": "indexventures",
@@ -7331,8 +7330,8 @@
     "countryVia": "round",
     "raiseSoon": {
       "months": 6,
-      "chance": 13,
-      "times": 2.4,
+      "chance": 14,
+      "times": 2.5,
       "phase": "later"
     }
   },
@@ -7442,14 +7441,15 @@
     "extra": {
       "country": ""
     },
-    "founded": 2023,
     "id": "indexventures-harmonic",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q137408940",
-    "countryVia": "Wikidata"
+    "countryVia": "Wikidata",
+    "founded": 2023,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "indexventures",
@@ -7819,7 +7819,13 @@
         ],
         "url": "https://funding.tech.eu/deals/D15C05F3-5B37-497E-A293-F3A0EA95853A"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "early"
+    }
   },
   {
     "source": "indexventures",
@@ -8917,9 +8923,8 @@
     "extra": {
       "country": "United States"
     },
-    "founded": 2012,
-    "status": "acquired",
     "id": "indexventures-lever",
+    "status": "acquired",
     "country": "United States",
     "acquirer": "Employ",
     "acquiredYear": 2022,
@@ -8932,7 +8937,9 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "wikidata": "Q22077774"
+    "wikidata": "Q22077774",
+    "founded": 2012,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "indexventures",
@@ -10227,7 +10234,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.6,
+      "times": 1.7,
       "phase": "later"
     }
   },
@@ -10565,8 +10572,8 @@
     "countryVia": "round",
     "raiseSoon": {
       "months": 6,
-      "chance": 15,
-      "times": 2.8,
+      "chance": 14,
+      "times": 2.5,
       "phase": "a"
     }
   },
@@ -11458,7 +11465,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 12,
-      "times": 2.3,
+      "times": 2.2,
       "phase": "a"
     }
   },
@@ -12875,7 +12882,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 19,
-      "times": 3.6,
+      "times": 3.5,
       "phase": "later"
     }
   },
@@ -14639,8 +14646,8 @@
     "extra": {
       "country": "United States"
     },
-    "status": "acquired",
     "id": "indexventures-squarespace",
+    "status": "acquired",
     "country": "United States",
     "acquirer": "Permira",
     "acquiredYear": 2024,
@@ -15828,8 +15835,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.6,
+      "chance": 10,
+      "times": 1.9,
       "phase": "later"
     }
   },
@@ -16139,8 +16146,9 @@
     "extra": {
       "country": "Denmark"
     },
-    "id": "indexventures-trustpilot",
+    "founded": 2007,
     "status": "public",
+    "id": "indexventures-trustpilot",
     "country": "Denmark",
     "alsoIn": [
       "northzone"
@@ -16148,9 +16156,7 @@
     "sameAs": [
       "northzone-trustpilot"
     ],
-    "wikidata": "Q7848226",
-    "founded": 2007,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q7848226"
   },
   {
     "source": "indexventures",
@@ -16867,8 +16873,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.6,
+      "chance": 10,
+      "times": 1.8,
       "phase": "later"
     }
   },

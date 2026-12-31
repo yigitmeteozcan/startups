@@ -4,10 +4,10 @@ _Auto-generated from the dataset on 2026-12-31._
 
 | Metric | Count |
 |---|---|
-| Startups | **37,765** |
-| Portfolio entries (a startup in two accelerators has two) | **41,198** |
+| Startups | **37,771** |
+| Portfolio entries (a startup in two accelerators has two) | **41,204** |
 | 🦄 Unicorns ($1B+) | **427** |
-| 💰 Exits | **3947** |
+| 💰 Exits | **3946** |
 | 🌱 B Corps | **29** |
 | 👤 Founder profiles | **25,634** |
 | Current session | **0** |
@@ -19,7 +19,7 @@ _Auto-generated from the dataset on 2026-12-31._
 | yc | 6,475 |
 | plugandplay | 5,668 |
 | techstars | 5,208 |
-| catalonia | 2,467 |
+| catalonia | 2,462 |
 | 500 | 2,244 |
 | eic | 2,215 |
 | sbir | 2,128 |
@@ -50,9 +50,9 @@ _Auto-generated from the dataset on 2026-12-31._
 | svangel | 162 |
 | surge | 149 |
 | northzone | 143 |
+| khosla | 126 |
 | astanahub | 122 |
 | kworks | 118 |
-| khosla | 115 |
 | lonca | 110 |
 | founderinstitute | 101 |
 | platanus | 93 |
@@ -104,11 +104,11 @@ _Auto-generated from the dataset on 2026-12-31._
 ```
 
 ## Top countries
-1. **United States** — 16604
+1. **United States** — 16607
 2. **Japan** — 3135
-3. **Spain** — 2943
+3. **Spain** — 2938
 4. **Turkey** — 2176
-5. **United Kingdom** — 1798
+5. **United Kingdom** — 1799
 6. **France** — 1342
 7. **Canada** — 1243
 8. **Germany** — 821
@@ -139,7 +139,7 @@ _Auto-generated from the dataset on 2026-12-31._
 
 ## Top programs
 1. **Plug and Play** — 5668
-2. **Barcelona & Catalonia Startup Hub** — 2467
+2. **Barcelona & Catalonia Startup Hub** — 2462
 3. **US SBIR awards** — 2128
 4. **500 Global** — 1403
 5. **SME Instrument Phase 2** — 1150
@@ -155,21 +155,21 @@ _Auto-generated from the dataset on 2026-12-31._
 15. **YC Winter 2022** — 401
 
 ## Top industries
-1. **AI** — 4863
+1. **AI** — 4860
 2. **Fintech** — 3683
 3. **SaaS** — 2513
 4. **Healthcare** — 1972
 5. **Artificial intelligence and machine learning** — 1686
 6. **Consumer** — 1461
-7. **Data** — 1305
+7. **Data** — 1302
 8. **Mobile** — 1250
-9. **Healthtech** — 1245
-10. **E-commerce** — 1193
+9. **Healthtech** — 1244
+10. **E-commerce** — 1194
 11. **Climate** — 1072
 12. **Health** — 963
 13. **Developer Tools** — 961
 14. **Industrials** — 875
-15. **B2B Software** — 844
+15. **B2B Software** — 843
 16. **Manufacturing** — 839
 17. **Energy** — 834
 18. **Infrastructure** — 801

@@ -326,7 +326,13 @@
         ],
         "url": "https://funding.tech.eu/deals/B97E2377-A57C-4275-A96B-E99D2ADE9E19"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "a"
+    }
   },
   {
     "source": "eic",
@@ -2959,13 +2965,7 @@
         ],
         "url": "https://funding.tech.eu/deals/386DA40B-F6D3-422E-B6D6-781BAE769402"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 9,
-      "times": 1.6,
-      "phase": "later"
-    }
+    ]
   },
   {
     "source": "eic",
@@ -3465,8 +3465,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 8,
+      "times": 1.6,
       "phase": "later"
     }
   },
@@ -6223,8 +6223,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.3,
+      "chance": 14,
+      "times": 2.6,
       "phase": "later"
     }
   },
@@ -6897,8 +6897,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.8,
+      "chance": 9,
+      "times": 1.7,
       "phase": "later"
     }
   },
@@ -10088,7 +10088,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 11,
-      "times": 2.1,
+      "times": 2,
       "phase": "later"
     }
   },
@@ -13217,8 +13217,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.7,
+      "chance": 10,
+      "times": 1.9,
       "phase": "later"
     }
   },
@@ -13668,8 +13668,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.3,
+      "chance": 11,
+      "times": 2.1,
       "phase": "later"
     }
   },
@@ -14631,7 +14631,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 16,
-      "times": 2.9,
+      "times": 3,
       "phase": "later"
     }
   },
@@ -20242,8 +20242,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2,
+      "chance": 12,
+      "times": 2.2,
       "phase": "early"
     }
   },
@@ -25352,8 +25352,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.6,
+      "chance": 10,
+      "times": 1.8,
       "phase": "a"
     }
   },
@@ -27170,7 +27170,13 @@
         "step": "De Novo granted",
         "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN250046"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.7,
+      "phase": "later"
+    }
   },
   {
     "source": "eic",
@@ -30464,8 +30470,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2,
+      "chance": 10,
+      "times": 1.8,
       "phase": "later"
     }
   },
@@ -31470,8 +31476,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 18,
-      "times": 3.4,
+      "chance": 20,
+      "times": 3.6,
       "phase": "later"
     }
   },
@@ -32033,8 +32039,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2,
+      "chance": 12,
+      "times": 2.3,
       "phase": "a"
     }
   },
@@ -33093,8 +33099,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
-      "times": 1.5,
+      "chance": 10,
+      "times": 1.8,
       "phase": "early"
     }
   },
@@ -33800,7 +33806,13 @@
         "step": "Horizon Europe",
         "url": "https://cordis.europa.eu/project/id/101081441"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.6,
+      "phase": "a"
+    }
   },
   {
     "source": "eic",
@@ -33907,7 +33919,13 @@
         "amountEur": 50000,
         "url": "https://cordis.europa.eu/project/id/876049"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.5,
+      "phase": "later"
+    }
   },
   {
     "source": "eic",
@@ -34246,8 +34264,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.6,
+      "chance": 10,
+      "times": 1.8,
       "phase": "later"
     }
   },
@@ -36705,7 +36723,13 @@
     ],
     "wikidata": "Q109017103",
     "founded": 2018,
-    "foundedVia": "Wikidata"
+    "foundedVia": "Wikidata",
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "later"
+    }
   },
   {
     "source": "eic",
@@ -37818,7 +37842,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "later"
     }
   },
@@ -38452,8 +38476,8 @@
     "foundedVia": "Wikidata",
     "raiseSoon": {
       "months": 6,
-      "chance": 15,
-      "times": 2.7,
+      "chance": 18,
+      "times": 3.4,
       "phase": "later"
     }
   },
@@ -39426,7 +39450,13 @@
         "amountEur": 851250,
         "url": "https://cordis.europa.eu/project/id/899544"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "a"
+    }
   },
   {
     "source": "eic",
@@ -39946,7 +39976,13 @@
         ],
         "url": "https://funding.tech.eu/deals/174186DB-C683-473A-9788-D610B95A2250"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 9,
+      "times": 1.6,
+      "phase": "early"
+    }
   },
   {
     "source": "eic",
@@ -40612,7 +40648,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 1.8,
+      "times": 1.9,
       "phase": "a"
     }
   },
@@ -43003,8 +43039,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 21,
-      "times": 3.9,
+      "chance": 19,
+      "times": 3.5,
       "phase": "later"
     }
   },
@@ -43371,7 +43407,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 10,
-      "times": 1.8,
+      "times": 1.9,
       "phase": "early"
     }
   },
@@ -44078,13 +44114,7 @@
         "amountEur": 932400,
         "url": "https://cordis.europa.eu/project/id/101134997"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.5,
-      "phase": "a"
-    }
+    ]
   },
   {
     "source": "eic",
@@ -45131,7 +45161,13 @@
         ],
         "url": "https://funding.tech.eu/deals/074195FF-9007-4B7D-B347-8BB6BB0F3A31"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.6,
+      "phase": "a"
+    }
   },
   {
     "source": "eic",
@@ -46388,7 +46424,7 @@
     "raiseSoon": {
       "months": 6,
       "chance": 9,
-      "times": 1.7,
+      "times": 1.6,
       "phase": "later"
     }
   },
@@ -48068,8 +48104,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 9,
-      "times": 1.6,
+      "chance": 10,
+      "times": 1.9,
       "phase": "a"
     }
   },
@@ -50045,7 +50081,13 @@
         "amountEur": 835363,
         "url": "https://cordis.europa.eu/project/id/101037419"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 8,
+      "times": 1.6,
+      "phase": "a"
+    }
   },
   {
     "source": "eic",
@@ -51101,7 +51143,7 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 8,
+      "chance": 9,
       "times": 1.6,
       "phase": "a"
     }
@@ -51238,13 +51280,7 @@
         ],
         "url": "https://funding.tech.eu/deals/E6A672CA-3139-4609-B04F-D833B8333078"
       }
-    ],
-    "raiseSoon": {
-      "months": 6,
-      "chance": 8,
-      "times": 1.6,
-      "phase": "early"
-    }
+    ]
   },
   {
     "source": "eic",
@@ -53663,8 +53699,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.9,
+      "chance": 9,
+      "times": 1.7,
       "phase": "a"
     }
   },
@@ -54318,7 +54354,13 @@
         ],
         "url": "https://funding.tech.eu/deals/0459504B-3445-4829-8516-A855059226B9"
       }
-    ]
+    ],
+    "raiseSoon": {
+      "months": 6,
+      "chance": 10,
+      "times": 1.8,
+      "phase": "early"
+    }
   },
   {
     "source": "eic",
@@ -59633,8 +59675,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 11,
-      "times": 2,
+      "chance": 10,
+      "times": 1.9,
       "phase": "later"
     }
   },
@@ -69026,8 +69068,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.2,
+      "chance": 14,
+      "times": 2.6,
       "phase": "later"
     }
   },
@@ -96826,8 +96868,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 12,
-      "times": 2.2,
+      "chance": 13,
+      "times": 2.5,
       "phase": "later"
     }
   },
@@ -111445,8 +111487,8 @@
     ],
     "raiseSoon": {
       "months": 6,
-      "chance": 10,
-      "times": 1.9,
+      "chance": 11,
+      "times": 2,
       "phase": "later"
     }
   },
