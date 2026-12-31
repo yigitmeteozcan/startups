@@ -4517,8 +4517,8 @@
     },
     "id": "techstars-school-space",
     "country": "United Kingdom",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -9473,8 +9473,8 @@
     },
     "id": "techstars-skindays",
     "country": "United Kingdom",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -12589,8 +12589,8 @@
     },
     "id": "techstars-tryum",
     "country": "United Kingdom",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "techstars",
@@ -14092,8 +14092,8 @@
     },
     "id": "techstars-op3nvoice",
     "country": "United Kingdom",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "techstars",
@@ -14711,8 +14711,8 @@
     },
     "id": "techstars-inspire-me-korea",
     "country": "United Kingdom",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "techstars",
@@ -32015,6 +32015,70 @@
   },
   {
     "source": "yc",
+    "name": "Lamb Labs",
+    "description": "Lightning fast chips with hardcoded AI models",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c5ba47505a760393e85b91acdb4b3933cf8df0a7.png",
+    "website": "http://lamb-labs.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/lamb-labs",
+    "location": "London, England, United Kingdom",
+    "region": "United Kingdom",
+    "subregion": "",
+    "tags": [
+      "Hardware",
+      "Semiconductors",
+      "AI"
+    ],
+    "year": 2026,
+    "program": "YC Summer 2026",
+    "programSlugs": [
+      "yc-summer-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "isHiring": true,
+    "stage": "Early",
+    "formerNames": [
+      "LAMb Intelligence"
+    ],
+    "founders": [
+      {
+        "name": "Niki Kotecha",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/niki-kotecha/",
+        "twitter": "https://x.com/KotechaNiki",
+        "bio": "Founder at Lamb Labs. AI PhD at Imperial College London + I-X Scholar. MEng/BA in Engineering from University of Cambridge. Alan Turing Institute Global Fellowship and 160+ citations",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9d7169b597815c0e4b02ff12606c162b4c12432b.jpg"
+      },
+      {
+        "name": "Thomas Lanning",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/thomas-lanning/",
+        "bio": "Founder at Lamb Labs. Masters in Mathematical and Theoretical Physics from Oxford. Top of his class in undergraduate at Edinburgh University. (Re)discovered the Higgs-boson using ML and CERN data.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/aadf202207708e0feff18ade84592a81efb19f2f.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/lamb-labs",
+      "twitter": "https://x.com/LambLabs",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "id": "yc-lamb-labs",
+    "country": "United Kingdom",
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Tyler Bosmeny",
+    "openRoles": 3,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "contact@lamb-labs.com"
+  },
+  {
+    "source": "yc",
     "name": "PRINCEPS",
     "description": "AI-native insurance company for the compute economy",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8face6fd127a729a79aa67ef1d9e4669f91060ab.png",
@@ -40795,10 +40859,10 @@
     },
     "id": "ef-polyai",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [
       "khosla"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "khosla-poly-ai"
     ],
@@ -41039,10 +41103,10 @@
     },
     "id": "ef-nivoda",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [
       "northzone"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "northzone-nivoda"
     ],
@@ -41320,8 +41384,8 @@
     },
     "id": "ef-open-cosmos",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -41495,8 +41559,8 @@
     },
     "id": "ef-opply",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -41622,10 +41686,10 @@
     },
     "id": "ef-omnea",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [
       "pointnine"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "pointnine-omnea"
     ],
@@ -41759,8 +41823,8 @@
     },
     "id": "ef-scarlet",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hello@scarlet.cc",
@@ -41826,8 +41890,8 @@
     },
     "id": "ef-cloudnc",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "cloudnc.com",
@@ -41944,8 +42008,8 @@
     },
     "id": "ef-mimica",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@mimica.ai",
@@ -42163,8 +42227,8 @@
     },
     "id": "ef-genie-ai",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -42345,8 +42409,8 @@
     },
     "id": "ef-magdrive",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -42432,10 +42496,10 @@
     },
     "id": "ef-scope",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [
       "indexventures"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "indexventures-scope"
     ],
@@ -42711,8 +42775,8 @@
     },
     "id": "ef-converge",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -42779,10 +42843,10 @@
     },
     "id": "ef-tuza",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [
       "northzone"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "northzone-tuza"
     ],
@@ -43099,10 +43163,10 @@
     },
     "id": "ef-level-zero-health",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [
       "sosv"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "sosv-level-zero-health"
     ],
@@ -43166,8 +43230,8 @@
     },
     "id": "ef-pact",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -43344,11 +43408,11 @@
     },
     "id": "ef-circuit-mind",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [
       "cdl",
       "plugandplay"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "plugandplay-circuit-mind",
       "cdl-circuit-mind-limited"
@@ -43459,8 +43523,8 @@
     },
     "id": "ef-lenkie",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -43519,8 +43583,8 @@
     },
     "id": "ef-ameba",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@ameba.ai",
@@ -43721,8 +43785,8 @@
     },
     "id": "ef-fluent",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -43920,11 +43984,11 @@
     },
     "id": "ef-nodes-links",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [
       "cdl",
       "seedcamp"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "cdl-nodes-links",
       "seedcamp-nodes-and-links"
@@ -44454,8 +44518,8 @@
     },
     "id": "ef-tracelight",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -44723,8 +44787,8 @@
     },
     "id": "ef-plumerai",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -44789,8 +44853,8 @@
     },
     "id": "ef-callosum",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "contact@callosum.com",
@@ -44967,10 +45031,10 @@
     },
     "id": "ef-wexler",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [
       "seedcamp"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "seedcamp-wexler"
     ],
@@ -45096,8 +45160,8 @@
     },
     "id": "ef-the-compression-company",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -45158,8 +45222,8 @@
     },
     "id": "ef-biographica",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -45230,8 +45294,8 @@
     },
     "id": "ef-briefcase",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -45302,8 +45366,8 @@
     },
     "id": "ef-asymmetric-security",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "contact@asymmetricsecurity.com",
@@ -45557,8 +45621,8 @@
     },
     "id": "ef-tortus",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -45913,8 +45977,8 @@
     },
     "id": "ef-assuric",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@assuric.com",
@@ -46542,10 +46606,10 @@
     },
     "id": "ef-seamflow",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [
       "northzone"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "northzone-seamflow"
     ],
@@ -46948,8 +47012,8 @@
     },
     "id": "ef-mutable-tactics",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -47013,8 +47077,8 @@
     },
     "id": "ef-helmguard-ai",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -47538,8 +47602,8 @@
     },
     "id": "ef-asterix-health",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -48131,8 +48195,8 @@
     },
     "id": "ef-agilerl",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -48291,8 +48355,8 @@
     },
     "id": "ef-polari-labs",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -48504,8 +48568,8 @@
     },
     "id": "ef-juno-bio",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -49099,8 +49163,8 @@
     },
     "id": "ef-pharosyn",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -49406,8 +49470,8 @@
     },
     "id": "ef-messium",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -49523,8 +49587,8 @@
     },
     "id": "ef-thinksono",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hello@thinksono.com",
@@ -49748,8 +49812,8 @@
     },
     "id": "ef-a-b-smart-materials",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -51023,8 +51087,8 @@
     },
     "id": "ef-the-bland-company",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hello@theblandcompany.co",
@@ -51768,8 +51832,8 @@
     },
     "id": "ef-fit-collective",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "maeve-ai.com",
@@ -62285,13 +62349,12 @@
     "extra": {
       "city": "Silicon Valley",
       "state_province": "California",
-      "country": "United Kingdom",
-      "track": "Global Overseas Acceleration & Learning (GOAL)"
+      "country": "United Kingdom"
     },
     "id": "plugandplay-unbound",
     "country": "United Kingdom",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "unbound.hubspot.com",
@@ -62595,8 +62658,8 @@
     },
     "id": "plugandplay-panda-surgical",
     "country": "United Kingdom",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -62641,8 +62704,8 @@
     },
     "id": "sosv-zenithon",
     "country": "United Kingdom",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "rounds": [
       {
         "date": "2026-09-30",
@@ -62698,8 +62761,8 @@
     },
     "id": "sosv-navlive",
     "country": "United Kingdom",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -66730,8 +66793,8 @@
     },
     "id": "founderinstitute-oddbox",
     "country": "United Kingdom",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -66795,8 +66858,8 @@
     },
     "id": "founderinstitute-slip",
     "country": "United Kingdom",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -66860,8 +66923,8 @@
     },
     "id": "founderinstitute-finverity",
     "country": "United Kingdom",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -66928,8 +66991,8 @@
     },
     "id": "founderinstitute-needi",
     "country": "United Kingdom",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "needigifts.com",

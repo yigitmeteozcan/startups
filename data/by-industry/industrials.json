@@ -1790,8 +1790,8 @@
     },
     "id": "techstars-machinery-partner",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -5021,8 +5021,8 @@
     },
     "id": "techstars-protoexchange",
     "country": "United States",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "techstars",
@@ -5305,8 +5305,8 @@
     },
     "id": "techstars-matter-io",
     "country": "United States",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "techstars",
@@ -5550,8 +5550,8 @@
     },
     "id": "techstars-danger-awesome",
     "country": "United States",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "techstars",
@@ -22486,7 +22486,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 3,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "formerNames": [
       "ReAgentAI",
@@ -22529,6 +22529,7 @@
     "alsoIn": [],
     "founded": 2023,
     "partner": "Jared Friedman",
+    "openRoles": 1,
     "latestNews": {
       "title": "Yoneda Labs raises $4M to build the 'OpenAI for chemistry' | VentureBeat",
       "url": "https://venturebeat.com/ai/yoneda-labs-raises-4m-from-khosla-ventures-to-build-the-openai-for-chemistry/",
@@ -27268,7 +27269,7 @@
   {
     "source": "yc",
     "name": "Prox",
-    "description": "Robotics deployment for critical industries.",
+    "description": "We're building US-made actuators for robots.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/98f30fc74152325f6e0cd4158a192d0c292aefd1.png",
     "website": "https://useprox.com",
     "sourceUrl": "https://www.ycombinator.com/companies/prox",
@@ -27400,7 +27401,7 @@
   {
     "source": "yc",
     "name": "Wye Power",
-    "description": "AI-Enabled Power Equipment Manufacturer",
+    "description": "The Modern Power Equipment Supplier",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/7a8eeae9079ae55d422877a5ef89e29c35e1d2e1.png",
     "website": "https://wyepower.co",
     "sourceUrl": "https://www.ycombinator.com/companies/wye-power",
@@ -27411,10 +27412,11 @@
       "Industrials",
       "Manufacturing and Robotics",
       "Hardware",
-      "Robotics",
       "Supply Chain",
+      "Energy",
       "Infrastructure",
-      "AI"
+      "AI",
+      "Robotics"
     ],
     "year": 2025,
     "program": "YC Summer 2025",
@@ -35322,8 +35324,8 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/51bcabfa16bc955e9ce96986bcffa07d33aea4b7.png",
     "website": "https://hilstart.io/",
     "sourceUrl": "https://www.ycombinator.com/companies/hilstart",
-    "location": "San Francisco, CA, USA",
-    "region": "United States of America",
+    "location": "Auckland, New Zealand",
+    "region": "New Zealand",
     "subregion": "",
     "tags": [
       "Industrials",
@@ -35382,7 +35384,7 @@
     },
     "extra": {},
     "id": "yc-hilstart",
-    "country": "United States",
+    "country": "New Zealand",
     "alsoIn": [],
     "partner": "Jared Friedman",
     "websiteStatus": "ok",
@@ -36523,8 +36525,8 @@
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/dcac201e21fa70f9b3a8a1b827c8fd7759c25920.png",
     "website": "https://skymerse.com",
     "sourceUrl": "https://www.ycombinator.com/companies/skymerse",
-    "location": "San Francisco, CA, USA",
-    "region": "United States of America",
+    "location": "Warsaw, Masovian Voivodeship, Poland",
+    "region": "Poland",
     "subregion": "",
     "tags": [
       "Industrials",
@@ -36563,7 +36565,7 @@
     },
     "extra": {},
     "id": "yc-skymerse",
-    "country": "United States",
+    "country": "Poland",
     "alsoIn": [],
     "founded": 2025,
     "partner": "Gustaf Alstromer",
@@ -42003,9 +42005,9 @@
     "firstSeen": "2026-11-26",
     "country": "Australia",
     "alsoIn": [],
+    "newSince": "2026-11-26",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "newSince": "2026-11-26"
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "antler",
@@ -46050,13 +46052,12 @@
     "extra": {
       "city": "Silicon Valley",
       "state_province": "California",
-      "country": "South Korea",
-      "track": "Global Overseas Acceleration & Learning (GOAL)"
+      "country": "South Korea"
     },
     "id": "plugandplay-refiyu-co-ltd",
     "country": "South Korea",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "nameOriginal": "Refiyu Co., Ltd."
@@ -46093,13 +46094,12 @@
     "extra": {
       "city": "Silicon Valley",
       "state_province": "California",
-      "country": "South Korea",
-      "track": "Global Overseas Acceleration & Learning (GOAL)"
+      "country": "South Korea"
     },
     "id": "plugandplay-e-chem-solution-co-ltd",
     "country": "South Korea",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "nameOriginal": "E&Chem Solution Co., Ltd."
@@ -46136,13 +46136,12 @@
     "extra": {
       "city": "Silicon Valley",
       "state_province": "California",
-      "country": "Croatia",
-      "track": "Global Overseas Acceleration & Learning (GOAL)"
+      "country": "Croatia"
     },
     "id": "plugandplay-mod-ing-protosfera-d-o-o",
     "country": "Croatia",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@mod-ing.com"
@@ -46179,13 +46178,12 @@
     "extra": {
       "city": "Tokyo",
       "state_province": "Japan",
-      "country": "Japan",
-      "track": "Global Overseas Acceleration & Learning (GOAL)"
+      "country": "Japan"
     },
     "id": "plugandplay-deepx",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -46221,13 +46219,12 @@
     "extra": {
       "city": "Tokyo",
       "state_province": "Japan",
-      "country": "Japan",
-      "track": "Global Overseas Acceleration & Learning (GOAL)"
+      "country": "Japan"
     },
     "id": "plugandplay-monorevo",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -46266,8 +46263,8 @@
     },
     "id": "plugandplay-keiwa",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q138339907"
@@ -46307,8 +46304,8 @@
     },
     "id": "plugandplay-japan-pure-chemical",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -46348,8 +46345,8 @@
     },
     "id": "plugandplay-3dc",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -46388,8 +46385,8 @@
     },
     "id": "plugandplay-soken-chemical-engineering",
     "country": "Japan",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "plugandplay",
@@ -46426,8 +46423,8 @@
     },
     "id": "plugandplay-neubrex",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -46466,8 +46463,8 @@
     },
     "id": "plugandplay-kyusyu-nanotec-optics",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -46506,8 +46503,8 @@
     },
     "id": "plugandplay-s-lab-co",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q141814475"
@@ -46547,8 +46544,8 @@
     },
     "id": "plugandplay-interlocus",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -46584,13 +46581,12 @@
     "extra": {
       "city": "Tokyo",
       "state_province": "Japan",
-      "country": "Taiwan",
-      "track": "Global Overseas Acceleration & Learning (GOAL)"
+      "country": "Taiwan"
     },
     "id": "plugandplay-tac-dynamics",
     "country": "Taiwan",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "plugandplay",
@@ -46624,15 +46620,14 @@
     "extra": {
       "city": "Tokyo",
       "state_province": "Japan",
-      "country": "Japan",
-      "track": "Global Overseas Acceleration & Learning (GOAL)"
+      "country": "Japan"
     },
     "id": "plugandplay-vision-iv",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [
       "sosv"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "sosv-vision-iv"
     ],
@@ -46670,13 +46665,12 @@
     "extra": {
       "city": "Silicon Valley",
       "state_province": "California",
-      "country": "South Korea",
-      "track": "Global Overseas Acceleration & Learning (GOAL)"
+      "country": "South Korea"
     },
     "id": "plugandplay-fabricduct",
     "country": "South Korea",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "sales@fabricduct.kr"
@@ -46716,8 +46710,8 @@
     },
     "id": "sosv-rb-ware",
     "country": "South Korea",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -46757,10 +46751,10 @@
     },
     "id": "sosv-vision-iv",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [
       "plugandplay"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "plugandplay-vision-iv"
     ],
@@ -46810,10 +46804,10 @@
     },
     "id": "sosv-flovision",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "plugandplay"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "plugandplay-flovision-solutions"
     ],

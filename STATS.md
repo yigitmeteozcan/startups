@@ -1,22 +1,22 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-30._
+_Auto-generated from the dataset on 2026-12-31._
 
 | Metric | Count |
 |---|---|
-| Startups | **37,764** |
-| Portfolio entries (a startup in two accelerators has two) | **41,197** |
+| Startups | **37,765** |
+| Portfolio entries (a startup in two accelerators has two) | **41,198** |
 | 🦄 Unicorns ($1B+) | **427** |
 | 💰 Exits | **3947** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **25,632** |
+| 👤 Founder profiles | **25,634** |
 | Current session | **0** |
 
 ## By source
 
 | Source | Companies |
 |---|---|
-| yc | 6,474 |
+| yc | 6,475 |
 | plugandplay | 5,668 |
 | techstars | 5,208 |
 | catalonia | 2,467 |
@@ -100,15 +100,15 @@ _Auto-generated from the dataset on 2026-12-30._
 2024  █████████████████████████░░░ 2684
 2025  █████████████████████░░░░░░░ 2237
 2026  ████████████████░░░░░░░░░░░░ 1742
-2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 44
+2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 45
 ```
 
 ## Top countries
-1. **United States** — 16607
+1. **United States** — 16604
 2. **Japan** — 3135
 3. **Spain** — 2943
 4. **Turkey** — 2176
-5. **United Kingdom** — 1797
+5. **United Kingdom** — 1798
 6. **France** — 1342
 7. **Canada** — 1243
 8. **Germany** — 821
@@ -171,26 +171,26 @@ _Auto-generated from the dataset on 2026-12-30._
 14. **Industrials** — 875
 15. **B2B Software** — 844
 16. **Manufacturing** — 839
-17. **Energy** — 833
+17. **Energy** — 834
 18. **Infrastructure** — 801
 19. **Gaming** — 793
 20. **Robotics** — 710
 
 ## By region
 1. **Americas** — 5698
-2. **United States of America** — 4837
+2. **United States of America** — 4835
 3. **Asia** — 3112
 4. **Europe** — 1026
 5. **North America** — 902
 6. **EMEA** — 824
 7. **Middle East & Africa** — 284
 8. **South Asia** — 264
-9. **United Kingdom** — 229
+9. **United Kingdom** — 230
 10. **India** — 219
 11. **Canada** — 218
 12. **Latin America** — 163
 13. **Middle East** — 157
-14. **Unspecified** — 115
+14. **Unspecified** — 114
 15. **North Asia** — 110
 16. **Africa** — 107
 17. **Southeast Asia** — 93
@@ -204,7 +204,7 @@ _Auto-generated from the dataset on 2026-12-30._
 25. **Nigeria** — 43
 26. **Israel** — 35
 27. **Indonesia** — 30
-28. **Colombia** — 28
+28. **Colombia** — 29
 29. **Spain** — 23
 30. **Sweden** — 20
 31. **Argentina** — 19
@@ -221,37 +221,37 @@ _Auto-generated from the dataset on 2026-12-30._
 42. **Kenya** — 11
 43. **Ireland** — 8
 44. **Philippines** — 8
-45. **Malaysia** — 8
-46. **Peru** — 8
-47. **Norway** — 8
-48. **Hong Kong** — 7
-49. **China** — 7
-50. **Poland** — 7
-51. **Slovenia** — 6
-52. **Turkey** — 6
+45. **Poland** — 8
+46. **Malaysia** — 8
+47. **Peru** — 8
+48. **Norway** — 8
+49. **Hong Kong** — 7
+50. **Slovenia** — 6
+51. **Turkey** — 6
+52. **China** — 6
 53. **Panama** — 5
 54. **Vietnam** — 5
 55. **Austria** — 4
-56. **Finland** — 4
-57. **Saudi Arabia** — 4
-58. **Ghana** — 3
-59. **Morocco** — 3
-60. **South Africa** — 3
-61. **New Zealand** — 3
-62. **Estonia** — 3
-63. **Belgium** — 3
-64. **East Asia** — 3
-65. **Japan** — 2
-66. **Portugal** — 2
-67. **Czechia** — 2
-68. **Senegal** — 2
-69. **Ukraine** — 2
-70. **Croatia** — 2
-71. **Italy** — 2
-72. **Romania** — 2
-73. **Bulgaria** — 2
-74. **Georgia** — 2
-75. **Taiwan** — 2
+56. **New Zealand** — 4
+57. **Finland** — 4
+58. **Saudi Arabia** — 4
+59. **Taiwan** — 3
+60. **Ghana** — 3
+61. **Morocco** — 3
+62. **South Africa** — 3
+63. **Estonia** — 3
+64. **Belgium** — 3
+65. **East Asia** — 3
+66. **Japan** — 2
+67. **Portugal** — 2
+68. **Czechia** — 2
+69. **Senegal** — 2
+70. **Ukraine** — 2
+71. **Croatia** — 2
+72. **Italy** — 2
+73. **Romania** — 2
+74. **Bulgaria** — 2
+75. **Georgia** — 2
 76. **Nepal** — 1
 77. **Bangladesh** — 1
 78. **Russia** — 1

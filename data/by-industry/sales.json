@@ -9736,7 +9736,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 6,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Summed AI"
@@ -10876,7 +10876,7 @@
     "name": "Ambral",
     "description": "Evaluate, fine-tune, and serve AI models on your workloads.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c1261383b7f5f7d5fcba63a49453bf6d9148fcfc.png",
-    "website": "https://www.ambral.com/",
+    "website": "https://measuredintelligence.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/ambral",
     "location": "New York City, NY, USA",
     "region": "United States of America",
@@ -10937,10 +10937,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2025,
-    "partner": "Harj Taggar",
-    "websiteStatus": "moved",
-    "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "measuredintelligence.ai"
+    "partner": "Harj Taggar"
   },
   {
     "source": "yc",
@@ -14168,8 +14165,8 @@
     },
     "id": "plugandplay-project-group",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14208,8 +14205,8 @@
     },
     "id": "plugandplay-rockets",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14248,8 +14245,8 @@
     },
     "id": "plugandplay-sales-navi",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14288,8 +14285,8 @@
     },
     "id": "plugandplay-aidma-holdings",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14328,8 +14325,8 @@
     },
     "id": "plugandplay-smartwill",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14369,8 +14366,8 @@
     },
     "id": "plugandplay-mazrica",
     "country": "Japan",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14419,8 +14416,8 @@
     },
     "id": "founderinstitute-autobound",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14464,8 +14461,8 @@
     },
     "id": "founderinstitute-expando",
     "country": "Hong Kong",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -15254,19 +15251,20 @@
   },
   {
     "source": "platanus",
-    "name": "Mercately",
-    "description": "Helps businesses sell more through messaging apps such as WhatsApp.",
+    "name": "Bircle",
+    "description": "AI agents that collect payments, sell and answer customers.",
     "logo": "",
-    "website": "https://mercately.com/",
-    "sourceUrl": "https://platan.us/startups/mercately",
+    "website": "https://bircle.ai/",
+    "sourceUrl": "https://platan.us/startups/bircle",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
+      "AI",
       "Sales"
     ],
     "year": 2022,
-    "program": "Platanus 2022-1",
+    "program": "Platanus 2022-2",
     "programSlugs": [
       "platanus"
     ],
@@ -15276,26 +15274,22 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://linkedin.com/company/mercately",
-      "twitter": "https://twitter.com/mercately",
-      "facebook": "https://facebook.com/mercately/",
-      "crunchbase": "https://crunchbase.com/organization/mercately"
+      "linkedin": "https://www.linkedin.com/company/bircleai",
+      "twitter": "https://x.com/BircleAI",
+      "facebook": "",
+      "crunchbase": ""
     },
     "extra": {
-      "country": "Ecuador"
+      "country": "Argentina"
     },
-    "id": "platanus-mercately",
-    "country": "Ecuador",
-    "descriptionOriginal": "Ayudamos a los negocios a vender más por aplicaciones de mensajería como WhatsApp.",
+    "id": "platanus-bircle",
+    "country": "Argentina",
+    "descriptionOriginal": "Operación Autónoma de Relacionamiento con Clientes. Cobrá, Vendé y Atendé mediante Agentes IA.",
     "tagsVia": "description",
-    "alsoIn": [
-      "techstars"
-    ],
-    "sameAs": [
-      "techstars-mercately"
-    ],
+    "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "founders@bircle.ai"
   },
   {
     "source": "platanus",
@@ -15340,20 +15334,19 @@
   },
   {
     "source": "platanus",
-    "name": "Bircle",
-    "description": "AI agents that collect payments, sell and answer customers.",
+    "name": "Mercately",
+    "description": "Helps businesses sell more through messaging apps such as WhatsApp.",
     "logo": "",
-    "website": "https://bircle.ai/",
-    "sourceUrl": "https://platan.us/startups/bircle",
+    "website": "https://mercately.com/",
+    "sourceUrl": "https://platan.us/startups/mercately",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "AI",
       "Sales"
     ],
     "year": 2022,
-    "program": "Platanus 2022-2",
+    "program": "Platanus 2022-1",
     "programSlugs": [
       "platanus"
     ],
@@ -15363,22 +15356,26 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/bircleai",
-      "twitter": "https://x.com/BircleAI",
-      "facebook": "",
-      "crunchbase": ""
+      "linkedin": "https://linkedin.com/company/mercately",
+      "twitter": "https://twitter.com/mercately",
+      "facebook": "https://facebook.com/mercately/",
+      "crunchbase": "https://crunchbase.com/organization/mercately"
     },
     "extra": {
-      "country": "Argentina"
+      "country": "Ecuador"
     },
-    "id": "platanus-bircle",
-    "country": "Argentina",
-    "descriptionOriginal": "Operación Autónoma de Relacionamiento con Clientes. Cobrá, Vendé y Atendé mediante Agentes IA.",
+    "id": "platanus-mercately",
+    "country": "Ecuador",
+    "descriptionOriginal": "Ayudamos a los negocios a vender más por aplicaciones de mensajería como WhatsApp.",
     "tagsVia": "description",
-    "alsoIn": [],
+    "alsoIn": [
+      "techstars"
+    ],
+    "sameAs": [
+      "techstars-mercately"
+    ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "founders@bircle.ai"
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",

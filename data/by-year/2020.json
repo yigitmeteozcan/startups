@@ -5353,8 +5353,8 @@
     },
     "id": "techstars-the-crafter-s-box",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "crafter.com"
@@ -6555,8 +6555,8 @@
     },
     "id": "techstars-machinery-partner",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -11042,8 +11042,8 @@
     },
     "id": "techstars-xmetryx",
     "country": "United States",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "techstars",
@@ -11948,8 +11948,8 @@
     },
     "id": "techstars-bos-framework",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@bosframework.com"
@@ -13153,8 +13153,8 @@
     },
     "id": "techstars-the-accessory-junkie",
     "country": "United States",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "techstars",
@@ -15010,8 +15010,8 @@
     },
     "id": "techstars-inspire-me-korea",
     "country": "United Kingdom",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "techstars",
@@ -16681,8 +16681,8 @@
     },
     "id": "techstars-1sm",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -44672,7 +44672,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 120,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Growth",
     "formerNames": [
       "Joyn"
@@ -54447,8 +54447,8 @@
     },
     "id": "ef-magdrive",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -54576,10 +54576,10 @@
     },
     "id": "ef-chipiron",
     "country": "France",
-    "websiteVia": "Tech.eu",
     "alsoIn": [
       "eic"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "eic-chipiron"
     ],
@@ -54747,8 +54747,8 @@
     },
     "id": "ef-pact",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -55943,10 +55943,10 @@
     },
     "id": "ef-samp",
     "country": "France",
-    "websiteVia": "Tech.eu",
     "alsoIn": [
       "cdl"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "cdl-samp"
     ],
@@ -56412,8 +56412,8 @@
     },
     "id": "ef-thermosphr",
     "country": "Germany",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@thermosphr.com",
@@ -70279,7 +70279,7 @@
       "era-moon"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-29",
+    "websiteCheckedAt": "2026-12-31",
     "rounds": [
       {
         "date": "2026-03-05",
@@ -79506,6 +79506,46 @@
   },
   {
     "source": "platanus",
+    "name": "Reversso",
+    "description": "Software for e-commerce exchanges and returns. It connects shop platforms, reverse logistics and payments so that the process is self-service and automatic.",
+    "logo": "",
+    "website": "https://reversso.com",
+    "sourceUrl": "https://platan.us/startups/reversso",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce"
+    ],
+    "year": 2020,
+    "program": "Platanus 2020",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/reversso",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-reversso",
+    "country": "Chile",
+    "descriptionOriginal": "Software para cambios y devoluciones de ecommerce. Integramos plataformas de ecommerce, logística inversa y medios de pago para que el proceso sea auto-atendido y automatizado.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
     "name": "Cardda",
     "description": "Building banking infrastructure for global companies starting with corporate cards.",
     "logo": "",
@@ -79564,46 +79604,6 @@
     "foundersFrom": "yc-cardda",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "source": "platanus",
-    "name": "Reversso",
-    "description": "Software for e-commerce exchanges and returns. It connects shop platforms, reverse logistics and payments so that the process is self-service and automatic.",
-    "logo": "",
-    "website": "https://reversso.com",
-    "sourceUrl": "https://platan.us/startups/reversso",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "E-commerce"
-    ],
-    "year": 2020,
-    "program": "Platanus 2020",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/reversso",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-reversso",
-    "country": "Chile",
-    "descriptionOriginal": "Software para cambios y devoluciones de ecommerce. Integramos plataformas de ecommerce, logística inversa y medios de pago para que el proceso sea auto-atendido y automatizado.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "aef",
@@ -125006,10 +125006,10 @@
     },
     "id": "lonca-goldtag",
     "country": "Turkey",
-    "websiteVia": "Tech.eu",
     "alsoIn": [
       "turkeyraised"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "turkeyraised-goldtag"
     ],
