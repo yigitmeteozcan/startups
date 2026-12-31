@@ -1,17 +1,17 @@
 [
   {
     "source": "platanus",
-    "name": "Crecy",
-    "description": "Lends regular money at a preferential rate to people who leave their crypto as collateral.",
+    "name": "eSponsor",
+    "description": "Lets content creators and talents start their own online store.",
     "logo": "",
-    "website": "https://www.crecy.io",
-    "sourceUrl": "https://platan.us/startups/crecy",
+    "website": "https://esponsor.com",
+    "sourceUrl": "https://platan.us/startups/esponsor",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Blockchain",
-      "Fintech"
+      "Media",
+      "E-commerce"
     ],
     "year": 2021,
     "program": "Platanus 2021-2",
@@ -30,14 +30,19 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Mexico"
+      "country": "Chile"
     },
-    "id": "platanus-crecy",
-    "country": "Mexico",
-    "descriptionOriginal": "Otorgan créditos en fiat (con un interés preferencial) a usuarios dejando como garantía sus crypto.",
+    "id": "platanus-esponsor",
+    "country": "Chile",
+    "descriptionOriginal": "Permite a creadores de contenido y talentos comenzar su ecommerce.",
     "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "parked",
+    "alsoIn": [
+      "parallel18"
+    ],
+    "sameAs": [
+      "parallel18-esponsor"
+    ],
+    "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
   {
@@ -113,93 +118,6 @@
   },
   {
     "source": "platanus",
-    "name": "Unifyr",
-    "description": "Data platform that connects all of a company’s tools and builds dashboards in a few clicks with AI, with benchmarks against the market.",
-    "logo": "",
-    "website": "https://unifyr.ai",
-    "sourceUrl": "https://platan.us/startups/payhaus",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Analytics"
-    ],
-    "year": 2021,
-    "program": "Platanus 2021-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/unifyr",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Argentina"
-    },
-    "id": "platanus-unifyr",
-    "country": "Argentina",
-    "descriptionOriginal": "Unifyr es una plataforma de centralización de datos. Conecta todas tus herramientas para construir dashboards en simples clicks con AI. Indicadores, benchmarks para comparar la información interna con el mercado, y mucho más.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "unifyr.com"
-  },
-  {
-    "source": "platanus",
-    "name": "eSponsor",
-    "description": "Lets content creators and talents start their own online store.",
-    "logo": "",
-    "website": "https://esponsor.com",
-    "sourceUrl": "https://platan.us/startups/esponsor",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Media",
-      "E-commerce"
-    ],
-    "year": 2021,
-    "program": "Platanus 2021-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-esponsor",
-    "country": "Chile",
-    "descriptionOriginal": "Permite a creadores de contenido y talentos comenzar su ecommerce.",
-    "tagsVia": "description",
-    "alsoIn": [
-      "parallel18"
-    ],
-    "sameAs": [
-      "parallel18-esponsor"
-    ],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
     "name": "Salduu",
     "description": "profe.social is a social network for teachers: they share resources and experiences, get feedback on their own work and learn best practices from teachers around the world.",
     "logo": "",
@@ -258,6 +176,88 @@
     ],
     "foundersFrom": "500-salduu-profe-social",
     "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Unifyr",
+    "description": "Data platform that connects all of a company’s tools and builds dashboards in a few clicks with AI, with benchmarks against the market.",
+    "logo": "",
+    "website": "https://unifyr.ai",
+    "sourceUrl": "https://platan.us/startups/payhaus",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Analytics"
+    ],
+    "year": 2021,
+    "program": "Platanus 2021-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/unifyr",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Argentina"
+    },
+    "id": "platanus-unifyr",
+    "country": "Argentina",
+    "descriptionOriginal": "Unifyr es una plataforma de centralización de datos. Conecta todas tus herramientas para construir dashboards en simples clicks con AI. Indicadores, benchmarks para comparar la información interna con el mercado, y mucho más.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "unifyr.com"
+  },
+  {
+    "source": "platanus",
+    "name": "Crecy",
+    "description": "Lends regular money at a preferential rate to people who leave their crypto as collateral.",
+    "logo": "",
+    "website": "https://www.crecy.io",
+    "sourceUrl": "https://platan.us/startups/crecy",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Blockchain",
+      "Fintech"
+    ],
+    "year": 2021,
+    "program": "Platanus 2021-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-crecy",
+    "country": "Mexico",
+    "descriptionOriginal": "Otorgan créditos en fiat (con un interés preferencial) a usuarios dejando como garantía sus crypto.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   }
 ]

@@ -470,7 +470,6 @@
     "websiteCheckedAt": "2026-12-25"
   },
   {
-    "id": "catalonia-archeon",
     "source": "catalonia",
     "name": "Archeon",
     "description": "Drivi Mobility offers an AI-powered intelligent vehicle maintenance platform used by workshops and car owners to plan, track and optimize car maintenance. The system predicts part wear, manages maintenance intervals, stores digital service history and helps reduce fuel consumption, emissions, unnecessary repairs and vehicle downtime.",
@@ -490,7 +489,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -505,11 +503,13 @@
     "extra": {
       "country": "Spain"
     },
-    "firstSeen": "2026-12-31",
-    "country": "Spain",
+    "founded": 2026,
+    "id": "catalonia-archeon",
     "formerNames": [
       "Drivi"
     ],
+    "firstSeen": "2026-12-31",
+    "country": "Spain",
     "alsoIn": [],
     "sameAs": [
       "catalonia-drivimobility",

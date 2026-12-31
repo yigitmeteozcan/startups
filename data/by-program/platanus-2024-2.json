@@ -1,59 +1,16 @@
 [
   {
     "source": "platanus",
-    "name": "Wasabil",
-    "description": "B2B SaaS that automates invoices and tax documents and helps a company optimise its taxes. It connects to electronic invoicing and other digital services and keeps every invoice compliant.",
+    "name": "Kapso",
+    "description": "The fastest way to add WhatsApp to your product. Connect via API, build AI agents, or design conversation flows. Ship to 3 billion WhatsApp users today.",
     "logo": "",
-    "website": "https://wasabil.com",
-    "sourceUrl": "https://platan.us/startups/wasabil",
+    "website": "https://www.kapso.ai/",
+    "sourceUrl": "https://platan.us/startups/kapso",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Fintech"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/wasabil",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": "https://www.crunchbase.com/organization/wasabil"
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-wasabil",
-    "country": "Chile",
-    "descriptionOriginal": "Wasabil es un SaaS B2B que automatiza la emisión de facturas y documentos tributarios, ayudando a la optimizacion de impuestos y recursos de la empresa. Se integra fácilmente con tus facturadores electrónicos y servicios digitales, asegurando el cumplimiento normativo y respaldando cada invoice generado.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q142409740",
-    "founded": 2023,
-    "foundedVia": "Wikidata"
-  },
-  {
-    "source": "platanus",
-    "name": "Movana",
-    "description": "Connects industrial companies with carriers for efficient, punctual transport.",
-    "logo": "",
-    "website": "https://www.movana.io/",
-    "sourceUrl": "https://platan.us/startups/movana",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Logistics"
+      "Developer Tools"
     ],
     "year": 2024,
     "program": "Platanus 2024-2",
@@ -72,11 +29,10 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Mexico"
+      "country": "Chile"
     },
-    "id": "platanus-movana",
-    "country": "Mexico",
-    "descriptionOriginal": "Movana es una plataforma que conecta empresas industriales con operadores para un transporte eficiente y puntual",
+    "id": "platanus-kapso",
+    "country": "Chile",
     "tagsVia": "description",
     "alsoIn": []
   },
@@ -122,16 +78,17 @@
   },
   {
     "source": "platanus",
-    "name": "JARO",
-    "description": "Helps every carrier build and scale its own freight network, connecting it with quality companies through technology, guaranteed payments and embedded financing.",
+    "name": "Artu",
+    "description": "AI software that turns the manual work of monitoring laws and regulations in Mexico into an automated, efficient process.",
     "logo": "",
-    "website": "https://www.jaro.mx",
-    "sourceUrl": "https://platan.us/startups/jaro",
+    "website": "https://artu.ai",
+    "sourceUrl": "https://platan.us/startups/artu",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Logistics"
+      "AI",
+      "Compliance"
     ],
     "year": 2024,
     "program": "Platanus 2024-2",
@@ -144,7 +101,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/artuai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -152,24 +109,27 @@
     "extra": {
       "country": "Mexico"
     },
-    "id": "platanus-jaro",
+    "id": "platanus-artu",
     "country": "Mexico",
-    "descriptionOriginal": "JARO empodera a cada transportista para construir y escalar su propia red de carga — conectando con empresas de calidad mediante tecnología, pagos garantizados y soluciones financieras embebidas. Estamos construyendo la red logística más confiable del mercado.",
+    "descriptionOriginal": "Nuestro software impulsado por IA transforma el proceso manual y laborioso de monitoreo de leyes y regulaciones en México en una operación automatizada, eficiente y libre de errores. Tradicionalmente, un negocio que genera $5M en ingresos asigna al menos 2.6 empleados de tiempo completo para revisar continuamente sitios web gubernamentales complejos en busca de cambios legales que afecten las operaciones. Esto no solo incurre en costos laborales significativos, sino que también arriesga costosos errores debido a errores humanos.",
     "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
-    "name": "Kapso",
-    "description": "The fastest way to add WhatsApp to your product. Connect via API, build AI agents, or design conversation flows. Ship to 3 billion WhatsApp users today.",
+    "name": "ElCeroKm",
+    "description": "A marketplace for new cars that connects buyers with official dealers in Latin America. It makes prices and stock transparent and cuts costs for dealers.",
     "logo": "",
-    "website": "https://www.kapso.ai/",
-    "sourceUrl": "https://platan.us/startups/kapso",
+    "website": "https://www.elcerokm.com",
+    "sourceUrl": "https://platan.us/startups/elcerokm",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Developer Tools"
+      "Mobility",
+      "Marketplace"
     ],
     "year": 2024,
     "program": "Platanus 2024-2",
@@ -188,10 +148,11 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Chile"
+      "country": "Argentina"
     },
-    "id": "platanus-kapso",
-    "country": "Chile",
+    "id": "platanus-elcerokm",
+    "country": "Argentina",
+    "descriptionOriginal": "El Cero Km es un marketplace de autos nuevos que conecta a compradores con concesionarios oficiales en LATAM. Digitalizamos la experiencia de compra de autos para el comprador de hoy, abordando la transparencia de precios y stock, reduciendo costos para los concesionarios y empoderando a los compradores.",
     "tagsVia": "description",
     "alsoIn": []
   },
@@ -235,17 +196,16 @@
   },
   {
     "source": "platanus",
-    "name": "Artu",
-    "description": "AI software that turns the manual work of monitoring laws and regulations in Mexico into an automated, efficient process.",
+    "name": "JARO",
+    "description": "Helps every carrier build and scale its own freight network, connecting it with quality companies through technology, guaranteed payments and embedded financing.",
     "logo": "",
-    "website": "https://artu.ai",
-    "sourceUrl": "https://platan.us/startups/artu",
+    "website": "https://www.jaro.mx",
+    "sourceUrl": "https://platan.us/startups/jaro",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "AI",
-      "Compliance"
+      "Logistics"
     ],
     "year": 2024,
     "program": "Platanus 2024-2",
@@ -258,7 +218,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/artuai",
+      "linkedin": "",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -266,13 +226,11 @@
     "extra": {
       "country": "Mexico"
     },
-    "id": "platanus-artu",
+    "id": "platanus-jaro",
     "country": "Mexico",
-    "descriptionOriginal": "Nuestro software impulsado por IA transforma el proceso manual y laborioso de monitoreo de leyes y regulaciones en México en una operación automatizada, eficiente y libre de errores. Tradicionalmente, un negocio que genera $5M en ingresos asigna al menos 2.6 empleados de tiempo completo para revisar continuamente sitios web gubernamentales complejos en busca de cambios legales que afecten las operaciones. Esto no solo incurre en costos laborales significativos, sino que también arriesga costosos errores debido a errores humanos.",
+    "descriptionOriginal": "JARO empodera a cada transportista para construir y escalar su propia red de carga — conectando con empresas de calidad mediante tecnología, pagos garantizados y soluciones financieras embebidas. Estamos construyendo la red logística más confiable del mercado.",
     "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "alsoIn": []
   },
   {
     "source": "platanus",
@@ -310,45 +268,6 @@
     "id": "platanus-runni",
     "country": "Colombia",
     "descriptionOriginal": "En Runni estamos electrificando el delivery de última milla. Alquilamos e-bikes con estaciones de intercambio de batería repartidores de plataformas como Rappi, UberEats o Didifood. Con nuestro servicio los repartidores logran aumentar sus ingresos hasta en un 80%.",
-    "tagsVia": "description",
-    "alsoIn": []
-  },
-  {
-    "source": "platanus",
-    "name": "ElCeroKm",
-    "description": "A marketplace for new cars that connects buyers with official dealers in Latin America. It makes prices and stock transparent and cuts costs for dealers.",
-    "logo": "",
-    "website": "https://www.elcerokm.com",
-    "sourceUrl": "https://platan.us/startups/elcerokm",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Mobility",
-      "Marketplace"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Argentina"
-    },
-    "id": "platanus-elcerokm",
-    "country": "Argentina",
-    "descriptionOriginal": "El Cero Km es un marketplace de autos nuevos que conecta a compradores con concesionarios oficiales en LATAM. Digitalizamos la experiencia de compra de autos para el comprador de hoy, abordando la transparencia de precios y stock, reduciendo costos para los concesionarios y empoderando a los compradores.",
     "tagsVia": "description",
     "alsoIn": []
   },
@@ -435,6 +354,49 @@
   },
   {
     "source": "platanus",
+    "name": "Wasabil",
+    "description": "B2B SaaS that automates invoices and tax documents and helps a company optimise its taxes. It connects to electronic invoicing and other digital services and keeps every invoice compliant.",
+    "logo": "",
+    "website": "https://wasabil.com",
+    "sourceUrl": "https://platan.us/startups/wasabil",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/wasabil",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/wasabil"
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-wasabil",
+    "country": "Chile",
+    "descriptionOriginal": "Wasabil es un SaaS B2B que automatiza la emisión de facturas y documentos tributarios, ayudando a la optimizacion de impuestos y recursos de la empresa. Se integra fácilmente con tus facturadores electrónicos y servicios digitales, asegurando el cumplimiento normativo y respaldando cada invoice generado.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "wikidata": "Q142409740",
+    "founded": 2023,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "source": "platanus",
     "name": "Horizon",
     "description": "Horizon helps companies detect inefficiencies, repetitive and automatable tasks 10x faster than traditional consulting.—showing exactly where to implement AI Our AI Business Analyst interviews every employee at once, uncovering hidden challenges in just 25 minutes—insights companies usually miss. In just 18 weeks, hit $16k MRR, grew 66% MoM, 118% NRR. Second-time founders located in SF, with 10+ years in consulting and 8+ years in ML, supported by AWS on Global Gen AI Accelerator, Nvidia Inception, and uniquely positioned to tackle this $39B opportunity growing at 45% CAGR",
     "logo": "",
@@ -473,5 +435,43 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hello@usehorizon.ai"
+  },
+  {
+    "source": "platanus",
+    "name": "Movana",
+    "description": "Connects industrial companies with carriers for efficient, punctual transport.",
+    "logo": "",
+    "website": "https://www.movana.io/",
+    "sourceUrl": "https://platan.us/startups/movana",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Logistics"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-movana",
+    "country": "Mexico",
+    "descriptionOriginal": "Movana es una plataforma que conecta empresas industriales con operadores para un transporte eficiente y puntual",
+    "tagsVia": "description",
+    "alsoIn": []
   }
 ]
