@@ -3835,8 +3835,8 @@
     "extra": {},
     "id": "antler-avertec",
     "country": "Australia",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -4206,8 +4206,8 @@
     },
     "id": "plugandplay-cambridge-terahertz-inc",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@thzcorp.com",
@@ -4263,10 +4263,10 @@
     },
     "id": "founderinstitute-easy-aerial",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "sbir"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "sbir-easy-aerial"
     ],
@@ -4525,7 +4525,6 @@
     "extra": {
       "country": ""
     },
-    "founded": 2023,
     "id": "cdl-forge-photonics",
     "country": "Australia",
     "alsoIn": [],
@@ -4533,7 +4532,9 @@
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@forgephotonics.com",
     "wikidata": "Q142257163",
-    "countryVia": "Wikidata"
+    "countryVia": "Wikidata",
+    "founded": 2023,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -6507,7 +6508,6 @@
     "websiteCheckedAt": "2026-12-25"
   },
   {
-    "id": "turkeyraised-milspec-muhendislik",
     "source": "turkeyraised",
     "name": "Milspec Mühendislik",
     "description": "Develops electromechanical systems and precision engineering solutions for defence, automotive and industrial automation applications.",
@@ -6540,6 +6540,7 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "turkeyraised-milspec-muhendislik",
     "firstSeen": "2026-12-31",
     "country": "Turkey",
     "alsoIn": [],

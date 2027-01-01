@@ -1972,8 +1972,8 @@
     },
     "id": "techstars-merry-pop-in",
     "country": "Israel",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -2279,44 +2279,6 @@
       "country": "Israel"
     },
     "id": "techstars-list-funding",
-    "country": "Israel",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "source": "techstars",
-    "name": "Workrz",
-    "description": "A flexible job-sharing platform that enables service workers to fill multiple part-time roles that fit their schedules while reducing businesses' high turnover rates.",
-    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_93c50a344d4b90b9d0952ef9c.png",
-    "website": "https://workrz.net",
-    "location": "Tel Aviv, Israel",
-    "region": "Middle East",
-    "subregion": "Middle East",
-    "tags": [
-      "HRtech"
-    ],
-    "year": 2024,
-    "program": "Techstars Economic Mobility Powered by Samvid Ventures",
-    "programSlugs": [
-      "economic-mobility-samvid-ventures"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/102286857",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "city": "Tel Aviv",
-      "country": "Israel"
-    },
-    "id": "techstars-workrz",
     "country": "Israel",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -2964,8 +2926,8 @@
     },
     "id": "techstars-renbizz",
     "country": "Israel",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@renbizz.com"
@@ -3304,8 +3266,46 @@
     },
     "id": "techstars-yow",
     "country": "Israel",
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "techstars",
+    "name": "Workrz",
+    "description": "A flexible job-sharing platform that enables service workers to fill multiple part-time roles that fit their schedules while reducing businesses' high turnover rates.",
+    "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_93c50a344d4b90b9d0952ef9c.png",
+    "website": "https://workrz.net",
+    "location": "Tel Aviv, Israel",
+    "region": "Middle East",
+    "subregion": "Middle East",
+    "tags": [
+      "HRtech"
+    ],
+    "year": 2024,
+    "program": "Techstars Economic Mobility Powered by Samvid Ventures",
+    "programSlugs": [
+      "economic-mobility-samvid-ventures"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/102286857",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "city": "Tel Aviv",
+      "country": "Israel"
+    },
+    "id": "techstars-workrz",
+    "country": "Israel",
     "alsoIn": [],
-    "tagsVia": "description"
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
   },
   {
     "source": "techstars",
@@ -4340,8 +4340,8 @@
     },
     "id": "techstars-followear",
     "country": "Israel",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -8396,8 +8396,8 @@
     },
     "id": "plugandplay-exodigo",
     "country": "Israel",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "plugandplay",
@@ -13275,7 +13275,6 @@
     "extra": {
       "country": "Israel"
     },
-    "founded": 2025,
     "id": "indexventures-wonderful",
     "country": "Israel",
     "alsoIn": [],
@@ -13311,7 +13310,9 @@
         "url": "https://funding.tech.eu/deals/4318838C-1949-4C2F-9DC2-A94653D999B9"
       }
     ],
-    "wikidata": "Q139892015"
+    "wikidata": "Q139892015",
+    "founded": 2025,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "khosla",

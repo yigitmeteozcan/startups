@@ -175,55 +175,55 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 | Source | Companies | Status | Last live fetch |
 |---|---|---|---|
 | [Y Combinator](https://www.ycombinator.com/companies) | 6,476 | ✅ live | 2027-01-01 |
-| [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | ⚠️ cached | 2026-12-30 |
-| [Techstars](https://www.techstars.com/portfolio) | 5,208 | ✅ live | 2026-12-31 |
-| [Barcelona & Catalonia Startup Hub](https://startupshub.catalonia.com/list-of-startups) | 2,462 | ✅ live | 2026-12-31 |
+| [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | ✅ live | 2027-01-01 |
+| [Techstars](https://www.techstars.com/portfolio) | 5,208 | ✅ live | 2027-01-01 |
+| [Barcelona & Catalonia Startup Hub](https://startupshub.catalonia.com/list-of-startups) | 2,462 | ✅ live | 2027-01-01 |
 | [500 Global](https://500.co/portfolio) | 2,244 | ⚠️ cached | 2026-12-28 |
 | [EIC Accelerator (EU)](https://eic.ec.europa.eu/eic-funding-opportunities/eic-accelerator_en) | 2,215 | ✅ live | 2027-01-01 |
-| [US SBIR awards](https://www.sbir.gov/awards) | 2,128 | ✅ live | 2026-12-31 |
-| [Creative Destruction Lab](https://creativedestructionlab.com/companies/) | 1,923 | ✅ live | 2026-12-31 |
-| [Antler](https://www.antler.co/portfolio) | 1,119 | ✅ live | 2026-12-31 |
-| [Kima Ventures](https://www.kimaventures.com/portfolio) | 1,015 | ✅ live | 2026-12-31 |
-| [Turkish startups with a round or exit](https://yigitmeteozcan.github.io/startups/funding.html?in=turkey) | 913 | ✅ live | 2026-12-31 |
-| [Andreessen Horowitz](https://a16z.com/portfolio/) | 900 | ✅ live | 2026-12-31 |
+| [US SBIR awards](https://www.sbir.gov/awards) | 2,128 | ✅ live | 2027-01-01 |
+| [Creative Destruction Lab](https://creativedestructionlab.com/companies/) | 1,923 | ✅ live | 2027-01-01 |
+| [Antler](https://www.antler.co/portfolio) | 1,119 | ✅ live | 2027-01-01 |
+| [Kima Ventures](https://www.kimaventures.com/portfolio) | 1,015 | ✅ live | 2027-01-01 |
+| [Turkish startups with a round or exit](https://yigitmeteozcan.github.io/startups/funding.html?in=turkey) | 913 | ✅ live | 2027-01-01 |
+| [Andreessen Horowitz](https://a16z.com/portfolio/) | 900 | ✅ live | 2027-01-01 |
 | [StartX](https://startx.com/companies) | 876 | ✅ live | 2027-01-01 |
-| [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) | 793 | ✅ live | 2026-12-31 |
-| [Entrepreneur First](https://www.joinef.com/portfolio/) | 546 | ✅ live | 2026-12-31 |
-| [parallel18](https://parallel18.com/startup-directory/) | 527 | ✅ live | 2026-12-31 |
+| [SOSV (HAX, IndieBio)](https://sosv.com/portfolio/) | 793 | ✅ live | 2027-01-01 |
+| [Entrepreneur First](https://www.joinef.com/portfolio/) | 546 | ✅ live | 2027-01-01 |
+| [parallel18](https://parallel18.com/startup-directory/) | 527 | ✅ live | 2027-01-01 |
 | [Alchemist](https://www.alchemistaccelerator.com/portfolio) | 515 | ⚠️ cached | 2026-12-16 |
-| [More Turkish programs](https://github.com/yigitmeteozcan/startups/blob/main/src/data/turkey-programs.json) | 431 | ✍️ by hand, from news pages | 2026-12-31 |
-| [imec.istart](https://www.imecistart.com/portfolio) | 396 | ✅ live | 2026-12-31 |
+| [More Turkish programs](https://github.com/yigitmeteozcan/startups/blob/main/src/data/turkey-programs.json) | 431 | ✍️ by hand, from news pages | 2027-01-01 |
+| [imec.istart](https://www.imecistart.com/portfolio) | 396 | ✅ live | 2027-01-01 |
 | [ERA](https://www.eranyc.com/companies/) | 384 | ✅ live | 2027-01-01 |
-| [Index Ventures](https://www.indexventures.com/companies/) | 335 | ✅ live | 2026-12-31 |
+| [Index Ventures](https://www.indexventures.com/companies/) | 335 | ✅ live | 2027-01-01 |
 | [Seedcamp](https://seedcamp.com/our-companies/) | 326 | ✅ live | 2027-01-01 |
-| [a16z speedrun](https://speedrun.a16z.com/companies) | 323 | ✅ live | 2026-12-31 |
-| [Startmate](https://www.startmate.com/portfolio) | 317 | ✅ live | 2026-12-31 |
-| [Startup Wise Guys](https://startupwiseguys.com/portfolio/) | 305 | ✅ live | 2026-12-31 |
-| [J-Startup](https://www.j-startup.go.jp/en/startups/) | 267 | ✅ live | 2026-12-31 |
-| [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) | 229 | ✅ live | 2026-12-31 |
+| [a16z speedrun](https://speedrun.a16z.com/companies) | 323 | ✅ live | 2027-01-01 |
+| [Startmate](https://www.startmate.com/portfolio) | 317 | ✅ live | 2027-01-01 |
+| [Startup Wise Guys](https://startupwiseguys.com/portfolio/) | 305 | ✅ live | 2027-01-01 |
+| [J-Startup](https://www.j-startup.go.jp/en/startups/) | 267 | ✅ live | 2027-01-01 |
+| [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) | 229 | ⚠️ cached | 2026-12-31 |
 | [Iterative](https://www.iterative.vc/companies) | 199 | ⚠️ cached | 2026-12-23 |
-| [Point Nine](https://www.pointnine.com/all-companies) | 198 | ✅ live | 2026-12-31 |
-| [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | ✅ live | 2026-12-31 |
-| [Workup (İş Bankası)](https://www.workup.ist/) | 180 | ✍️ by hand, from news pages | 2026-12-31 |
-| [SV Angel](https://svangel.com/portfolio) | 162 | ✅ live | 2026-12-31 |
-| [Surge (Peak XV)](https://surge.peakxv.com/) | 149 | ✅ live | 2026-12-31 |
-| [Northzone](https://northzone.com/portfolio) | 143 | ✅ live | 2026-12-31 |
-| [Khosla Ventures](https://www.khoslaventures.com/portfolio) | 126 | ✅ live | 2026-12-31 |
-| [Astana Hub](https://astanahub.com/en/) | 122 | ✅ live | 2026-12-31 |
-| [KWORKS](https://kworks.ku.edu.tr/) | 118 | ✍️ by hand, from news pages | 2026-12-31 |
-| [Lonca (Kuveyt Türk)](https://www.loncagirisim.com/) | 110 | ✍️ by hand, from news pages | 2026-12-31 |
-| [Founder Institute](https://fi.co/graduates) | 101 | ✅ live | 2026-12-31 |
+| [Point Nine](https://www.pointnine.com/all-companies) | 198 | ✅ live | 2027-01-01 |
+| [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | ✅ live | 2027-01-01 |
+| [Workup (İş Bankası)](https://www.workup.ist/) | 180 | ✍️ by hand, from news pages | 2027-01-01 |
+| [SV Angel](https://svangel.com/portfolio) | 162 | ✅ live | 2027-01-01 |
+| [Surge (Peak XV)](https://surge.peakxv.com/) | 149 | ✅ live | 2027-01-01 |
+| [Northzone](https://northzone.com/portfolio) | 143 | ✅ live | 2027-01-01 |
+| [Khosla Ventures](https://www.khoslaventures.com/portfolio) | 126 | ✅ live | 2027-01-01 |
+| [Astana Hub](https://astanahub.com/en/) | 122 | ✅ live | 2027-01-01 |
+| [KWORKS](https://kworks.ku.edu.tr/) | 118 | ✍️ by hand, from news pages | 2027-01-01 |
+| [Lonca (Kuveyt Türk)](https://www.loncagirisim.com/) | 110 | ✍️ by hand, from news pages | 2027-01-01 |
+| [Founder Institute](https://fi.co/graduates) | 101 | ✅ live | 2027-01-01 |
 | [Platanus](https://platan.us/portafolio) | 93 | ✅ live | 2027-01-01 |
-| [Alibaba Entrepreneurs Fund (HK)](https://www.ent-fund.org/en/portfolio/hk) | 84 | ✅ live | 2026-12-31 |
-| [PİLOT (Türk Telekom)](https://ttventures.com.tr/pilot) | 79 | ✍️ by hand, from news pages | 2026-12-31 |
-| [Baobab Network](https://thebaobabnetwork.com/portfolio) | 62 | ✅ live | 2026-12-31 |
-| [QNBEYOND](https://qnbeyond.com/) | 60 | ✍️ by hand, from news pages | 2026-12-31 |
+| [Alibaba Entrepreneurs Fund (HK)](https://www.ent-fund.org/en/portfolio/hk) | 84 | ✅ live | 2027-01-01 |
+| [PİLOT (Türk Telekom)](https://ttventures.com.tr/pilot) | 79 | ✍️ by hand, from news pages | 2027-01-01 |
+| [Baobab Network](https://thebaobabnetwork.com/portfolio) | 62 | ✅ live | 2027-01-01 |
+| [QNBEYOND](https://qnbeyond.com/) | 60 | ✍️ by hand, from news pages | 2027-01-01 |
 | [Village Global](https://www.villageglobal.com/portfolio) | 54 | ✅ live | 2027-01-01 |
-| [212 and Simya VC](https://212.vc/portfolio/) | 48 | ✍️ by hand, from news pages | 2026-12-31 |
-| [ZhenFund](https://www.zhenfund.com/en/company) | 32 | ✅ live | 2026-12-31 |
-| [Founders Factory](https://foundersfactory.com/portfolio/) | 29 | ✅ live | 2026-12-31 |
-| [Start-Up Chile](https://startupchile.org/en/portfolio/) | 20 | ✅ live | 2026-12-31 |
-| [MiraclePlus](https://www.miracleplus.com/en/companies) | 12 | ✅ live | 2026-12-31 |
+| [212 and Simya VC](https://212.vc/portfolio/) | 48 | ✍️ by hand, from news pages | 2027-01-01 |
+| [ZhenFund](https://www.zhenfund.com/en/company) | 32 | ✅ live | 2027-01-01 |
+| [Founders Factory](https://foundersfactory.com/portfolio/) | 29 | ✅ live | 2027-01-01 |
+| [Start-Up Chile](https://startupchile.org/en/portfolio/) | 20 | ✅ live | 2027-01-01 |
+| [MiraclePlus](https://www.miracleplus.com/en/companies) | 12 | ✅ live | 2027-01-01 |
 
 _"cached" means the last live fetch failed or looked broken, so the previously committed records were kept rather than dropped._
 
@@ -320,7 +320,7 @@ big = [r for r in rounds if r.get("portfolio") and (r["amountEur"] or 0) >= 5e6 
 
 ## 🌱 Early projects: hackathon winners and new launches
 
-[843 projects](https://yigitmeteozcan.github.io/startups/projects.html) whose teams say on GitHub that they won, placed or were finalists at a hackathon in the last months. The ones still being built weeks after the event come first, because most hackathon projects stop on Sunday evening. A second list has [113 products shown on Hacker News](https://yigitmeteozcan.github.io/startups/projects.html?list=launches) that sound like a company: customers, prices, a team, a waitlist. A third has [1,939 independent AI startups](https://yigitmeteozcan.github.io/startups/projects.html?list=indie) that founders added to an open list themselves, the newest first.
+[844 projects](https://yigitmeteozcan.github.io/startups/projects.html) whose teams say on GitHub that they won, placed or were finalists at a hackathon in the last months. The ones still being built weeks after the event come first, because most hackathon projects stop on Sunday evening. A second list has [113 products shown on Hacker News](https://yigitmeteozcan.github.io/startups/projects.html?list=launches) that sound like a company: customers, prices, a team, a waitlist. A third has [1,939 independent AI startups](https://yigitmeteozcan.github.io/startups/projects.html?list=indie) that founders added to an open list themselves, the newest first.
 
 <p align="center">
   <a href="https://yigitmeteozcan.github.io/startups/projects.html"><img src="docs/screenshot-early.png" alt="Early projects: hackathon winners with what the team says it won, whether it is still being built, its website and its topics" width="760"></a>
@@ -2217,8 +2217,8 @@ https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/
 | Startup Wise Guys Sustainability Copenhagen 2023 | 5 | [`by-program/startup-wise-guys-sustainability-copenhagen-2023.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/startup-wise-guys-sustainability-copenhagen-2023.json) |
 | Startup Wise Guys XR 2023 | 5 | [`by-program/startup-wise-guys-xr-2023.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/startup-wise-guys-xr-2023.json) |
 | Silkway Accelerator Batch 7 | 5 | [`by-program/silkway-accelerator-batch-7.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/silkway-accelerator-batch-7.json) |
-| Platanus 2021-1 | 5 | [`by-program/platanus-2021-1.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2021-1.json) |
 | Platanus 2021-2 | 5 | [`by-program/platanus-2021-2.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2021-2.json) |
+| Platanus 2021-1 | 5 | [`by-program/platanus-2021-1.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/platanus-2021-1.json) |
 | TRUK | 5 | [`by-program/truk.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/truk.json) |
 | B-Stars Mobility | 5 | [`by-program/b-stars-mobility.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/b-stars-mobility.json) |
 | Founder Catalyst in partnership with J.P. Morgan, Techstars Atlanta powered by Cox Enterprises | 4 | [`by-program/founder-catalyst-in-partnership-with-j-p-morgan-techstars-atlanta-powered-by-cox-enterprises.json`](https://raw.githubusercontent.com/yigitmeteozcan/startups/main/data/by-program/founder-catalyst-in-partnership-with-j-p-morgan-techstars-atlanta-powered-by-cox-enterprises.json) |

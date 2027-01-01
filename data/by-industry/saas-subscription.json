@@ -715,7 +715,6 @@
     "extra": {
       "country": "Ireland"
     },
-    "founded": 2011,
     "id": "indexventures-intercom",
     "country": "Ireland",
     "alsoIn": [
@@ -738,7 +737,9 @@
         "url": "https://funding.tech.eu/deals/A7DB4254-96F2-4268-CD34-08D91092C887"
       }
     ],
-    "wikidata": "Q48965215"
+    "wikidata": "Q48965215",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "indexventures",
@@ -845,8 +846,9 @@
     "extra": {
       "country": "United States"
     },
-    "id": "indexventures-lever",
+    "founded": 2012,
     "status": "acquired",
+    "id": "indexventures-lever",
     "country": "United States",
     "acquirer": "Employ",
     "acquiredYear": 2022,
@@ -859,9 +861,7 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
-    "wikidata": "Q22077774",
-    "founded": 2012,
-    "foundedVia": "Wikidata"
+    "wikidata": "Q22077774"
   },
   {
     "source": "indexventures",
@@ -1619,8 +1619,8 @@
     "extra": {
       "country": "United States"
     },
-    "id": "indexventures-squarespace",
     "status": "acquired",
+    "id": "indexventures-squarespace",
     "country": "United States",
     "acquirer": "Permira",
     "acquiredYear": 2024,

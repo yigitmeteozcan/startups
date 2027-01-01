@@ -4594,8 +4594,8 @@
     },
     "id": "techstars-bos-framework",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@bosframework.com"
@@ -12052,8 +12052,8 @@
     },
     "id": "ef-cofibrant",
     "country": "",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "id": "alchemist-cobalt",
@@ -13631,8 +13631,8 @@
     },
     "id": "plugandplay-capy-inc",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "Capy Inc"
@@ -13672,8 +13672,8 @@
     },
     "id": "plugandplay-cybertrust",
     "country": "Japan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q5197864",
@@ -13715,8 +13715,8 @@
     },
     "id": "plugandplay-information-security",
     "country": "Japan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "wikidata": "Q28687816",
     "founded": 2014,
     "foundedVia": "Wikidata"
@@ -13756,8 +13756,8 @@
     },
     "id": "plugandplay-cycraft-japan",
     "country": "Taiwan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -13797,8 +13797,8 @@
     },
     "id": "plugandplay-secual",
     "country": "Japan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -13837,10 +13837,10 @@
     },
     "id": "plugandplay-caulis",
     "country": "Japan",
+    "tagsVia": "description",
     "alsoIn": [
       "jstartup"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "jstartup-caulis-inc"
     ],
@@ -13882,8 +13882,8 @@
     },
     "id": "plugandplay-kokoroto-hinata",
     "country": "Japan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -13927,14 +13927,15 @@
     "extra": {
       "city": "Tokyo",
       "state_province": "Japan",
-      "country": "United States"
+      "country": "United States",
+      "track": "Global Overseas Acceleration & Learning (GOAL)"
     },
     "id": "plugandplay-querypie",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "yc"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "yc-querypie-ai"
     ],
@@ -13974,12 +13975,13 @@
     "extra": {
       "city": "Silicon Valley",
       "state_province": "California",
-      "country": "United States"
+      "country": "United States",
+      "track": "Global Overseas Acceleration & Learning (GOAL)"
     },
     "id": "plugandplay-pintaai",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14764,8 +14766,8 @@
     },
     "id": "founderinstitute-breachbits",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -14811,11 +14813,11 @@
     "id": "founderinstitute-refactr",
     "country": "United States",
     "acquirer": "Sophos",
+    "tagsVia": "description",
     "alsoIn": [
       "alchemist",
       "sbir"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "alchemist-refactr",
       "sbir-refactr-it"
@@ -15906,8 +15908,8 @@
     },
     "id": "parallel18-guarnic",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -15945,8 +15947,8 @@
     },
     "id": "parallel18-hackmetrix",
     "country": "",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -16172,14 +16174,15 @@
     "extra": {
       "country": ""
     },
-    "founded": 2011,
     "id": "startmate-bugcrowd",
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website",
-    "wikidata": "Q92546048"
+    "wikidata": "Q92546048",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "startmate",
@@ -18732,7 +18735,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -18756,6 +18758,7 @@
       ]
     },
     "teamSize": 2,
+    "founded": 2025,
     "id": "catalonia-allpriv",
     "country": "Spain",
     "alsoIn": [],
@@ -19056,6 +19059,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -19071,7 +19075,6 @@
       "country": "Spain"
     },
     "teamSize": 47,
-    "founded": 2017,
     "id": "catalonia-bitbase",
     "country": "Spain",
     "alsoIn": [],
@@ -19108,7 +19111,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -19124,6 +19126,7 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2026,
     "id": "catalonia-blackcycle",
     "country": "Spain",
     "alsoIn": []
@@ -19196,7 +19199,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -19212,6 +19214,7 @@
       "country": "Spain"
     },
     "teamSize": 7,
+    "founded": 2023,
     "id": "catalonia-blackfishid",
     "country": "Spain",
     "alsoIn": []
@@ -19577,7 +19580,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -19594,6 +19596,7 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2016,
     "id": "catalonia-chatprise",
     "country": "Spain",
     "alsoIn": [],
@@ -19912,7 +19915,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -19971,6 +19973,7 @@
       ]
     },
     "teamSize": 11,
+    "founded": 2020,
     "id": "catalonia-didit",
     "country": "Spain",
     "alsoIn": [
@@ -20387,7 +20390,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -20403,6 +20405,7 @@
       "country": "Spain"
     },
     "teamSize": 9,
+    "founded": 2023,
     "id": "catalonia-eshodo",
     "country": "Spain",
     "alsoIn": [],
@@ -20683,6 +20686,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -20698,7 +20702,6 @@
       "country": "Spain"
     },
     "teamSize": 3,
-    "founded": 2020,
     "id": "catalonia-gatchan",
     "country": "Spain",
     "alsoIn": []
@@ -20948,6 +20951,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -20962,7 +20966,6 @@
     "extra": {
       "country": "Spain"
     },
-    "founded": 2025,
     "id": "catalonia-ikusa",
     "country": "Spain",
     "alsoIn": [],
@@ -21118,7 +21121,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -21133,6 +21135,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2019,
     "id": "catalonia-itrainsec",
     "country": "Spain",
     "alsoIn": []
@@ -21253,7 +21256,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -21282,6 +21284,7 @@
       ]
     },
     "teamSize": 7,
+    "founded": 2021,
     "id": "catalonia-lawwwing",
     "country": "Spain",
     "alsoIn": [],
@@ -21467,6 +21470,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -21497,7 +21501,6 @@
       ]
     },
     "teamSize": 24,
-    "founded": 2021,
     "id": "catalonia-luxquanta",
     "country": "Spain",
     "alsoIn": [
@@ -21651,7 +21654,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -21667,6 +21669,7 @@
       "country": "Spain"
     },
     "teamSize": 8,
+    "founded": 2016,
     "id": "catalonia-maccion",
     "country": "Spain",
     "alsoIn": [],
@@ -22529,7 +22532,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22544,6 +22546,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2026,
     "id": "catalonia-quantumknowledge",
     "country": "Spain",
     "alsoIn": [],
@@ -22770,7 +22773,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22786,6 +22788,7 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2016,
     "id": "catalonia-samoby",
     "country": "Spain",
     "alsoIn": []
@@ -22888,7 +22891,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22903,6 +22905,7 @@
     "extra": {
       "country": "Spain"
     },
+    "founded": 2019,
     "id": "catalonia-sec2sky",
     "country": "Spain",
     "alsoIn": [],
@@ -23405,7 +23408,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -23421,6 +23423,7 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2025,
     "id": "catalonia-stridox",
     "country": "Spain",
     "alsoIn": [],
@@ -23702,6 +23705,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -23717,7 +23721,6 @@
       "country": "Spain"
     },
     "teamSize": 3,
-    "founded": 2026,
     "id": "catalonia-violet-security",
     "country": "Spain",
     "alsoIn": [],
@@ -23748,7 +23751,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -23764,6 +23766,7 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2024,
     "id": "catalonia-vocdoni",
     "country": "Spain",
     "alsoIn": [],
@@ -23911,7 +23914,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -23927,6 +23929,7 @@
       "country": "Spain"
     },
     "teamSize": 18,
+    "founded": 2021,
     "id": "catalonia-zertifier",
     "country": "Spain",
     "alsoIn": [],
@@ -27564,10 +27567,10 @@
     },
     "id": "turkeyprograms-fileorbis",
     "country": "Turkey",
+    "websiteVia": "Tech.eu",
     "alsoIn": [
       "turkeyraised"
     ],
-    "websiteVia": "Tech.eu",
     "sameAs": [
       "turkeyraised-fileorbis"
     ],
@@ -28013,7 +28016,6 @@
     "contactEmail": "contact@socradar.io"
   },
   {
-    "id": "turkeyraised-fileorbis",
     "source": "turkeyraised",
     "name": "FileOrbis",
     "description": "Provides an enterprise content management platform for secure file sharing, document management, data governance and regulatory compliance.",
@@ -28045,6 +28047,7 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "turkeyraised-fileorbis",
     "firstSeen": "2026-12-31",
     "country": "Turkey",
     "alsoIn": [
@@ -28068,7 +28071,6 @@
     ]
   },
   {
-    "id": "turkeyraised-milspec-muhendislik",
     "source": "turkeyraised",
     "name": "Milspec Mühendislik",
     "description": "Develops electromechanical systems and precision engineering solutions for defence, automotive and industrial automation applications.",
@@ -28101,6 +28103,7 @@
     "extra": {
       "country": "Turkey"
     },
+    "id": "turkeyraised-milspec-muhendislik",
     "firstSeen": "2026-12-31",
     "country": "Turkey",
     "alsoIn": [],

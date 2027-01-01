@@ -35,8 +35,8 @@
     },
     "id": "techstars-autonom",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -76,8 +76,8 @@
     },
     "id": "techstars-fiat-labs",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -1721,8 +1721,8 @@
     },
     "id": "plugandplay-cryptum",
     "country": "Brazil",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -1758,12 +1758,13 @@
     "extra": {
       "city": "Silicon Valley",
       "state_province": "California",
-      "country": "Lithuania"
+      "country": "Lithuania",
+      "track": "Global Overseas Acceleration & Learning (GOAL)"
     },
     "id": "plugandplay-axiology",
     "country": "Lithuania",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "axiology.com",
@@ -1830,8 +1831,8 @@
     },
     "id": "plugandplay-trade-log",
     "country": "Japan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -1867,12 +1868,13 @@
     "extra": {
       "city": "Silicon Valley",
       "state_province": "California",
-      "country": "South Korea"
+      "country": "South Korea",
+      "track": "Global Overseas Acceleration & Learning (GOAL)"
     },
     "id": "plugandplay-crosshub",
     "country": "South Korea",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "crosshub.ai",
@@ -1914,8 +1916,8 @@
     },
     "id": "plugandplay-borderless",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -1951,12 +1953,13 @@
     "extra": {
       "city": "Silicon Valley",
       "state_province": "California",
-      "country": "United States"
+      "country": "United States",
+      "track": "Global Overseas Acceleration & Learning (GOAL)"
     },
     "id": "plugandplay-skycube",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -1992,12 +1995,13 @@
     "extra": {
       "city": "Silicon Valley",
       "state_province": "California",
-      "country": "South Korea"
+      "country": "South Korea",
+      "track": "Global Overseas Acceleration & Learning (GOAL)"
     },
     "id": "plugandplay-seoul-labs-inc",
     "country": "South Korea",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "nameOriginal": "Seoul Labs Inc."
@@ -4304,8 +4308,8 @@
     },
     "id": "founderinstitute-xcapit",
     "country": "Argentina",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -7232,6 +7236,47 @@
   },
   {
     "source": "platanus",
+    "name": "Crecy",
+    "description": "Lends regular money at a preferential rate to people who leave their crypto as collateral.",
+    "logo": "",
+    "website": "https://www.crecy.io",
+    "sourceUrl": "https://platan.us/startups/crecy",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Blockchain",
+      "Fintech"
+    ],
+    "year": 2021,
+    "program": "Platanus 2021-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-crecy",
+    "country": "Mexico",
+    "descriptionOriginal": "Otorgan créditos en fiat (con un interés preferencial) a usuarios dejando como garantía sus crypto.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "parked",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
     "name": "Tiki",
     "description": "Tiki ayuda a las personas a invertir fácilmente en criptomonedas.",
     "logo": "",
@@ -7306,47 +7351,6 @@
     "descriptionOriginal": "WallState es una plataforma de inversión fácil en un portafolio de propiedades tokenizadas de todo el mundo. Gana por el arriendo y la plusvalía de todas las propiedades. Sin mínimos, sin letra chica y retira cuando quieras.",
     "tagsVia": "description",
     "alsoIn": []
-  },
-  {
-    "source": "platanus",
-    "name": "Crecy",
-    "description": "Lends regular money at a preferential rate to people who leave their crypto as collateral.",
-    "logo": "",
-    "website": "https://www.crecy.io",
-    "sourceUrl": "https://platan.us/startups/crecy",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Blockchain",
-      "Fintech"
-    ],
-    "year": 2021,
-    "program": "Platanus 2021-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-crecy",
-    "country": "Mexico",
-    "descriptionOriginal": "Otorgan créditos en fiat (con un interés preferencial) a usuarios dejando como garantía sus crypto.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "parked",
-    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupchile",

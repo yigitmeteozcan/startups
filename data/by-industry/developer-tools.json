@@ -35,8 +35,8 @@
     },
     "id": "techstars-bos-framework",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@bosframework.com"
@@ -76,8 +76,8 @@
     },
     "id": "techstars-java-eda",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "yc",
@@ -50601,8 +50601,8 @@
     },
     "id": "ef-cofibrant",
     "country": "",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "ef",
@@ -50648,8 +50648,8 @@
     },
     "id": "ef-promethee",
     "country": "",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "id": "alchemist-launchdarkly",
@@ -53209,8 +53209,8 @@
     },
     "id": "plugandplay-anyflow",
     "country": "Japan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "anyflow.jp"
@@ -53250,8 +53250,8 @@
     },
     "id": "plugandplay-increments",
     "country": "Japan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "corp.qiita.com"
@@ -53291,8 +53291,8 @@
     },
     "id": "plugandplay-beex",
     "country": "Japan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -53331,8 +53331,8 @@
     },
     "id": "plugandplay-heartbeats",
     "country": "Japan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -53371,8 +53371,8 @@
     },
     "id": "plugandplay-progummy",
     "country": "Japan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -53411,8 +53411,8 @@
     },
     "id": "plugandplay-veriserve",
     "country": "Japan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -53451,8 +53451,8 @@
     },
     "id": "plugandplay-agileware",
     "country": "Japan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -53487,14 +53487,15 @@
     "extra": {
       "city": "Silicon Valley",
       "state_province": "California",
-      "country": "United States"
+      "country": "United States",
+      "track": "Global Overseas Acceleration & Learning (GOAL)"
     },
     "id": "plugandplay-clix",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "startx"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "startx-clix"
     ],
@@ -53534,12 +53535,13 @@
     "extra": {
       "city": "Silicon Valley",
       "state_province": "California",
-      "country": "United States"
+      "country": "United States",
+      "track": "Global Overseas Acceleration & Learning (GOAL)"
     },
     "id": "plugandplay-grumatic",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "sales@grumatic.com"
@@ -53580,8 +53582,8 @@
     },
     "id": "plugandplay-yk-robotics",
     "country": "Italy",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@yk-robotics.com",
@@ -53645,11 +53647,11 @@
     "id": "founderinstitute-refactr",
     "country": "United States",
     "acquirer": "Sophos",
+    "tagsVia": "description",
     "alsoIn": [
       "alchemist",
       "sbir"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "alchemist-refactr",
       "sbir-refactr-it"
@@ -53698,10 +53700,10 @@
     },
     "id": "founderinstitute-caylent",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "era"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "era-caylent"
     ],
@@ -56765,97 +56767,19 @@
   },
   {
     "source": "platanus",
-    "name": "Calypso",
-    "description": "Multimodal Retrieval-Augmented Generation, made easy. Launch a hosted Multimodal Search RAG layer that answers from your PDFs, docs, screenshots, charts, diagrams, help center, FAQs, and images with citations people can verify. Calypso gives your website, AI agents, workflows, and product UI one reusable knowledge layer for grounded answers across text and visual content.",
+    "name": "Watermelon Tools",
+    "description": "For software engineering teams that spend a lot of time reviewing pull requests, we provide an open-source copilot for code review.",
     "logo": "",
-    "website": "https://www.calypso.so/",
-    "sourceUrl": "https://platan.us/startups/calypso",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Developer Tools"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/calypso1",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "id": "platanus-calypso",
-    "country": "United States",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@calypso.so"
-  },
-  {
-    "source": "platanus",
-    "name": "Kapso",
-    "description": "The fastest way to add WhatsApp to your product. Connect via API, build AI agents, or design conversation flows. Ship to 3 billion WhatsApp users today.",
-    "logo": "",
-    "website": "https://www.kapso.ai/",
-    "sourceUrl": "https://platan.us/startups/kapso",
+    "website": "https://www.watermelontools.com/",
+    "sourceUrl": "https://platan.us/startups/watermelon-tools",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
       "Developer Tools"
     ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-kapso",
-    "country": "Chile",
-    "tagsVia": "description",
-    "alsoIn": []
-  },
-  {
-    "source": "platanus",
-    "name": "Blokay",
-    "description": "Create dashboards, backoffices, API endpoints in seconds to your app.",
-    "logo": "",
-    "website": "https://blokay.com/",
-    "sourceUrl": "https://platan.us/startups/pronty",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
+    "year": 2022,
+    "program": "Platanus 2022-1",
     "programSlugs": [
       "platanus"
     ],
@@ -56873,12 +56797,10 @@
     "extra": {
       "country": "Colombia"
     },
-    "id": "platanus-blokay",
+    "id": "platanus-watermelon-tools",
     "country": "Colombia",
     "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "alsoIn": []
   },
   {
     "source": "platanus",
@@ -56923,19 +56845,19 @@
   },
   {
     "source": "platanus",
-    "name": "Frust",
-    "description": "Helps companies save on cloud costs without touching what their engineers do. It works automatically, keeps improving, and charges only a share of the savings it makes.",
+    "name": "Kapso",
+    "description": "The fastest way to add WhatsApp to your product. Connect via API, build AI agents, or design conversation flows. Ship to 3 billion WhatsApp users today.",
     "logo": "",
-    "website": "https://frust.co",
-    "sourceUrl": "https://platan.us/startups/frust",
+    "website": "https://www.kapso.ai/",
+    "sourceUrl": "https://platan.us/startups/kapso",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
       "Developer Tools"
     ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
+    "year": 2024,
+    "program": "Platanus 2024-2",
     "programSlugs": [
       "platanus"
     ],
@@ -56945,7 +56867,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/frust",
+      "linkedin": "",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -56953,13 +56875,10 @@
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-frust",
+    "id": "platanus-kapso",
     "country": "Chile",
-    "descriptionOriginal": "Ayudamos a las empresas a ahorrar en cloud. Nuestra solución no interfiere con el trabajo que hace ingeniería y cobramos sólo un % de los ahorros efectivos. Lo valioso es que esto es automático, mejora continuamente y solo pagas por resultados.",
     "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "alsoIn": []
   },
   {
     "source": "platanus",
@@ -57020,19 +56939,59 @@
   },
   {
     "source": "platanus",
-    "name": "Watermelon Tools",
-    "description": "For software engineering teams that spend a lot of time reviewing pull requests, we provide an open-source copilot for code review.",
+    "name": "Frust",
+    "description": "Helps companies save on cloud costs without touching what their engineers do. It works automatically, keeps improving, and charges only a share of the savings it makes.",
     "logo": "",
-    "website": "https://www.watermelontools.com/",
-    "sourceUrl": "https://platan.us/startups/watermelon-tools",
+    "website": "https://frust.co",
+    "sourceUrl": "https://platan.us/startups/frust",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
       "Developer Tools"
     ],
-    "year": 2022,
-    "program": "Platanus 2022-1",
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/frust",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-frust",
+    "country": "Chile",
+    "descriptionOriginal": "Ayudamos a las empresas a ahorrar en cloud. Nuestra solución no interfiere con el trabajo que hace ingeniería y cobramos sólo un % de los ahorros efectivos. Lo valioso es que esto es automático, mejora continuamente y solo pagas por resultados.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Blokay",
+    "description": "Create dashboards, backoffices, API endpoints in seconds to your app.",
+    "logo": "",
+    "website": "https://blokay.com/",
+    "sourceUrl": "https://platan.us/startups/pronty",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
     "programSlugs": [
       "platanus"
     ],
@@ -57050,10 +57009,53 @@
     "extra": {
       "country": "Colombia"
     },
-    "id": "platanus-watermelon-tools",
+    "id": "platanus-blokay",
     "country": "Colombia",
     "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Calypso",
+    "description": "Multimodal Retrieval-Augmented Generation, made easy. Launch a hosted Multimodal Search RAG layer that answers from your PDFs, docs, screenshots, charts, diagrams, help center, FAQs, and images with citations people can verify. Calypso gives your website, AI agents, workflows, and product UI one reusable knowledge layer for grounded answers across text and visual content.",
+    "logo": "",
+    "website": "https://www.calypso.so/",
+    "sourceUrl": "https://platan.us/startups/calypso",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Developer Tools"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/calypso1",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "id": "platanus-calypso",
+    "country": "United States",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "info@calypso.so"
   },
   {
     "source": "platanus",

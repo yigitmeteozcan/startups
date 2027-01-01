@@ -94,6 +94,16 @@
     "count": 566,
     "file": "by-industry/cybersecurity.json"
   },
+  "Infrastructure": {
+    "slug": "infrastructure",
+    "count": 801,
+    "file": "by-industry/infrastructure.json"
+  },
+  "Space tech": {
+    "slug": "space-tech",
+    "count": 115,
+    "file": "by-industry/space-tech.json"
+  },
   "Edtech": {
     "slug": "edtech",
     "count": 555,
@@ -134,20 +144,15 @@
     "count": 580,
     "file": "by-industry/insurtech.json"
   },
-  "Infrastructure": {
-    "slug": "infrastructure",
-    "count": 801,
-    "file": "by-industry/infrastructure.json"
-  },
-  "Space tech": {
-    "slug": "space-tech",
-    "count": 115,
-    "file": "by-industry/space-tech.json"
-  },
   "Foodtech": {
     "slug": "foodtech",
     "count": 584,
     "file": "by-industry/foodtech.json"
+  },
+  "Oil and gas": {
+    "slug": "oil-and-gas",
+    "count": 75,
+    "file": "by-industry/oil-and-gas.json"
   },
   "Agtech": {
     "slug": "agtech",
@@ -173,11 +178,6 @@
     "slug": "legal-tech",
     "count": 133,
     "file": "by-industry/legal-tech.json"
-  },
-  "Oil and gas": {
-    "slug": "oil-and-gas",
-    "count": 75,
-    "file": "by-industry/oil-and-gas.json"
   },
   "Virtual reality": {
     "slug": "virtual-reality",
@@ -314,11 +314,6 @@
     "count": 18,
     "file": "by-industry/restaurant-tech.json"
   },
-  "Analytics": {
-    "slug": "analytics",
-    "count": 368,
-    "file": "by-industry/analytics.json"
-  },
   "B2B payments": {
     "slug": "b2b-payments",
     "count": 5,
@@ -368,6 +363,11 @@
     "slug": "healthcare",
     "count": 1972,
     "file": "by-industry/healthcare.json"
+  },
+  "Analytics": {
+    "slug": "analytics",
+    "count": 368,
+    "file": "by-industry/analytics.json"
   },
   "Hardware": {
     "slug": "hardware",

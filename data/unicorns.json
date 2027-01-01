@@ -646,6 +646,60 @@
   },
   {
     "source": "techstars",
+    "name": "Kepler Communications",
+    "description": "Enabling real-time communications access to other spacecraft by developing a constellation of data relaying satellites that will effectively act as on-orbit cell phone towers.",
+    "logo": "https://apimg.techstars.com/connect/images/image_files/56abe5fba93e9f7cb0000002/original/KEPLERNEW.jpg",
+    "website": "https://kepler.space",
+    "location": "Toronto, Ontario, Canada",
+    "region": "Americas",
+    "subregion": "North America",
+    "tags": [
+      "Infrastructure",
+      "Space tech",
+      "Technology, media and telecommunications",
+      "Industrials",
+      "Internet of Things"
+    ],
+    "year": 2016,
+    "program": "Techstars Seattle Accelerator",
+    "programSlugs": [
+      "seattle"
+    ],
+    "isExit": false,
+    "isUnicorn": true,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/kepler-communications-inc-",
+      "twitter": "https://twitter.com/KeplerComms",
+      "facebook": "https://facebook.com/KeplerCommunications",
+      "crunchbase": "https://crunchbase.com/organization/kepler-communications"
+    },
+    "extra": {
+      "city": "Toronto",
+      "state_province": "Ontario",
+      "country": "Canada"
+    },
+    "id": "techstars-kepler-communications",
+    "country": "Canada",
+    "alsoIn": [
+      "cdl",
+      "plugandplay"
+    ],
+    "sameAs": [
+      "plugandplay-kepler-communications",
+      "cdl-kepler"
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "info@kepler.space",
+    "wikidata": "Q28163140",
+    "founded": 2015,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "source": "techstars",
     "name": "Self",
     "description": "Helping people establish credit history",
     "logo": "https://apimg.techstars.com/connect/images/image_files/621407f90373500009ac30f9/original/self_square_bluebg.jpeg",
@@ -1168,60 +1222,6 @@
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q84909844",
     "founded": 2013,
-    "foundedVia": "Wikidata"
-  },
-  {
-    "source": "techstars",
-    "name": "Kepler Communications",
-    "description": "Enabling real-time communications access to other spacecraft by developing a constellation of data relaying satellites that will effectively act as on-orbit cell phone towers.",
-    "logo": "https://apimg.techstars.com/connect/images/image_files/56abe5fba93e9f7cb0000002/original/KEPLERNEW.jpg",
-    "website": "https://kepler.space",
-    "location": "Toronto, Ontario, Canada",
-    "region": "Americas",
-    "subregion": "North America",
-    "tags": [
-      "Infrastructure",
-      "Space tech",
-      "Technology, media and telecommunications",
-      "Industrials",
-      "Internet of Things"
-    ],
-    "year": 2016,
-    "program": "Techstars Seattle Accelerator",
-    "programSlugs": [
-      "seattle"
-    ],
-    "isExit": false,
-    "isUnicorn": true,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/kepler-communications-inc-",
-      "twitter": "https://twitter.com/KeplerComms",
-      "facebook": "https://facebook.com/KeplerCommunications",
-      "crunchbase": "https://crunchbase.com/organization/kepler-communications"
-    },
-    "extra": {
-      "city": "Toronto",
-      "state_province": "Ontario",
-      "country": "Canada"
-    },
-    "id": "techstars-kepler-communications",
-    "country": "Canada",
-    "alsoIn": [
-      "cdl",
-      "plugandplay"
-    ],
-    "sameAs": [
-      "plugandplay-kepler-communications",
-      "cdl-kepler"
-    ],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "info@kepler.space",
-    "wikidata": "Q28163140",
-    "founded": 2015,
     "foundedVia": "Wikidata"
   },
   {
@@ -14482,8 +14482,8 @@
     },
     "id": "plugandplay-fiscal-note",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q19878223",
@@ -14526,8 +14526,8 @@
     },
     "id": "plugandplay-honey",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
   },
@@ -14944,10 +14944,10 @@
     "id": "plugandplay-guardant-health",
     "status": "public",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "khosla"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "khosla-guardant-health"
     ],
@@ -16225,8 +16225,8 @@
     },
     "id": "founderinstitute-udemy",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "wikidata": "Q7877165",
     "founded": 2010,
     "foundedVia": "Wikidata"
@@ -16271,10 +16271,10 @@
     },
     "id": "founderinstitute-esusu",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "plugandplay"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "plugandplay-esusu-financial"
     ],
@@ -17242,7 +17242,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2015,
     "isExit": false,
     "isUnicorn": true,
     "isBCorp": false,
@@ -17278,6 +17277,7 @@
     "extra": {
       "country": ""
     },
+    "founded": 2015,
     "id": "aef-airwallex",
     "country": "Australia",
     "alsoIn": [
@@ -21849,7 +21849,6 @@
     "extra": {
       "country": "United States"
     },
-    "founded": 2014,
     "id": "indexventures-cockroach-labs",
     "country": "United States",
     "alsoIn": [
@@ -21860,7 +21859,9 @@
     ],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "wikidata": "Q20857873"
+    "wikidata": "Q20857873",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "indexventures",
@@ -22355,7 +22356,6 @@
     "extra": {
       "country": "Ireland"
     },
-    "founded": 2011,
     "id": "indexventures-intercom",
     "country": "Ireland",
     "alsoIn": [
@@ -22378,7 +22378,9 @@
         "url": "https://funding.tech.eu/deals/A7DB4254-96F2-4268-CD34-08D91092C887"
       }
     ],
-    "wikidata": "Q48965215"
+    "wikidata": "Q48965215",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "indexventures",

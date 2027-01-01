@@ -508,6 +508,59 @@
   },
   {
     "source": "techstars",
+    "name": "sees.ai",
+    "description": "Unlocking aerial data capture at scale, by providing clients with a solution that enables the remote operation of drones from a central control room.",
+    "logo": "https://apimg.techstars.com/connect/images/image_files/5d66cfcda36c1119a800000a/original/Logo_420x420.jpg",
+    "website": "https://sees.ai",
+    "location": "London, United Kingdom",
+    "region": "Europe",
+    "subregion": "Western Europe",
+    "tags": [
+      "Artificial intelligence and machine learning",
+      "Industrials",
+      "Infrastructure",
+      "Oil and gas",
+      "Robotics and Drones"
+    ],
+    "year": 2019,
+    "program": "Techstars London Accelerator",
+    "programSlugs": [
+      "london"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://linkedin.com/company/sees-ai",
+      "twitter": "https://twitter.com/sees_ai",
+      "facebook": "",
+      "crunchbase": "https://crunchbase.com/organization/sees-ai"
+    },
+    "extra": {
+      "city": "London",
+      "country": "United Kingdom"
+    },
+    "id": "techstars-sees-ai",
+    "country": "United Kingdom",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "rounds": [
+      {
+        "date": "2025-10-08",
+        "stage": "",
+        "amountEur": 4209434,
+        "investors": [
+          "Boeing"
+        ],
+        "url": "https://funding.tech.eu/deals/2FE141EB-480F-4D62-8C66-D0D103678210"
+      }
+    ]
+  },
+  {
+    "source": "techstars",
     "name": "INURU",
     "description": "INURU brings light & motion on paper with cutting edge printed light tech",
     "logo": "http://apimg.techstars.com/sf/accounts/logo/Logo_171ca703e7f23efff9fce8840.png",
@@ -1380,59 +1433,6 @@
   },
   {
     "source": "techstars",
-    "name": "sees.ai",
-    "description": "Unlocking aerial data capture at scale, by providing clients with a solution that enables the remote operation of drones from a central control room.",
-    "logo": "https://apimg.techstars.com/connect/images/image_files/5d66cfcda36c1119a800000a/original/Logo_420x420.jpg",
-    "website": "https://sees.ai",
-    "location": "London, United Kingdom",
-    "region": "Europe",
-    "subregion": "Western Europe",
-    "tags": [
-      "Artificial intelligence and machine learning",
-      "Industrials",
-      "Infrastructure",
-      "Oil and gas",
-      "Robotics and Drones"
-    ],
-    "year": 2019,
-    "program": "Techstars London Accelerator",
-    "programSlugs": [
-      "london"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://linkedin.com/company/sees-ai",
-      "twitter": "https://twitter.com/sees_ai",
-      "facebook": "",
-      "crunchbase": "https://crunchbase.com/organization/sees-ai"
-    },
-    "extra": {
-      "city": "London",
-      "country": "United Kingdom"
-    },
-    "id": "techstars-sees-ai",
-    "country": "United Kingdom",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "rounds": [
-      {
-        "date": "2025-10-08",
-        "stage": "",
-        "amountEur": 4209434,
-        "investors": [
-          "Boeing"
-        ],
-        "url": "https://funding.tech.eu/deals/2FE141EB-480F-4D62-8C66-D0D103678210"
-      }
-    ]
-  },
-  {
-    "source": "techstars",
     "name": "Zohr",
     "description": "The tire shop that comes to you.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/5b50abec34a60d142a000002/original/Logo_Square.png",
@@ -1790,8 +1790,8 @@
     },
     "id": "techstars-machinery-partner",
     "country": "United States",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -5021,8 +5021,8 @@
     },
     "id": "techstars-protoexchange",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -5305,8 +5305,8 @@
     },
     "id": "techstars-matter-io",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -5550,8 +5550,8 @@
     },
     "id": "techstars-danger-awesome",
     "country": "United States",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "techstars",
@@ -42005,9 +42005,9 @@
     "firstSeen": "2026-11-26",
     "country": "Australia",
     "alsoIn": [],
-    "newSince": "2026-11-26",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "newSince": "2026-11-26"
   },
   {
     "source": "antler",
@@ -46052,12 +46052,13 @@
     "extra": {
       "city": "Silicon Valley",
       "state_province": "California",
-      "country": "South Korea"
+      "country": "South Korea",
+      "track": "Global Overseas Acceleration & Learning (GOAL)"
     },
     "id": "plugandplay-refiyu-co-ltd",
     "country": "South Korea",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "nameOriginal": "Refiyu Co., Ltd."
@@ -46094,12 +46095,13 @@
     "extra": {
       "city": "Silicon Valley",
       "state_province": "California",
-      "country": "South Korea"
+      "country": "South Korea",
+      "track": "Global Overseas Acceleration & Learning (GOAL)"
     },
     "id": "plugandplay-e-chem-solution-co-ltd",
     "country": "South Korea",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "nameOriginal": "E&Chem Solution Co., Ltd."
@@ -46136,12 +46138,13 @@
     "extra": {
       "city": "Silicon Valley",
       "state_province": "California",
-      "country": "Croatia"
+      "country": "Croatia",
+      "track": "Global Overseas Acceleration & Learning (GOAL)"
     },
     "id": "plugandplay-mod-ing-protosfera-d-o-o",
     "country": "Croatia",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@mod-ing.com"
@@ -46178,12 +46181,13 @@
     "extra": {
       "city": "Tokyo",
       "state_province": "Japan",
-      "country": "Japan"
+      "country": "Japan",
+      "track": "Global Overseas Acceleration & Learning (GOAL)"
     },
     "id": "plugandplay-deepx",
     "country": "Japan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -46219,12 +46223,13 @@
     "extra": {
       "city": "Tokyo",
       "state_province": "Japan",
-      "country": "Japan"
+      "country": "Japan",
+      "track": "Global Overseas Acceleration & Learning (GOAL)"
     },
     "id": "plugandplay-monorevo",
     "country": "Japan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -46263,8 +46268,8 @@
     },
     "id": "plugandplay-keiwa",
     "country": "Japan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q138339907"
@@ -46304,8 +46309,8 @@
     },
     "id": "plugandplay-japan-pure-chemical",
     "country": "Japan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -46345,8 +46350,8 @@
     },
     "id": "plugandplay-3dc",
     "country": "Japan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -46385,8 +46390,8 @@
     },
     "id": "plugandplay-soken-chemical-engineering",
     "country": "Japan",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "plugandplay",
@@ -46423,8 +46428,8 @@
     },
     "id": "plugandplay-neubrex",
     "country": "Japan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -46463,8 +46468,8 @@
     },
     "id": "plugandplay-kyusyu-nanotec-optics",
     "country": "Japan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -46503,8 +46508,8 @@
     },
     "id": "plugandplay-s-lab-co",
     "country": "Japan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q141814475"
@@ -46544,8 +46549,8 @@
     },
     "id": "plugandplay-interlocus",
     "country": "Japan",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -46581,12 +46586,13 @@
     "extra": {
       "city": "Tokyo",
       "state_province": "Japan",
-      "country": "Taiwan"
+      "country": "Taiwan",
+      "track": "Global Overseas Acceleration & Learning (GOAL)"
     },
     "id": "plugandplay-tac-dynamics",
     "country": "Taiwan",
-    "alsoIn": [],
-    "tagsVia": "description"
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "plugandplay",
@@ -46620,14 +46626,15 @@
     "extra": {
       "city": "Tokyo",
       "state_province": "Japan",
-      "country": "Japan"
+      "country": "Japan",
+      "track": "Global Overseas Acceleration & Learning (GOAL)"
     },
     "id": "plugandplay-vision-iv",
     "country": "Japan",
+    "tagsVia": "description",
     "alsoIn": [
       "sosv"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "sosv-vision-iv"
     ],
@@ -46665,12 +46672,13 @@
     "extra": {
       "city": "Silicon Valley",
       "state_province": "California",
-      "country": "South Korea"
+      "country": "South Korea",
+      "track": "Global Overseas Acceleration & Learning (GOAL)"
     },
     "id": "plugandplay-fabricduct",
     "country": "South Korea",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "sales@fabricduct.kr"
@@ -46710,8 +46718,8 @@
     },
     "id": "sosv-rb-ware",
     "country": "South Korea",
-    "alsoIn": [],
     "tagsVia": "description",
+    "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -46751,10 +46759,10 @@
     },
     "id": "sosv-vision-iv",
     "country": "Japan",
+    "tagsVia": "description",
     "alsoIn": [
       "plugandplay"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "plugandplay-vision-iv"
     ],
@@ -46804,10 +46812,10 @@
     },
     "id": "sosv-flovision",
     "country": "United States",
+    "tagsVia": "description",
     "alsoIn": [
       "plugandplay"
     ],
-    "tagsVia": "description",
     "sameAs": [
       "plugandplay-flovision-solutions"
     ],
