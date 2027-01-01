@@ -175,7 +175,7 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 | Source | Companies | Status | Last live fetch |
 |---|---|---|---|
 | [Y Combinator](https://www.ycombinator.com/companies) | 6,476 | ✅ live | 2027-01-01 |
-| [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | ✅ live | 2027-01-01 |
+| [Plug and Play](https://www.plugandplaytechcenter.com/innovation-services/startups/our-startups) | 5,668 | ⚠️ cached | 2027-01-01 |
 | [Techstars](https://www.techstars.com/portfolio) | 5,208 | ✅ live | 2027-01-01 |
 | [Barcelona & Catalonia Startup Hub](https://startupshub.catalonia.com/list-of-startups) | 2,462 | ✅ live | 2027-01-01 |
 | [500 Global](https://500.co/portfolio) | 2,244 | ⚠️ cached | 2026-12-28 |
@@ -200,7 +200,7 @@ _Rates reflect what each accelerator publishes: some list every startup they hav
 | [Startmate](https://www.startmate.com/portfolio) | 317 | ✅ live | 2027-01-01 |
 | [Startup Wise Guys](https://startupwiseguys.com/portfolio/) | 305 | ✅ live | 2027-01-01 |
 | [J-Startup](https://www.j-startup.go.jp/en/startups/) | 267 | ✅ live | 2027-01-01 |
-| [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) | 229 | ⚠️ cached | 2026-12-31 |
+| [İTÜ Çekirdek](https://girisimler.itucekirdek.com/) | 229 | ✅ live | 2027-01-01 |
 | [Iterative](https://www.iterative.vc/companies) | 199 | ⚠️ cached | 2026-12-23 |
 | [Point Nine](https://www.pointnine.com/all-companies) | 198 | ✅ live | 2027-01-01 |
 | [SparkLabs](https://www.sparklabs.co.kr/en/portfolio) | 187 | ✅ live | 2027-01-01 |
@@ -320,7 +320,7 @@ big = [r for r in rounds if r.get("portfolio") and (r["amountEur"] or 0) >= 5e6 
 
 ## 🌱 Early projects: hackathon winners and new launches
 
-[844 projects](https://yigitmeteozcan.github.io/startups/projects.html) whose teams say on GitHub that they won, placed or were finalists at a hackathon in the last months. The ones still being built weeks after the event come first, because most hackathon projects stop on Sunday evening. A second list has [113 products shown on Hacker News](https://yigitmeteozcan.github.io/startups/projects.html?list=launches) that sound like a company: customers, prices, a team, a waitlist. A third has [1,939 independent AI startups](https://yigitmeteozcan.github.io/startups/projects.html?list=indie) that founders added to an open list themselves, the newest first.
+[846 projects](https://yigitmeteozcan.github.io/startups/projects.html) whose teams say on GitHub that they won, placed or were finalists at a hackathon in the last months. The ones still being built weeks after the event come first, because most hackathon projects stop on Sunday evening. A second list has [113 products shown on Hacker News](https://yigitmeteozcan.github.io/startups/projects.html?list=launches) that sound like a company: customers, prices, a team, a waitlist. A third has [1,939 independent AI startups](https://yigitmeteozcan.github.io/startups/projects.html?list=indie) that founders added to an open list themselves, the newest first.
 
 <p align="center">
   <a href="https://yigitmeteozcan.github.io/startups/projects.html"><img src="docs/screenshot-early.png" alt="Early projects: hackathon winners with what the team says it won, whether it is still being built, its website and its topics" width="760"></a>
