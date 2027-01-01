@@ -1,15 +1,56 @@
 [
   {
     "source": "platanus",
-    "name": "Shinkansen",
-    "description": "Automates the movement of money for companies.",
+    "name": "Soyio",
+    "description": "Modular platform for complying with personal data law.",
     "logo": "",
-    "website": "https://shinkansen.finance",
-    "sourceUrl": "https://shinkansen.finance/",
+    "website": "https://soyio.id/",
+    "sourceUrl": "https://soyio.id/",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
+      "Legal tech"
+    ],
+    "year": "",
+    "program": "Platanus",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/soyio",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-soyio",
+    "country": "Chile",
+    "descriptionOriginal": "Soyio es una plataforma modular para cumplir con la ley de datos personales",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Taxflow",
+    "description": "AI tax preparation agents for tax firms in the US.",
+    "logo": "",
+    "website": "https://jointaxflow.ai",
+    "sourceUrl": "https://jointaxflow.ai/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
       "Fintech"
     ],
     "year": "",
@@ -29,13 +70,14 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Chile"
+      "country": "United States"
     },
-    "id": "platanus-shinkansen",
-    "country": "Chile",
-    "descriptionOriginal": "Automatizamos el movimiento de la plata, para empresas.",
+    "id": "platanus-taxflow",
+    "country": "United States",
     "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
@@ -109,46 +151,6 @@
   },
   {
     "source": "platanus",
-    "name": "Taxflow",
-    "description": "AI tax preparation agents for tax firms in the US.",
-    "logo": "",
-    "website": "https://jointaxflow.ai",
-    "sourceUrl": "https://jointaxflow.ai/",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Fintech"
-    ],
-    "year": "",
-    "program": "Platanus",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "id": "platanus-taxflow",
-    "country": "United States",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
     "name": "Cero",
     "description": "Makes sure patients arrive at their medical appointment prepared and on time, with an effective channel between health centres and patients.",
     "logo": "",
@@ -219,6 +221,46 @@
   },
   {
     "source": "platanus",
+    "name": "Mirlo",
+    "description": "Handle WhatsApp, Instagram, Messenger, webchat, email and calls from one shared inbox. AI agents, CRM, virtual phone system and mobile lines. No lock-in.",
+    "logo": "",
+    "website": "https://mirlo.mx/",
+    "sourceUrl": "https://mirlo.mx/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Sales"
+    ],
+    "year": "",
+    "program": "Platanus",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/mirlo.com",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-mirlo",
+    "country": "Mexico",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "mirlo.com"
+  },
+  {
+    "source": "platanus",
     "name": "Magnar",
     "description": "Building the legal AI infrastructure for Latin America. It automates legal analysis, drafting and complex workflows for law firms, prosecutors and companies, trained on case law and official regulations.",
     "logo": "",
@@ -260,16 +302,16 @@
   },
   {
     "source": "platanus",
-    "name": "Mirlo",
-    "description": "Handle WhatsApp, Instagram, Messenger, webchat, email and calls from one shared inbox. AI agents, CRM, virtual phone system and mobile lines. No lock-in.",
+    "name": "Shinkansen",
+    "description": "Automates the movement of money for companies.",
     "logo": "",
-    "website": "https://mirlo.mx/",
-    "sourceUrl": "https://mirlo.mx/",
+    "website": "https://shinkansen.finance",
+    "sourceUrl": "https://shinkansen.finance/",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Sales"
+      "Fintech"
     ],
     "year": "",
     "program": "Platanus",
@@ -282,47 +324,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/mirlo.com",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-mirlo",
-    "country": "Mexico",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "mirlo.com"
-  },
-  {
-    "source": "platanus",
-    "name": "Soyio",
-    "description": "Modular platform for complying with personal data law.",
-    "logo": "",
-    "website": "https://soyio.id/",
-    "sourceUrl": "https://soyio.id/",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Legal tech"
-    ],
-    "year": "",
-    "program": "Platanus",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/soyio",
+      "linkedin": "",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -330,12 +332,10 @@
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-soyio",
+    "id": "platanus-shinkansen",
     "country": "Chile",
-    "descriptionOriginal": "Soyio es una plataforma modular para cumplir con la ley de datos personales",
+    "descriptionOriginal": "Automatizamos el movimiento de la plata, para empresas.",
     "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "alsoIn": []
   }
 ]

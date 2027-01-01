@@ -4101,8 +4101,8 @@
     "country": "Colombia",
     "acquirer": "ComparaOnline",
     "acquiredYear": 2019,
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-25"
   },
@@ -4145,10 +4145,10 @@
     },
     "id": "founderinstitute-linxe",
     "country": "Colombia",
-    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "techstars-firmus-linxe"
     ],
@@ -4199,10 +4199,10 @@
     },
     "id": "founderinstitute-doc-doc",
     "country": "Colombia",
-    "tagsVia": "description",
     "alsoIn": [
       "500"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "500-doc-doc"
     ],
@@ -4248,10 +4248,10 @@
     },
     "id": "founderinstitute-autoparti-kiddo",
     "country": "Colombia",
-    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "techstars-autoparti"
     ],
@@ -4393,10 +4393,10 @@
     },
     "id": "parallel18-backstartup",
     "country": "Colombia",
-    "tagsVia": "description",
     "alsoIn": [
       "500"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "500-backstartup"
     ],
@@ -4480,10 +4480,10 @@
     },
     "id": "parallel18-hometuls",
     "country": "Colombia",
-    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "techstars-suplio"
     ]
@@ -4755,16 +4755,17 @@
   },
   {
     "source": "platanus",
-    "name": "Blokay",
-    "description": "Create dashboards, backoffices, API endpoints in seconds to your app.",
+    "name": "Nodek",
+    "description": "Creates fashion brands for niches: an influencer, a social cause or any community. It runs the whole brand while creators focus on content, and they earn from the clothes sold.",
     "logo": "",
-    "website": "https://blokay.com/",
-    "sourceUrl": "https://platan.us/startups/pronty",
+    "website": "https://nodekbrands.com",
+    "sourceUrl": "https://platan.us/startups/nodek",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Developer Tools"
+      "Fashion",
+      "E-commerce"
     ],
     "year": 2023,
     "program": "Platanus 2023-1",
@@ -4785,12 +4786,13 @@
     "extra": {
       "country": "Colombia"
     },
-    "id": "platanus-blokay",
+    "id": "platanus-nodek",
     "country": "Colombia",
+    "descriptionOriginal": "En Nodek creamos marcas de moda, donde cada una atiende a un segmento muy específico del mercado: nichos. Un nicho puede estar definido por un influencer o figura pública, una causa social, o cualquier comunidad. Nos encargamos de todo al respecto de la marca, para los creadores y las comunidades puedan concentrarse en hacer lo que mejor hacen: contenido y construcción comunitaria, y así monetizan mediante ventas de prendas que representen la identidad de la comunidad.",
     "tagsVia": "description",
     "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25"
   },
   {
     "source": "platanus",
@@ -4834,20 +4836,19 @@
   },
   {
     "source": "platanus",
-    "name": "Wizybot",
-    "description": "Automates customer support with ChatGPT for Shopify sellers, small to mid-market.",
+    "name": "Blokay",
+    "description": "Create dashboards, backoffices, API endpoints in seconds to your app.",
     "logo": "",
-    "website": "https://wizybot.com",
-    "sourceUrl": "https://platan.us/startups/wizybot",
+    "website": "https://blokay.com/",
+    "sourceUrl": "https://platan.us/startups/pronty",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "AI",
-      "Customer Support"
+      "Developer Tools"
     ],
     "year": 2023,
-    "program": "Platanus 2023-2",
+    "program": "Platanus 2023-1",
     "programSlugs": [
       "platanus"
     ],
@@ -4865,11 +4866,12 @@
     "extra": {
       "country": "Colombia"
     },
-    "id": "platanus-wizybot",
+    "id": "platanus-blokay",
     "country": "Colombia",
-    "descriptionOriginal": "Automatizamos el customer support a partir de ChatGPT para los vendedores de Shopify (SMBEs & Mid Market).",
     "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
@@ -4951,6 +4953,45 @@
   },
   {
     "source": "platanus",
+    "name": "Wizybot",
+    "description": "Automates customer support with ChatGPT for Shopify sellers, small to mid-market.",
+    "logo": "",
+    "website": "https://wizybot.com",
+    "sourceUrl": "https://platan.us/startups/wizybot",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Customer Support"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Colombia"
+    },
+    "id": "platanus-wizybot",
+    "country": "Colombia",
+    "descriptionOriginal": "Automatizamos el customer support a partir de ChatGPT para los vendedores de Shopify (SMBEs & Mid Market).",
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
     "name": "Watermelon Tools",
     "description": "For software engineering teams that spend a lot of time reviewing pull requests, we provide an open-source copilot for code review.",
     "logo": "",
@@ -5025,47 +5066,6 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Nodek",
-    "description": "Creates fashion brands for niches: an influencer, a social cause or any community. It runs the whole brand while creators focus on content, and they earn from the clothes sold.",
-    "logo": "",
-    "website": "https://nodekbrands.com",
-    "sourceUrl": "https://platan.us/startups/nodek",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Fashion",
-      "E-commerce"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Colombia"
-    },
-    "id": "platanus-nodek",
-    "country": "Colombia",
-    "descriptionOriginal": "En Nodek creamos marcas de moda, donde cada una atiende a un segmento muy específico del mercado: nichos. Un nicho puede estar definido por un influencer o figura pública, una causa social, o cualquier comunidad. Nos encargamos de todo al respecto de la marca, para los creadores y las comunidades puedan concentrarse en hacer lo que mejor hacen: contenido y construcción comunitaria, y así monetizan mediante ventas de prendas que representen la identidad de la comunidad.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25"
   },
   {
     "source": "villageglobal",

@@ -35,8 +35,8 @@
     },
     "id": "techstars-legalease-law",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "websiteMovedTo": "legalease.com"
@@ -76,8 +76,8 @@
     },
     "id": "techstars-op3nvoice",
     "country": "United Kingdom",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "yc",
@@ -15083,7 +15083,7 @@
   {
     "source": "yc",
     "name": "Recall.ai",
-    "description": "The API to get recordings, transcripts, and metadata from meetings",
+    "description": "API that turns human conversation into data AI can use",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/59d10237794442de721976fafb390beb322715ed.png",
     "website": "https://www.recall.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/recall-ai",
@@ -15105,7 +15105,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 30,
+    "teamSize": 40,
     "isHiring": true,
     "stage": "Growth",
     "formerNames": [
@@ -72880,61 +72880,6 @@
   },
   {
     "source": "yc",
-    "name": "Modus",
-    "description": "Unlock revenue per employee with AI-powered headcount management",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8658330ee98ad5bd743668f353f13f0f8106bd38.png",
-    "website": "https://himodus.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/modus",
-    "location": "Austin, TX, USA; Remote",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Finance",
-      "HR Tech",
-      "Operations",
-      "AI"
-    ],
-    "year": 2024,
-    "program": "YC Summer 2024",
-    "programSlugs": [
-      "yc-summer-2024"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 3,
-    "isHiring": false,
-    "stage": "Early",
-    "founders": [
-      {
-        "name": "Lin Ling",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/linling1",
-        "twitter": "https://twitter.com/linnyisms",
-        "bio": "Lin is Co-founder and CEO of Modus. Before Modus, she was a VP BizOps at HashiCorp and helped scale from 100 to 2500 employees to IPO (rang the bell in NY). Prior to that, she implemented ERP systems at five Fortune 500 companies as a Deloitte Consultant. The clunky nature of these tools led her to appreciate the flexibility of spreadsheets but also the craft in modern software. Lin received her Bachelor's in Econ, Comp Sci, and Math at NYU Stern.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4339b606c67dcd01176017e64c9bad3a0ae70a3f.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/himodus",
-      "twitter": "https://x.com/HiModus",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "id": "yc-modus",
-    "country": "United States",
-    "alsoIn": [],
-    "founded": 2024,
-    "partner": "Garry Tan",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@himodus.com"
-  },
-  {
-    "source": "yc",
     "name": "Lighthouz AI",
     "description": "Freight bill audits, AP, AR automation for freight brokers with…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/590821192763a73a9f24cba27c008ad9759614a4.png",
@@ -90828,7 +90773,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 6,
+    "teamSize": 9,
     "isHiring": true,
     "stage": "Early",
     "founders": [
@@ -118371,7 +118316,7 @@
     "source": "yc",
     "name": "Probe",
     "description": "Agent-Native Experiment Tracker",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a2efecfb1de0f041a755f6fc9dd2c6c5296607d5.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/151c68e5e331734bd668486aa8aabb9d920c1581.png",
     "website": "https://useprobe.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/probe",
     "location": "San Francisco, CA, USA",
@@ -131215,6 +131160,66 @@
   },
   {
     "source": "yc",
+    "name": "Mogura",
+    "description": "AI solutions and agents for your business",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5b46db3a8d47cd2db188b49d8ece7776e39c30a1.png",
+    "website": "https://mogura.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/mogura",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Marketing"
+    ],
+    "year": 2026,
+    "program": "YC Fall 2026",
+    "programSlugs": [
+      "yc-fall-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Daisuke Fujiwara",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/fujiwaradaisuke/",
+        "twitter": "https://x.com/dicefujiwara",
+        "bio": "Co-Founder at Mogura (F26). Previously at Mercor. BA Computer Science from Minerva University.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/81c647ca92d93fddd74b8252b1b32802afb0779f.jpg"
+      },
+      {
+        "name": "Enes Akyuz",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/enes--akyuz/",
+        "twitter": "https://x.com/eakyuz0681",
+        "bio": "Co-founder at Mogura (YC F26). Previously founding engineer at Andera, and Legion Health (YC S21). Studied CS at Minerva University.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/02b9da63276c522ce58052c0d440d4b3ef174367.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/mogura-ai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "id": "yc-mogura",
+    "firstSeen": "2026-12-04",
+    "country": "United States",
+    "alsoIn": [],
+    "partner": "Christopher Golda",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "newSince": "2026-12-04"
+  },
+  {
+    "source": "yc",
     "name": "Dydema",
     "description": "Control your computer with your thoughts- no surgery needed.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/85eacc9eef1101a2060cf6b9873797fd43445325.png",
@@ -134979,7 +134984,7 @@
   {
     "source": "yc",
     "name": "Decent",
-    "description": "Your health plan should get better year-round. Not just once a year.",
+    "description": "Health insurance broker for startups and small businesses",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/786d073f3a76012e5179c5021d6a0d82644d8d1f.png",
     "website": "https://decent.com",
     "sourceUrl": "https://www.ycombinator.com/companies/decent-com",
@@ -137588,6 +137593,63 @@
   },
   {
     "source": "yc",
+    "name": "Modus",
+    "description": "Unlock revenue per employee with AI-powered headcount management",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8658330ee98ad5bd743668f353f13f0f8106bd38.png",
+    "website": "https://himodus.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/modus",
+    "location": "Austin, TX, USA; Remote",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Finance",
+      "HR Tech",
+      "Operations",
+      "AI"
+    ],
+    "year": 2024,
+    "program": "YC Summer 2024",
+    "programSlugs": [
+      "yc-summer-2024"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 3,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Lin Ling",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/linling1",
+        "twitter": "https://twitter.com/linnyisms",
+        "bio": "Lin is Co-founder and CEO of Modus. Before Modus, she was a VP BizOps at HashiCorp and helped scale from 100 to 2500 employees to IPO (rang the bell in NY). Prior to that, she implemented ERP systems at five Fortune 500 companies as a Deloitte Consultant. The clunky nature of these tools led her to appreciate the flexibility of spreadsheets but also the craft in modern software. Lin received her Bachelor's in Econ, Comp Sci, and Math at NYU Stern.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4339b606c67dcd01176017e64c9bad3a0ae70a3f.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/himodus",
+      "twitter": "https://x.com/HiModus",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "id": "yc-modus",
+    "country": "United States",
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Garry Tan",
+    "listed": false,
+    "delistedAt": "2027-01-01",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "hello@himodus.com"
+  },
+  {
+    "source": "yc",
     "name": "Docket",
     "description": "",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2b4a23a8b8faf14c756369b5ba1634b5f3724a3f.png",
@@ -140018,8 +140080,8 @@
     },
     "id": "ef-collective-intuition",
     "country": "",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "ef",
@@ -140065,8 +140127,8 @@
     },
     "id": "ef-era-compute",
     "country": "",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "ef",
@@ -140157,8 +140219,8 @@
     },
     "id": "ef-pragma",
     "country": "",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "ef",
@@ -151249,8 +151311,8 @@
     },
     "id": "sosv-zenithon",
     "country": "United Kingdom",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "rounds": [
       {
         "date": "2026-09-30",
@@ -151313,10 +151375,10 @@
     },
     "id": "sosv-flovision",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "plugandplay"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "plugandplay-flovision-solutions"
     ],
@@ -152665,8 +152727,8 @@
     },
     "id": "sparklabs-fluentt",
     "country": "South Korea",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "sales@fluentt.ai"
@@ -152899,10 +152961,10 @@
     },
     "id": "founderinstitute-asenion",
     "country": "Canada",
-    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "techstars-fairly-ai"
     ],
@@ -152949,8 +153011,8 @@
     },
     "id": "founderinstitute-lily",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -152994,11 +153056,11 @@
     },
     "id": "founderinstitute-quin-ai",
     "country": "Turkey",
-    "tagsVia": "description",
     "alsoIn": [
       "turkeyraised",
       "workup"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "workup-quin-ai",
       "turkeyraised-quin-ai"
@@ -153045,8 +153107,8 @@
     },
     "id": "founderinstitute-meetgeek",
     "country": "Romania",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -153107,8 +153169,8 @@
     },
     "id": "founderinstitute-the-good-face-project",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -153157,8 +153219,8 @@
     },
     "id": "founderinstitute-autobound",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -153202,8 +153264,8 @@
     },
     "id": "founderinstitute-expando",
     "country": "Hong Kong",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -157049,7 +157111,7 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-31"
+    "websiteCheckedAt": "2027-01-01"
   },
   {
     "source": "cdl",
@@ -160349,7 +160411,7 @@
     "country": "",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-31",
+    "websiteCheckedAt": "2027-01-01",
     "nameOriginal": "MetaNeural Inc."
   },
   {
@@ -182778,62 +182840,20 @@
   },
   {
     "source": "platanus",
-    "name": "Bircle",
-    "description": "AI agents that collect payments, sell and answer customers.",
+    "name": "Taxflow",
+    "description": "AI tax preparation agents for tax firms in the US.",
     "logo": "",
-    "website": "https://bircle.ai/",
-    "sourceUrl": "https://platan.us/startups/bircle",
+    "website": "https://jointaxflow.ai",
+    "sourceUrl": "https://jointaxflow.ai/",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
       "AI",
-      "Sales"
+      "Fintech"
     ],
-    "year": 2022,
-    "program": "Platanus 2022-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/bircleai",
-      "twitter": "https://x.com/BircleAI",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Argentina"
-    },
-    "id": "platanus-bircle",
-    "country": "Argentina",
-    "descriptionOriginal": "Operación Autónoma de Relacionamiento con Clientes. Cobrá, Vendé y Atendé mediante Agentes IA.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "founders@bircle.ai"
-  },
-  {
-    "source": "platanus",
-    "name": "Manifest",
-    "description": "Manifest is a platform that allows anyone to create an app from a prompt. It generates genuine, developer-ready code but also has a friendly no code interface which allows everyone in the team to continue making changes to it, including database, backend and frontend.",
-    "logo": "",
-    "website": "https://manifest-hq.com",
-    "sourceUrl": "https://platan.us/startups/grandpa",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Developer Tools"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
+    "year": "",
+    "program": "Platanus",
     "programSlugs": [
       "platanus"
     ],
@@ -182851,13 +182871,194 @@
     "extra": {
       "country": "United States"
     },
-    "id": "platanus-manifest",
+    "id": "platanus-taxflow",
     "country": "United States",
     "tagsVia": "description",
     "alsoIn": [],
-    "websiteStatus": "moved",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Calypso",
+    "description": "Multimodal Retrieval-Augmented Generation, made easy. Launch a hosted Multimodal Search RAG layer that answers from your PDFs, docs, screenshots, charts, diagrams, help center, FAQs, and images with citations people can verify. Calypso gives your website, AI agents, workflows, and product UI one reusable knowledge layer for grounded answers across text and visual content.",
+    "logo": "",
+    "website": "https://www.calypso.so/",
+    "sourceUrl": "https://platan.us/startups/calypso",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Developer Tools"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/calypso1",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "id": "platanus-calypso",
+    "country": "United States",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "with-duo.com"
+    "contactEmail": "info@calypso.so"
+  },
+  {
+    "source": "platanus",
+    "name": "Winston",
+    "description": "Executive coaching as software: AI and human coaches train all of a company’s managers in leadership, in sessions of 20 minutes.",
+    "logo": "",
+    "website": "https://www.elwinston.io",
+    "sourceUrl": "https://platan.us/startups/winston",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "HRtech"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-winston",
+    "country": "Chile",
+    "descriptionOriginal": "En Winston potenciamos el coaching con IA para cambiar la lógica en que las empresas desarrollan a sus managers. Creamos una plataforma de coaching ejecutivo en modelo SaaS, que combina la eficiencia de la tecnología con la cercanía de nuestros coaches, para que las empresas puedan entrenar a todos sus managers en competencias de liderazgo, con sesiones de sólo 20 minutos.",
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
+    "name": "Altur",
+    "description": "Automates debt collection and payment reminders by phone and message at scale, with AI agents designed to feel as human as possible.",
+    "logo": "",
+    "website": "https://www.altur.io",
+    "sourceUrl": "https://platan.us/startups/altur",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [
+      {
+        "name": "Luis Olave",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/luis-olave",
+        "bio": "CEO @ Altur",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/96d9fdc77c40c16384bd470c71811e0fbc5dff80.jpg"
+      },
+      {
+        "name": "Pedro Fernández",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/pedrofdzl",
+        "bio": "CTO @ Altur",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f0f6f129820f56ac973565b6999961ee9c81bb19.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/alturio",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-altur",
+    "country": "Mexico",
+    "descriptionOriginal": "Altur automatiza procesos de cobranza y recordatorios de pago mediante llamadas y mensajería de forma escalable, utilizando agentes de inteligencia artificial diseñados para ofrecer una experiencia lo más humana posible.",
+    "tagsVia": "description",
+    "alsoIn": [
+      "yc"
+    ],
+    "sameAs": [
+      "yc-altur"
+    ],
+    "foundersFrom": "yc-altur",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "platanus",
+    "name": "Wayak",
+    "description": "Wayak´s AI OS helps companies consolidate their fragmented data by building a semantic layer that allows companies to interact with their data seamlessly.",
+    "logo": "",
+    "website": "https://wayak.io",
+    "sourceUrl": "https://platan.us/startups/wayak",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Analytics"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/wayak-ai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-wayak",
+    "country": "Mexico",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "platanus",
@@ -182931,217 +183132,17 @@
   },
   {
     "source": "platanus",
-    "name": "Calypso",
-    "description": "Multimodal Retrieval-Augmented Generation, made easy. Launch a hosted Multimodal Search RAG layer that answers from your PDFs, docs, screenshots, charts, diagrams, help center, FAQs, and images with citations people can verify. Calypso gives your website, AI agents, workflows, and product UI one reusable knowledge layer for grounded answers across text and visual content.",
+    "name": "Superposition Labs",
+    "description": "Medical superintelligence will surpass human doctors in diagnosis and treatment. Regulation will follow due to the shortage of health professionals. The bottleneck is the infrastructure and trust layer needed to deploy it safely, We're building it now.",
     "logo": "",
-    "website": "https://www.calypso.so/",
-    "sourceUrl": "https://platan.us/startups/calypso",
+    "website": "https://superposition.company",
+    "sourceUrl": "https://platan.us/startups/signature-api",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
       "AI",
-      "Developer Tools"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/calypso1",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "id": "platanus-calypso",
-    "country": "United States",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "info@calypso.so"
-  },
-  {
-    "source": "platanus",
-    "name": "Wayak",
-    "description": "Wayak´s AI OS helps companies consolidate their fragmented data by building a semantic layer that allows companies to interact with their data seamlessly.",
-    "logo": "",
-    "website": "https://wayak.io",
-    "sourceUrl": "https://platan.us/startups/wayak",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Analytics"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/wayak-ai",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-wayak",
-    "country": "Mexico",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Partsflow",
-    "description": "Partsflow.ai automates parts sales with AI agents for dealers and retailers, improving the speed of response, management of quotes and conversion, without hiring more staff.",
-    "logo": "",
-    "website": "https://partsflow.ai",
-    "sourceUrl": "https://platan.us/startups/repartes",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Mobility"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-partsflow",
-    "country": "Chile",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Taxflow",
-    "description": "AI tax preparation agents for tax firms in the US.",
-    "logo": "",
-    "website": "https://jointaxflow.ai",
-    "sourceUrl": "https://jointaxflow.ai/",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Fintech"
-    ],
-    "year": "",
-    "program": "Platanus",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "id": "platanus-taxflow",
-    "country": "United States",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Sento",
-    "description": "Audits all of a company’s calls automatically, to find what to improve, possible risks and insights into customers.",
-    "logo": "",
-    "website": "https://sento-ai.com/",
-    "sourceUrl": "https://platan.us/startups/sento",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Marketing"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Guatemala"
-    },
-    "id": "platanus-sento",
-    "country": "Guatemala",
-    "descriptionOriginal": "Sento es un software que permite que las empresas puedan auditar de forma automática todas sus llamadas, para detectar puntos de mejora, potenciales riesgos e insights del comportamiento de consumidor.",
-    "tagsVia": "description",
-    "alsoIn": []
-  },
-  {
-    "source": "platanus",
-    "name": "Artu",
-    "description": "AI software that turns the manual work of monitoring laws and regulations in Mexico into an automated, efficient process.",
-    "logo": "",
-    "website": "https://artu.ai",
-    "sourceUrl": "https://platan.us/startups/artu",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Compliance"
+      "Healthcare"
     ],
     "year": 2024,
     "program": "Platanus 2024-2",
@@ -183154,38 +183155,37 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/artuai",
+      "linkedin": "",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "Mexico"
+      "country": "Chile"
     },
-    "id": "platanus-artu",
-    "country": "Mexico",
-    "descriptionOriginal": "Nuestro software impulsado por IA transforma el proceso manual y laborioso de monitoreo de leyes y regulaciones en México en una operación automatizada, eficiente y libre de errores. Tradicionalmente, un negocio que genera $5M en ingresos asigna al menos 2.6 empleados de tiempo completo para revisar continuamente sitios web gubernamentales complejos en busca de cambios legales que afecten las operaciones. Esto no solo incurre en costos laborales significativos, sino que también arriesga costosos errores debido a errores humanos.",
+    "id": "platanus-superposition-labs",
+    "country": "Chile",
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@superposition.company"
   },
   {
     "source": "platanus",
-    "name": "Winston",
-    "description": "Executive coaching as software: AI and human coaches train all of a company’s managers in leadership, in sessions of 20 minutes.",
+    "name": "comOS",
+    "description": "A communications operating system that connects a human team with AI employees, around the clock, on one omnichannel platform. They make calls, chat on WhatsApp, qualify leads, fill in the CRM and answer questions in seconds.",
     "logo": "",
-    "website": "https://www.elwinston.io",
-    "sourceUrl": "https://platan.us/startups/winston",
+    "website": "https://www.comos.ai/",
+    "sourceUrl": "https://platan.us/startups/comos",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "AI",
-      "HRtech"
+      "AI"
     ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
+    "year": 2024,
+    "program": "Platanus 2024-1",
     "programSlugs": [
       "platanus"
     ],
@@ -183195,7 +183195,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "",
+      "linkedin": "https://www.linkedin.com/company/comos-ai",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -183203,87 +183203,9 @@
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-winston",
+    "id": "platanus-comos",
     "country": "Chile",
-    "descriptionOriginal": "En Winston potenciamos el coaching con IA para cambiar la lógica en que las empresas desarrollan a sus managers. Creamos una plataforma de coaching ejecutivo en modelo SaaS, que combina la eficiencia de la tecnología con la cercanía de nuestros coaches, para que las empresas puedan entrenar a todos sus managers en competencias de liderazgo, con sesiones de sólo 20 minutos.",
-    "tagsVia": "description",
-    "alsoIn": []
-  },
-  {
-    "source": "platanus",
-    "name": "Wizybot",
-    "description": "Automates customer support with ChatGPT for Shopify sellers, small to mid-market.",
-    "logo": "",
-    "website": "https://wizybot.com",
-    "sourceUrl": "https://platan.us/startups/wizybot",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Customer Support"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Colombia"
-    },
-    "id": "platanus-wizybot",
-    "country": "Colombia",
-    "descriptionOriginal": "Automatizamos el customer support a partir de ChatGPT para los vendedores de Shopify (SMBEs & Mid Market).",
-    "tagsVia": "description",
-    "alsoIn": []
-  },
-  {
-    "source": "platanus",
-    "name": "Magnar",
-    "description": "Building the legal AI infrastructure for Latin America. It automates legal analysis, drafting and complex workflows for law firms, prosecutors and companies, trained on case law and official regulations.",
-    "logo": "",
-    "website": "https://www.magnar.ai/",
-    "sourceUrl": "https://www.magnar.ai/",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Legal tech"
-    ],
-    "year": "",
-    "program": "Platanus",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/magnar-ai",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-magnar",
-    "country": "Chile",
-    "descriptionOriginal": "Magnar está construyendo la infraestructura de IA legal para Latinoamérica. Automatiza el análisis jurídico, la redacción de escritos y la ejecución de flujos legales complejos, permitiendo a estudios, fiscalías y empresas enfocarse en lo estratégico. Entrenado con jurisprudencia y normativa oficial, entrega respuestas confiables y seguras.",
+    "descriptionOriginal": "comOS es el sistema operativo de comunicaciones que conecta a tu equipo humano con empleados IA 24/7 en una plataforma omnicanal. Nuestros empleados IA automatizan el proceso comercial: realizan llamadas y conversaciones por WhatsApp por ti, califican prospectos, completan datos en el CRM, responden dudas en segundos y disparan acciones automáticas. Con comOS, multiplicas la capacidad de tu equipo sin sumar equipo.",
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -183332,6 +183254,86 @@
   },
   {
     "source": "platanus",
+    "name": "Horizon",
+    "description": "Horizon helps companies detect inefficiencies, repetitive and automatable tasks 10x faster than traditional consulting.—showing exactly where to implement AI Our AI Business Analyst interviews every employee at once, uncovering hidden challenges in just 25 minutes—insights companies usually miss. In just 18 weeks, hit $16k MRR, grew 66% MoM, 118% NRR. Second-time founders located in SF, with 10+ years in consulting and 8+ years in ML, supported by AWS on Global Gen AI Accelerator, Nvidia Inception, and uniquely positioned to tackle this $39B opportunity growing at 45% CAGR",
+    "logo": "",
+    "website": "https://www.usehorizon.ai/",
+    "sourceUrl": "https://platan.us/startups/horizon",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "SaaS"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/horizonaiprocess",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Uruguay"
+    },
+    "id": "platanus-horizon",
+    "country": "Uruguay",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@usehorizon.ai"
+  },
+  {
+    "source": "platanus",
+    "name": "Wizybot",
+    "description": "Automates customer support with ChatGPT for Shopify sellers, small to mid-market.",
+    "logo": "",
+    "website": "https://wizybot.com",
+    "sourceUrl": "https://platan.us/startups/wizybot",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Customer Support"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Colombia"
+    },
+    "id": "platanus-wizybot",
+    "country": "Colombia",
+    "descriptionOriginal": "Automatizamos el customer support a partir de ChatGPT para los vendedores de Shopify (SMBEs & Mid Market).",
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
     "name": "Fireflux",
     "description": "A no-code platform to build field apps, made for business users. It uses AI to capture and analyse data.",
     "logo": "",
@@ -183371,20 +183373,61 @@
   },
   {
     "source": "platanus",
-    "name": "Superposition Labs",
-    "description": "Medical superintelligence will surpass human doctors in diagnosis and treatment. Regulation will follow due to the shortage of health professionals. The bottleneck is the infrastructure and trust layer needed to deploy it safely, We're building it now.",
+    "name": "Artu",
+    "description": "AI software that turns the manual work of monitoring laws and regulations in Mexico into an automated, efficient process.",
     "logo": "",
-    "website": "https://superposition.company",
-    "sourceUrl": "https://platan.us/startups/signature-api",
+    "website": "https://artu.ai",
+    "sourceUrl": "https://platan.us/startups/artu",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
       "AI",
-      "Healthcare"
+      "Compliance"
     ],
     "year": 2024,
     "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/artuai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-artu",
+    "country": "Mexico",
+    "descriptionOriginal": "Nuestro software impulsado por IA transforma el proceso manual y laborioso de monitoreo de leyes y regulaciones en México en una operación automatizada, eficiente y libre de errores. Tradicionalmente, un negocio que genera $5M en ingresos asigna al menos 2.6 empleados de tiempo completo para revisar continuamente sitios web gubernamentales complejos en busca de cambios legales que afecten las operaciones. Esto no solo incurre en costos laborales significativos, sino que también arriesga costosos errores debido a errores humanos.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Sento",
+    "description": "Audits all of a company’s calls automatically, to find what to improve, possible risks and insights into customers.",
+    "logo": "",
+    "website": "https://sento-ai.com/",
+    "sourceUrl": "https://platan.us/startups/sento",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Marketing"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
     "programSlugs": [
       "platanus"
     ],
@@ -183400,15 +183443,137 @@
       "crunchbase": ""
     },
     "extra": {
+      "country": "Guatemala"
+    },
+    "id": "platanus-sento",
+    "country": "Guatemala",
+    "descriptionOriginal": "Sento es un software que permite que las empresas puedan auditar de forma automática todas sus llamadas, para detectar puntos de mejora, potenciales riesgos e insights del comportamiento de consumidor.",
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
+    "name": "Magnar",
+    "description": "Building the legal AI infrastructure for Latin America. It automates legal analysis, drafting and complex workflows for law firms, prosecutors and companies, trained on case law and official regulations.",
+    "logo": "",
+    "website": "https://www.magnar.ai/",
+    "sourceUrl": "https://www.magnar.ai/",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Legal tech"
+    ],
+    "year": "",
+    "program": "Platanus",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/magnar-ai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
       "country": "Chile"
     },
-    "id": "platanus-superposition-labs",
+    "id": "platanus-magnar",
     "country": "Chile",
+    "descriptionOriginal": "Magnar está construyendo la infraestructura de IA legal para Latinoamérica. Automatiza el análisis jurídico, la redacción de escritos y la ejecución de flujos legales complejos, permitiendo a estudios, fiscalías y empresas enfocarse en lo estratégico. Entrenado con jurisprudencia y normativa oficial, entrega respuestas confiables y seguras.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Manifest",
+    "description": "Manifest is a platform that allows anyone to create an app from a prompt. It generates genuine, developer-ready code but also has a friendly no code interface which allows everyone in the team to continue making changes to it, including database, backend and frontend.",
+    "logo": "",
+    "website": "https://manifest-hq.com",
+    "sourceUrl": "https://platan.us/startups/grandpa",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Developer Tools"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "id": "platanus-manifest",
+    "country": "United States",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "with-duo.com"
+  },
+  {
+    "source": "platanus",
+    "name": "Bircle",
+    "description": "AI agents that collect payments, sell and answer customers.",
+    "logo": "",
+    "website": "https://bircle.ai/",
+    "sourceUrl": "https://platan.us/startups/bircle",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Sales"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/bircleai",
+      "twitter": "https://x.com/BircleAI",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Argentina"
+    },
+    "id": "platanus-bircle",
+    "country": "Argentina",
+    "descriptionOriginal": "Operación Autónoma de Relacionamiento con Clientes. Cobrá, Vendé y Atendé mediante Agentes IA.",
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "contact@superposition.company"
+    "contactEmail": "founders@bircle.ai"
   },
   {
     "source": "platanus",
@@ -183453,19 +183618,20 @@
   },
   {
     "source": "platanus",
-    "name": "comOS",
-    "description": "A communications operating system that connects a human team with AI employees, around the clock, on one omnichannel platform. They make calls, chat on WhatsApp, qualify leads, fill in the CRM and answer questions in seconds.",
+    "name": "Partsflow",
+    "description": "Partsflow.ai automates parts sales with AI agents for dealers and retailers, improving the speed of response, management of quotes and conversion, without hiring more staff.",
     "logo": "",
-    "website": "https://www.comos.ai/",
-    "sourceUrl": "https://platan.us/startups/comos",
+    "website": "https://partsflow.ai",
+    "sourceUrl": "https://platan.us/startups/repartes",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "AI"
+      "AI",
+      "Mobility"
     ],
-    "year": 2024,
-    "program": "Platanus 2024-1",
+    "year": 2022,
+    "program": "Platanus 2022-2",
     "programSlugs": [
       "platanus"
     ],
@@ -183475,7 +183641,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/comos-ai",
+      "linkedin": "",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -183483,116 +183649,12 @@
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-comos",
+    "id": "platanus-partsflow",
     "country": "Chile",
-    "descriptionOriginal": "comOS es el sistema operativo de comunicaciones que conecta a tu equipo humano con empleados IA 24/7 en una plataforma omnicanal. Nuestros empleados IA automatizan el proceso comercial: realizan llamadas y conversaciones por WhatsApp por ti, califican prospectos, completan datos en el CRM, responden dudas en segundos y disparan acciones automáticas. Con comOS, multiplicas la capacidad de tu equipo sin sumar equipo.",
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Altur",
-    "description": "Automates debt collection and payment reminders by phone and message at scale, with AI agents designed to feel as human as possible.",
-    "logo": "",
-    "website": "https://www.altur.io",
-    "sourceUrl": "https://platan.us/startups/altur",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Fintech"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [
-      {
-        "name": "Luis Olave",
-        "role": "Founder/CEO",
-        "linkedin": "https://linkedin.com/in/luis-olave",
-        "bio": "CEO @ Altur",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/96d9fdc77c40c16384bd470c71811e0fbc5dff80.jpg"
-      },
-      {
-        "name": "Pedro Fernández",
-        "role": "Founder/CTO",
-        "linkedin": "https://www.linkedin.com/in/pedrofdzl",
-        "bio": "CTO @ Altur",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f0f6f129820f56ac973565b6999961ee9c81bb19.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/alturio",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-altur",
-    "country": "Mexico",
-    "descriptionOriginal": "Altur automatiza procesos de cobranza y recordatorios de pago mediante llamadas y mensajería de forma escalable, utilizando agentes de inteligencia artificial diseñados para ofrecer una experiencia lo más humana posible.",
-    "tagsVia": "description",
-    "alsoIn": [
-      "yc"
-    ],
-    "sameAs": [
-      "yc-altur"
-    ],
-    "foundersFrom": "yc-altur",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "source": "platanus",
-    "name": "Horizon",
-    "description": "Horizon helps companies detect inefficiencies, repetitive and automatable tasks 10x faster than traditional consulting.—showing exactly where to implement AI Our AI Business Analyst interviews every employee at once, uncovering hidden challenges in just 25 minutes—insights companies usually miss. In just 18 weeks, hit $16k MRR, grew 66% MoM, 118% NRR. Second-time founders located in SF, with 10+ years in consulting and 8+ years in ML, supported by AWS on Global Gen AI Accelerator, Nvidia Inception, and uniquely positioned to tackle this $39B opportunity growing at 45% CAGR",
-    "logo": "",
-    "website": "https://www.usehorizon.ai/",
-    "sourceUrl": "https://platan.us/startups/horizon",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "SaaS"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/horizonaiprocess",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Uruguay"
-    },
-    "id": "platanus-horizon",
-    "country": "Uruguay",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@usehorizon.ai"
   },
   {
     "source": "baobab",
@@ -191226,7 +191288,9 @@
     "sameAs": [
       "catalonia-drivimobility",
       "catalonia-drivi"
-    ]
+    ],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2027-01-01"
   },
   {
     "source": "catalonia",
@@ -254719,6 +254783,17 @@
     "foundersFrom": "a16z-databricks",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
+    "rounds": [
+      {
+        "date": "2026-12-31",
+        "stage": "",
+        "amountEur": 3690000000,
+        "amountUsd": 4260423000,
+        "investors": [],
+        "url": "https://www.sec.gov/Archives/edgar/data/1587468/000158746826000004/xslFormDX01/primary_doc.xml",
+        "by": "SEC Form D"
+      }
+    ],
     "countryVia": "filing",
     "wikidata": "Q18350420",
     "founded": 2013,
@@ -276189,10 +276264,10 @@
     },
     "id": "workup-next-big-app",
     "country": "Turkey",
-    "websiteVia": "Tech.eu",
     "alsoIn": [
       "turkeyraised"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "turkeyraised-next-big-app"
     ],
@@ -281301,7 +281376,9 @@
     },
     "id": "turkeyprograms-crait-ai",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2027-01-01"
   },
   {
     "source": "turkeyprograms",
@@ -282860,10 +282937,10 @@
     },
     "id": "turkeyprograms-pricing-coach",
     "country": "Turkey",
-    "websiteVia": "Tech.eu",
     "alsoIn": [
       "turkeyraised"
     ],
+    "websiteVia": "Tech.eu",
     "sameAs": [
       "turkeyraised-pricing-coach"
     ],
@@ -284360,8 +284437,8 @@
     },
     "id": "vc212-one-five",
     "country": "Germany",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-25",
     "rounds": [

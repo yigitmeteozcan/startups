@@ -284,6 +284,86 @@
   },
   {
     "source": "yc",
+    "name": "Shoptiques",
+    "description": "Shoptiques.com lets you shop the world's best local boutiques online.",
+    "logo": "",
+    "website": "http://shoptiques.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/shoptiques",
+    "location": "New York City, NY, USA; New York, NY, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Consumer",
+      "Apparel and Cosmetics",
+      "E-commerce",
+      "Retail",
+      "Fashion"
+    ],
+    "year": 2012,
+    "program": "YC Winter 2012",
+    "programSlugs": [
+      "yc-winter-2012"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 51,
+    "isHiring": true,
+    "stage": "Growth",
+    "founders": [
+      {
+        "name": "Olga Vidisheva",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/olga-vidisheva/",
+        "bio": "Entrepreneur/CEO/Board Member/Experienced Executive with deep knowledge in marketplaces, eCommerce, fundraising, and growing and scaling businesses. Currently helping start-ups scale and grow through fundraising help, proper HR and culture set-up, and CEO coaching.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a47e46c59e5fd6df5f81b423fe1c2a48b31ee5a1.jpg",
+        "active": false
+      },
+      {
+        "name": "Peter Delahunty",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/peterdelahunty/",
+        "bio": "Long term hacker. Currently CTO of Agronomeye",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3ed9612e718f3b545439838c1d84e256935cd0e4.jpg",
+        "active": false
+      },
+      {
+        "name": "Dan Morin",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/danielmorin",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d840ea5a3d6848b428fa68e5f1fa6170fd6d00b5.jpg",
+        "active": false
+      },
+      {
+        "name": "Jeff Morin",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/jeffmorin",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/de21bd90f1fa96e5487b918a34ce0ba659b6b85b.jpg",
+        "active": false
+      }
+    ],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/shoptiques",
+      "github": "https://github.com/shoptiques"
+    },
+    "extra": {},
+    "id": "yc-shoptiques",
+    "country": "United States",
+    "alsoIn": [],
+    "openRoles": 1,
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "wikidata": "Q22908733",
+    "founded": 2011,
+    "foundedVia": "Wikidata"
+  },
+  {
+    "source": "yc",
     "name": "Amplitude",
     "description": "Digital Analytics Platform",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fa98c8a53255b3fd2e9d4a65dbb47eec293729f1.png",
@@ -19722,7 +19802,7 @@
   {
     "source": "yc",
     "name": "Recall.ai",
-    "description": "The API to get recordings, transcripts, and metadata from meetings",
+    "description": "API that turns human conversation into data AI can use",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/59d10237794442de721976fafb390beb322715ed.png",
     "website": "https://www.recall.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/recall-ai",
@@ -19744,7 +19824,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 30,
+    "teamSize": 40,
     "isHiring": true,
     "stage": "Growth",
     "formerNames": [
@@ -37592,7 +37672,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
-    "openRoles": 1,
+    "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hi@gauss.money"
@@ -74597,8 +74677,7 @@
   {
     "source": "yc",
     "name": "Fuse AI",
-    "description": "Agentic Sales Platform. FuseAI is the AI-native sales platform for modern revenue teams.",
-    "oneLiner": "Agentic Sales Platform",
+    "description": "Agentic Sales Platform",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3867f5ddc00eb6796cf0b3718c7f1e735656fe4b.png",
     "website": "https://fuseai.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/fuse-ai",
@@ -76705,7 +76784,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 6,
+    "teamSize": 9,
     "isHiring": true,
     "stage": "Early",
     "founders": [
@@ -102108,7 +102187,7 @@
   {
     "source": "yc",
     "name": "Before Health",
-    "description": "Building the last wearable.",
+    "description": "Building the last wearable you'll ever need.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/34bf2eac7f05611a440a09ac76b596fc8ed43652.png",
     "website": "https://before.co",
     "sourceUrl": "https://www.ycombinator.com/companies/before-health",
@@ -103305,6 +103384,56 @@
       "times": 1.5,
       "phase": "later"
     }
+  },
+  {
+    "source": "khosla",
+    "name": "Subcritical Systems",
+    "description": "Accelerator-driven nuclear fission",
+    "logo": "",
+    "website": "https://subcritical.com/",
+    "sourceUrl": "https://www.khoslaventures.com/portfolio",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": "",
+    "program": "Khosla Ventures",
+    "programSlugs": [
+      "khosla"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/subcritical-systems-inc",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": ""
+    },
+    "id": "khosla-subcritical-systems",
+    "firstSeen": "2026-12-31",
+    "country": "United States",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2027-01-01",
+    "countryVia": "website",
+    "isHiring": true,
+    "openRoles": 31,
+    "openJobs": [
+      "Head / Director of Manufacturing",
+      "Director / Head of Semiconductor Development",
+      "Director/Head of Radiochemistry & Isotope Production",
+      "Lead Cryogenic Engineer – Cryomodule",
+      "Project Manager, Manufacturing",
+      "Head of Talent"
+    ],
+    "jobsUrl": "https://subcritical.com/careers",
+    "hiringVia": "website"
   },
   {
     "source": "eic",

@@ -446,7 +446,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 51,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Growth",
     "founders": [
       {
@@ -491,6 +491,7 @@
     "id": "yc-shoptiques",
     "country": "United States",
     "alsoIn": [],
+    "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q22908733",
@@ -44444,7 +44445,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
-    "openRoles": 1,
+    "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hi@gauss.money"
@@ -71456,10 +71457,10 @@
     },
     "id": "founderinstitute-peerby",
     "country": "Netherlands",
-    "tagsVia": "description",
     "alsoIn": [
       "techstars"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "techstars-peerby"
     ],
@@ -75933,7 +75934,7 @@
       "cdl-moon-technologies"
     ],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-31",
+    "websiteCheckedAt": "2027-01-01",
     "rounds": [
       {
         "date": "2026-03-05",
@@ -79640,46 +79641,6 @@
   },
   {
     "source": "platanus",
-    "name": "CuidaPet",
-    "description": "Home visits by vets and other pet care professionals, booked quickly. The plan is one platform for all a pet needs at home: food, walks, boarding, grooming and training.",
-    "logo": "",
-    "website": "https://cuidapet.cl",
-    "sourceUrl": "https://platan.us/startups/cuida-pet",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Consumer"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/cuida-pet",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-cuidapet",
-    "country": "Chile",
-    "descriptionOriginal": "Permitimos agendar visitas de veterinarios y otros profesionales de cuidado animal a domicilio. El proceso de agendamiento es rápido y seleccionamos profesionales de confianza que entreguen una atención personalizada. Nuestra visión para el futuro es resolver todas las necesidades de las mascotas a domicilio, en una sola plataforma: alimentación, paseos, hospedaje, peluquería y entrenamiento, entre otros.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
     "name": "Tu Mejor Amigo",
     "description": "Pet services by subscription, starting with dog walks.",
     "logo": "",
@@ -79717,6 +79678,46 @@
     "alsoIn": [],
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-25"
+  },
+  {
+    "source": "platanus",
+    "name": "CuidaPet",
+    "description": "Home visits by vets and other pet care professionals, booked quickly. The plan is one platform for all a pet needs at home: food, walks, boarding, grooming and training.",
+    "logo": "",
+    "website": "https://cuidapet.cl",
+    "sourceUrl": "https://platan.us/startups/cuida-pet",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Consumer"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/cuida-pet",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-cuidapet",
+    "country": "Chile",
+    "descriptionOriginal": "Permitimos agendar visitas de veterinarios y otros profesionales de cuidado animal a domicilio. El proceso de agendamiento es rápido y seleccionamos profesionales de confianza que entreguen una atención personalizada. Nuestra visión para el futuro es resolver todas las necesidades de las mascotas a domicilio, en una sola plataforma: alimentación, paseos, hospedaje, peluquería y entrenamiento, entre otros.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "startupchile",

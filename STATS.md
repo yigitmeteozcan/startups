@@ -1,22 +1,22 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2026-12-31._
+_Auto-generated from the dataset on 2027-01-01._
 
 | Metric | Count |
 |---|---|
-| Startups | **37,774** |
-| Portfolio entries (a startup in two accelerators has two) | **41,208** |
+| Startups | **37,775** |
+| Portfolio entries (a startup in two accelerators has two) | **41,209** |
 | 🦄 Unicorns ($1B+) | **427** |
 | 💰 Exits | **3946** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **25,634** |
+| 👤 Founder profiles | **25,635** |
 | Current session | **0** |
 
 ## By source
 
 | Source | Companies |
 |---|---|
-| yc | 6,475 |
+| yc | 6,476 |
 | plugandplay | 5,668 |
 | techstars | 5,208 |
 | catalonia | 2,462 |
@@ -100,11 +100,11 @@ _Auto-generated from the dataset on 2026-12-31._
 2024  █████████████████████████░░░ 2684
 2025  █████████████████████░░░░░░░ 2237
 2026  ████████████████░░░░░░░░░░░░ 1746
-2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 45
+2027  ░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 46
 ```
 
 ## Top countries
-1. **United States** — 16607
+1. **United States** — 16612
 2. **Japan** — 3135
 3. **Spain** — 2938
 4. **Turkey** — 2180
@@ -155,9 +155,9 @@ _Auto-generated from the dataset on 2026-12-31._
 15. **YC Winter 2022** — 401
 
 ## Top industries
-1. **AI** — 4860
-2. **Fintech** — 3683
-3. **SaaS** — 2513
+1. **AI** — 4861
+2. **Fintech** — 3684
+3. **SaaS** — 2514
 4. **Healthcare** — 1972
 5. **Artificial intelligence and machine learning** — 1686
 6. **Consumer** — 1461
@@ -178,7 +178,7 @@ _Auto-generated from the dataset on 2026-12-31._
 
 ## By region
 1. **Americas** — 5698
-2. **United States of America** — 4835
+2. **United States of America** — 4836
 3. **Asia** — 3112
 4. **Europe** — 1026
 5. **North America** — 902

@@ -1454,7 +1454,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 51,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Growth",
     "founders": [
       {
@@ -1499,6 +1499,7 @@
     "id": "yc-shoptiques",
     "country": "United States",
     "alsoIn": [],
+    "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "wikidata": "Q22908733",
@@ -107777,7 +107778,7 @@
   {
     "source": "yc",
     "name": "Recall.ai",
-    "description": "The API to get recordings, transcripts, and metadata from meetings",
+    "description": "API that turns human conversation into data AI can use",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/59d10237794442de721976fafb390beb322715ed.png",
     "website": "https://www.recall.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/recall-ai",
@@ -107799,7 +107800,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 30,
+    "teamSize": 40,
     "isHiring": true,
     "stage": "Growth",
     "formerNames": [
@@ -150978,7 +150979,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2022,
-    "openRoles": 1,
+    "openRoles": 2,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "hi@gauss.money"
@@ -211696,61 +211697,6 @@
   },
   {
     "source": "yc",
-    "name": "Modus",
-    "description": "Unlock revenue per employee with AI-powered headcount management",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8658330ee98ad5bd743668f353f13f0f8106bd38.png",
-    "website": "https://himodus.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/modus",
-    "location": "Austin, TX, USA; Remote",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Finance",
-      "HR Tech",
-      "Operations",
-      "AI"
-    ],
-    "year": 2024,
-    "program": "YC Summer 2024",
-    "programSlugs": [
-      "yc-summer-2024"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 3,
-    "isHiring": false,
-    "stage": "Early",
-    "founders": [
-      {
-        "name": "Lin Ling",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/linling1",
-        "twitter": "https://twitter.com/linnyisms",
-        "bio": "Lin is Co-founder and CEO of Modus. Before Modus, she was a VP BizOps at HashiCorp and helped scale from 100 to 2500 employees to IPO (rang the bell in NY). Prior to that, she implemented ERP systems at five Fortune 500 companies as a Deloitte Consultant. The clunky nature of these tools led her to appreciate the flexibility of spreadsheets but also the craft in modern software. Lin received her Bachelor's in Econ, Comp Sci, and Math at NYU Stern.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4339b606c67dcd01176017e64c9bad3a0ae70a3f.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/himodus",
-      "twitter": "https://x.com/HiModus",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "id": "yc-modus",
-    "country": "United States",
-    "alsoIn": [],
-    "founded": 2024,
-    "partner": "Garry Tan",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@himodus.com"
-  },
-  {
-    "source": "yc",
     "name": "Lighthouz AI",
     "description": "Freight bill audits, AP, AR automation for freight brokers with…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/590821192763a73a9f24cba27c008ad9759614a4.png",
@@ -213543,7 +213489,7 @@
   {
     "source": "yc",
     "name": "Dimely",
-    "description": "Financial operations platform, starting with contract-to-cash",
+    "description": "AI that does the accounting work between your contracts and your ERP",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a3c0ebb7e9cc188d3721bc8e308ed808091559dc.png",
     "website": "https://dimely.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/dimely",
@@ -232320,8 +232266,7 @@
   {
     "source": "yc",
     "name": "Fuse AI",
-    "description": "Agentic Sales Platform. FuseAI is the AI-native sales platform for modern revenue teams.",
-    "oneLiner": "Agentic Sales Platform",
+    "description": "Agentic Sales Platform",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3867f5ddc00eb6796cf0b3718c7f1e735656fe4b.png",
     "website": "https://fuseai.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/fuse-ai",
@@ -236095,7 +236040,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 6,
+    "teamSize": 9,
     "isHiring": true,
     "stage": "Early",
     "founders": [
@@ -270357,7 +270302,7 @@
   {
     "source": "yc",
     "name": "Sila",
-    "description": "Sila is the AI deployment firm that helps companies become AI-native across every team with real outcomes through Soah, a company-wide agent workspace.\r\n\r\nOur mission is to bring frontier AI to every company in the world.",
+    "description": "Sila is the AI deployment company that makes companies AI-native, with real outcomes through Soah, our company-wide agent workspace. \r\n\r\nOur mission is to bring frontier AI to every company in the world.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d5b574a54a6e48e7220dd587013751189dd89a6f.png",
     "website": "https://silahq.com",
     "sourceUrl": "https://www.ycombinator.com/companies/sila",
@@ -278109,7 +278054,7 @@
     "source": "yc",
     "name": "tday.com",
     "description": "AI-recorded Screen Studio style editable demos",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b011877ff82302a48af1ddcc2d19506c8a4911f7.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e735ab17020f9808b939f882978feb19cbaf13dc.png",
     "website": "https://tday.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tdaycom",
     "location": "San Francisco, CA, USA",
@@ -280530,7 +280475,7 @@
     "source": "yc",
     "name": "Probe",
     "description": "Agent-Native Experiment Tracker",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a2efecfb1de0f041a755f6fc9dd2c6c5296607d5.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/151c68e5e331734bd668486aa8aabb9d920c1581.png",
     "website": "https://useprobe.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/probe",
     "location": "San Francisco, CA, USA",
@@ -298780,7 +298725,7 @@
   {
     "source": "yc",
     "name": "Mogura",
-    "description": "Get your product discovered and chosen by AI agents",
+    "description": "AI solutions and agents for your business",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/5b46db3a8d47cd2db188b49d8ece7776e39c30a1.png",
     "website": "https://mogura.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/mogura",
@@ -298788,6 +298733,7 @@
     "region": "United States of America",
     "subregion": "",
     "tags": [
+      "AI",
       "Marketing"
     ],
     "year": 2026,
@@ -304706,7 +304652,7 @@
   {
     "source": "yc",
     "name": "Decent",
-    "description": "Your health plan should get better year-round. Not just once a year.",
+    "description": "Health insurance broker for startups and small businesses",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/786d073f3a76012e5179c5021d6a0d82644d8d1f.png",
     "website": "https://decent.com",
     "sourceUrl": "https://www.ycombinator.com/companies/decent-com",
@@ -307790,6 +307736,60 @@
     "websiteCheckedAt": "2026-12-22"
   },
   {
+    "id": "yc-loandock",
+    "source": "yc",
+    "name": "Loandock",
+    "description": "Loandock is an AI mortgage processor",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/c44d7e5d034857f3555c24c7795ec80817447438.png",
+    "website": "https://loandock.com/",
+    "sourceUrl": "https://www.ycombinator.com/companies/loandock",
+    "location": "Miami, FL, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Fintech",
+      "Credit and Lending",
+      "AIOps",
+      "SaaS"
+    ],
+    "year": 2027,
+    "program": "YC Winter 2027",
+    "programSlugs": [
+      "yc-winter-2027"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 3,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Dhruv Sekhawat",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/dhruvsekhawat",
+        "twitter": "https://x.com/dhruvsekhawat",
+        "bio": "Founder/CTO at Loandock (YC W27). The AI mortgage processor.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/000bda2d15926939a257cb22d6c73abbb060816c.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/loandock",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "firstSeen": "2027-01-01",
+    "country": "United States",
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Brad Flora",
+    "newSince": "2027-01-01"
+  },
+  {
     "source": "yc",
     "name": "Cloudfield",
     "description": "Multiplayer cloud sandboxes for AI coding agents",
@@ -308444,7 +308444,7 @@
   {
     "source": "yc",
     "name": "Before Health",
-    "description": "Building the last wearable.",
+    "description": "Building the last wearable you'll ever need.",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/34bf2eac7f05611a440a09ac76b596fc8ed43652.png",
     "website": "https://before.co",
     "sourceUrl": "https://www.ycombinator.com/companies/before-health",
@@ -308930,6 +308930,63 @@
     "websiteCheckedAt": "2026-12-24",
     "contactEmail": "contact@archean.bio",
     "newSince": "2026-12-29"
+  },
+  {
+    "source": "yc",
+    "name": "Modus",
+    "description": "Unlock revenue per employee with AI-powered headcount management",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/8658330ee98ad5bd743668f353f13f0f8106bd38.png",
+    "website": "https://himodus.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/modus",
+    "location": "Austin, TX, USA; Remote",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Finance",
+      "HR Tech",
+      "Operations",
+      "AI"
+    ],
+    "year": 2024,
+    "program": "YC Summer 2024",
+    "programSlugs": [
+      "yc-summer-2024"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 3,
+    "isHiring": false,
+    "stage": "Early",
+    "founders": [
+      {
+        "name": "Lin Ling",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/linling1",
+        "twitter": "https://twitter.com/linnyisms",
+        "bio": "Lin is Co-founder and CEO of Modus. Before Modus, she was a VP BizOps at HashiCorp and helped scale from 100 to 2500 employees to IPO (rang the bell in NY). Prior to that, she implemented ERP systems at five Fortune 500 companies as a Deloitte Consultant. The clunky nature of these tools led her to appreciate the flexibility of spreadsheets but also the craft in modern software. Lin received her Bachelor's in Econ, Comp Sci, and Math at NYU Stern.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4339b606c67dcd01176017e64c9bad3a0ae70a3f.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/himodus",
+      "twitter": "https://x.com/HiModus",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "id": "yc-modus",
+    "country": "United States",
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Garry Tan",
+    "listed": false,
+    "delistedAt": "2027-01-01",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "hello@himodus.com"
   },
   {
     "source": "yc",

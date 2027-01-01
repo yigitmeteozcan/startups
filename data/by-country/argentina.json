@@ -3949,8 +3949,8 @@
     },
     "id": "founderinstitute-xcapit",
     "country": "Argentina",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -3998,8 +3998,8 @@
     },
     "id": "founderinstitute-klouser",
     "country": "Argentina",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-25"
   },
@@ -4638,8 +4638,8 @@
     },
     "id": "parallel18-zenrise",
     "country": "Argentina",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "countryVia": "website"
@@ -4699,20 +4699,19 @@
   },
   {
     "source": "platanus",
-    "name": "Bircle",
-    "description": "AI agents that collect payments, sell and answer customers.",
+    "name": "Tu Mejor Amigo",
+    "description": "Pet services by subscription, starting with dog walks.",
     "logo": "",
-    "website": "https://bircle.ai/",
-    "sourceUrl": "https://platan.us/startups/bircle",
+    "website": "https://www.tumejoramigo.com.mx/",
+    "sourceUrl": "https://platan.us/startups/tu-mejor-amigo",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "AI",
-      "Sales"
+      "Consumer"
     ],
-    "year": 2022,
-    "program": "Platanus 2022-2",
+    "year": 2023,
+    "program": "Platanus 2023-1",
     "programSlugs": [
       "platanus"
     ],
@@ -4722,22 +4721,62 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/bircleai",
-      "twitter": "https://x.com/BircleAI",
+      "linkedin": "",
+      "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": "Argentina"
     },
-    "id": "platanus-bircle",
+    "id": "platanus-tu-mejor-amigo",
     "country": "Argentina",
-    "descriptionOriginal": "Operación Autónoma de Relacionamiento con Clientes. Cobrá, Vendé y Atendé mediante Agentes IA.",
+    "descriptionOriginal": "Tu Mejor Amigo es una suscripción de servicios para mascotas. Empezando con paseos para perros, nuestra visión es incorporar nuevas soluciones para todos los servicios en la industria.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25"
+  },
+  {
+    "source": "platanus",
+    "name": "Unifyr",
+    "description": "Data platform that connects all of a company’s tools and builds dashboards in a few clicks with AI, with benchmarks against the market.",
+    "logo": "",
+    "website": "https://unifyr.ai",
+    "sourceUrl": "https://platan.us/startups/payhaus",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Analytics"
+    ],
+    "year": 2021,
+    "program": "Platanus 2021-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/unifyr",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Argentina"
+    },
+    "id": "platanus-unifyr",
+    "country": "Argentina",
+    "descriptionOriginal": "Unifyr es una plataforma de centralización de datos. Conecta todas tus herramientas para construir dashboards en simples clicks con AI. Indicadores, benchmarks para comparar la información interna con el mercado, y mucho más.",
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "founders@bircle.ai"
+    "websiteMovedTo": "unifyr.com"
   },
   {
     "source": "platanus",
@@ -4821,19 +4860,20 @@
   },
   {
     "source": "platanus",
-    "name": "Unifyr",
-    "description": "Data platform that connects all of a company’s tools and builds dashboards in a few clicks with AI, with benchmarks against the market.",
+    "name": "Bircle",
+    "description": "AI agents that collect payments, sell and answer customers.",
     "logo": "",
-    "website": "https://unifyr.ai",
-    "sourceUrl": "https://platan.us/startups/payhaus",
+    "website": "https://bircle.ai/",
+    "sourceUrl": "https://platan.us/startups/bircle",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Analytics"
+      "AI",
+      "Sales"
     ],
-    "year": 2021,
-    "program": "Platanus 2021-2",
+    "year": 2022,
+    "program": "Platanus 2022-2",
     "programSlugs": [
       "platanus"
     ],
@@ -4843,22 +4883,22 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/unifyr",
-      "twitter": "",
+      "linkedin": "https://www.linkedin.com/company/bircleai",
+      "twitter": "https://x.com/BircleAI",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
       "country": "Argentina"
     },
-    "id": "platanus-unifyr",
+    "id": "platanus-bircle",
     "country": "Argentina",
-    "descriptionOriginal": "Unifyr es una plataforma de centralización de datos. Conecta todas tus herramientas para construir dashboards en simples clicks con AI. Indicadores, benchmarks para comparar la información interna con el mercado, y mucho más.",
+    "descriptionOriginal": "Operación Autónoma de Relacionamiento con Clientes. Cobrá, Vendé y Atendé mediante Agentes IA.",
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "unifyr.com"
+    "contactEmail": "founders@bircle.ai"
   },
   {
     "source": "platanus",
@@ -4896,46 +4936,6 @@
     "id": "platanus-sendmage",
     "country": "Argentina",
     "descriptionOriginal": "SendMage es un CRM para ventas outbound que trabaja solo. Contacta en frío a potenciales clientes, les hace seguimiento y consigue duplicar tasas de reuniones de forma autónoma. Para lograrlo, combina análisis de datos públicos con modelos predictivos y generación de texto. De esta forma puede tomar decisiones: personaliza mensajes para cada contacto y decide cuándo es el mejor momento para contactar.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25"
-  },
-  {
-    "source": "platanus",
-    "name": "Tu Mejor Amigo",
-    "description": "Pet services by subscription, starting with dog walks.",
-    "logo": "",
-    "website": "https://www.tumejoramigo.com.mx/",
-    "sourceUrl": "https://platan.us/startups/tu-mejor-amigo",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Consumer"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Argentina"
-    },
-    "id": "platanus-tu-mejor-amigo",
-    "country": "Argentina",
-    "descriptionOriginal": "Tu Mejor Amigo es una suscripción de servicios para mascotas. Empezando con paseos para perros, nuestra visión es incorporar nuevas soluciones para todos los servicios en la industria.",
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "down",

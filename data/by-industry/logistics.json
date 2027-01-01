@@ -35,10 +35,10 @@
     },
     "id": "techstars-deliverart",
     "country": "Italy",
-    "tagsVia": "description",
     "alsoIn": [
       "startupwiseguys"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "startupwiseguys-deliverart"
     ],
@@ -80,8 +80,8 @@
     },
     "id": "techstars-shopturn",
     "country": "United States",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "yc",
@@ -10711,8 +10711,8 @@
     },
     "id": "ef-opply",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -10891,8 +10891,8 @@
     },
     "id": "ef-ameba",
     "country": "United Kingdom",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@ameba.ai",
@@ -11258,8 +11258,8 @@
     },
     "id": "ef-freshflow",
     "country": "Germany",
-    "websiteVia": "Tech.eu",
     "alsoIn": [],
+    "websiteVia": "Tech.eu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -13392,8 +13392,8 @@
     },
     "id": "sosv-cargo-robotics",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "cargorobotics.ai"
@@ -13605,8 +13605,8 @@
     },
     "id": "founderinstitute-andalin",
     "country": "Indonesia",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "parked",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -13650,8 +13650,8 @@
     },
     "id": "founderinstitute-finverity",
     "country": "United Kingdom",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "rounds": [
@@ -13718,8 +13718,8 @@
     },
     "id": "founderinstitute-padash",
     "country": "Jordan",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "down",
     "websiteCheckedAt": "2026-12-25"
   },
@@ -13763,8 +13763,8 @@
     },
     "id": "founderinstitute-transtrack",
     "country": "Indonesia",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "founderinstitute",
@@ -13811,8 +13811,8 @@
     },
     "id": "founderinstitute-meuchapa",
     "country": "Brazil",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -13855,8 +13855,8 @@
     },
     "id": "founderinstitute-moovin",
     "country": "Costa Rica",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -13899,8 +13899,8 @@
     },
     "id": "founderinstitute-naporta",
     "country": "Brazil",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
   },
@@ -16040,6 +16040,44 @@
   },
   {
     "source": "platanus",
+    "name": "Movana",
+    "description": "Connects industrial companies with carriers for efficient, punctual transport.",
+    "logo": "",
+    "website": "https://www.movana.io/",
+    "sourceUrl": "https://platan.us/startups/movana",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Logistics"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-movana",
+    "country": "Mexico",
+    "descriptionOriginal": "Movana es una plataforma que conecta empresas industriales con operadores para un transporte eficiente y puntual",
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
     "name": "Puente OS",
     "description": "Puente OS is the operating system for retail, ecommerce and logistics in LATAM. We own all five layers from — data, models, business-process, applications, and autonomous decisions — with a write back loop that makes each iteration smarter than the last. Business teams build internal apps and deploy AI agents that price dynamically, rebalance inventory, route orders and more — no IT. A proprietary taxonomy makes each new implementation faster than the last.",
     "logo": "",
@@ -16078,44 +16116,6 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "getpuente.com"
-  },
-  {
-    "source": "platanus",
-    "name": "Movana",
-    "description": "Connects industrial companies with carriers for efficient, punctual transport.",
-    "logo": "",
-    "website": "https://www.movana.io/",
-    "sourceUrl": "https://platan.us/startups/movana",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Logistics"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-movana",
-    "country": "Mexico",
-    "descriptionOriginal": "Movana es una plataforma que conecta empresas industriales con operadores para un transporte eficiente y puntual",
-    "tagsVia": "description",
-    "alsoIn": []
   },
   {
     "source": "baobab",
@@ -22030,7 +22030,9 @@
     },
     "id": "turkeyprograms-niceveri",
     "country": "Turkey",
-    "alsoIn": []
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2027-01-01"
   },
   {
     "source": "turkeyprograms",

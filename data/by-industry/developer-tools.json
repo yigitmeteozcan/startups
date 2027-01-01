@@ -35,8 +35,8 @@
     },
     "id": "techstars-bos-framework",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [],
+    "tagsVia": "description",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "contact@bosframework.com"
@@ -76,8 +76,8 @@
     },
     "id": "techstars-java-eda",
     "country": "United States",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "yc",
@@ -50601,8 +50601,8 @@
     },
     "id": "ef-cofibrant",
     "country": "",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "source": "ef",
@@ -50648,8 +50648,8 @@
     },
     "id": "ef-promethee",
     "country": "",
-    "tagsVia": "description",
-    "alsoIn": []
+    "alsoIn": [],
+    "tagsVia": "description"
   },
   {
     "id": "alchemist-launchdarkly",
@@ -53645,11 +53645,11 @@
     "id": "founderinstitute-refactr",
     "country": "United States",
     "acquirer": "Sophos",
-    "tagsVia": "description",
     "alsoIn": [
       "alchemist",
       "sbir"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "alchemist-refactr",
       "sbir-refactr-it"
@@ -53698,10 +53698,10 @@
     },
     "id": "founderinstitute-caylent",
     "country": "United States",
-    "tagsVia": "description",
     "alsoIn": [
       "era"
     ],
+    "tagsVia": "description",
     "sameAs": [
       "era-caylent"
     ],
@@ -56765,47 +56765,6 @@
   },
   {
     "source": "platanus",
-    "name": "Manifest",
-    "description": "Manifest is a platform that allows anyone to create an app from a prompt. It generates genuine, developer-ready code but also has a friendly no code interface which allows everyone in the team to continue making changes to it, including database, backend and frontend.",
-    "logo": "",
-    "website": "https://manifest-hq.com",
-    "sourceUrl": "https://platan.us/startups/grandpa",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Developer Tools"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "id": "platanus-manifest",
-    "country": "United States",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "moved",
-    "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "with-duo.com"
-  },
-  {
-    "source": "platanus",
     "name": "Calypso",
     "description": "Multimodal Retrieval-Augmented Generation, made easy. Launch a hosted Multimodal Search RAG layer that answers from your PDFs, docs, screenshots, charts, diagrams, help center, FAQs, and images with citations people can verify. Calypso gives your website, AI agents, workflows, and product UI one reusable knowledge layer for grounded answers across text and visual content.",
     "logo": "",
@@ -56923,6 +56882,87 @@
   },
   {
     "source": "platanus",
+    "name": "Blar",
+    "description": "Blar is a 24/7 AI senior developer that continuously monitors, optimizes, and self-heals your codebase for unmatched scalability, maintainability, and security.",
+    "logo": "",
+    "website": "https://blar.io/",
+    "sourceUrl": "https://platan.us/startups/blar",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Developer Tools"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-blar",
+    "country": "Chile",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "hello@blar.io"
+  },
+  {
+    "source": "platanus",
+    "name": "Frust",
+    "description": "Helps companies save on cloud costs without touching what their engineers do. It works automatically, keeps improving, and charges only a share of the savings it makes.",
+    "logo": "",
+    "website": "https://frust.co",
+    "sourceUrl": "https://platan.us/startups/frust",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/frust",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-frust",
+    "country": "Chile",
+    "descriptionOriginal": "Ayudamos a las empresas a ahorrar en cloud. Nuestra solución no interfiere con el trabajo que hace ingeniería y cobramos sólo un % de los ahorros efectivos. Lo valioso es que esto es automático, mejora continuamente y solo pagas por resultados.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
     "name": "Pullpo",
     "description": "Pullpo allows development teams to detect, understand, prioritize, and resolve bottlenecks in their processes through the analysis of objective performance metrics combined with feedback from the developers themselves.",
     "logo": "",
@@ -56980,47 +57020,6 @@
   },
   {
     "source": "platanus",
-    "name": "Blar",
-    "description": "Blar is a 24/7 AI senior developer that continuously monitors, optimizes, and self-heals your codebase for unmatched scalability, maintainability, and security.",
-    "logo": "",
-    "website": "https://blar.io/",
-    "sourceUrl": "https://platan.us/startups/blar",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Developer Tools"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-blar",
-    "country": "Chile",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "hello@blar.io"
-  },
-  {
-    "source": "platanus",
     "name": "Watermelon Tools",
     "description": "For software engineering teams that spend a lot of time reviewing pull requests, we provide an open-source copilot for code review.",
     "logo": "",
@@ -57058,15 +57057,16 @@
   },
   {
     "source": "platanus",
-    "name": "Frust",
-    "description": "Helps companies save on cloud costs without touching what their engineers do. It works automatically, keeps improving, and charges only a share of the savings it makes.",
+    "name": "Manifest",
+    "description": "Manifest is a platform that allows anyone to create an app from a prompt. It generates genuine, developer-ready code but also has a friendly no code interface which allows everyone in the team to continue making changes to it, including database, backend and frontend.",
     "logo": "",
-    "website": "https://frust.co",
-    "sourceUrl": "https://platan.us/startups/frust",
+    "website": "https://manifest-hq.com",
+    "sourceUrl": "https://platan.us/startups/grandpa",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
+      "AI",
       "Developer Tools"
     ],
     "year": 2023,
@@ -57080,21 +57080,21 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/frust",
+      "linkedin": "",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
     },
     "extra": {
-      "country": "Chile"
+      "country": "United States"
     },
-    "id": "platanus-frust",
-    "country": "Chile",
-    "descriptionOriginal": "Ayudamos a las empresas a ahorrar en cloud. Nuestra solución no interfiere con el trabajo que hace ingeniería y cobramos sólo un % de los ahorros efectivos. Lo valioso es que esto es automático, mejora continuamente y solo pagas por resultados.",
+    "id": "platanus-manifest",
+    "country": "United States",
     "tagsVia": "description",
     "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "with-duo.com"
   },
   {
     "source": "platanus",
