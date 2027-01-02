@@ -1,6 +1,6 @@
 # Startup Portfolios — by the numbers
 
-_Auto-generated from the dataset on 2027-01-01._
+_Auto-generated from the dataset on 2027-01-02._
 
 | Metric | Count |
 |---|---|
@@ -9,7 +9,7 @@ _Auto-generated from the dataset on 2027-01-01._
 | 🦄 Unicorns ($1B+) | **427** |
 | 💰 Exits | **3946** |
 | 🌱 B Corps | **29** |
-| 👤 Founder profiles | **25,635** |
+| 👤 Founder profiles | **25,636** |
 | Current session | **0** |
 
 ## By source
@@ -116,7 +116,7 @@ _Auto-generated from the dataset on 2027-01-01._
 10. **Singapore** — 531
 11. **Belgium** — 442
 12. **Israel** — 405
-13. **Netherlands** — 376
+13. **Netherlands** — 377
 14. **South Korea** — 372
 15. **Australia** — 355
 
@@ -167,12 +167,12 @@ _Auto-generated from the dataset on 2027-01-01._
 10. **E-commerce** — 1194
 11. **Climate** — 1072
 12. **Health** — 963
-13. **Developer Tools** — 961
+13. **Developer Tools** — 962
 14. **Industrials** — 875
 15. **B2B Software** — 843
 16. **Manufacturing** — 839
 17. **Energy** — 834
-18. **Infrastructure** — 801
+18. **Infrastructure** — 802
 19. **Gaming** — 793
 20. **Robotics** — 710
 
@@ -180,7 +180,7 @@ _Auto-generated from the dataset on 2027-01-01._
 1. **Americas** — 5698
 2. **United States of America** — 4836
 3. **Asia** — 3112
-4. **Europe** — 1026
+4. **Europe** — 1027
 5. **North America** — 902
 6. **EMEA** — 824
 7. **Middle East & Africa** — 284
@@ -192,7 +192,7 @@ _Auto-generated from the dataset on 2027-01-01._
 13. **Middle East** — 157
 14. **Unspecified** — 114
 15. **North Asia** — 110
-16. **Africa** — 107
+16. **Africa** — 106
 17. **Southeast Asia** — 93
 18. **France** — 83
 19. **Mexico** — 77

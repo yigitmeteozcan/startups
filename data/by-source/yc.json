@@ -176969,7 +176969,7 @@
       "date": "2026-03-24"
     },
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2027-01-02"
   },
   {
     "source": "yc",
@@ -192181,7 +192181,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 5,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Whaleform Inc. (product is Whalesync)"
@@ -298645,8 +298645,8 @@
   {
     "source": "yc",
     "name": "Million",
-    "description": "Tools for agent verification",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cf5c5c98069c0ec6b53c093dd68742e6a1c17ae9.png",
+    "description": "Research and data to advance frontier models at creative work",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d52a5d1476738e58cfdd6b87cba5fdb0454da804.png",
     "website": "https://million.dev",
     "sourceUrl": "https://www.ycombinator.com/companies/million",
     "location": "San Francisco, CA, USA",
@@ -298654,7 +298654,9 @@
     "subregion": "",
     "tags": [
       "Engineering, Product and Design",
-      "AI"
+      "Data Engineering",
+      "AI",
+      "ML"
     ],
     "year": 2024,
     "program": "YC Winter 2024",
@@ -298666,7 +298668,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 5,
+    "teamSize": 4,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -303839,7 +303841,7 @@
     "founded": 2024,
     "partner": "Gustaf Alstromer",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2027-01-02"
   },
   {
     "source": "yc",
@@ -316200,7 +316202,7 @@
   {
     "source": "yc",
     "name": "Galini",
-    "description": "Compliance guardrails-as-a-service for AI applications",
+    "description": "We build AI systems that grow revenue and EBITDA at PE-backed…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0265bae051699223c11948f14b6032d7772f3b7a.png",
     "website": "https://www.galini.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/galini",
@@ -316208,10 +316210,12 @@
     "region": "United States of America",
     "subregion": "",
     "tags": [
-      "SaaS",
-      "Compliance",
+      "Workflow Automation",
       "Enterprise",
-      "AI"
+      "Automation",
+      "AI",
+      "SaaS",
+      "Compliance"
     ],
     "year": 2024,
     "program": "YC Fall 2024",
@@ -365744,7 +365748,7 @@
   {
     "source": "yc",
     "name": "Prescience",
-    "description": "Superintelligent health insurance that keeps employees healthy",
+    "description": "Health insurance built for the age of abundant intelligence",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9318ef0555c0ad2e5ce6049908b655658d073f1f.png",
     "website": "https://www.getprescience.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/prescience-inc",
@@ -372031,72 +372035,6 @@
     "partner": "Diana Hu",
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22"
-  },
-  {
-    "source": "yc",
-    "name": "Wingman Law",
-    "description": "AI-native personal injury law firm",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2127606306fa68c80f746873e01b87bbfb011128.png",
-    "website": "https://www.wingmanlaw.com",
-    "sourceUrl": "https://www.ycombinator.com/companies/wingman-law",
-    "location": "San Francisco, CA, USA",
-    "region": "United States of America",
-    "subregion": "",
-    "tags": [
-      "Legal",
-      "Generative AI",
-      "Legaltech"
-    ],
-    "year": 2026,
-    "program": "YC Fall 2026",
-    "programSlugs": [
-      "yc-fall-2026"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "status": "active",
-    "teamSize": 2,
-    "isHiring": true,
-    "stage": "Early",
-    "formerNames": [
-      "Haven Law",
-      "Helios Law"
-    ],
-    "founders": [
-      {
-        "name": "Sun Woo Lee",
-        "role": "Founder/CEO",
-        "linkedin": "https://www.linkedin.com/in/lsunwoo/",
-        "twitter": "https://x.com/SunwooLee__",
-        "bio": "Previously CEO/co-founder of Cromatic. Worked at top litigation firms in the country: Orrick for privacy and cybersecurity lit and Fish & Richardson for patent lit. Got a BA and MS from Stanford, where I worked on AGI and AI safety research. Also got a JD from Harvard Law School. During law school, built and sold $350K of legaltech to law firms.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5d35d658dd19073080cc03f592831596cd7edbb2.jpg"
-      },
-      {
-        "name": "Nicholas Le",
-        "role": "Founder/CPO",
-        "linkedin": "https://www.linkedin.com/in/nicholas-a-le",
-        "bio": "Employee #2 at StrongSuit, where I helped build and scale its litigation platform to $4M ARR. California attorney with experience on 700+ personal injury cases at plaintiff-side and insurance defense firms. Built gaming bot networks, making over $75K selling virtual currency and leveling services. Now obsessed with building agents to power legal services.",
-        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ecc17467ed7b0f347713d516c0653938a5c29bba.jpg"
-      }
-    ],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/133456762",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {},
-    "id": "yc-wingman-law",
-    "country": "United States",
-    "alsoIn": [],
-    "founded": 2026,
-    "partner": "Gustaf Alstromer",
-    "openRoles": 2,
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22",
-    "contactEmail": "hello@wingmanlaw.com"
   },
   {
     "source": "yc",
@@ -383575,7 +383513,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 3,
+    "teamSize": 6,
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
@@ -384428,7 +384366,7 @@
     "source": "yc",
     "name": "tday.com",
     "description": "AI-recorded Screen Studio style editable demos",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/e735ab17020f9808b939f882978feb19cbaf13dc.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/3186438cbd33f4d36357bb737175581472ad3007.png",
     "website": "https://tday.com",
     "sourceUrl": "https://www.ycombinator.com/companies/tdaycom",
     "location": "San Francisco, CA, USA",
@@ -387424,7 +387362,7 @@
     "name": "YouArt",
     "description": "Codex for creative team. YouArt is your AI creative teammate that lives on your computer.",
     "oneLiner": "Codex for creative team",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/b7bf5ef49531e304338226fa7947782386f95b91.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/715c73590ea49927522335dc18e274d2f4cde64a.png",
     "website": "https://youart.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/youart",
     "location": "San Francisco, CA, USA",
@@ -389919,7 +389857,7 @@
   {
     "source": "yc",
     "name": "GBrain",
-    "description": "A personal or team assistant that works while you sleep",
+    "description": "Shared memory for your agents and your team",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f7bf7b8a84de5df5cb99d1a5f1024ec159e9c14d.png",
     "website": "https://gbrain.io",
     "sourceUrl": "https://www.ycombinator.com/companies/gbrain",
@@ -395449,7 +395387,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -395481,6 +395419,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jared Friedman",
+    "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@edotenv.com"
@@ -401065,6 +401004,7 @@
     "region": "United States of America",
     "subregion": "",
     "tags": [
+      "Swarm AI",
       "AI"
     ],
     "year": 2026,
@@ -403494,21 +403434,24 @@
   },
   {
     "source": "yc",
-    "name": "CoArena",
-    "description": "The biggest crowdsourced benchmark for Computer-Use",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1543623e6506eaf893b1c43e614688a6b2a32bda.png",
-    "website": "http://coarena.ai",
-    "sourceUrl": "https://www.ycombinator.com/companies/coarena",
+    "name": "OffWire",
+    "description": "Private inference API for uncensored open models",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a7ac275b4d9fbe72ef0371da0bf978873705d9d7.png",
+    "website": "https://offwire.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/offwire",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
       "Engineering, Product and Design",
-      "AIOps",
+      "Developer Tools",
       "Machine Learning",
+      "API",
+      "Infrastructure",
+      "AI",
+      "AIOps",
       "Reinforcement Learning",
-      "Data Labeling",
-      "AI"
+      "Data Labeling"
     ],
     "year": 2026,
     "program": "YC Summer 2026",
@@ -403524,7 +403467,8 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Coasty"
+      "Coasty",
+      "CoArena"
     ],
     "founders": [
       {
@@ -403555,9 +403499,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Brad Flora",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "partner": "Brad Flora"
   },
   {
     "source": "yc",
@@ -409157,7 +409099,7 @@
     "founded": 2026,
     "partner": "Charlie Warren",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2027-01-02"
   },
   {
     "source": "yc",
@@ -418908,7 +418850,7 @@
     "source": "yc",
     "name": "Torque",
     "description": "Supercharging Service Lanes",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cebfafbae9f5eef551a27e0ee2f8854bc732b1bb.png",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/43f6609b59bdb8cb813addadcb8cbe954c90bdd6.png",
     "website": "https://trytorque.ai",
     "sourceUrl": "https://www.ycombinator.com/companies/torque",
     "location": "San Francisco, CA, USA",
@@ -419263,7 +419205,16 @@
     "formerNames": [
       "Archean Sciences, Inc."
     ],
-    "founders": [],
+    "founders": [
+      {
+        "name": "Austin Ellis-Mohr",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/austin-ellis-mohr/",
+        "twitter": "https://x.com/austinellismohr",
+        "bio": "CEO @ Archean Sciences (YC W27). Previously worked on AI and emerging tech policy at the White House OSTP, built ML models for the Air Force Research Laboratory and BAE Systems, and conducted computational neuroscience research at the Flatiron Institute. PhD in ECE from UIUC, BS in ECE from Cornell.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c4811ebdd6d10c16f1b1f67011644c16ecc671e2.jpg"
+      }
+    ],
     "social": {
       "linkedin": "https://www.linkedin.com/company/archean-sciences",
       "twitter": "https://x.com/ArcheanSciences",
@@ -419282,6 +419233,73 @@
     "websiteCheckedAt": "2026-12-24",
     "contactEmail": "contact@archean.bio",
     "newSince": "2026-12-29"
+  },
+  {
+    "source": "yc",
+    "name": "Wingman Law",
+    "description": "AI-native personal injury law firm",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/2127606306fa68c80f746873e01b87bbfb011128.png",
+    "website": "https://www.wingmanlaw.com",
+    "sourceUrl": "https://www.ycombinator.com/companies/wingman-law",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Legal",
+      "Generative AI",
+      "Legaltech"
+    ],
+    "year": 2026,
+    "program": "YC Fall 2026",
+    "programSlugs": [
+      "yc-fall-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Haven Law",
+      "Helios Law"
+    ],
+    "founders": [
+      {
+        "name": "Sun Woo Lee",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/lsunwoo/",
+        "twitter": "https://x.com/SunwooLee__",
+        "bio": "Previously CEO/co-founder of Cromatic. Worked at top litigation firms in the country: Orrick for privacy and cybersecurity lit and Fish & Richardson for patent lit. Got a BA and MS from Stanford, where I worked on AGI and AI safety research. Also got a JD from Harvard Law School. During law school, built and sold $350K of legaltech to law firms.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5d35d658dd19073080cc03f592831596cd7edbb2.jpg"
+      },
+      {
+        "name": "Nicholas Le",
+        "role": "Founder/CPO",
+        "linkedin": "https://www.linkedin.com/in/nicholas-a-le",
+        "bio": "Employee #2 at StrongSuit, where I helped build and scale its litigation platform to $4M ARR. California attorney with experience on 700+ personal injury cases at plaintiff-side and insurance defense firms. Built gaming bot networks, making over $75K selling virtual currency and leveling services. Now obsessed with building agents to power legal services.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ecc17467ed7b0f347713d516c0653938a5c29bba.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/133456762",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "id": "yc-wingman-law",
+    "country": "United States",
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Gustaf Alstromer",
+    "listed": false,
+    "delistedAt": "2027-01-02",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22",
+    "contactEmail": "hello@wingmanlaw.com"
   },
   {
     "source": "yc",

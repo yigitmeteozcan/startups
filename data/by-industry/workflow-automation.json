@@ -948,7 +948,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 5,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Whaleform Inc. (product is Whalesync)"
@@ -3482,6 +3482,71 @@
   },
   {
     "source": "yc",
+    "name": "Galini",
+    "description": "We build AI systems that grow revenue and EBITDA at PE-backed…",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0265bae051699223c11948f14b6032d7772f3b7a.png",
+    "website": "https://www.galini.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/galini",
+    "location": "San Francisco, CA, USA; Remote",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Workflow Automation",
+      "Enterprise",
+      "Automation",
+      "AI",
+      "SaaS",
+      "Compliance"
+    ],
+    "year": 2024,
+    "program": "YC Fall 2024",
+    "programSlugs": [
+      "yc-fall-2024"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "SyncedTeam"
+    ],
+    "founders": [
+      {
+        "name": "Shaun Ayrton",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/shaun-ayrton/",
+        "bio": "Cofounder and CEO of Galini. Prior to Galini, Shaun was a sr. engagement manager at McKinsey where he drove $500M+ revenue growth for F50 software and telecom companies. He developed the GTM plan from pre launch to $1B in revenue for a conversational AI leader and drove an additional $50M in annual revenue for a regional telco while the industry is declining at 3%, each acquired for ~$20B. He has an MBA from Wharton and a dual degree in computer science and Finance at UPenn (M&T)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/07acf3ccfb516ecfe635e309d6f49537649b4803.jpg"
+      },
+      {
+        "name": "Raul Zablah",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/raulzablah",
+        "bio": "Cofounder and CTO of Galini. Prior to Galini, Raul was a sr. staff engineer at Ridgeline where he built the SRE team from 0 to 10 supporting 10x customer growth in 12 months (reporting to the CTO for a 350 engineer org). Before this, he was the tech lead for the SRE team responsible for $175B AUM investment engine at Bridgewater where he built the team from 0 to 6 and established SRE best practices for an org of 300 engineers. He has a masters in computer science and dual degree from UPenn",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bf7c532c95edd3153d713d0b077e8ebb211ef4e7.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/galini-ai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "id": "yc-galini",
+    "country": "United States",
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Diana Hu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "yc",
     "name": "Tiny",
     "description": "A new kind of ERP system for factories",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/bc7095317389a5c68c0c208c8ea8d41d1ba3ad7c.png",
@@ -4529,7 +4594,7 @@
   {
     "source": "yc",
     "name": "GBrain",
-    "description": "A personal or team assistant that works while you sleep",
+    "description": "Shared memory for your agents and your team",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f7bf7b8a84de5df5cb99d1a5f1024ec159e9c14d.png",
     "website": "https://gbrain.io",
     "sourceUrl": "https://www.ycombinator.com/companies/gbrain",

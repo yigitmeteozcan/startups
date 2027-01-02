@@ -24455,7 +24455,14 @@
     "country": "Malaysia",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2026-12-22",
+    "isHiring": true,
+    "openRoles": 1,
+    "openJobs": [
+      "Communications and Marketing Intern"
+    ],
+    "jobsUrl": "https://goget.my/careers",
+    "hiringVia": "website"
   },
   {
     "source": "500",
@@ -40634,14 +40641,15 @@
     "extra": {
       "country": ""
     },
-    "founded": 2014,
     "id": "cdl-deep-genomics",
     "country": "Canada",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q140307883",
-    "countryVia": "Wikidata"
+    "countryVia": "Wikidata",
+    "founded": 2014,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -41057,8 +41065,8 @@
     "extra": {
       "country": ""
     },
-    "id": "cdl-partnerstack",
     "status": "acquired",
+    "id": "cdl-partnerstack",
     "country": "Canada",
     "alsoIn": [
       "yc"

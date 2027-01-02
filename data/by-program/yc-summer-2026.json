@@ -661,7 +661,7 @@
   {
     "source": "yc",
     "name": "Prescience",
-    "description": "Superintelligent health insurance that keeps employees healthy",
+    "description": "Health insurance built for the age of abundant intelligence",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/9318ef0555c0ad2e5ce6049908b655658d073f1f.png",
     "website": "https://www.getprescience.com/",
     "sourceUrl": "https://www.ycombinator.com/companies/prescience-inc",
@@ -7282,7 +7282,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 2,
-    "isHiring": false,
+    "isHiring": true,
     "stage": "Early",
     "founders": [
       {
@@ -7314,6 +7314,7 @@
     "alsoIn": [],
     "founded": 2026,
     "partner": "Jared Friedman",
+    "openRoles": 1,
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
     "contactEmail": "info@edotenv.com"
@@ -12425,6 +12426,7 @@
     "region": "United States of America",
     "subregion": "",
     "tags": [
+      "Swarm AI",
       "AI"
     ],
     "year": 2026,
@@ -14403,21 +14405,24 @@
   },
   {
     "source": "yc",
-    "name": "CoArena",
-    "description": "The biggest crowdsourced benchmark for Computer-Use",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/1543623e6506eaf893b1c43e614688a6b2a32bda.png",
-    "website": "http://coarena.ai",
-    "sourceUrl": "https://www.ycombinator.com/companies/coarena",
+    "name": "OffWire",
+    "description": "Private inference API for uncensored open models",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a7ac275b4d9fbe72ef0371da0bf978873705d9d7.png",
+    "website": "https://offwire.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/offwire",
     "location": "San Francisco, CA, USA",
     "region": "United States of America",
     "subregion": "",
     "tags": [
       "Engineering, Product and Design",
-      "AIOps",
+      "Developer Tools",
       "Machine Learning",
+      "API",
+      "Infrastructure",
+      "AI",
+      "AIOps",
       "Reinforcement Learning",
-      "Data Labeling",
-      "AI"
+      "Data Labeling"
     ],
     "year": 2026,
     "program": "YC Summer 2026",
@@ -14433,7 +14438,8 @@
     "isHiring": false,
     "stage": "Early",
     "formerNames": [
-      "Coasty"
+      "Coasty",
+      "CoArena"
     ],
     "founders": [
       {
@@ -14464,9 +14470,7 @@
     "country": "United States",
     "alsoIn": [],
     "founded": 2026,
-    "partner": "Brad Flora",
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "partner": "Brad Flora"
   },
   {
     "source": "yc",

@@ -1240,7 +1240,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 5,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Whaleform Inc. (product is Whalesync)"
@@ -3983,6 +3983,71 @@
   },
   {
     "source": "yc",
+    "name": "Galini",
+    "description": "We build AI systems that grow revenue and EBITDA at PE-backed…",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0265bae051699223c11948f14b6032d7772f3b7a.png",
+    "website": "https://www.galini.ai/",
+    "sourceUrl": "https://www.ycombinator.com/companies/galini",
+    "location": "San Francisco, CA, USA; Remote",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Workflow Automation",
+      "Enterprise",
+      "Automation",
+      "AI",
+      "SaaS",
+      "Compliance"
+    ],
+    "year": 2024,
+    "program": "YC Fall 2024",
+    "programSlugs": [
+      "yc-fall-2024"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "SyncedTeam"
+    ],
+    "founders": [
+      {
+        "name": "Shaun Ayrton",
+        "role": "Founder/CEO",
+        "linkedin": "https://www.linkedin.com/in/shaun-ayrton/",
+        "bio": "Cofounder and CEO of Galini. Prior to Galini, Shaun was a sr. engagement manager at McKinsey where he drove $500M+ revenue growth for F50 software and telecom companies. He developed the GTM plan from pre launch to $1B in revenue for a conversational AI leader and drove an additional $50M in annual revenue for a regional telco while the industry is declining at 3%, each acquired for ~$20B. He has an MBA from Wharton and a dual degree in computer science and Finance at UPenn (M&T)",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/07acf3ccfb516ecfe635e309d6f49537649b4803.jpg"
+      },
+      {
+        "name": "Raul Zablah",
+        "role": "Founder/CTO",
+        "linkedin": "https://www.linkedin.com/in/raulzablah",
+        "bio": "Cofounder and CTO of Galini. Prior to Galini, Raul was a sr. staff engineer at Ridgeline where he built the SRE team from 0 to 10 supporting 10x customer growth in 12 months (reporting to the CTO for a 350 engineer org). Before this, he was the tech lead for the SRE team responsible for $175B AUM investment engine at Bridgewater where he built the team from 0 to 6 and established SRE best practices for an org of 300 engineers. He has a masters in computer science and dual degree from UPenn",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bf7c532c95edd3153d713d0b077e8ebb211ef4e7.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/galini-ai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {},
+    "id": "yc-galini",
+    "country": "United States",
+    "alsoIn": [],
+    "founded": 2024,
+    "partner": "Diana Hu",
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-22"
+  },
+  {
+    "source": "yc",
     "name": "Dexter",
     "description": "Spend Intelligence for Complex Enterprises",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/fc1d327c6dd1df139ea6177767194e0a1289d32b.png",
@@ -6108,7 +6173,7 @@
   {
     "source": "yc",
     "name": "GBrain",
-    "description": "A personal or team assistant that works while you sleep",
+    "description": "Shared memory for your agents and your team",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/f7bf7b8a84de5df5cb99d1a5f1024ec159e9c14d.png",
     "website": "https://gbrain.io",
     "sourceUrl": "https://www.ycombinator.com/companies/gbrain",
@@ -7657,6 +7722,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -7672,7 +7738,6 @@
       "country": "Spain"
     },
     "teamSize": 8,
-    "founded": 2020,
     "id": "catalonia-adock",
     "country": "Spain",
     "alsoIn": [],
@@ -8311,7 +8376,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -8327,6 +8391,7 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2021,
     "id": "catalonia-aldoratech",
     "country": "Spain",
     "alsoIn": [],
@@ -9417,6 +9482,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -9432,7 +9498,6 @@
       "country": "Spain"
     },
     "teamSize": 8,
-    "founded": 2025,
     "id": "catalonia-banaina",
     "country": "Spain",
     "alsoIn": [],
@@ -10010,7 +10075,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10026,6 +10090,7 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2024,
     "id": "catalonia-bilemon",
     "country": "Spain",
     "alsoIn": [],
@@ -10064,7 +10129,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10080,6 +10144,7 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2021,
     "id": "catalonia-biohome",
     "country": "Spain",
     "alsoIn": []
@@ -10218,7 +10283,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10234,6 +10298,7 @@
       "country": "Spain"
     },
     "teamSize": 9,
+    "founded": 2022,
     "id": "catalonia-blindstairs",
     "country": "Spain",
     "alsoIn": []
@@ -10337,7 +10402,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10354,6 +10418,7 @@
       "country": "Spain"
     },
     "teamSize": 2,
+    "founded": 2025,
     "id": "catalonia-boldly",
     "country": "Spain",
     "notStartup": "services",
@@ -10524,6 +10589,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -10539,7 +10605,6 @@
       "country": "Spain"
     },
     "teamSize": 4,
-    "founded": 2018,
     "id": "catalonia-bqait-smart-sl",
     "country": "Spain",
     "alsoIn": [],
@@ -11431,7 +11496,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11447,6 +11511,7 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2024,
     "id": "catalonia-commly",
     "country": "Spain",
     "alsoIn": [],
@@ -11643,7 +11708,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -11659,6 +11723,7 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2018,
     "id": "catalonia-copailot",
     "country": "Spain",
     "alsoIn": [],
@@ -12054,7 +12119,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12070,6 +12134,7 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2019,
     "id": "catalonia-dekines",
     "country": "Spain",
     "alsoIn": [],
@@ -12156,6 +12221,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12171,7 +12237,6 @@
       "country": "Spain"
     },
     "teamSize": 2,
-    "founded": 2023,
     "id": "catalonia-disruptive-hotels",
     "country": "Spain",
     "alsoIn": [],
@@ -12517,7 +12582,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2017,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12533,6 +12597,7 @@
       "country": "Spain"
     },
     "teamSize": 12,
+    "founded": 2017,
     "id": "catalonia-dribo",
     "country": "Spain",
     "alsoIn": [],
@@ -12737,6 +12802,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12752,7 +12818,6 @@
       "country": "Spain"
     },
     "teamSize": 2,
-    "founded": 2022,
     "id": "catalonia-dupla-lab",
     "country": "Spain",
     "alsoIn": [],
@@ -12784,6 +12849,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2024,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -12799,7 +12865,6 @@
       "country": "Spain"
     },
     "teamSize": 2,
-    "founded": 2024,
     "id": "catalonia-easyrural",
     "country": "Spain",
     "alsoIn": [],
@@ -13505,6 +13570,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13519,7 +13585,6 @@
     "extra": {
       "country": "Spain"
     },
-    "founded": 2018,
     "id": "catalonia-exodronics",
     "country": "Spain",
     "alsoIn": []
@@ -13733,6 +13798,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -13748,7 +13814,6 @@
       "country": "Spain"
     },
     "teamSize": 7,
-    "founded": 2022,
     "id": "catalonia-figa-lunch-catering",
     "country": "Spain",
     "alsoIn": [],
@@ -14646,7 +14711,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14662,6 +14726,7 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2016,
     "id": "catalonia-graphenicalab",
     "country": "Spain",
     "alsoIn": [],
@@ -14887,7 +14952,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -14903,6 +14967,7 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2021,
     "id": "catalonia-health-circuit",
     "country": "Spain",
     "alsoIn": [],
@@ -15523,6 +15588,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15538,7 +15604,6 @@
       "country": "Spain"
     },
     "teamSize": 5,
-    "founded": 2023,
     "id": "catalonia-instadrone",
     "country": "Spain",
     "alsoIn": [],
@@ -15615,6 +15680,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -15630,7 +15696,6 @@
       "country": "Spain"
     },
     "teamSize": 6,
-    "founded": 2019,
     "id": "catalonia-inviertis",
     "country": "Spain",
     "alsoIn": [],
@@ -17025,7 +17090,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -17061,6 +17125,7 @@
       ]
     },
     "teamSize": 60,
+    "founded": 2019,
     "id": "catalonia-last-app",
     "country": "Spain",
     "alsoIn": [],
@@ -17403,7 +17468,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -17419,6 +17483,7 @@
       "country": "Spain"
     },
     "teamSize": 4,
+    "founded": 2023,
     "id": "catalonia-localboss",
     "country": "Spain",
     "alsoIn": [],
@@ -17494,6 +17559,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -17509,7 +17575,6 @@
       "country": "Spain"
     },
     "teamSize": 1,
-    "founded": 2021,
     "id": "catalonia-loyapp",
     "country": "Spain",
     "alsoIn": [],
@@ -17982,7 +18047,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -17998,6 +18062,7 @@
       "country": "Spain"
     },
     "teamSize": 7,
+    "founded": 2021,
     "id": "catalonia-merlex-business-s-l",
     "country": "Spain",
     "alsoIn": [],
@@ -18717,7 +18782,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -18733,6 +18797,7 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2020,
     "id": "catalonia-mylock",
     "country": "Spain",
     "alsoIn": [],
@@ -18912,6 +18977,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2018,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -18958,7 +19024,6 @@
       ]
     },
     "teamSize": 38,
-    "founded": 2018,
     "id": "catalonia-nearbycomputing",
     "country": "Spain",
     "alsoIn": [],
@@ -19090,7 +19155,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -19106,6 +19170,7 @@
       "country": "Spain"
     },
     "teamSize": 6,
+    "founded": 2020,
     "id": "catalonia-neuronix",
     "country": "Spain",
     "alsoIn": [],
@@ -19824,6 +19889,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -19838,7 +19904,6 @@
     "extra": {
       "country": "Spain"
     },
-    "founded": 2020,
     "id": "catalonia-ohh-trace",
     "country": "Spain",
     "alsoIn": [],
@@ -20307,6 +20372,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2020,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -20372,7 +20438,6 @@
       ]
     },
     "teamSize": 2,
-    "founded": 2020,
     "id": "catalonia-payflow",
     "country": "Spain",
     "alsoIn": [
@@ -20598,6 +20663,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -20623,7 +20689,6 @@
         }
       ]
     },
-    "founded": 2023,
     "id": "catalonia-peimi",
     "country": "Spain",
     "alsoIn": [
@@ -20980,6 +21045,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -20995,7 +21061,6 @@
       "country": "Spain"
     },
     "teamSize": 2,
-    "founded": 2022,
     "id": "catalonia-primeverze-com",
     "country": "Spain",
     "alsoIn": [],
@@ -21682,7 +21747,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2021,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -21712,6 +21776,7 @@
       ]
     },
     "teamSize": 5,
+    "founded": 2021,
     "id": "catalonia-rosepetal",
     "country": "Spain",
     "alsoIn": [],
@@ -22075,7 +22140,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22092,6 +22156,7 @@
       "country": "Spain"
     },
     "teamSize": 1,
+    "founded": 2026,
     "id": "catalonia-sennia",
     "country": "Spain",
     "alsoIn": []
@@ -22752,7 +22817,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -22768,6 +22832,7 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2022,
     "id": "catalonia-somhi",
     "country": "Spain",
     "alsoIn": [],
@@ -22995,7 +23060,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2019,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -23033,6 +23097,7 @@
       ]
     },
     "teamSize": 17,
+    "founded": 2019,
     "id": "catalonia-stockagile",
     "country": "Spain",
     "alsoIn": [],
@@ -23339,7 +23404,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -23355,6 +23419,7 @@
       "country": "Spain"
     },
     "teamSize": 5,
+    "founded": 2022,
     "id": "catalonia-sustonica",
     "country": "Spain",
     "alsoIn": []
@@ -23597,7 +23662,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -23613,6 +23677,7 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2025,
     "id": "catalonia-talia-events",
     "country": "Spain",
     "alsoIn": [],
@@ -24599,6 +24664,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2025,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -24615,7 +24681,6 @@
       "country": "Spain"
     },
     "teamSize": 3,
-    "founded": 2025,
     "id": "catalonia-trivity",
     "country": "Spain",
     "alsoIn": [],
@@ -24954,7 +25019,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2022,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -24970,6 +25034,7 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2022,
     "id": "catalonia-vaive-logistics",
     "country": "Spain",
     "alsoIn": [],
@@ -25228,7 +25293,6 @@
     "programSlugs": [
       "catalonia"
     ],
-    "founded": 2026,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -25244,6 +25308,7 @@
       "country": "Spain"
     },
     "teamSize": 3,
+    "founded": 2026,
     "id": "catalonia-violet-security",
     "country": "Spain",
     "alsoIn": [],
@@ -25315,6 +25380,7 @@
     "programSlugs": [
       "catalonia"
     ],
+    "founded": 2023,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -25341,7 +25407,6 @@
       ]
     },
     "teamSize": 26,
-    "founded": 2023,
     "id": "catalonia-vixiees",
     "country": "Spain",
     "alsoIn": [],

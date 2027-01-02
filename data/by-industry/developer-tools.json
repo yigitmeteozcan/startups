@@ -38727,6 +38727,75 @@
   },
   {
     "source": "yc",
+    "name": "OffWire",
+    "description": "Private inference API for uncensored open models",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/a7ac275b4d9fbe72ef0371da0bf978873705d9d7.png",
+    "website": "https://offwire.ai",
+    "sourceUrl": "https://www.ycombinator.com/companies/offwire",
+    "location": "San Francisco, CA, USA",
+    "region": "United States of America",
+    "subregion": "",
+    "tags": [
+      "Engineering, Product and Design",
+      "Developer Tools",
+      "Machine Learning",
+      "API",
+      "Infrastructure",
+      "AI",
+      "AIOps",
+      "Reinforcement Learning",
+      "Data Labeling"
+    ],
+    "year": 2026,
+    "program": "YC Summer 2026",
+    "programSlugs": [
+      "yc-summer-2026"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "status": "active",
+    "teamSize": 2,
+    "isHiring": false,
+    "stage": "Early",
+    "formerNames": [
+      "Coasty",
+      "CoArena"
+    ],
+    "founders": [
+      {
+        "name": "Prateek Jannu",
+        "role": "Founder/CEO",
+        "linkedin": "https://linkedin.com/in/prateekjannu",
+        "twitter": "https://x.com/prateekjannu",
+        "bio": "Prateek Jannu, Co-founder & CEO - Stanford (MS. EE) and Purdue (BE. CE). Invented Solo-Synth-GAN, which generates labeled training data from a single example. Built Coasty to #1 on the OSWorld benchmark (82%), beating Agent S3, UiPath, Kimi K2.5, and Claude Sonnet 4.5. Now building CoArena.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/26ed45c60c34293a10373502e615a8c6499d356f.jpg"
+      },
+      {
+        "name": "Nitish Kovuru",
+        "role": "Founder",
+        "linkedin": "https://www.linkedin.com/in/nitish-kovuru-2423351b4",
+        "twitter": "https://x.com/llmhubdev",
+        "bio": "Co-founder and CTO/COO of Coarena, launched Coasty prev, SOTA CUA framework on OSWorld at 83% accuracy. Did CS at Columbia (Vision track) and hold a BS in Computer Engineering from Purdue, where I TA'd a graduate-level AI course as an undergrad and later went on to build enterprise sales automation agentic systems for my previous company.",
+        "avatar": "https://bookface-images.s3.us-west-2.amazonaws.com/avatars/29f588d1c332c655eee8ea69c5e1c27e9ec4fce9.jpg"
+      }
+    ],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/coastyai",
+      "twitter": "https://x.com/coastyai",
+      "facebook": "",
+      "crunchbase": "https://www.crunchbase.com/organization/coasty"
+    },
+    "extra": {},
+    "id": "yc-coarena",
+    "country": "United States",
+    "alsoIn": [],
+    "founded": 2026,
+    "partner": "Brad Flora"
+  },
+  {
+    "source": "yc",
     "name": "Simantic",
     "description": "Firmware simulation for AI agents",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/12eef74104b6e57636a6f0d2305e3a2d18d5c2e5.png",
@@ -56765,43 +56834,6 @@
   },
   {
     "source": "platanus",
-    "name": "Kapso",
-    "description": "The fastest way to add WhatsApp to your product. Connect via API, build AI agents, or design conversation flows. Ship to 3 billion WhatsApp users today.",
-    "logo": "",
-    "website": "https://www.kapso.ai/",
-    "sourceUrl": "https://platan.us/startups/kapso",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-kapso",
-    "country": "Chile",
-    "tagsVia": "description",
-    "alsoIn": []
-  },
-  {
-    "source": "platanus",
     "name": "Frust",
     "description": "Helps companies save on cloud costs without touching what their engineers do. It works automatically, keeps improving, and charges only a share of the savings it makes.",
     "logo": "",
@@ -56878,43 +56910,6 @@
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Watermelon Tools",
-    "description": "For software engineering teams that spend a lot of time reviewing pull requests, we provide an open-source copilot for code review.",
-    "logo": "",
-    "website": "https://www.watermelontools.com/",
-    "sourceUrl": "https://platan.us/startups/watermelon-tools",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2022,
-    "program": "Platanus 2022-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Colombia"
-    },
-    "id": "platanus-watermelon-tools",
-    "country": "Colombia",
-    "tagsVia": "description",
-    "alsoIn": []
   },
   {
     "source": "platanus",
@@ -56996,6 +56991,121 @@
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "hello@blar.io"
+  },
+  {
+    "source": "platanus",
+    "name": "Watermelon Tools",
+    "description": "For software engineering teams that spend a lot of time reviewing pull requests, we provide an open-source copilot for code review.",
+    "logo": "",
+    "website": "https://www.watermelontools.com/",
+    "sourceUrl": "https://platan.us/startups/watermelon-tools",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2022,
+    "program": "Platanus 2022-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Colombia"
+    },
+    "id": "platanus-watermelon-tools",
+    "country": "Colombia",
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
+    "name": "Manifest",
+    "description": "Manifest is a platform that allows anyone to create an app from a prompt. It generates genuine, developer-ready code but also has a friendly no code interface which allows everyone in the team to continue making changes to it, including database, backend and frontend.",
+    "logo": "",
+    "website": "https://manifest-hq.com",
+    "sourceUrl": "https://platan.us/startups/grandpa",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Developer Tools"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "United States"
+    },
+    "id": "platanus-manifest",
+    "country": "United States",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "moved",
+    "websiteCheckedAt": "2026-12-23",
+    "websiteMovedTo": "with-duo.com"
+  },
+  {
+    "source": "platanus",
+    "name": "Kapso",
+    "description": "The fastest way to add WhatsApp to your product. Connect via API, build AI agents, or design conversation flows. Ship to 3 billion WhatsApp users today.",
+    "logo": "",
+    "website": "https://www.kapso.ai/",
+    "sourceUrl": "https://platan.us/startups/kapso",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Developer Tools"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-kapso",
+    "country": "Chile",
+    "tagsVia": "description",
+    "alsoIn": []
   },
   {
     "source": "platanus",
@@ -57094,47 +57204,6 @@
         "by": "Barcelona & Catalonia Startup Hub"
       }
     ]
-  },
-  {
-    "source": "platanus",
-    "name": "Manifest",
-    "description": "Manifest is a platform that allows anyone to create an app from a prompt. It generates genuine, developer-ready code but also has a friendly no code interface which allows everyone in the team to continue making changes to it, including database, backend and frontend.",
-    "logo": "",
-    "website": "https://manifest-hq.com",
-    "sourceUrl": "https://platan.us/startups/grandpa",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Developer Tools"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "United States"
-    },
-    "id": "platanus-manifest",
-    "country": "United States",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "moved",
-    "websiteCheckedAt": "2026-12-23",
-    "websiteMovedTo": "with-duo.com"
   },
   {
     "source": "startupchile",
@@ -57472,7 +57541,6 @@
     "extra": {
       "country": "Norway"
     },
-    "founded": 1998,
     "id": "northzone-nimsoft",
     "country": "Norway",
     "acquirer": "CA Technologies",
@@ -57482,7 +57550,9 @@
     "websiteStatus": "moved",
     "websiteCheckedAt": "2026-12-23",
     "websiteMovedTo": "broadcom.com",
-    "wikidata": "Q1800202"
+    "wikidata": "Q1800202",
+    "founded": 1998,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "northzone",

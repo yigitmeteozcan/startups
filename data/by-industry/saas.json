@@ -7031,7 +7031,7 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2027-01-02"
   },
   {
     "source": "techstars",
@@ -7423,7 +7423,7 @@
     "country": "United States",
     "alsoIn": [],
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2027-01-02"
   },
   {
     "source": "techstars",
@@ -10721,12 +10721,12 @@
   {
     "source": "techstars",
     "name": "Voyc",
-    "description": "AI software to monitor & improve call centre quality assurance & agent performance.",
+    "description": "The customer conversation operating system for regulated financial services. It hears every conversation to flag fraud, compliance failures and underperformance, and scales what your best agents do across the whole team.",
     "logo": "https://apimg.techstars.com/connect/images/image_files/604f42d1ef10f00008a1b3b2/original/VOYC_LogoVertical_FullColour_RGB_exclaimer.jpg",
     "website": "https://voyc.ai",
-    "location": "Cape Town, South Africa",
-    "region": "Africa",
-    "subregion": "Southern Africa",
+    "location": "Amsterdam, Netherlands",
+    "region": "Europe",
+    "subregion": "Western Europe",
     "tags": [
       "Artificial intelligence and machine learning",
       "Fintech",
@@ -10748,11 +10748,11 @@
       "crunchbase": "https://crunchbase.com/organization/voyc-ai"
     },
     "extra": {
-      "city": "Cape Town",
-      "country": "South Africa"
+      "city": "Amsterdam",
+      "country": "Netherlands"
     },
     "id": "techstars-voyc",
-    "country": "South Africa",
+    "country": "Netherlands",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-22",
@@ -59005,7 +59005,7 @@
     "isCurrentSession": false,
     "status": "active",
     "teamSize": 5,
-    "isHiring": true,
+    "isHiring": false,
     "stage": "Early",
     "formerNames": [
       "Whaleform Inc. (product is Whalesync)"
@@ -88219,7 +88219,7 @@
   {
     "source": "yc",
     "name": "Galini",
-    "description": "Compliance guardrails-as-a-service for AI applications",
+    "description": "We build AI systems that grow revenue and EBITDA at PE-backed…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0265bae051699223c11948f14b6032d7772f3b7a.png",
     "website": "https://www.galini.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/galini",
@@ -88227,10 +88227,12 @@
     "region": "United States of America",
     "subregion": "",
     "tags": [
-      "SaaS",
-      "Compliance",
+      "Workflow Automation",
       "Enterprise",
-      "AI"
+      "Automation",
+      "AI",
+      "SaaS",
+      "Compliance"
     ],
     "year": 2024,
     "program": "YC Fall 2024",
@@ -121397,45 +121399,6 @@
   },
   {
     "source": "platanus",
-    "name": "Kunzapp",
-    "description": "Makes it easy to manage the software a company uses: saves CFOs dozens of hours and up to 20% of the cost.",
-    "logo": "",
-    "website": "https://www.kunzapp.com/",
-    "sourceUrl": "https://platan.us/startups/kunzapp",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "SaaS",
-      "Fintech"
-    ],
-    "year": 2023,
-    "program": "Platanus 2023-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-kunzapp",
-    "country": "Chile",
-    "descriptionOriginal": "Hacemos que el trabajo de administrar los softwares en una empresa sea facilísimo, disminuimos decenas de horas a los CFOs y generamos ahorros de hasta el 20%",
-    "tagsVia": "description",
-    "alsoIn": []
-  },
-  {
-    "source": "platanus",
     "name": "Horizon",
     "description": "Horizon helps companies detect inefficiencies, repetitive and automatable tasks 10x faster than traditional consulting.—showing exactly where to implement AI Our AI Business Analyst interviews every employee at once, uncovering hidden challenges in just 25 minutes—insights companies usually miss. In just 18 weeks, hit $16k MRR, grew 66% MoM, 118% NRR. Second-time founders located in SF, with 10+ years in consulting and 8+ years in ML, supported by AWS on Global Gen AI Accelerator, Nvidia Inception, and uniquely positioned to tackle this $39B opportunity growing at 45% CAGR",
     "logo": "",
@@ -121511,6 +121474,45 @@
     "id": "platanus-fireflux",
     "country": "Mexico",
     "descriptionOriginal": "Plataforma no-code para crear aplicaciones de campo. Diseñada para ser utilizada por perfiles de negocio. Utiliza inteligencia artificial para la captura y análisis de datos.",
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
+    "name": "Kunzapp",
+    "description": "Makes it easy to manage the software a company uses: saves CFOs dozens of hours and up to 20% of the cost.",
+    "logo": "",
+    "website": "https://www.kunzapp.com/",
+    "sourceUrl": "https://platan.us/startups/kunzapp",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "SaaS",
+      "Fintech"
+    ],
+    "year": 2023,
+    "program": "Platanus 2023-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-kunzapp",
+    "country": "Chile",
+    "descriptionOriginal": "Hacemos que el trabajo de administrar los softwares en una empresa sea facilísimo, disminuimos decenas de horas a los CFOs y generamos ahorros de hasta el 20%",
     "tagsVia": "description",
     "alsoIn": []
   },
@@ -122196,7 +122198,6 @@
     "programSlugs": [
       "aef"
     ],
-    "founded": 2016,
     "isExit": false,
     "isUnicorn": false,
     "isBCorp": false,
@@ -122217,6 +122218,7 @@
     "extra": {
       "country": ""
     },
+    "founded": 2016,
     "id": "aef-farseer",
     "country": "",
     "alsoIn": [],

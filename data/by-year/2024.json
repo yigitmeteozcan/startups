@@ -43668,8 +43668,8 @@
   {
     "source": "yc",
     "name": "Million",
-    "description": "Tools for agent verification",
-    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/cf5c5c98069c0ec6b53c093dd68742e6a1c17ae9.png",
+    "description": "Research and data to advance frontier models at creative work",
+    "logo": "https://bookface-images.s3.amazonaws.com/small_logos/d52a5d1476738e58cfdd6b87cba5fdb0454da804.png",
     "website": "https://million.dev",
     "sourceUrl": "https://www.ycombinator.com/companies/million",
     "location": "San Francisco, CA, USA",
@@ -43677,7 +43677,9 @@
     "subregion": "",
     "tags": [
       "Engineering, Product and Design",
-      "AI"
+      "Data Engineering",
+      "AI",
+      "ML"
     ],
     "year": 2024,
     "program": "YC Winter 2024",
@@ -43689,7 +43691,7 @@
     "isBCorp": false,
     "isCurrentSession": false,
     "status": "active",
-    "teamSize": 5,
+    "teamSize": 4,
     "isHiring": true,
     "stage": "Early",
     "formerNames": [
@@ -48674,7 +48676,7 @@
     "founded": 2024,
     "partner": "Gustaf Alstromer",
     "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-22"
+    "websiteCheckedAt": "2027-01-02"
   },
   {
     "source": "yc",
@@ -60496,7 +60498,7 @@
   {
     "source": "yc",
     "name": "Galini",
-    "description": "Compliance guardrails-as-a-service for AI applications",
+    "description": "We build AI systems that grow revenue and EBITDA at PE-backed…",
     "logo": "https://bookface-images.s3.amazonaws.com/small_logos/0265bae051699223c11948f14b6032d7772f3b7a.png",
     "website": "https://www.galini.ai/",
     "sourceUrl": "https://www.ycombinator.com/companies/galini",
@@ -60504,10 +60506,12 @@
     "region": "United States of America",
     "subregion": "",
     "tags": [
-      "SaaS",
-      "Compliance",
+      "Workflow Automation",
       "Enterprise",
-      "AI"
+      "Automation",
+      "AI",
+      "SaaS",
+      "Compliance"
     ],
     "year": 2024,
     "program": "YC Fall 2024",
@@ -97628,14 +97632,15 @@
     "extra": {
       "country": ""
     },
-    "founded": 2022,
     "id": "cdl-captivate-technology",
     "country": "New Zealand",
     "alsoIn": [],
     "websiteStatus": "ok",
     "websiteCheckedAt": "2026-12-23",
     "wikidata": "Q139589513",
-    "countryVia": "Wikidata"
+    "countryVia": "Wikidata",
+    "founded": 2022,
+    "foundedVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -99443,6 +99448,7 @@
     "extra": {
       "country": ""
     },
+    "founded": 2023,
     "id": "cdl-forge-photonics",
     "country": "Australia",
     "alsoIn": [],
@@ -99450,9 +99456,7 @@
     "websiteCheckedAt": "2026-12-23",
     "contactEmail": "info@forgephotonics.com",
     "wikidata": "Q142257163",
-    "countryVia": "Wikidata",
-    "founded": 2023,
-    "foundedVia": "Wikidata"
+    "countryVia": "Wikidata"
   },
   {
     "source": "cdl",
@@ -112149,17 +112153,57 @@
   },
   {
     "source": "platanus",
-    "name": "Wayak",
-    "description": "Wayak´s AI OS helps companies consolidate their fragmented data by building a semantic layer that allows companies to interact with their data seamlessly.",
+    "name": "CuidaPet",
+    "description": "Home visits by vets and other pet care professionals, booked quickly. The plan is one platform for all a pet needs at home: food, walks, boarding, grooming and training.",
     "logo": "",
-    "website": "https://wayak.io",
-    "sourceUrl": "https://platan.us/startups/wayak",
+    "website": "https://cuidapet.cl",
+    "sourceUrl": "https://platan.us/startups/cuida-pet",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "AI",
-      "Analytics"
+      "Consumer"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/cuida-pet",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-cuidapet",
+    "country": "Chile",
+    "descriptionOriginal": "Permitimos agendar visitas de veterinarios y otros profesionales de cuidado animal a domicilio. El proceso de agendamiento es rápido y seleccionamos profesionales de confianza que entreguen una atención personalizada. Nuestra visión para el futuro es resolver todas las necesidades de las mascotas a domicilio, en una sola plataforma: alimentación, paseos, hospedaje, peluquería y entrenamiento, entre otros.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Onda",
+    "description": "Onda is a marketplace where people buy and sell over live video auctions. We take a 10% cut of each sale. Think of it as \"Twitch meets Ebay\". We're bringing a proven model to Latin America: Whatnot, our U.S equivalent, is valued at $3.7B (backed by A16z/DST/YC Continuity) and did $800M of GMV in 2022.",
+    "logo": "",
+    "website": "https://www.onda.lol",
+    "sourceUrl": "https://platan.us/startups/onda",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "E-commerce",
+      "Marketplace"
     ],
     "year": 2024,
     "program": "Platanus 2024-1",
@@ -112172,82 +112216,6 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/wayak-ai",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-wayak",
-    "country": "Mexico",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Kapso",
-    "description": "The fastest way to add WhatsApp to your product. Connect via API, build AI agents, or design conversation flows. Ship to 3 billion WhatsApp users today.",
-    "logo": "",
-    "website": "https://www.kapso.ai/",
-    "sourceUrl": "https://platan.us/startups/kapso",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Developer Tools"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-kapso",
-    "country": "Chile",
-    "tagsVia": "description",
-    "alsoIn": []
-  },
-  {
-    "source": "platanus",
-    "name": "Felz",
-    "description": "Building the largest network of hyperlocal mini-markets in Latin America by buying existing corner shops and improving them with technology.",
-    "logo": "",
-    "website": "https://www.tiendasfelz.com/",
-    "sourceUrl": "https://platan.us/startups/felz",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "E-commerce"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
       "linkedin": "",
       "twitter": "",
       "facebook": "",
@@ -112256,19 +112224,18 @@
     "extra": {
       "country": "Mexico"
     },
-    "id": "platanus-felz",
+    "id": "platanus-onda",
     "country": "Mexico",
-    "descriptionOriginal": "Felz está construyendo la red más grande de mini-markets híper locales en América Latina adquiriendo tiendas de abarrotes existentes y mejorándolas con tecnología.",
     "tagsVia": "description",
     "alsoIn": []
   },
   {
     "source": "platanus",
-    "name": "Meefi",
-    "description": "Meefi offers checking accounts, domestic/international wires, collection & expense management, short & long term investment accounts, and invoicing for SME's.",
+    "name": "Grupalia",
+    "description": "Grupalia provides digital group loans for micro-entrepreneurs in Latin America. Currently, over 6M people in Mexico use group loans, a formal version of the \"tanda\", making it a US$5B underserved market and +$25B for LatAm. Despite its low risk, obtaining one is still an offline, time-consuming and expensive process. Grupalia redesigned the group lending experience to be online, more affordable and 4x faster than traditional offerings.",
     "logo": "",
-    "website": "https://meefi.io",
-    "sourceUrl": "https://platan.us/startups/meefi",
+    "website": "https://creditogrupalia.com/",
+    "sourceUrl": "https://platan.us/startups/grupalia",
     "location": "",
     "region": "",
     "subregion": "",
@@ -112294,26 +112261,26 @@
     "extra": {
       "country": "Mexico"
     },
-    "id": "platanus-meefi",
+    "id": "platanus-grupalia",
     "country": "Mexico",
     "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "alsoIn": []
   },
   {
     "source": "platanus",
-    "name": "Lici",
-    "description": "Finds public tenders that match a company’s business and helps it apply, in a market with more than 10,000 open tenders at any time.",
+    "name": "JARO",
+    "description": "Helps every carrier build and scale its own freight network, connecting it with quality companies through technology, guaranteed payments and embedded financing.",
     "logo": "",
-    "website": "https://www.lici.cl/",
-    "sourceUrl": "https://platan.us/startups/lici",
+    "website": "https://www.jaro.mx",
+    "sourceUrl": "https://platan.us/startups/jaro",
     "location": "",
     "region": "",
     "subregion": "",
-    "tags": [],
+    "tags": [
+      "Logistics"
+    ],
     "year": 2024,
-    "program": "Platanus 2024-1",
+    "program": "Platanus 2024-2",
     "programSlugs": [
       "platanus"
     ],
@@ -112329,11 +112296,12 @@
       "crunchbase": ""
     },
     "extra": {
-      "country": "Chile"
+      "country": "Mexico"
     },
-    "id": "platanus-lici",
-    "country": "Chile",
-    "descriptionOriginal": "Lici encuentra oportunidades de licitaciones públicas que hagan match con el negocio de las empresas. En el mercado público existen más de 10.000 licitaciones activas constantemente, por lo que llegar a estas oportunidades es una tarea manual y difícil. Lici encuentra estas oportunidades para las empresas automáticamente y las ayuda a postular para que ganen más, invirtiendo poco tiempo y esfuerzo.",
+    "id": "platanus-jaro",
+    "country": "Mexico",
+    "descriptionOriginal": "JARO empodera a cada transportista para construir y escalar su propia red de carga — conectando con empresas de calidad mediante tecnología, pagos garantizados y soluciones financieras embebidas. Estamos construyendo la red logística más confiable del mercado.",
+    "tagsVia": "description",
     "alsoIn": []
   },
   {
@@ -112372,202 +112340,6 @@
     "id": "platanus-elcerokm",
     "country": "Argentina",
     "descriptionOriginal": "El Cero Km es un marketplace de autos nuevos que conecta a compradores con concesionarios oficiales en LATAM. Digitalizamos la experiencia de compra de autos para el comprador de hoy, abordando la transparencia de precios y stock, reduciendo costos para los concesionarios y empoderando a los compradores.",
-    "tagsVia": "description",
-    "alsoIn": []
-  },
-  {
-    "source": "platanus",
-    "name": "GOPA",
-    "description": "Connects car sellers with financing so that they can keep buying more cars.",
-    "logo": "",
-    "website": "https://www.gopa.mx/",
-    "sourceUrl": "https://platan.us/startups/gopa",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Mobility",
-      "Fintech"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-gopa",
-    "country": "Mexico",
-    "descriptionOriginal": "Conectamos financiamiento a vendedores de autos para que sigan comprando más autos",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "down",
-    "websiteCheckedAt": "2026-12-25"
-  },
-  {
-    "source": "platanus",
-    "name": "Strade",
-    "description": "STRADE is the first Sneakers marketplace in Latin America. In Mexico alone, the market is already worth over $1.8 billion USD, with over 9 million Sneakers sold in 2023. We make buying Sneakers online easy and safe, by offering thousands of purchasing options in one place, verifying the authenticity of each product, and providing an extra sales channel for all vendors.",
-    "logo": "",
-    "website": "https://stradeworld.com",
-    "sourceUrl": "https://platan.us/startups/strade",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Fashion",
-      "Marketplace"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-strade",
-    "country": "Mexico",
-    "tagsVia": "description",
-    "alsoIn": []
-  },
-  {
-    "source": "platanus",
-    "name": "Movana",
-    "description": "Connects industrial companies with carriers for efficient, punctual transport.",
-    "logo": "",
-    "website": "https://www.movana.io/",
-    "sourceUrl": "https://platan.us/startups/movana",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Logistics"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-movana",
-    "country": "Mexico",
-    "descriptionOriginal": "Movana es una plataforma que conecta empresas industriales con operadores para un transporte eficiente y puntual",
-    "tagsVia": "description",
-    "alsoIn": []
-  },
-  {
-    "source": "platanus",
-    "name": "Superposition Labs",
-    "description": "Medical superintelligence will surpass human doctors in diagnosis and treatment. Regulation will follow due to the shortage of health professionals. The bottleneck is the infrastructure and trust layer needed to deploy it safely, We're building it now.",
-    "logo": "",
-    "website": "https://superposition.company",
-    "sourceUrl": "https://platan.us/startups/signature-api",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Healthcare"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Chile"
-    },
-    "id": "platanus-superposition-labs",
-    "country": "Chile",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23",
-    "contactEmail": "contact@superposition.company"
-  },
-  {
-    "source": "platanus",
-    "name": "JARO",
-    "description": "Helps every carrier build and scale its own freight network, connecting it with quality companies through technology, guaranteed payments and embedded financing.",
-    "logo": "",
-    "website": "https://www.jaro.mx",
-    "sourceUrl": "https://platan.us/startups/jaro",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Logistics"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-jaro",
-    "country": "Mexico",
-    "descriptionOriginal": "JARO empodera a cada transportista para construir y escalar su propia red de carga — conectando con empresas de calidad mediante tecnología, pagos garantizados y soluciones financieras embebidas. Estamos construyendo la red logística más confiable del mercado.",
     "tagsVia": "description",
     "alsoIn": []
   },
@@ -112614,43 +112386,6 @@
   },
   {
     "source": "platanus",
-    "name": "Grupalia",
-    "description": "Grupalia provides digital group loans for micro-entrepreneurs in Latin America. Currently, over 6M people in Mexico use group loans, a formal version of the \"tanda\", making it a US$5B underserved market and +$25B for LatAm. Despite its low risk, obtaining one is still an offline, time-consuming and expensive process. Grupalia redesigned the group lending experience to be online, more affordable and 4x faster than traditional offerings.",
-    "logo": "",
-    "website": "https://creditogrupalia.com/",
-    "sourceUrl": "https://platan.us/startups/grupalia",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "Fintech"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-1",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-grupalia",
-    "country": "Mexico",
-    "tagsVia": "description",
-    "alsoIn": []
-  },
-  {
-    "source": "platanus",
     "name": "Fireflux",
     "description": "A no-code platform to build field apps, made for business users. It uses AI to capture and analyse data.",
     "logo": "",
@@ -112690,20 +112425,19 @@
   },
   {
     "source": "platanus",
-    "name": "Onda",
-    "description": "Onda is a marketplace where people buy and sell over live video auctions. We take a 10% cut of each sale. Think of it as \"Twitch meets Ebay\". We're bringing a proven model to Latin America: Whatnot, our U.S equivalent, is valued at $3.7B (backed by A16z/DST/YC Continuity) and did $800M of GMV in 2022.",
+    "name": "Felz",
+    "description": "Building the largest network of hyperlocal mini-markets in Latin America by buying existing corner shops and improving them with technology.",
     "logo": "",
-    "website": "https://www.onda.lol",
-    "sourceUrl": "https://platan.us/startups/onda",
+    "website": "https://www.tiendasfelz.com/",
+    "sourceUrl": "https://platan.us/startups/felz",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "E-commerce",
-      "Marketplace"
+      "E-commerce"
     ],
     "year": 2024,
-    "program": "Platanus 2024-1",
+    "program": "Platanus 2024-2",
     "programSlugs": [
       "platanus"
     ],
@@ -112721,8 +112455,9 @@
     "extra": {
       "country": "Mexico"
     },
-    "id": "platanus-onda",
+    "id": "platanus-felz",
     "country": "Mexico",
+    "descriptionOriginal": "Felz está construyendo la red más grande de mini-markets híper locales en América Latina adquiriendo tiendas de abarrotes existentes y mejorándolas con tecnología.",
     "tagsVia": "description",
     "alsoIn": []
   },
@@ -112761,6 +112496,278 @@
     "id": "platanus-neopausia",
     "country": "Chile",
     "descriptionOriginal": "En Neopausia estamos creando una super app para la menopausia que busca empoderar, educar y tratar a las mujeres durante toda su transición menopáusica. Ofrecemos terapia de reemplazo hormonal y no hormonal, prescrita por médicos, respaldada por la ciencia y enviada directamente a tu puerta. El 95% de las mujeres no reciben una terapia eficaz e integral durante su menopausia y son alrededor de 42 millones de mujeres pasando por esta etapa solamente en LATAM.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Superposition Labs",
+    "description": "Medical superintelligence will surpass human doctors in diagnosis and treatment. Regulation will follow due to the shortage of health professionals. The bottleneck is the infrastructure and trust layer needed to deploy it safely, We're building it now.",
+    "logo": "",
+    "website": "https://superposition.company",
+    "sourceUrl": "https://platan.us/startups/signature-api",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Healthcare"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-superposition-labs",
+    "country": "Chile",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23",
+    "contactEmail": "contact@superposition.company"
+  },
+  {
+    "source": "platanus",
+    "name": "Lici",
+    "description": "Finds public tenders that match a company’s business and helps it apply, in a market with more than 10,000 open tenders at any time.",
+    "logo": "",
+    "website": "https://www.lici.cl/",
+    "sourceUrl": "https://platan.us/startups/lici",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [],
+    "year": 2024,
+    "program": "Platanus 2024-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Chile"
+    },
+    "id": "platanus-lici",
+    "country": "Chile",
+    "descriptionOriginal": "Lici encuentra oportunidades de licitaciones públicas que hagan match con el negocio de las empresas. En el mercado público existen más de 10.000 licitaciones activas constantemente, por lo que llegar a estas oportunidades es una tarea manual y difícil. Lici encuentra estas oportunidades para las empresas automáticamente y las ayuda a postular para que ganen más, invirtiendo poco tiempo y esfuerzo.",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
+    "name": "Strade",
+    "description": "STRADE is the first Sneakers marketplace in Latin America. In Mexico alone, the market is already worth over $1.8 billion USD, with over 9 million Sneakers sold in 2023. We make buying Sneakers online easy and safe, by offering thousands of purchasing options in one place, verifying the authenticity of each product, and providing an extra sales channel for all vendors.",
+    "logo": "",
+    "website": "https://stradeworld.com",
+    "sourceUrl": "https://platan.us/startups/strade",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fashion",
+      "Marketplace"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-strade",
+    "country": "Mexico",
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
+    "name": "Meefi",
+    "description": "Meefi offers checking accounts, domestic/international wires, collection & expense management, short & long term investment accounts, and invoicing for SME's.",
+    "logo": "",
+    "website": "https://meefi.io",
+    "sourceUrl": "https://platan.us/startups/meefi",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Fintech"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-meefi",
+    "country": "Mexico",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
+  },
+  {
+    "source": "platanus",
+    "name": "Movana",
+    "description": "Connects industrial companies with carriers for efficient, punctual transport.",
+    "logo": "",
+    "website": "https://www.movana.io/",
+    "sourceUrl": "https://platan.us/startups/movana",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Logistics"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-movana",
+    "country": "Mexico",
+    "descriptionOriginal": "Movana es una plataforma que conecta empresas industriales con operadores para un transporte eficiente y puntual",
+    "tagsVia": "description",
+    "alsoIn": []
+  },
+  {
+    "source": "platanus",
+    "name": "GOPA",
+    "description": "Connects car sellers with financing so that they can keep buying more cars.",
+    "logo": "",
+    "website": "https://www.gopa.mx/",
+    "sourceUrl": "https://platan.us/startups/gopa",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "Mobility",
+      "Fintech"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-gopa",
+    "country": "Mexico",
+    "descriptionOriginal": "Conectamos financiamiento a vendedores de autos para que sigan comprando más autos",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "down",
+    "websiteCheckedAt": "2026-12-25"
+  },
+  {
+    "source": "platanus",
+    "name": "Wayak",
+    "description": "Wayak´s AI OS helps companies consolidate their fragmented data by building a semantic layer that allows companies to interact with their data seamlessly.",
+    "logo": "",
+    "website": "https://wayak.io",
+    "sourceUrl": "https://platan.us/startups/wayak",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Analytics"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-1",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/wayak-ai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-wayak",
+    "country": "Mexico",
     "tagsVia": "description",
     "alsoIn": [],
     "websiteStatus": "ok",
@@ -112808,16 +112815,16 @@
   },
   {
     "source": "platanus",
-    "name": "CuidaPet",
-    "description": "Home visits by vets and other pet care professionals, booked quickly. The plan is one platform for all a pet needs at home: food, walks, boarding, grooming and training.",
+    "name": "Kapso",
+    "description": "The fastest way to add WhatsApp to your product. Connect via API, build AI agents, or design conversation flows. Ship to 3 billion WhatsApp users today.",
     "logo": "",
-    "website": "https://cuidapet.cl",
-    "sourceUrl": "https://platan.us/startups/cuida-pet",
+    "website": "https://www.kapso.ai/",
+    "sourceUrl": "https://platan.us/startups/kapso",
     "location": "",
     "region": "",
     "subregion": "",
     "tags": [
-      "Consumer"
+      "Developer Tools"
     ],
     "year": 2024,
     "program": "Platanus 2024-2",
@@ -112830,7 +112837,7 @@
     "isCurrentSession": false,
     "founders": [],
     "social": {
-      "linkedin": "https://www.linkedin.com/company/cuida-pet",
+      "linkedin": "",
       "twitter": "",
       "facebook": "",
       "crunchbase": ""
@@ -112838,54 +112845,10 @@
     "extra": {
       "country": "Chile"
     },
-    "id": "platanus-cuidapet",
+    "id": "platanus-kapso",
     "country": "Chile",
-    "descriptionOriginal": "Permitimos agendar visitas de veterinarios y otros profesionales de cuidado animal a domicilio. El proceso de agendamiento es rápido y seleccionamos profesionales de confianza que entreguen una atención personalizada. Nuestra visión para el futuro es resolver todas las necesidades de las mascotas a domicilio, en una sola plataforma: alimentación, paseos, hospedaje, peluquería y entrenamiento, entre otros.",
     "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
-  },
-  {
-    "source": "platanus",
-    "name": "Artu",
-    "description": "AI software that turns the manual work of monitoring laws and regulations in Mexico into an automated, efficient process.",
-    "logo": "",
-    "website": "https://artu.ai",
-    "sourceUrl": "https://platan.us/startups/artu",
-    "location": "",
-    "region": "",
-    "subregion": "",
-    "tags": [
-      "AI",
-      "Compliance"
-    ],
-    "year": 2024,
-    "program": "Platanus 2024-2",
-    "programSlugs": [
-      "platanus"
-    ],
-    "isExit": false,
-    "isUnicorn": false,
-    "isBCorp": false,
-    "isCurrentSession": false,
-    "founders": [],
-    "social": {
-      "linkedin": "https://www.linkedin.com/company/artuai",
-      "twitter": "",
-      "facebook": "",
-      "crunchbase": ""
-    },
-    "extra": {
-      "country": "Mexico"
-    },
-    "id": "platanus-artu",
-    "country": "Mexico",
-    "descriptionOriginal": "Nuestro software impulsado por IA transforma el proceso manual y laborioso de monitoreo de leyes y regulaciones en México en una operación automatizada, eficiente y libre de errores. Tradicionalmente, un negocio que genera $5M en ingresos asigna al menos 2.6 empleados de tiempo completo para revisar continuamente sitios web gubernamentales complejos en busca de cambios legales que afecten las operaciones. Esto no solo incurre en costos laborales significativos, sino que también arriesga costosos errores debido a errores humanos.",
-    "tagsVia": "description",
-    "alsoIn": [],
-    "websiteStatus": "ok",
-    "websiteCheckedAt": "2026-12-23"
+    "alsoIn": []
   },
   {
     "source": "platanus",
@@ -112968,6 +112931,47 @@
     "wikidata": "Q142409740",
     "founded": 2023,
     "foundedVia": "Wikidata"
+  },
+  {
+    "source": "platanus",
+    "name": "Artu",
+    "description": "AI software that turns the manual work of monitoring laws and regulations in Mexico into an automated, efficient process.",
+    "logo": "",
+    "website": "https://artu.ai",
+    "sourceUrl": "https://platan.us/startups/artu",
+    "location": "",
+    "region": "",
+    "subregion": "",
+    "tags": [
+      "AI",
+      "Compliance"
+    ],
+    "year": 2024,
+    "program": "Platanus 2024-2",
+    "programSlugs": [
+      "platanus"
+    ],
+    "isExit": false,
+    "isUnicorn": false,
+    "isBCorp": false,
+    "isCurrentSession": false,
+    "founders": [],
+    "social": {
+      "linkedin": "https://www.linkedin.com/company/artuai",
+      "twitter": "",
+      "facebook": "",
+      "crunchbase": ""
+    },
+    "extra": {
+      "country": "Mexico"
+    },
+    "id": "platanus-artu",
+    "country": "Mexico",
+    "descriptionOriginal": "Nuestro software impulsado por IA transforma el proceso manual y laborioso de monitoreo de leyes y regulaciones en México en una operación automatizada, eficiente y libre de errores. Tradicionalmente, un negocio que genera $5M en ingresos asigna al menos 2.6 empleados de tiempo completo para revisar continuamente sitios web gubernamentales complejos en busca de cambios legales que afecten las operaciones. Esto no solo incurre en costos laborales significativos, sino que también arriesga costosos errores debido a errores humanos.",
+    "tagsVia": "description",
+    "alsoIn": [],
+    "websiteStatus": "ok",
+    "websiteCheckedAt": "2026-12-23"
   },
   {
     "source": "aef",
